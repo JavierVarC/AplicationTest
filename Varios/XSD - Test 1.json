@@ -1,0 +1,335 @@
+{
+  "titulo": "XSD - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "El espacio de nombres que identifica los elementos de XML Schema (prefijo xs o xsd) es:",
+      "opciones": {
+        "a": "http://www.w3.org/2001/XMLSchema-instance",
+        "b": "http://www.w3.org/2001/XMLSchema",
+        "c": "http://www.w3.org/1999/XSL/Transform",
+        "d": "http://www.w3.org/XML/1998/namespace/schema"
+      },
+      "respuesta": "b",
+      "explicacion": "El espacio XMLSchema-instance (prefijo xsi) se usa en los documentos instancia para atributos como xsi:type o xsi:nil."
+    },
+    {
+      "pregunta": "Para asociar un esquema a un documento XML cuyos elementos no pertenecen a ningún espacio de nombres se usa:",
+      "opciones": {
+        "a": "xsi:schemaLocation=\"esquema.xsd\" sin espacio de nombres",
+        "b": "xs:include schemaLocation=\"esquema.xsd\" en el raíz",
+        "c": "<!DOCTYPE raiz SYSTEM \"esquema.xsd\"> al principio",
+        "d": "xsi:noNamespaceSchemaLocation=\"esquema.xsd\""
+      },
+      "respuesta": "d",
+      "explicacion": "Con espacio de nombres se usa xsi:schemaLocation con pares «URI del espacio de nombres – ubicación del esquema»."
+    },
+    {
+      "pregunta": "La diferencia entre xs:simpleType y xs:complexType es que:",
+      "opciones": {
+        "a": "Un tipo complejo no puede tener atributos ni elementos hijos; uno simple sí.",
+        "b": "Un tipo complejo debe declararse siempre global y un tipo simple siempre local.",
+        "c": "Un tipo simple solo admite números y un tipo complejo solo admite texto libre.",
+        "d": "Un tipo simple no puede tener atributos ni elementos hijos; uno complejo sí."
+      },
+      "respuesta": "d",
+      "explicacion": "Los tipos simples describen solo valores de texto; los atributos se declaran siempre con tipos simples."
+    },
+    {
+      "pregunta": "Si en una declaración de elemento no se indican minOccurs ni maxOccurs, sus valores son:",
+      "opciones": {
+        "a": "0 y unbounded.",
+        "b": "1 y unbounded.",
+        "c": "0 y 1.",
+        "d": "1 y 1."
+      },
+      "respuesta": "d",
+      "explicacion": "Por defecto el elemento es obligatorio y aparece una sola vez; para ilimitado se usa maxOccurs=\"unbounded\"."
+    },
+    {
+      "pregunta": "El compositor xs:all indica que los elementos hijos:",
+      "opciones": {
+        "a": "Pueden repetirse sin límite y en cualquier orden, igual que con maxOccurs=\"unbounded\".",
+        "b": "Deben aparecer todos en el orden exacto en que se declaran dentro del esquema.",
+        "c": "Son alternativos y solo uno de ellos puede aparecer en cada documento instancia.",
+        "d": "Pueden aparecer en cualquier orden, cada uno como máximo una vez (en XSD 1.0)."
+      },
+      "respuesta": "d",
+      "explicacion": "xs:sequence exige el orden declarado y xs:choice permite solo una de las alternativas."
+    },
+    {
+      "pregunta": "¿Qué faceta restringe un xs:string a un conjunto cerrado de valores permitidos?",
+      "opciones": {
+        "a": "xs:enumeration",
+        "b": "xs:pattern",
+        "c": "xs:whiteSpace",
+        "d": "xs:maxLength"
+      },
+      "respuesta": "a",
+      "explicacion": "Se incluye un xs:enumeration por cada valor admitido dentro de un xs:restriction."
+    },
+    {
+      "pregunta": "Para obligar a que un atributo esté presente en el documento instancia se indica:",
+      "opciones": {
+        "a": "use=\"required\"",
+        "b": "use=\"mandatory\"",
+        "c": "minOccurs=\"1\"",
+        "d": "nillable=\"false\""
+      },
+      "respuesta": "a",
+      "explicacion": "El valor por defecto de use es optional; también existe prohibited. minOccurs se aplica a elementos, no a atributos."
+    },
+    {
+      "pregunta": "Para declarar un elemento con contenido de texto y además un atributo, como <precio moneda=\"EUR\">10</precio>, se usa:",
+      "opciones": {
+        "a": "Un xs:complexType con xs:simpleContent y xs:extension sobre un tipo simple.",
+        "b": "Un xs:simpleType con xs:list que combina el valor y el atributo en una lista.",
+        "c": "Un xs:complexType con mixed=\"true\" y un xs:sequence vacío sin atributos.",
+        "d": "Un xs:simpleType con xs:restriction y un xs:attribute dentro de la restricción."
+      },
+      "respuesta": "a",
+      "explicacion": "Los tipos simples no admiten atributos, así que se extiende el tipo base (p. ej. xs:decimal) añadiendo el atributo."
+    },
+    {
+      "pregunta": "El atributo mixed=\"true\" en un xs:complexType permite:",
+      "opciones": {
+        "a": "Que los hijos aparezcan en cualquier orden, como con xs:all.",
+        "b": "Que el elemento mezcle atributos de distintos espacios de nombres XML.",
+        "c": "Que el elemento contenga texto intercalado con sus elementos hijos.",
+        "d": "Que el elemento acepte valores de varios tipos simples a la vez."
+      },
+      "respuesta": "c",
+      "explicacion": "Es el contenido mixto típico de documentos narrativos, como un párrafo con negritas."
+    },
+    {
+      "pregunta": "Las restricciones de identidad xs:key y xs:keyref se definen mediante:",
+      "opciones": {
+        "a": "Un atributo de tipo xs:ID y otro de tipo xs:IDREF en el mismo elemento.",
+        "b": "Un xs:selector y uno o varios xs:field con expresiones XPath.",
+        "c": "Un xs:unique global que se aplica a todos los elementos del esquema.",
+        "d": "Una faceta xs:pattern con la expresión regular de la clave primaria."
+      },
+      "respuesta": "b",
+      "explicacion": "A diferencia de ID/IDREF, permiten claves compuestas, de cualquier tipo y con ámbito limitado a un elemento."
+    },
+    {
+      "pregunta": "Respecto a la derivación de tipos en XSD:",
+      "opciones": {
+        "a": "Por restricción se añaden elementos o atributos; por extensión se limitan los valores.",
+        "b": "Por extensión se añaden elementos o atributos; por restricción se limitan los valores.",
+        "c": "Solo los tipos simples pueden derivarse, y siempre por extensión de otro tipo.",
+        "d": "La derivación está prohibida si el tipo base pertenece a otro espacio de nombres."
+      },
+      "respuesta": "b",
+      "explicacion": "Un tipo derivado por restricción debe ser un subconjunto válido del tipo base."
+    },
+    {
+      "pregunta": "El constructor xs:list permite definir un tipo simple cuyo valor es:",
+      "opciones": {
+        "a": "Una lista de elementos hijos del mismo tipo con maxOccurs ilimitado.",
+        "b": "Una secuencia de valores de un tipo simple separados por espacios.",
+        "c": "Una enumeración cerrada de valores, separados por comas en el esquema.",
+        "d": "La unión de los valores admitidos por varios tipos simples distintos."
+      },
+      "respuesta": "b",
+      "explicacion": "Por ejemplo, \"1 2 3\" para una lista de xs:integer; para combinar tipos se usa xs:union."
+    },
+    {
+      "pregunta": "El atributo elementFormDefault=\"qualified\" en xs:schema indica que:",
+      "opciones": {
+        "a": "Los elementos locales del documento instancia no deben llevar nunca espacio de nombres ni prefijo alguno.",
+        "b": "Los elementos locales del documento instancia deben ir calificados con el espacio de nombres destino.",
+        "c": "El documento instancia se considera válido aunque no cumpla las restricciones de las facetas.",
+        "d": "Todos los elementos del esquema deben declararse globales para poder reutilizarse con ref."
+      },
+      "respuesta": "b",
+      "explicacion": "Su valor por defecto es unqualified, lo que hace que solo los elementos globales lleven el espacio de nombres."
+    },
+    {
+      "pregunta": "La diferencia entre xs:include y xs:import es que:",
+      "opciones": {
+        "a": "xs:import incorpora un esquema del mismo espacio de nombres y xs:include, de otro distinto.",
+        "b": "xs:include incorpora un esquema del mismo espacio de nombres y xs:import, de otro distinto.",
+        "c": "Son sinónimos y la elección depende únicamente del procesador XML utilizado.",
+        "d": "xs:include solo admite esquemas remotos por HTTP y xs:import solo ficheros locales."
+      },
+      "respuesta": "b",
+      "explicacion": "También existe xs:redefine (y xs:override en XSD 1.1) para modificar componentes incluidos."
+    },
+    {
+      "pregunta": "Frente a las DTD, una ventaja de XML Schema es que:",
+      "opciones": {
+        "a": "Se puede incluir dentro del propio documento en un subconjunto interno.",
+        "b": "Es más compacto y la validación resulta siempre más rápida que con DTD.",
+        "c": "Usa sintaxis XML, ofrece tipos de datos y admite espacios de nombres.",
+        "d": "Permite declarar entidades generales y de parámetro para reutilizar texto."
+      },
+      "respuesta": "c",
+      "explicacion": "Las entidades y el subconjunto interno son propios de las DTD; XSD no los ofrece."
+    },
+    {
+      "pregunta": "El comodín xs:any con processContents=\"lax\" indica que el contenido:",
+      "opciones": {
+        "a": "Se valida si hay una declaración disponible para él y, si no, se acepta.",
+        "b": "Se valida siempre de forma estricta y falla si no hay declaración disponible.",
+        "c": "No se valida nunca, aunque exista una declaración en el esquema cargado.",
+        "d": "Debe pertenecer obligatoriamente al mismo espacio de nombres del esquema."
+      },
+      "respuesta": "a",
+      "explicacion": "Los valores posibles son strict (por defecto), lax y skip."
+    },
+    {
+      "pregunta": "El mecanismo que permite que un elemento global sustituya a otro en el documento instancia es:",
+      "opciones": {
+        "a": "xsi:type con xs:extension.",
+        "b": "xs:redefine.",
+        "c": "substitutionGroup.",
+        "d": "xs:choice."
+      },
+      "respuesta": "c",
+      "explicacion": "El elemento cabeza puede ser abstract=\"true\" para obligar a usar uno de sus sustitutos."
+    },
+    {
+      "pregunta": "El formato léxico de un valor de tipo xs:date es:",
+      "opciones": {
+        "a": "AAAAMMDD, por ejemplo 20261221 sin guiones.",
+        "b": "AAAA-MM-DD, por ejemplo 2026-12-21.",
+        "c": "DD/MM/AAAA, por ejemplo 21/12/2026.",
+        "d": "MM-DD-AAAA, por ejemplo 12-21-2026."
+      },
+      "respuesta": "b",
+      "explicacion": "Sigue la norma ISO 8601 y admite una zona horaria opcional, como 2026-12-21+01:00."
+    },
+    {
+      "pregunta": "En la jerarquía de tipos predefinidos de XSD, xs:integer:",
+      "opciones": {
+        "a": "Es un tipo primitivo del que se deriva xs:decimal añadiendo decimales.",
+        "b": "Se deriva de xs:double y admite valores en notación científica.",
+        "c": "Se deriva por restricción de xs:decimal, con fractionDigits igual a 0.",
+        "d": "Equivale a un entero de 32 bits con signo, igual que xs:int."
+      },
+      "respuesta": "c",
+      "explicacion": "xs:integer no tiene límite de tamaño; xs:long, xs:int o xs:short son restricciones suyas con rango limitado."
+    },
+    {
+      "pregunta": "Para que un elemento pueda aparecer vacío indicando explícitamente que no tiene valor se usa:",
+      "opciones": {
+        "a": "use=\"optional\" en el esquema y xsi:null=\"yes\" en la instancia.",
+        "b": "default=\"\" en el esquema y xsi:void=\"true\" en la instancia.",
+        "c": "nillable=\"true\" en el esquema y xsi:nil=\"true\" en la instancia.",
+        "d": "minOccurs=\"0\" en el esquema y xsi:empty=\"true\" en la instancia."
+      },
+      "respuesta": "c",
+      "explicacion": "Un elemento con xsi:nil=\"true\" no puede tener contenido, aunque sí atributos."
+    },
+    {
+      "pregunta": "La diferencia entre los atributos default y fixed de una declaración es que:",
+      "opciones": {
+        "a": "default da un valor si falta, y fixed obliga además a que, si aparece, tenga ese valor.",
+        "b": "fixed da un valor si falta, y default obliga además a que, si aparece, tenga ese valor.",
+        "c": "default solo se aplica a elementos y fixed solo se aplica a atributos del esquema.",
+        "d": "Ambos se pueden combinar en la misma declaración para dar un valor y un mínimo."
+      },
+      "respuesta": "a",
+      "explicacion": "default y fixed son mutuamente excluyentes en una misma declaración."
+    },
+    {
+      "pregunta": "Para reutilizar una declaración de elemento global dentro de un tipo complejo se usa:",
+      "opciones": {
+        "a": "<xs:element type=\"#nombre\"/>",
+        "b": "<xs:element use=\"nombre\"/>",
+        "c": "<xs:include element=\"nombre\"/>",
+        "d": "<xs:element ref=\"nombre\"/>"
+      },
+      "respuesta": "d",
+      "explicacion": "ref hace referencia a un elemento global; type, en cambio, apunta a un tipo con nombre."
+    },
+    {
+      "pregunta": "xs:group y xs:attributeGroup sirven para:",
+      "opciones": {
+        "a": "Restringir el número total de elementos y atributos que puede tener el documento instancia.",
+        "b": "Agrupar varios esquemas de distintos espacios de nombres en un solo fichero.",
+        "c": "Indicar que los elementos del grupo son alternativos entre sí, como xs:choice.",
+        "d": "Definir con nombre grupos de elementos o de atributos reutilizables en varios tipos."
+      },
+      "respuesta": "d",
+      "explicacion": "Se referencian después con ref dentro de las definiciones de tipos complejos."
+    },
+    {
+      "pregunta": "Una novedad de XSD 1.1 (2012) es:",
+      "opciones": {
+        "a": "xs:import, que permite usar componentes de otros espacios.",
+        "b": "xs:assert, que permite restricciones con expresiones XPath 2.0.",
+        "c": "xs:sequence, que exige que los elementos hijos sigan un orden fijo.",
+        "d": "xs:enumeration, que limita los valores a una lista cerrada."
+      },
+      "respuesta": "b",
+      "explicacion": "XSD 1.1 añadió también la asignación condicional de tipos (xs:alternative) y amplió xs:all."
+    },
+    {
+      "pregunta": "Un documento XML válido respecto a un esquema es aquel que:",
+      "opciones": {
+        "a": "Está bien formado y además cumple las reglas del esquema asociado.",
+        "b": "Se abre sin errores en un navegador, aunque no esté bien formado.",
+        "c": "Usa solo los cinco tipos de datos primitivos definidos en XSD.",
+        "d": "Tiene la declaración XML y un elemento raíz con espacio de nombres."
+      },
+      "respuesta": "a",
+      "explicacion": "Un documento puede estar bien formado sin ser válido; la validez exige además un esquema o DTD."
+    },
+    {
+      "pregunta": "La faceta xs:whiteSpace con el valor collapse:",
+      "opciones": {
+        "a": "Elimina todos los espacios en blanco del valor, incluidos los que separan palabras.",
+        "b": "Sustituye tabuladores y saltos de línea por espacios, pero sin unir los espacios seguidos.",
+        "c": "Conserva todos los espacios, tabuladores y saltos de línea exactamente como aparecen.",
+        "d": "Cambia tabuladores y saltos por espacios, une los seguidos y recorta los extremos."
+      },
+      "respuesta": "d",
+      "explicacion": "Los otros valores son preserve (conservar) y replace (solo sustituir); collapse es el que usan xs:token y los tipos numéricos."
+    },
+    {
+      "pregunta": "La faceta que limita el número total de dígitos de un xs:decimal es:",
+      "opciones": {
+        "a": "xs:totalDigits",
+        "b": "xs:maxLength",
+        "c": "xs:maxInclusive",
+        "d": "xs:precision"
+      },
+      "respuesta": "a",
+      "explicacion": "xs:fractionDigits limita los dígitos decimales; xs:maxLength se aplica a la longitud de cadenas y listas."
+    },
+    {
+      "pregunta": "Si un esquema declara targetNamespace=\"urn:ejemplo\", sus componentes globales:",
+      "opciones": {
+        "a": "Quedan sin espacio de nombres y se referencian siempre sin ningún prefijo.",
+        "b": "Pasan al espacio de nombres de XML Schema y usan el prefijo xs para referirse.",
+        "c": "Pertenecen a ese espacio de nombres y deben referenciarse calificados con él.",
+        "d": "Solo pueden usarse en documentos que no declaren ningún espacio de nombres."
+      },
+      "respuesta": "c",
+      "explicacion": "Por eso es habitual declarar un prefijo (o el espacio por defecto) asociado al targetNamespace dentro del propio esquema."
+    },
+    {
+      "pregunta": "Los tipos xs:ID y xs:IDREF de XML Schema:",
+      "opciones": {
+        "a": "Sustituyen a xs:key y xs:keyref, que quedaron obsoletos en XSD 1.1.",
+        "b": "Permiten claves compuestas por varios campos de cualquier tipo.",
+        "c": "Se mantienen por compatibilidad con los atributos ID e IDREF de las DTD.",
+        "d": "Solo pueden aplicarse a elementos y nunca a los atributos de un elemento XML."
+      },
+      "respuesta": "c",
+      "explicacion": "Su valor debe ser un nombre XML (NCName) único en todo el documento."
+    },
+    {
+      "pregunta": "Para validar un XML contra un XSD en Java se usa típicamente:",
+      "opciones": {
+        "a": "javax.xml.validation.SchemaFactory y Validator.",
+        "b": "javax.xml.xpath.XPathFactory y XPathExpression.",
+        "c": "java.util.regex.Pattern con la expresión del esquema.",
+        "d": "javax.xml.transform.TransformerFactory y Templates."
+      },
+      "respuesta": "a",
+      "explicacion": "SchemaFactory crea un objeto Schema a partir del XSD y su Validator comprueba los documentos."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 5 BIV - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "En la terminología de seguridad, el riesgo es:",
+      "opciones": {
+        "a": "Un mecanismo que reduce las amenazas.",
+        "b": "Un defecto o debilidad del diseño de un sistema que facilita que una amenaza se materialice.",
+        "c": "La consecuencia de una amenaza ya materializada sobre los activos, medida en pérdida de valor.",
+        "d": "La estimación de la exposición a que una amenaza se materialice sobre los activos causando daños."
+      },
+      "respuesta": "d",
+      "explicacion": "El impacto es la consecuencia de una amenaza materializada."
+    },
+    {
+      "pregunta": "Los tres factores de autenticación son:",
+      "opciones": {
+        "a": "Autenticación, autorización y contabilidad (modelo AAA).",
+        "b": "Algo que se sabe, algo que se tiene y algo que se es.",
+        "c": "Confidencialidad, integridad y disponibilidad.",
+        "d": "Usuario, contraseña y PIN de un solo uso."
+      },
+      "respuesta": "b",
+      "explicacion": "Combinar varios factores es la autenticación multifactor (MFA)."
+    },
+    {
+      "pregunta": "La metodología española de análisis y gestión de riesgos es:",
+      "opciones": {
+        "a": "OWASP SAMM, del OWASP.",
+        "b": "COBIT 2019, de ISACA.",
+        "c": "ITIL 4, de AXELOS.",
+        "d": "MAGERIT, del CSAE."
+      },
+      "respuesta": "d",
+      "explicacion": "Su versión vigente es la v3."
+    },
+    {
+      "pregunta": "La Estrategia de Ciberseguridad Nacional se aprobó, a instancia del Consejo de Seguridad Nacional, el:",
+      "opciones": {
+        "a": "12 de mayo de 2017.",
+        "b": "5 de diciembre de 2013.",
+        "c": "25 de mayo de 2018.",
+        "d": "30 de abril de 2019 (2.ª edición)."
+      },
+      "respuesta": "b",
+      "explicacion": "Destaca el papel de los CERT."
+    },
+    {
+      "pregunta": "El ENS vigente se regula en el:",
+      "opciones": {
+        "a": "Real Decreto 311/2022.",
+        "b": "Real Decreto 1112/2018.",
+        "c": "Real Decreto 3/2010.",
+        "d": "Real Decreto 4/2010."
+      },
+      "respuesta": "a",
+      "explicacion": "El RD 3/2010 fue el ENS anterior; el RD 4/2010 regula el ENI."
+    },
+    {
+      "pregunta": "Según el Anexo II del ENS, la medida «bloqueo de puesto de trabajo» protege la dimensión de:",
+      "opciones": {
+        "a": "Autenticidad.",
+        "b": "Trazabilidad.",
+        "c": "Integridad.",
+        "d": "Disponibilidad."
+      },
+      "respuesta": "a",
+      "explicacion": "La medida de identificación protege la trazabilidad y la autenticidad."
+    },
+    {
+      "pregunta": "El no repudio garantiza que:",
+      "opciones": {
+        "a": "El servicio esté siempre disponible para los usuarios.",
+        "b": "La información no se altere.",
+        "c": "Solo los autorizados accedan a la información.",
+        "d": "Un usuario no pueda negar haber realizado una acción."
+      },
+      "respuesta": "d",
+      "explicacion": "Se consigue con firma con clave privada certificada y sellado de tiempo."
+    },
+    {
+      "pregunta": "Un SIEM del CCN es:",
+      "opciones": {
+        "a": "PILAR.",
+        "b": "CARMEN.",
+        "c": "GLORIA.",
+        "d": "LUCIA."
+      },
+      "respuesta": "c",
+      "explicacion": "LUCIA es la herramienta de gestión de incidentes del CCN."
+    },
+    {
+      "pregunta": "Un WAF es:",
+      "opciones": {
+        "a": "Un cortafuegos personal.",
+        "b": "Un cortafuegos de aplicación web.",
+        "c": "Un protocolo de autenticación.",
+        "d": "Un sistema de prevención de fugas de datos."
+      },
+      "respuesta": "b",
+      "explicacion": "La prevención de fugas de datos se conoce como DLP."
+    },
+    {
+      "pregunta": "El control de acceso basado en roles se denomina:",
+      "opciones": {
+        "a": "ABAC.",
+        "b": "ACL.",
+        "c": "MAC.",
+        "d": "RBAC."
+      },
+      "respuesta": "d",
+      "explicacion": "ABAC se basa en atributos."
+    },
+    {
+      "pregunta": "El ataque SYN flood:",
+      "opciones": {
+        "a": "Falsea la tabla ARP.",
+        "b": "Envía fragmentos TCP solapados que el servidor no puede reensamblar bien.",
+        "c": "Envía ICMP echo a direcciones de broadcast con la IP de la víctima.",
+        "d": "Inicia conexiones TCP sin completar el handshake para saturar al servidor."
+      },
+      "respuesta": "d",
+      "explicacion": "Es un connection flood que afecta a la disponibilidad."
+    },
+    {
+      "pregunta": "El tabnabbing consiste en:",
+      "opciones": {
+        "a": "Que el usuario haga clic en un elemento oculto bajo otro visible de la página.",
+        "b": "Mirar por encima del hombro.",
+        "c": "Que una pestaña cambie su contenido al perder el foco para suplantar un servicio.",
+        "d": "Que el atacante secuestre las rutas BGP para desviar el tráfico hacia su servidor."
+      },
+      "respuesta": "c",
+      "explicacion": "El clic en un elemento oculto es el clickjacking."
+    },
+    {
+      "pregunta": "El ataque de replay consiste en:",
+      "opciones": {
+        "a": "Desfigurar una web.",
+        "b": "Reutilizar datos legítimos capturados para repetir una operación.",
+        "c": "Interferir en las redes inalámbricas repitiendo la señal capturada.",
+        "d": "Saturar un servidor con peticiones repetidas desde muchos equipos."
+      },
+      "respuesta": "b",
+      "explicacion": "Es un ataque de fabricación."
+    },
+    {
+      "pregunta": "El ARP spoofing consiste en:",
+      "opciones": {
+        "a": "Falsear el remitente de un correo.",
+        "b": "Falsear la relación entre nombre de dominio e IP en la caché del DNS.",
+        "c": "Falsear la IP de origen.",
+        "d": "Falsear la tabla ARP para suplantar la correspondencia entre IP y MAC."
+      },
+      "respuesta": "d",
+      "explicacion": "La relación falsa entre nombre e IP es el DNS spoofing."
+    },
+    {
+      "pregunta": "El BEC (Business Email Compromise) consiste en:",
+      "opciones": {
+        "a": "Infectar las webs de confianza que visitan los empleados.",
+        "b": "Suplantar a un directivo para conseguir que se haga un pago.",
+        "c": "Dejar un USB infectado como cebo en la oficina.",
+        "d": "Colarse en una zona restringida."
+      },
+      "respuesta": "b",
+      "explicacion": "Las webs infectadas son el watering hole; el USB, baiting."
+    },
+    {
+      "pregunta": "El tailgating o piggybacking es una amenaza contra:",
+      "opciones": {
+        "a": "El cifrado de las comunicaciones: colarse en una sesión TLS tras el handshake.",
+        "b": "La seguridad física: colarse en una zona restringida tras personal autorizado.",
+        "c": "La integridad de las bases de datos: insertar registros tras una transacción legítima.",
+        "d": "La resolución DNS."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo evita el mantrap o doble puerta."
+    },
+    {
+      "pregunta": "Un rootkit es un malware que:",
+      "opciones": {
+        "a": "Oculta la presencia del atacante y mantiene sus privilegios.",
+        "b": "Muestra publicidad.",
+        "c": "Se hace pasar por un antivirus para cobrar una licencia.",
+        "d": "Cifra los datos de la víctima y pide un rescate en criptomonedas."
+      },
+      "respuesta": "a",
+      "explicacion": "El falso antivirus es el rogueware."
+    },
+    {
+      "pregunta": "En el OWASP Top Ten 2021, la categoría A02 Cryptographic Failures se llamaba antes:",
+      "opciones": {
+        "a": "Broken Authentication.",
+        "b": "XML External Entities.",
+        "c": "Sensitive Data Exposure.",
+        "d": "Insecure Deserialization."
+      },
+      "respuesta": "c",
+      "explicacion": "Cambió el nombre para centrarse en la causa."
+    },
+    {
+      "pregunta": "Un data leak se diferencia de un data breach en que:",
+      "opciones": {
+        "a": "Son sinónimos.",
+        "b": "El data breach solo afecta a datos públicos y el data leak, a datos personales especialmente protegidos.",
+        "c": "El data leak es una exposición accidental, sin ataque; el data breach, un acceso deliberado no autorizado.",
+        "d": "El data leak es siempre un ataque deliberado y el data breach, una exposición accidental sin atacante."
+      },
+      "respuesta": "c",
+      "explicacion": "El breach implica que un tercero accede, copia o roba los datos."
+    },
+    {
+      "pregunta": "La escítala espartana es un ejemplo de cifrado por:",
+      "opciones": {
+        "a": "Transposición.",
+        "b": "Sustitución monoalfabética.",
+        "c": "Clave pública.",
+        "d": "Función hash."
+      },
+      "respuesta": "a",
+      "explicacion": "Los símbolos se reordenan enrollando la tira en un bastón del mismo diámetro."
+    },
+    {
+      "pregunta": "3DES:",
+      "opciones": {
+        "a": "Aplica DES tres veces (cifrar, descifrar, cifrar) y el NIST lo da por obsoleto desde 2023.",
+        "b": "Es el estándar AES.",
+        "c": "Es un cifrado de flujo que aplica tres veces el keystream de RC4 sobre cada byte del mensaje.",
+        "d": "Usa bloques de 128 bits con tres claves de 56 bits y es el estándar vigente del NIST."
+      },
+      "respuesta": "a",
+      "explicacion": "Usa bloques de 64 bits y claves de 112 o 168 bits."
+    },
+    {
+      "pregunta": "ChaCha20-Poly1305 se usa preferentemente:",
+      "opciones": {
+        "a": "Solo en dispositivos IoT, junto con ASCON.",
+        "b": "Para el intercambio de claves.",
+        "c": "Cuando no hay aceleración AES por hardware.",
+        "d": "Para firmar certificados X.509 de servidor."
+      },
+      "respuesta": "c",
+      "explicacion": "Es un esquema AEAD, como AES-GCM."
+    },
+    {
+      "pregunta": "Una propiedad esencial de una función hash es que:",
+      "opciones": {
+        "a": "Produce un resumen de longitud fija sea cual sea la longitud del mensaje.",
+        "b": "Es reversible con la clave adecuada, de modo que se puede recuperar el mensaje.",
+        "c": "Necesita un par de claves.",
+        "d": "Su salida tiene siempre la misma longitud que el mensaje de entrada original."
+      },
+      "respuesta": "a",
+      "explicacion": "Se usa para comprobar la integridad y en la firma digital."
+    },
+    {
+      "pregunta": "La criptografía de curva elíptica (ECC) ofrece frente a RSA:",
+      "opciones": {
+        "a": "Ninguna ventaja de rendimiento, pero sí resistencia a la computación cuántica.",
+        "b": "Menor seguridad con claves más largas, aunque con más velocidad de cifrado.",
+        "c": "Solo cifrado simétrico.",
+        "d": "La misma fortaleza con claves mucho más cortas (ECC-256 ≈ RSA-3072)."
+      },
+      "respuesta": "d",
+      "explicacion": "Es ideal para dispositivos con pocos recursos."
+    },
+    {
+      "pregunta": "Diffie-Hellman sirve para:",
+      "opciones": {
+        "a": "Cifrar grandes volúmenes de datos con una clave simétrica de sesión.",
+        "b": "Establecer una clave compartida sobre un canal inseguro; no cifra ni firma.",
+        "c": "Firmar documentos con la clave privada y verificar con la clave pública.",
+        "d": "Calcular resúmenes."
+      },
+      "respuesta": "b",
+      "explicacion": "Es vulnerable a MitM si no se autentica."
+    },
+    {
+      "pregunta": "TACACS+ se diferencia de RADIUS en que:",
+      "opciones": {
+        "a": "Usa TCP 49, separa las tres A y cifra todo el paquete.",
+        "b": "Usa UDP 1812 y solo cifra la contraseña del usuario.",
+        "c": "Es un protocolo abierto del IETF para las redes 5G.",
+        "d": "No permite autorización."
+      },
+      "respuesta": "a",
+      "explicacion": "Es de Cisco; RADIUS cifra solo la contraseña."
+    },
+    {
+      "pregunta": "El protocolo AAA que sustituye a RADIUS y se usa en redes LTE/5G es:",
+      "opciones": {
+        "a": "Kerberos.",
+        "b": "LDAP.",
+        "c": "Diameter.",
+        "d": "TACACS+."
+      },
+      "respuesta": "c",
+      "explicacion": "Funciona sobre TCP o SCTP y admite TLS."
+    },
+    {
+      "pregunta": "El ataque POODLE afecta a:",
+      "opciones": {
+        "a": "OpenSSL.",
+        "b": "SSL 3.0.",
+        "c": "TLS 1.0.",
+        "d": "TLS 1.3."
+      },
+      "respuesta": "b",
+      "explicacion": "BEAST afecta a TLS 1.0; Heartbleed, a OpenSSL."
+    },
+    {
+      "pregunta": "El estándar PKCS #10 define:",
+      "opciones": {
+        "a": "El cifrado basado en contraseña.",
+        "b": "La API Cryptoki para acceder a HSM y tarjetas criptográficas.",
+        "c": "La solicitud de certificado (CSR) a una autoridad de certificación.",
+        "d": "El formato .p12/.pfx para guardar la clave privada y su certificado."
+      },
+      "respuesta": "c",
+      "explicacion": "#12 es PFX; #11, Cryptoki; #5, el cifrado basado en contraseña."
+    },
+    {
+      "pregunta": "El protocolo VNC usa por defecto el puerto:",
+      "opciones": {
+        "a": "5900/TCP, con el protocolo RFB.",
+        "b": "22/TCP, con el protocolo SSH.",
+        "c": "443/TCP, con HTTPS y WebSocket.",
+        "d": "3389/TCP, con el protocolo RDP."
+      },
+      "respuesta": "a",
+      "explicacion": "RDP usa el 3389."
+    }
+  ]
+}

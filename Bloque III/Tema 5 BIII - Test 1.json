@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 5 BIII - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Las tres ediciones clásicas de la plataforma Java son:",
+      "opciones": {
+        "a": "Java SE (estándar), Java EE (empresarial) y Java ME (dispositivos limitados).",
+        "b": "JDK, JRE y JVM.",
+        "c": "Java Core (básica), Java Cloud (nube) y Java Mobile (dispositivos).",
+        "d": "Java SE (estándar), Java FX (interfaces) y Java Web Start (despliegue)."
+      },
+      "respuesta": "a",
+      "explicacion": "JDK, JRE y JVM son componentes, no ediciones."
+    },
+    {
+      "pregunta": "El compilador de Java genera:",
+      "opciones": {
+        "a": "Bytecode (ficheros .class) que interpreta la máquina virtual (JVM).",
+        "b": "Código máquina nativo específico de cada CPU y sistema operativo.",
+        "c": "Código fuente en C.",
+        "d": "Código IL que ejecuta el CLR mediante su compilador JIT."
+      },
+      "respuesta": "a",
+      "explicacion": "Es la base del lema WORA: «Write Once, Run Anywhere»."
+    },
+    {
+      "pregunta": "La relación entre JDK, JRE y JVM es:",
+      "opciones": {
+        "a": "Son tres productos independientes, sin relación entre ellos, que se instalan por separado.",
+        "b": "JRE ⊃ JDK ⊃ JVM: para desarrollar basta el JRE y para ejecutar hace falta el JDK.",
+        "c": "JDK ⊃ JRE ⊃ JVM: para ejecutar basta el JRE y para desarrollar hace falta el JDK.",
+        "d": "JVM ⊃ JRE ⊃ JDK."
+      },
+      "respuesta": "c",
+      "explicacion": "El compilador javac está en el JDK, no en el JRE."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes es una versión LTS (soporte a largo plazo) de Java?",
+      "opciones": {
+        "a": "Java 9.",
+        "b": "Java 17.",
+        "c": "Java 16.",
+        "d": "Java 10."
+      },
+      "respuesta": "b",
+      "explicacion": "Son LTS Java 8, 11, 17, 21 y 25."
+    },
+    {
+      "pregunta": "El fichero de empaquetado que contiene una aplicación web Java EE, con servlets, JSP y el descriptor web.xml, es:",
+      "opciones": {
+        "a": "EAR.",
+        "b": "WAR.",
+        "c": "APK.",
+        "d": "JAR."
+      },
+      "respuesta": "b",
+      "explicacion": "JAR: clases y librerías; EAR: varios módulos (WAR + EJB) para un servidor Java EE completo."
+    },
+    {
+      "pregunta": "En un fichero JAR, la información sobre los demás ficheros (como la clase principal) se guarda en:",
+      "opciones": {
+        "a": "META-INF/application.xml.",
+        "b": "WEB-INF/web.xml.",
+        "c": "struts-config.xml.",
+        "d": "META-INF/MANIFEST.MF."
+      },
+      "respuesta": "d",
+      "explicacion": "web.xml es el descriptor del WAR; application.xml, el del EAR."
+    },
+    {
+      "pregunta": "Según el temario, los applets y Java Web Start:",
+      "opciones": {
+        "a": "Solo funcionan en Jakarta EE.",
+        "b": "Se declararon obsoletos en Java 9 y se eliminaron en Java 11.",
+        "c": "Se introdujeron en Java 17.",
+        "d": "Siguen siendo la forma recomendada de distribuir aplicaciones."
+      },
+      "respuesta": "b",
+      "explicacion": "Desde 2016 los navegadores retiraron los plugins NPAPI."
+    },
+    {
+      "pregunta": "La compilación AOT (Ahead-Of-Time) de Java:",
+      "opciones": {
+        "a": "Compila a código nativo durante la ejecución, solo las partes del código más usadas.",
+        "b": "Solo se usa en applets.",
+        "c": "Genera bytecode portable que la JVM interpreta en cualquier plataforma sin cambios.",
+        "d": "Compila a código nativo antes de ejecutar, perdiendo la independencia de plataforma."
+      },
+      "respuesta": "d",
+      "explicacion": "Ejemplo actual: GraalVM Native Image. La JIT compila durante la ejecución."
+    },
+    {
+      "pregunta": "La librería gráfica de Java que dibuja sus propios componentes ligeros (con prefijo J) y permite cambiar el Look and Feel es:",
+      "opciones": {
+        "a": "JavaFX con FXML.",
+        "b": "SWT de Eclipse.",
+        "c": "Swing.",
+        "d": "AWT (Abstract Window Toolkit)."
+      },
+      "respuesta": "c",
+      "explicacion": "AWT y SWT usan componentes nativos."
+    },
+    {
+      "pregunta": "El driver JDBC de tipo IV:",
+      "opciones": {
+        "a": "Llama a una API nativa en C del fabricante del SGBD, instalada en cada cliente.",
+        "b": "Usa el puente JDBC-ODBC.",
+        "c": "Envía las peticiones a un servidor intermedio que las traduce al protocolo del SGBD.",
+        "d": "Está escrito 100 % en Java y usa el protocolo propio del SGBD, sin software adicional."
+      },
+      "respuesta": "d",
+      "explicacion": "Tipo I: ODBC; tipo II: API nativa; tipo III: middleware."
+    },
+    {
+      "pregunta": "La API de Java que permite llamar a métodos nativos escritos en C o C++ es:",
+      "opciones": {
+        "a": "JAXP.",
+        "b": "JPA.",
+        "c": "JNI.",
+        "d": "JNDI."
+      },
+      "respuesta": "c",
+      "explicacion": "JNDI: servicios de nombres y directorio; JAXP: XML; JPA: persistencia."
+    },
+    {
+      "pregunta": "El paquete java.nio, frente a java.io:",
+      "opciones": {
+        "a": "Es anterior a java.io.",
+        "b": "Solo sirve para acceder a bases de datos y a ficheros indexados.",
+        "c": "Trabaja con bloques (buffers y canales) para ganar rendimiento.",
+        "d": "Trabaja con flujos (streams) byte a byte de forma bloqueante."
+      },
+      "respuesta": "c",
+      "explicacion": "java.nio apareció en el JDK 1.4."
+    },
+    {
+      "pregunta": "En el patrón MVC, el componente que da acceso a los datos y contiene las reglas de negocio es:",
+      "opciones": {
+        "a": "El modelo.",
+        "b": "La vista.",
+        "c": "El controlador.",
+        "d": "El DAO de presentación."
+      },
+      "respuesta": "a",
+      "explicacion": "La vista presenta la interfaz; el controlador decide qué vista se muestra."
+    },
+    {
+      "pregunta": "Según el temario, en una aplicación web Java EE el controlador del MVC suele implementarse con:",
+      "opciones": {
+        "a": "Una página HTML estática.",
+        "b": "Un EJB de entidad.",
+        "c": "Un servlet.",
+        "d": "Un fichero CSS."
+      },
+      "respuesta": "c",
+      "explicacion": "Aproximadamente: vista = JSP/JSF; controlador = servlets; modelo = EJB."
+    },
+    {
+      "pregunta": "Un servlet:",
+      "opciones": {
+        "a": "Es una aplicación que se ejecuta en el navegador del cliente.",
+        "b": "Es un componente de negocio que se ejecuta en el contenedor EJB y atiende peticiones remotas.",
+        "c": "Es una página HTML con código Java embebido que el contenedor convierte en una clase y compila.",
+        "d": "Es una clase Java que hereda de HttpServlet y genera contenido dinámico en respuesta a peticiones."
+      },
+      "respuesta": "d",
+      "explicacion": "Lo segundo es una JSP; lo tercero, un EJB; lo cuarto, un applet."
+    },
+    {
+      "pregunta": "El método de un servlet que recibe la petición y la redirige al doXXX correspondiente es:",
+      "opciones": {
+        "a": "getServletInfo().",
+        "b": "init().",
+        "c": "service().",
+        "d": "destroy()."
+      },
+      "respuesta": "c",
+      "explicacion": "init() y destroy() forman parte del ciclo de vida."
+    },
+    {
+      "pregunta": "En JSP, la diferencia entre la directiva <%@ include %> y la acción <jsp:include> es que:",
+      "opciones": {
+        "a": "Ambas son estáticas.",
+        "b": "La directiva incluye el fichero dinámicamente en cada petición, mientras que la acción lo hace de forma estática al compilar.",
+        "c": "La acción solo incluye ficheros CSS y JavaScript, mientras que la directiva incluye cualquier otro tipo de fichero.",
+        "d": "La directiva incluye el fichero de forma estática antes de generar el servlet; la acción, dinámicamente en cada petición."
+      },
+      "respuesta": "d",
+      "explicacion": "Las etiquetas JSP actúan en tiempo de ejecución."
+    },
+    {
+      "pregunta": "Un session bean stateless:",
+      "opciones": {
+        "a": "Tiene una única instancia por aplicación, compartida por todos los clientes.",
+        "b": "Mantiene el estado del cliente durante toda la conversación con el servidor.",
+        "c": "Procesa mensajes de forma asíncrona.",
+        "d": "No guarda estado entre llamadas, por lo que se gestiona con un pool compartido."
+      },
+      "respuesta": "d",
+      "explicacion": "Stateful mantiene estado; singleton tiene una instancia; message-driven es asíncrono."
+    },
+    {
+      "pregunta": "En EJB 3.0, los entity beans fueron sustituidos por:",
+      "opciones": {
+        "a": "Los message-driven beans asíncronos y los stateful beans.",
+        "b": "JPA (Java Persistence API), inspirada en Hibernate.",
+        "c": "JNDI (servicios de nombres).",
+        "d": "JMS (Java Message Service)."
+      },
+      "respuesta": "b",
+      "explicacion": "En Java EE 7 hay dos tipos de EJB: session y message-driven."
+    },
+    {
+      "pregunta": "Según el temario, los cuatro contenedores Java EE son:",
+      "opciones": {
+        "a": "De applets, de aplicaciones cliente, web y EJB.",
+        "b": "Presentación, negocio, datos e integración con sistemas.",
+        "c": "Web, EJB, JMS y JDBC, uno por cada servicio.",
+        "d": "Tomcat, GlassFish, WildFly y WebLogic."
+      },
+      "respuesta": "a",
+      "explicacion": "Los de applets y aplicaciones cliente se ejecutan en el cliente."
+    },
+    {
+      "pregunta": "La API de Java EE que permite la comunicación asíncrona y débilmente acoplada entre componentes mediante mensajes es:",
+      "opciones": {
+        "a": "JAAS.",
+        "b": "RMI.",
+        "c": "JTA.",
+        "d": "JMS."
+      },
+      "respuesta": "d",
+      "explicacion": "RMI implica componentes fuertemente acoplados; JTA, transacciones; JAAS, autenticación."
+    },
+    {
+      "pregunta": "El parser XML que carga el documento entero como un árbol en memoria es:",
+      "opciones": {
+        "a": "SAX.",
+        "b": "DOM.",
+        "c": "XSLT.",
+        "d": "StAX."
+      },
+      "respuesta": "b",
+      "explicacion": "SAX procesa por eventos (push, solo lectura); StAX es de tipo pull; XSLT transforma."
+    },
+    {
+      "pregunta": "Apache Tomcat es:",
+      "opciones": {
+        "a": "Un contenedor web (de servlets), no un servidor Java EE completo.",
+        "b": "Un servidor Java EE completo con contenedor EJB y soporte JMS.",
+        "c": "Un framework ORM.",
+        "d": "Un servidor web que solo sirve páginas estáticas, como Apache httpd."
+      },
+      "respuesta": "a",
+      "explicacion": "Sí lo son WildFly, GlassFish, Payara, WebLogic o WebSphere."
+    },
+    {
+      "pregunta": "En el framework Apache Struts, el controlador es:",
+      "opciones": {
+        "a": "Un EJB de sesión sin estado configurado en ejb-jar.xml.",
+        "b": "Un servlet llamado ActionServlet, configurado en struts-config.xml.",
+        "c": "Un DAO.",
+        "d": "Una página JSP que redirige las peticiones según el fichero web.xml."
+      },
+      "respuesta": "b",
+      "explicacion": "Las peticiones llegan como acciones (clases Action)."
+    },
+    {
+      "pregunta": "Hibernate es:",
+      "opciones": {
+        "a": "Una librería gráfica.",
+        "b": "Un framework libre de mapeo objeto-relacional que persiste POJOs de forma transparente.",
+        "c": "Un servidor de aplicaciones Java EE libre con contenedor web y contenedor EJB.",
+        "d": "Un contenedor de servlets ligero que persiste las sesiones de forma transparente."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo inició Gavin King; tiene licencia LGPL e inspiró JPA."
+    },
+    {
+      "pregunta": "En 2017, Oracle transfirió Java EE a la Eclipse Foundation, que pasó a llamarse:",
+      "opciones": {
+        "a": "Jakarta EE, y los paquetes javax.* pasaron a jakarta.*.",
+        "b": "OpenJDK EE, manteniendo los paquetes javax.*.",
+        "c": "Spring EE, con los paquetes org.springframework.ee.*.",
+        "d": "MicroProfile, con los paquetes io.micro.*."
+      },
+      "respuesta": "a",
+      "explicacion": "Oracle conserva la marca «Java». La versión actual es Jakarta EE 11."
+    },
+    {
+      "pregunta": "El framework .NET se compone de:",
+      "opciones": {
+        "a": "La FCL (biblioteca de clases) y el CLR (entorno común de ejecución).",
+        "b": "IIS y SQL Server.",
+        "c": "La JVM y el JDK adaptados por Microsoft para Windows.",
+        "d": "ADO.NET y LINQ exclusivamente, junto con el IDE Visual Studio."
+      },
+      "respuesta": "a",
+      "explicacion": "Los lenguajes que cumplen la CLS compilan a IL."
+    },
+    {
+      "pregunta": "En .NET, el código IL (MSIL/CIL) se convierte en código nativo:",
+      "opciones": {
+        "a": "En tiempo de ejecución, mediante el compilador JIT del CLR.",
+        "b": "Mediante la JVM.",
+        "c": "En tiempo de compilación, siempre a código nativo de cada CPU.",
+        "d": "Nunca: el CLR lo interpreta siempre instrucción a instrucción."
+      },
+      "respuesta": "a",
+      "explicacion": "El IL se llama código administrado."
+    },
+    {
+      "pregunta": "En ADO.NET, el objeto que proporciona una secuencia de datos de alto rendimiento, conectada, de solo lectura y solo avance es:",
+      "opciones": {
+        "a": "Command.",
+        "b": "DataSet.",
+        "c": "DataReader.",
+        "d": "DataAdapter."
+      },
+      "respuesta": "c",
+      "explicacion": "El DataSet es desconectado; el DataAdapter hace de puente con el origen."
+    },
+    {
+      "pregunta": "Respecto al acoplamiento y la cohesión de los módulos, el objetivo es:",
+      "opciones": {
+        "a": "Acoplamiento bajo y cohesión baja.",
+        "b": "Acoplamiento bajo y cohesión alta.",
+        "c": "Acoplamiento alto y cohesión alta.",
+        "d": "Acoplamiento alto y cohesión baja."
+      },
+      "respuesta": "b",
+      "explicacion": "Acoplamiento: entre módulos; cohesión: dentro de un módulo."
+    }
+  ]
+}

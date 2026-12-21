@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 7 BIV - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "Una arquitectura de red es:",
+      "opciones": {
+        "a": "La lista de protocolos que usa un sistema concreto, con una capa por cada protocolo.",
+        "b": "El conjunto de capas y protocolos, sin detalles de implementación ni de interfaces.",
+        "c": "El hardware de la red.",
+        "d": "Una interfaz entre dos capas adyacentes, con sus primitivas de servicio."
+      },
+      "respuesta": "b",
+      "explicacion": "La lista de protocolos, uno por capa, es la pila de protocolos."
+    },
+    {
+      "pregunta": "En una secuencia de mensajes, si se envían dos mensajes de 1024 bytes:",
+      "opciones": {
+        "a": "Pueden llegar como un único mensaje de 2048 bytes, sin límites entre ellos.",
+        "b": "Llegan fragmentados en bytes sueltos que el receptor debe volver a agrupar.",
+        "c": "Llegan como dos mensajes de 1024 bytes, porque se conservan los límites.",
+        "d": "Se pierde uno."
+      },
+      "respuesta": "c",
+      "explicacion": "En un flujo de bytes no hay límites de mensaje."
+    },
+    {
+      "pregunta": "El ejemplo típico de servicio orientado a conexión no confiable es:",
+      "opciones": {
+        "a": "La mensajería de texto.",
+        "b": "La voz sobre IP.",
+        "c": "La consulta a una base de datos.",
+        "d": "La descarga de películas."
+      },
+      "respuesta": "b",
+      "explicacion": "La descarga es un flujo de bytes confiable."
+    },
+    {
+      "pregunta": "En OSI, la unidad de datos de la capa de enlace es:",
+      "opciones": {
+        "a": "El bit.",
+        "b": "La trama.",
+        "c": "El paquete.",
+        "d": "El segmento."
+      },
+      "respuesta": "b",
+      "explicacion": "Red: paquete; transporte: segmento; física: bit."
+    },
+    {
+      "pregunta": "La capa OSI que se encarga del control del diálogo, el manejo de tokens y la sincronización es la de:",
+      "opciones": {
+        "a": "Presentación.",
+        "b": "Transporte.",
+        "c": "Enlace.",
+        "d": "Sesión."
+      },
+      "respuesta": "d",
+      "explicacion": "La de presentación trata la sintaxis y la semántica."
+    },
+    {
+      "pregunta": "El modelo OSI lo propusieron:",
+      "opciones": {
+        "a": "Day y Zimmerman en la ISO (1983).",
+        "b": "Tomlinson en el IETF (1971).",
+        "c": "Cerf y Kahn en el DoD (1974).",
+        "d": "Metcalfe y Boggs en Xerox PARC (1973)."
+      },
+      "respuesta": "a",
+      "explicacion": "Cerf y Kahn definieron el modelo TCP/IP."
+    },
+    {
+      "pregunta": "La mayor aportación del modelo OSI es:",
+      "opciones": {
+        "a": "Tener solo cuatro capas.",
+        "b": "Distinguir explícitamente servicios, interfaces y protocolos.",
+        "c": "Ser solo sin conexión en la capa de red, como ocurre con IP.",
+        "d": "Sus protocolos, que hoy son los más usados en Internet."
+      },
+      "respuesta": "b",
+      "explicacion": "El modelo sigue vigente, aunque sus protocolos casi no se usan."
+    },
+    {
+      "pregunta": "La longitud total máxima de un datagrama IPv4 es de:",
+      "opciones": {
+        "a": "65 535 bytes.",
+        "b": "1500 bytes.",
+        "c": "64 bytes.",
+        "d": "4 294 967 295 bytes."
+      },
+      "respuesta": "a",
+      "explicacion": "Es 2^16 − 1, porque el campo tiene 16 bits."
+    },
+    {
+      "pregunta": "El bit DF (Don't Fragment) de IPv4 se usa para:",
+      "opciones": {
+        "a": "Calcular el checksum.",
+        "b": "Marcar la prioridad.",
+        "c": "Descubrir la MTU de la ruta.",
+        "d": "Indicar que hay más fragmentos."
+      },
+      "respuesta": "c",
+      "explicacion": "El bit MF indica que hay más fragmentos."
+    },
+    {
+      "pregunta": "En el campo Protocolo de IPv4, el valor 17 corresponde a:",
+      "opciones": {
+        "a": "ESP.",
+        "b": "ICMP.",
+        "c": "UDP.",
+        "d": "TCP."
+      },
+      "respuesta": "c",
+      "explicacion": "50 es ESP y 51, AH."
+    },
+    {
+      "pregunta": "El TTL de IPv4, en la práctica:",
+      "opciones": {
+        "a": "Cuenta segundos exactos: el router resta el tiempo que el paquete pasa en su cola.",
+        "b": "Nunca cambia.",
+        "c": "Indica la prioridad del paquete: los routers atienden antes a los de mayor valor.",
+        "d": "Cuenta saltos: se decrementa en cada router y, al llegar a 0, se descarta el paquete."
+      },
+      "respuesta": "d",
+      "explicacion": "Se ideó en segundos, con un máximo de 255."
+    },
+    {
+      "pregunta": "El registro regional de Internet (RIR) de Europa es:",
+      "opciones": {
+        "a": "AFRINIC (África).",
+        "b": "LACNIC.",
+        "c": "RIPE NCC.",
+        "d": "ARIN."
+      },
+      "respuesta": "c",
+      "explicacion": "ARIN cubre EE. UU. y Canadá."
+    },
+    {
+      "pregunta": "La dirección 127.0.0.1 es:",
+      "opciones": {
+        "a": "La de loopback, para diagnosticar la pila TCP/IP propia.",
+        "b": "La de red por defecto (ruta 0.0.0.0).",
+        "c": "La de difusión limitada, para todos los hosts de la red local.",
+        "d": "Una dirección privada de clase A según la RFC 1918."
+      },
+      "respuesta": "a",
+      "explicacion": "La difusión limitada es 255.255.255.255."
+    },
+    {
+      "pregunta": "Las redes de clase A útiles son 126 porque:",
+      "opciones": {
+        "a": "Las 10 primeras son privadas.",
+        "b": "La 1 y la 128 están reservadas.",
+        "c": "Solo hay 7 bits de host.",
+        "d": "La 0 y la 127 están reservadas."
+      },
+      "respuesta": "d",
+      "explicacion": "La clase A usa 1 bit inicial 0 y 7 bits de red."
+    },
+    {
+      "pregunta": "La máscara de una red /22 es:",
+      "opciones": {
+        "a": "255.255.254.0.",
+        "b": "255.255.252.0.",
+        "c": "255.255.248.0.",
+        "d": "255.255.255.252."
+      },
+      "respuesta": "b",
+      "explicacion": "Una /22 tiene 1022 hosts utilizables."
+    },
+    {
+      "pregunta": "Para saber si dos direcciones IP están en la misma subred se aplica:",
+      "opciones": {
+        "a": "Un XOR lógico entre las dos IP, y se comprueba si el resultado es cero.",
+        "b": "Un OR entre las máscaras.",
+        "c": "Un OR lógico entre las dos máscaras, y se compara con cada dirección IP.",
+        "d": "Un AND lógico entre cada IP y la máscara, y se comparan los resultados."
+      },
+      "respuesta": "d",
+      "explicacion": "Si la dirección de red coincide, la entrega es directa."
+    },
+    {
+      "pregunta": "En IPv6, la etiqueta de flujo tiene:",
+      "opciones": {
+        "a": "16 bits, y marca la longitud de la carga útil del paquete.",
+        "b": "32 bits, y marca el número de secuencia del flujo TCP.",
+        "c": "20 bits, y marca paquetes que requieren un trato especial.",
+        "d": "8 bits, y marca la clase de tráfico del paquete (DSCP)."
+      },
+      "respuesta": "c",
+      "explicacion": "La clase de tráfico tiene 8 bits."
+    },
+    {
+      "pregunta": "La única cabecera de extensión IPv6 que examinan todos los nodos del camino es:",
+      "opciones": {
+        "a": "Destination Options, al final.",
+        "b": "Hop-by-Hop, que va siempre la primera.",
+        "c": "Fragment, que va siempre la última.",
+        "d": "Routing, que va siempre la primera de la cadena."
+      },
+      "respuesta": "b",
+      "explicacion": "Las demás solo las examina el nodo de destino."
+    },
+    {
+      "pregunta": "La dirección IPv6 ::1 es:",
+      "opciones": {
+        "a": "La de loopback.",
+        "b": "La sin especificar.",
+        "c": "Una de multicast.",
+        "d": "La ruta por defecto."
+      },
+      "respuesta": "a",
+      "explicacion": "La sin especificar es ::."
+    },
+    {
+      "pregunta": "En IPv6, el protocolo que sustituye a ARP es:",
+      "opciones": {
+        "a": "MLD (Multicast Listener Discovery).",
+        "b": "NDP (Neighbor Discovery), basado en ICMPv6.",
+        "c": "IGMPv3, adaptado a las direcciones multicast de IPv6.",
+        "d": "DHCPv6, en modo sin estado (stateless)."
+      },
+      "respuesta": "b",
+      "explicacion": "MLD sustituye a IGMP."
+    },
+    {
+      "pregunta": "Una dirección anycast:",
+      "opciones": {
+        "a": "Identifica varias interfaces y el paquete se entrega a todas las del grupo a la vez.",
+        "b": "Es la de broadcast de IPv6.",
+        "c": "Identifica una única interfaz y el paquete se entrega solo a ella, como unicast.",
+        "d": "Identifica varias interfaces, pero se entrega solo a una, normalmente la más cercana."
+      },
+      "respuesta": "d",
+      "explicacion": "Tiene formato de unicast."
+    },
+    {
+      "pregunta": "El Ethertype de ARP es:",
+      "opciones": {
+        "a": "0x86DD.",
+        "b": "0x0806.",
+        "c": "0x0800.",
+        "d": "0x8035."
+      },
+      "respuesta": "b",
+      "explicacion": "0x0800 es IPv4 y 0x8035, RARP."
+    },
+    {
+      "pregunta": "El comando ping usa los mensajes ICMP:",
+      "opciones": {
+        "a": "Echo request (tipo 8) y echo reply (tipo 0).",
+        "b": "Destination unreachable (tipo 3) y su respuesta.",
+        "c": "Time exceeded (tipo 11) y redirect (tipo 5).",
+        "d": "Source quench (tipo 4) y parameter problem."
+      },
+      "respuesta": "a",
+      "explicacion": "Comprueba si un destino está vivo."
+    },
+    {
+      "pregunta": "Los modos de asignación de DHCP son:",
+      "opciones": {
+        "a": "Estática, BOOTP y RARP.",
+        "b": "Pública, privada y reservada.",
+        "c": "Solo dinámica (con arrendamiento).",
+        "d": "Manual, automática y dinámica."
+      },
+      "respuesta": "d",
+      "explicacion": "La dinámica concede la dirección por un tiempo limitado."
+    },
+    {
+      "pregunta": "En OSPF, todo sistema autónomo tiene:",
+      "opciones": {
+        "a": "El área 0 (backbone), a través de la cual se comunican las demás.",
+        "b": "Solo áreas independientes sin conexión entre ellas ni troncal común.",
+        "c": "Un único router.",
+        "d": "El área 1 como troncal, por la que pasa todo el tráfico entre áreas."
+      },
+      "respuesta": "a",
+      "explicacion": "OSPF tiene dos niveles jerárquicos."
+    },
+    {
+      "pregunta": "IGRP y EIGRP son protocolos de encaminamiento:",
+      "opciones": {
+        "a": "De la ITU-T.",
+        "b": "Estándar del IETF de estado de enlace.",
+        "c": "Exteriores.",
+        "d": "Propietarios de Cisco."
+      },
+      "respuesta": "d",
+      "explicacion": "Todos los routers del AS deben ser Cisco."
+    },
+    {
+      "pregunta": "El problema de la cuenta a infinito afecta a los protocolos de:",
+      "opciones": {
+        "a": "Estado de enlace.",
+        "b": "Encaminamiento estático.",
+        "c": "Vector distancia.",
+        "d": "Vector de caminos."
+      },
+      "respuesta": "c",
+      "explicacion": "El horizonte dividido ayuda a mitigarlo."
+    },
+    {
+      "pregunta": "Para elegir la ruta, la tabla de encaminamiento selecciona:",
+      "opciones": {
+        "a": "La entrada más específica, la de máscara más larga.",
+        "b": "La primera entrada de la tabla que coincida con el destino.",
+        "c": "La entrada más general, la de máscara más corta.",
+        "d": "Siempre la ruta por defecto."
+      },
+      "respuesta": "a",
+      "explicacion": "La ruta por defecto solo se usa para destinos desconocidos."
+    },
+    {
+      "pregunta": "El acuerdo de tres vías de TCP consiste en:",
+      "opciones": {
+        "a": "SYN, ACK y FIN-ACK.",
+        "b": "ACK, PSH y URG.",
+        "c": "SYN, SYN-ACK y ACK.",
+        "d": "SYN, FIN y RST."
+      },
+      "respuesta": "c",
+      "explicacion": "Lo propuso Tomlinson en 1975."
+    },
+    {
+      "pregunta": "RTP y RTCP se definen en la:",
+      "opciones": {
+        "a": "RFC 3550, y van sobre UDP.",
+        "b": "RFC 3261.",
+        "c": "RFC 2205, y van sobre TCP.",
+        "d": "RFC 793."
+      },
+      "respuesta": "a",
+      "explicacion": "La RFC 2205 es RSVP; la 3261, SIP; la 793, TCP."
+    }
+  ]
+}

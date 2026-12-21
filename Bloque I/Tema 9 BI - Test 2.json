@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 9 BI - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "¿Cuál es la diferencia entre el PAGe y el PAE según el temario?",
+      "opciones": {
+        "a": "El PAGe es el Punto de Atención al Emprendimiento y el PAE, el Punto de Acceso General electrónico de la Administración del Estado.",
+        "b": "El PAGe es el Punto de Acceso General (administracion.gob.es) y el PAE, el Portal de Administración Electrónica (administracionelectronica.gob.es).",
+        "c": "Son el mismo portal con dos nombres distintos: administracion.gob.es para los ciudadanos y administracionelectronica.gob.es para las empresas.",
+        "d": "El PAE es la sede electrónica del PAGe."
+      },
+      "respuesta": "b",
+      "explicacion": "Además existe el PAE electrónico, Punto de Atención al Emprendimiento (paeelectronico.es)."
+    },
+    {
+      "pregunta": "Según el artículo 38 de la Ley 40/2015, las sedes electrónicas se crean con sujeción, entre otros, a los principios de:",
+      "opciones": {
+        "a": "Legalidad, jerarquía normativa, publicidad de las normas, seguridad jurídica, responsabilidad, calidad, igualdad y accesibilidad.",
+        "b": "Igualdad, mérito y capacidad.",
+        "c": "Transparencia, publicidad, responsabilidad, calidad, seguridad, disponibilidad, accesibilidad, neutralidad e interoperabilidad.",
+        "d": "Eficacia, jerarquía, descentralización, desconcentración, coordinación, legalidad, publicidad, seguridad y neutralidad tecnológica."
+      },
+      "respuesta": "c",
+      "explicacion": "Siempre debe identificarse el órgano titular y los medios para formular sugerencias y quejas."
+    },
+    {
+      "pregunta": "Según el artículo 9 del RD 203/2021, las sedes electrónicas asociadas:",
+      "opciones": {
+        "a": "Se crean por razones técnicas y organizativas y son sede electrónica a todos los efectos.",
+        "b": "Solo pueden crearse en las Entidades Locales.",
+        "c": "Carecen de validez jurídica para tramitar y solo informan sobre los servicios de la sede principal.",
+        "d": "Son portales informativos vinculados a una sede, sin posibilidad de registro ni de notificación."
+      },
+      "respuesta": "a",
+      "explicacion": "Tras el RD 203, las sedes ministeriales pasaron a ser sedes asociadas de la sede del PAGe."
+    },
+    {
+      "pregunta": "En el ámbito estatal, las sedes asociadas al PAGe o las sedes de organismos se crean por orden ministerial o resolución del organismo, con informe previo favorable de:",
+      "opciones": {
+        "a": "El Ministerio para la Transformación Digital, junto con una memoria justificativa y económica.",
+        "b": "La Comisión Ministerial de Administración Digital exclusivamente, sin necesidad de memoria justificativa.",
+        "c": "El Consejo de Estado y el Centro Criptológico Nacional, junto con una memoria económica.",
+        "d": "La AEPD."
+      },
+      "respuesta": "a",
+      "explicacion": "El informe de la CMAD es el que se exige para los portales de internet."
+    },
+    {
+      "pregunta": "Según el artículo 12 del RD 203/2021, cuando una sede electrónica contenga un enlace a otra sede cuya responsabilidad corresponda a distinto órgano:",
+      "opciones": {
+        "a": "Ninguno de los dos titulares es responsable de los contenidos, que corresponden a la AEAD como gestora del Punto de Acceso General.",
+        "b": "El titular de la sede enlazada responde de su integridad, veracidad y actualización, sin perjuicio de la diligencia del titular de la primera.",
+        "c": "Responde la AEAD como gestora del PAGe.",
+        "d": "El titular de la sede que contiene el enlace responde de todos los contenidos de la sede enlazada, aunque corresponda a otro órgano distinto."
+      },
+      "respuesta": "b",
+      "explicacion": "Si una sede contiene procedimientos de otro órgano, responde el titular de la competencia."
+    },
+    {
+      "pregunta": "Según el artículo 58 del RD 203/2021, las Administraciones Públicas pueden adherirse voluntariamente a la sede electrónica de otra Administración:",
+      "opciones": {
+        "a": "Solo si ambas Administraciones son de la misma Comunidad Autónoma.",
+        "b": "Previa autorización de las Cortes Generales.",
+        "c": "Sin que ello suponga la constitución de una sede asociada.",
+        "d": "Constituyendo automáticamente una sede asociada de la Administración."
+      },
+      "respuesta": "c",
+      "explicacion": "Las entidades de derecho privado de la AGE con potestades administrativas se adhieren a la sede de su ministerio u organismo (DA 4.ª)."
+    },
+    {
+      "pregunta": "Según el artículo 7 del RD 203/2021, el PAGe de la AGE:",
+      "opciones": {
+        "a": "Lo gestiona cada Ministerio de forma independiente, y en él se aloja el registro electrónico de apoderamientos.",
+        "b": "Tiene una sede electrónica que da acceso a todas las sedes y sedes asociadas de la AGE, y en ella se aloja la DEHú.",
+        "c": "Solo da acceso a los trámites de la Agencia Tributaria.",
+        "d": "Es un portal meramente informativo sin sede propia, desde el que se enlaza con las sedes de cada Ministerio."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo gestiona el Ministerio para la Transformación Digital y de la Función Pública, con la AEAD. Puede interoperar con portales de la UE."
+    },
+    {
+      "pregunta": "¿Quién puede acceder a la Carpeta Ciudadana de un interesado, además de él mismo, según el artículo 8 del RD 203/2021?",
+      "opciones": {
+        "a": "Solo el interesado, sin excepciones.",
+        "b": "Sus representantes legales y quienes tengan un poder general inscrito en el registro de apoderamientos.",
+        "c": "Cualquier familiar directo del interesado que acredite el parentesco mediante el libro de familia.",
+        "d": "Cualquier empleado público de la AGE que tramite un expediente en el que el interesado sea parte."
+      },
+      "respuesta": "b",
+      "explicacion": "Se accede con los sistemas de identificación del art. 9.2 L39."
+    },
+    {
+      "pregunta": "Según el artículo 15.2 del RD 203/2021, ¿cuál de los siguientes NO es un sistema que las Administraciones puedan utilizar para su identificación electrónica y para garantizar el origen e integridad de sus documentos?",
+      "opciones": {
+        "a": "La firma manuscrita digitalizada del titular del órgano.",
+        "b": "El intercambio electrónico en entornos cerrados de comunicación.",
+        "c": "Los sistemas de identificación de las sedes electrónicas.",
+        "d": "El sello electrónico cualificado."
+      },
+      "respuesta": "a",
+      "explicacion": "También: sistemas de firma de la actuación automatizada y firma del personal al servicio de las AAPP."
+    },
+    {
+      "pregunta": "En el ámbito estatal, la creación del sello electrónico de un órgano se realiza mediante:",
+      "opciones": {
+        "a": "Acuerdo de la Comisión Sectorial de Administración Electrónica.",
+        "b": "Resolución de la Subsecretaría o de la presidencia o dirección del organismo, publicada en la sede.",
+        "c": "Real decreto del Consejo de Ministros, a propuesta del Ministerio para la Transformación Digital.",
+        "d": "Orden del Ministerio para la Transformación Digital, publicada en el BOE y en la sede del PAGe."
+      },
+      "respuesta": "b",
+      "explicacion": "La resolución indica el titular, las características técnicas, el servicio de validación y las actuaciones en que se usa."
+    },
+    {
+      "pregunta": "En el ámbito estatal, la actuación administrativa automatizada se autoriza mediante:",
+      "opciones": {
+        "a": "Ley de las Cortes Generales.",
+        "b": "Informe favorable del Centro Criptológico Nacional, publicado en la sede, sin necesidad de resolución expresa del órgano.",
+        "c": "Resolución del órgano competente por razón de la materia, publicada en la sede, que indicará los recursos procedentes.",
+        "d": "Acuerdo del Consejo de Ministros, a propuesta del Ministerio competente, publicado en el BOE con indicación de los recursos."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 13 RD 203/2021."
+    },
+    {
+      "pregunta": "Según el temario, el plazo de disponibilidad del sistema de verificación de un CSV en la AGE es de:",
+      "opciones": {
+        "a": "Diez años como mínimo, salvo que la política de firma electrónica fije otro plazo.",
+        "b": "Indefinido en todo caso.",
+        "c": "Al menos cinco años; después, la verificación se solicita al órgano emisor.",
+        "d": "Un año, prorrogable por otro año si el documento sigue en tramitación."
+      },
+      "respuesta": "c",
+      "explicacion": "Para la interoperabilidad entre órganos puede superponerse un sello electrónico al CSV."
+    },
+    {
+      "pregunta": "Los certificados electrónicos de empleado público:",
+      "opciones": {
+        "a": "Son certificados de sello de la Administración.",
+        "b": "Solo pueden usarse para acceder al correo corporativo y a las aplicaciones internas de la Administración.",
+        "c": "Son cualificados y pueden identificar conjuntamente al titular del puesto y a la Administración en la que trabaja.",
+        "d": "Son certificados no cualificados de uso interno, que solo identifican a la Administración en la que presta servicios."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 43 L40 y arts. 22-24 RD 203."
+    },
+    {
+      "pregunta": "Según el artículo 44 de la Ley 40/2015 y el 25 del RD 203/2021, cuando los participantes en un entorno cerrado de comunicación pertenezcan a distintas Administraciones:",
+      "opciones": {
+        "a": "Las condiciones y garantías se establecerán mediante convenio.",
+        "b": "Las fija el Tribunal de Cuentas.",
+        "c": "No es posible establecer entornos cerrados entre distintas Administraciones.",
+        "d": "Las fija unilateralmente la Administración de mayor tamaño o presupuesto."
+      },
+      "respuesta": "a",
+      "explicacion": "Si todos pertenecen a la misma Administración, esta fija las condiciones; en el Estado, la AEAD."
+    },
+    {
+      "pregunta": "Según el artículo 45 de la Ley 40/2015, cuando una Administración use sistemas de firma no basados en certificado cualificado, para facilitar la verificación automática por otros órganos podrá:",
+      "opciones": {
+        "a": "Superponer un sello electrónico basado en un certificado cualificado.",
+        "b": "Remitir el documento por correo certificado.",
+        "c": "Sustituir la firma por un código QR sin validez jurídica para terceros.",
+        "d": "Imprimir el documento y firmarlo a mano por el titular del órgano."
+      },
+      "respuesta": "a",
+      "explicacion": "Además, las AAPP pueden exigir firma cualificada o avanzada basada en certificados cualificados para determinados trámites."
+    },
+    {
+      "pregunta": "Según el artículo 17 del RD 203/2021, la política de firma electrónica y de certificados en el ámbito estatal la aprueba:",
+      "opciones": {
+        "a": "Cada Ministerio para su ámbito.",
+        "b": "El CCN mediante una guía CCN-STIC, publicándose en su portal y en la sede del Punto de Acceso General.",
+        "c": "El Consejo de Ministros por real decreto, publicándose en el BOE y en la sede de cada Ministerio.",
+        "d": "La Secretaría de Estado de Digitalización e IA, publicándose en el BOE y en la sede del PAGe."
+      },
+      "respuesta": "d",
+      "explicacion": "La NTI de Política de firma electrónica y de certificados en el ámbito estatal la concreta."
+    },
+    {
+      "pregunta": "Según el artículo 9.1 de la Ley 39/2015, las Administraciones están obligadas a verificar la identidad de los interesados comprobando:",
+      "opciones": {
+        "a": "Su firma manuscrita y su huella dactilar, que consten en el DNI o en el pasaporte.",
+        "b": "Su domicilio fiscal y su número de afiliación a la Seguridad Social que consten en sus registros.",
+        "c": "Su huella dactilar.",
+        "d": "Su nombre y apellidos o razón social, que consten en el DNI o documento equivalente."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 9.1 Ley 39/2015."
+    },
+    {
+      "pregunta": "Según el artículo 10.2 de la Ley 39/2015, ¿cuál de los siguientes es un sistema de firma admitido para los interesados?",
+      "opciones": {
+        "a": "La remisión por correo electrónico de una fotografía del documento firmado a mano por el interesado.",
+        "b": "La firma electrónica simple con usuario y contraseña en todo caso, para cualquier tipo de trámite y de interesado.",
+        "c": "El código DIR3 del interesado.",
+        "d": "Los sistemas de sello electrónico cualificado y avanzado basados en certificados cualificados de sello."
+      },
+      "respuesta": "d",
+      "explicacion": "También la firma electrónica cualificada y avanzada basada en certificados cualificados, y cualquier otro sistema válido conforme al art. 10.2.c."
+    },
+    {
+      "pregunta": "Según el artículo 27 del RD 203/2021, el certificado de representante de persona jurídica debe contener como atributos mínimos:",
+      "opciones": {
+        "a": "Solo el NIF de la entidad.",
+        "b": "El nombre del representante, su número de afiliación a la Seguridad Social y el capital social de la entidad.",
+        "c": "El domicilio social, la escritura de constitución y el nombre del representante inscrito en el Registro Mercantil.",
+        "d": "La denominación y el NIF de la persona jurídica y el nombre, apellidos y DNI, NIE o NIF del representante."
+      },
+      "respuesta": "d",
+      "explicacion": "El sello de persona jurídica contiene la denominación y el NIF."
+    },
+    {
+      "pregunta": "Según el artículo 28 del RD 203/2021, si un sistema de clave concertada está destinado a toda la AGE, se requiere además:",
+      "opciones": {
+        "a": "Aprobación por ley orgánica.",
+        "b": "Acuerdo del Consejo de Ministros, y debe ser accesible a través de la plataforma común Cl@ve.",
+        "c": "Autorización de la AEPD y de la AEAD, y debe ser accesible a través de la sede del PAGe.",
+        "d": "Informe favorable del Consejo de Estado y aprobación por orden del Ministerio competente."
+      },
+      "respuesta": "b",
+      "explicacion": "En general, las claves concertadas requieren autorización previa de la AEAD, que solo puede denegarla por seguridad pública con informe vinculante de Interior."
+    },
+    {
+      "pregunta": "Según el artículo 30 del RD 203/2021, para que un funcionario habilitado pueda identificar o firmar por un interesado, este debe:",
+      "opciones": {
+        "a": "Identificarse y prestar su consentimiento expreso por escrito, recibiendo copia de la documentación y del consentimiento.",
+        "b": "Firmar un poder notarial a favor del funcionario habilitado, que después se inscribe en el registro de apoderamientos.",
+        "c": "Acreditar que está obligado a relacionarse electrónicamente con la Administración y que carece de certificado.",
+        "d": "Pagar una tasa por el servicio."
+      },
+      "respuesta": "a",
+      "explicacion": "En la AGE, el funcionario debe estar inscrito en el Registro de Funcionarios Habilitados (Habilit@) y solo para trámites previamente determinados."
+    },
+    {
+      "pregunta": "La herramienta del CCN que realiza el análisis y gestión de riesgos conforme al ENS, siguiendo la metodología MAGERIT v3, y que tiene versiones como PILAR Basic y µPILAR, es:",
+      "opciones": {
+        "a": "CLARA.",
+        "b": "AMPARO.",
+        "c": "PILAR.",
+        "d": "IRIS."
+      },
+      "respuesta": "c",
+      "explicacion": "AMPARO: gobernanza del ENS; CLARA: auditoría automática del ENS en Windows y Linux; IRIS: estado de la ciberseguridad en tiempo real."
+    },
+    {
+      "pregunta": "¿Qué herramienta del CCN realiza la auditoría de configuraciones de dispositivos de red?",
+      "opciones": {
+        "a": "ENMA.",
+        "b": "ROCÍO.",
+        "c": "ANA.",
+        "d": "CLARA."
+      },
+      "respuesta": "b",
+      "explicacion": "CLARA audita el ENS en Windows y Linux; ANA automatiza auditorías; ENMA da visibilidad y control sobre la red."
+    },
+    {
+      "pregunta": "El Sistema de Alerta Temprana del CCN que vigila los sistemas de control industrial (SCADA, PLC) y entornos médicos es:",
+      "opciones": {
+        "a": "SAT SARA.",
+        "b": "SAT INET.",
+        "c": "SAT ICS.",
+        "d": "CARMEN."
+      },
+      "respuesta": "c",
+      "explicacion": "SAT INET vigila el tráfico entre la red interna e Internet; SAT SARA está obsoleto."
+    },
+    {
+      "pregunta": "Según el temario, ¿quién presta el servicio transversal Sorolla2, de gestión económico-presupuestaria?",
+      "opciones": {
+        "a": "La Intervención General de la Administración del Estado (IGAE).",
+        "b": "El Centro Criptológico Nacional y la Abogacía General del Estado.",
+        "c": "La Agencia Estatal de Administración Digital (AEAD).",
+        "d": "La Agencia Tributaria."
+      },
+      "respuesta": "a",
+      "explicacion": "Es una pregunta clásica: Sorolla2 es transversal, pero lo presta la IGAE."
+    },
+    {
+      "pregunta": "Según la disposición adicional segunda del RD 1125/2024, ¿cuál de los siguientes ámbitos está exento del uso obligatorio de los servicios transversales?",
+      "opciones": {
+        "a": "Los organismos autónomos culturales.",
+        "b": "Las Delegaciones del Gobierno.",
+        "c": "Los Ministerios civiles de la AGE en general.",
+        "d": "La Seguridad Social."
+      },
+      "respuesta": "d",
+      "explicacion": "Exentos: asuntos colegiados del Gobierno, FCSE, sistema tributario y aduanero, Seguridad Social, Sistema Nacional de Salud, defensa, procesos electorales, crisis, seguridad pública e información clasificada."
+    },
+    {
+      "pregunta": "El Servicio Unificado de Telecomunicaciones (SUT) es:",
+      "opciones": {
+        "a": "La red corporativa única del sector público estatal, incluidas las sedes en el extranjero.",
+        "b": "El servicio de telefonía 060 de atención a la ciudadanía y de información administrativa.",
+        "c": "La red europea de intercambio de datos entre Administraciones de los Estados miembros.",
+        "d": "La nube híbrida de la AGE."
+      },
+      "respuesta": "a",
+      "explicacion": "La red europea es TESTA-ng; el 060 es la Red 060; la nube híbrida es NubeSARA."
+    },
+    {
+      "pregunta": "La modalidad de Cl@ve que utiliza usuario y contraseña reforzados con un código de un solo uso por SMS y da acceso a la firma en la nube es:",
+      "opciones": {
+        "a": "Cl@ve Firma exclusivamente.",
+        "b": "Cl@ve Permanente.",
+        "c": "Cl@ve PIN.",
+        "d": "Cl@ve Móvil."
+      },
+      "respuesta": "b",
+      "explicacion": "Cl@ve PIN era la modalidad ocasional; desde 2025 se ha unificado en Cl@ve Móvil, que confirma desde la app."
+    },
+    {
+      "pregunta": "El servicio FACe es:",
+      "opciones": {
+        "a": "El sistema de pago de tasas.",
+        "b": "El registro contable de facturas de las empresas privadas y autónomos.",
+        "c": "El servicio de intercambio de facturas electrónicas entre empresas privadas.",
+        "d": "El punto general de entrada de facturas electrónicas dirigidas a las AAPP."
+      },
+      "respuesta": "d",
+      "explicacion": "FACeB2B gestiona las facturas entre empresas (del subcontratista al contratista principal)."
+    },
+    {
+      "pregunta": "El servicio SCCD permite:",
+      "opciones": {
+        "a": "Consultar el estado de las notificaciones electrónicas pendientes en la Carpeta Ciudadana.",
+        "b": "Inscribirse en pruebas selectivas.",
+        "c": "Solicitar cita previa en las oficinas de asistencia en materia de registros de la AGE.",
+        "d": "Comunicar el cambio de domicilio a todas las Administraciones, tras cambiar antes el padrón."
+      },
+      "respuesta": "d",
+      "explicacion": "IPS: inscripción en pruebas selectivas; cita previa: PCP e ICP."
+    }
+  ]
+}

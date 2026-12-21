@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 4 BII - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "El núcleo (kernel) del sistema operativo:",
+      "opciones": {
+        "a": "Es una utilidad que acompaña al sistema operativo sin formar parte de él, como el intérprete de comandos.",
+        "b": "Es la interfaz gráfica del usuario.",
+        "c": "Se ejecuta en modo privilegiado y da a los programas acceso seguro al hardware con llamadas al sistema.",
+        "d": "Se ejecuta siempre en modo usuario y accede al hardware a través de los controladores de cada aplicación."
+      },
+      "respuesta": "c",
+      "explicacion": "Las utilidades que no forman parte del SO son los programas de sistema."
+    },
+    {
+      "pregunta": "Los controladores de dispositivos (drivers):",
+      "opciones": {
+        "a": "Son el sistema de archivos del disco y gestionan los i-nodos.",
+        "b": "Son aplicaciones ofimáticas.",
+        "c": "Permiten al SO interactuar con un periférico, abstrayendo su hardware.",
+        "d": "Gestionan la planificación de la CPU entre los procesos de usuario."
+      },
+      "respuesta": "c",
+      "explicacion": "Ofrecen una interfaz, posiblemente estandarizada."
+    },
+    {
+      "pregunta": "El planificador de nivel medio:",
+      "opciones": {
+        "a": "Decide qué procesos se suspenden o reanudan para alcanzar las metas de rendimiento.",
+        "b": "Admite trabajos de la cola de entrada para que pasen a ser procesos del sistema.",
+        "c": "Gestiona las interrupciones de E/S.",
+        "d": "Elige, entre los procesos listos, el que pasa a ejecutarse en la CPU en cada momento."
+      },
+      "respuesta": "a",
+      "explicacion": "Alto: admisión; bajo (dispatcher): ejecución."
+    },
+    {
+      "pregunta": "En la planificación apropiativa:",
+      "opciones": {
+        "a": "El proceso conserva la CPU hasta que termina o se bloquea, sin interrupciones del reloj del sistema.",
+        "b": "Los procesos se ejecutan siempre por orden de llegada y el reloj solo mide su tiempo de ejecución.",
+        "c": "No es posible el tiempo compartido.",
+        "d": "Un reloj lanza interrupciones periódicas y el planificador decide si el proceso sigue o cede el turno."
+      },
+      "respuesta": "d",
+      "explicacion": "Round Robin y SRTN son apropiativos."
+    },
+    {
+      "pregunta": "Tres procesos llegan a la vez con tiempos de CPU A = 6, B = 3 y C = 1 y se planifican con FCFS en el orden A, B, C. El tiempo medio de espera es:",
+      "opciones": {
+        "a": "1,67 unidades.",
+        "b": "3,33 unidades.",
+        "c": "5 unidades.",
+        "d": "10 unidades."
+      },
+      "respuesta": "c",
+      "explicacion": "Esperas: A = 0, B = 6, C = 9; media 15/3 = 5."
+    },
+    {
+      "pregunta": "La espera ocupada consiste en:",
+      "opciones": {
+        "a": "Que un proceso nunca obtenga tiempo de CPU porque siempre hay otros más prioritarios.",
+        "b": "Que un proceso gaste su quantum comprobando sin parar si un recurso se ha liberado.",
+        "c": "Que un proceso retenga un recurso mientras pide otro que tiene un segundo proceso.",
+        "d": "Que dos procesos se esperen mutuamente."
+      },
+      "respuesta": "b",
+      "explicacion": "La solución es pasar el proceso a una cola de espera."
+    },
+    {
+      "pregunta": "El aplazamiento indefinido (inanición) se produce cuando:",
+      "opciones": {
+        "a": "Un proceso termina por error fatal.",
+        "b": "Un proceso nunca llega a obtener los recursos o la CPU que necesita.",
+        "c": "Dos procesos acceden sin control a un recurso compartido al mismo tiempo.",
+        "d": "Se dan simultáneamente las cuatro condiciones de Coffman entre varios procesos."
+      },
+      "respuesta": "b",
+      "explicacion": "Las cuatro condiciones de Coffman provocan el interbloqueo."
+    },
+    {
+      "pregunta": "En la gestión de memoria con particiones variables, cuando no hay un hueco suficiente se puede:",
+      "opciones": {
+        "a": "Convertir el proceso en zombie hasta que se libere la memoria suficiente.",
+        "b": "Aumentar el tamaño de las particiones fijas sin necesidad de reiniciar.",
+        "c": "Reubicar los programas para juntar el espacio libre (compactación).",
+        "d": "Usar el sticky bit."
+      },
+      "respuesta": "c",
+      "explicacion": "Si aun así no cabe, el programa se bloquea."
+    },
+    {
+      "pregunta": "Los sistemas de memoria virtual combinados, usados por la mayoría de SO modernos, consisten en:",
+      "opciones": {
+        "a": "Segmentos divididos en páginas.",
+        "b": "Memoria real sin intercambio.",
+        "c": "Particiones fijas con overlays.",
+        "d": "Páginas divididas en segmentos variables."
+      },
+      "respuesta": "a",
+      "explicacion": "Combinan la división lógica de la segmentación con la granularidad de la paginación."
+    },
+    {
+      "pregunta": "El acceso directo a memoria (DMA) permite:",
+      "opciones": {
+        "a": "Que el usuario acceda directamente a la memoria física sin necesidad de permisos.",
+        "b": "Que la CPU consulte periódicamente el estado de los dispositivos de E/S conectados.",
+        "c": "Que los programas se ejecuten desde el disco.",
+        "d": "Que ciertos componentes lean o escriban en memoria sin intervención de la CPU."
+      },
+      "respuesta": "d",
+      "explicacion": "La consulta periódica es el sondeo (polling)."
+    },
+    {
+      "pregunta": "Plug and Play es la capacidad de:",
+      "opciones": {
+        "a": "Que el SO detecte y configure automáticamente un dispositivo al conectarlo.",
+        "b": "Reproducir contenidos multimedia sin necesidad de instalar códecs.",
+        "c": "Ejecutar aplicaciones de móvil en el PC sin necesidad de emuladores.",
+        "d": "Arrancar desde la red."
+      },
+      "respuesta": "a",
+      "explicacion": "Asigna automáticamente recursos como IRQ, direcciones de E/S o canales DMA."
+    },
+    {
+      "pregunta": "La operación append del subsistema de archivos sirve para:",
+      "opciones": {
+        "a": "Liberar los recursos al cerrar el fichero.",
+        "b": "Posicionarse en un punto del fichero.",
+        "c": "Conocer los atributos de un fichero.",
+        "d": "Añadir datos al final de un fichero."
+      },
+      "respuesta": "d",
+      "explicacion": "seek posiciona; open permite conocer los atributos; close libera recursos."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes sistemas operativos móviles fue desarrollado por la empresa finlandesa Jolla a partir del proyecto MeeGo de Nokia?",
+      "opciones": {
+        "a": "Sailfish OS.",
+        "b": "HarmonyOS, de Huawei.",
+        "c": "KaiOS, para teléfonos básicos.",
+        "d": "Tizen, de Samsung."
+      },
+      "respuesta": "a",
+      "explicacion": "Tizen: Samsung y Linux Foundation; KaiOS: de Firefox OS; HarmonyOS: Huawei."
+    },
+    {
+      "pregunta": "La base de datos ligera integrada en Android es:",
+      "opciones": {
+        "a": "PostgreSQL.",
+        "b": "SQLite.",
+        "c": "MySQL.",
+        "d": "Oracle Berkeley DB."
+      },
+      "respuesta": "b",
+      "explicacion": "Android usa además la libc Bionic."
+    },
+    {
+      "pregunta": "Las capas de la arquitectura de iOS, de la más baja a la más alta, son:",
+      "opciones": {
+        "a": "Kernel, Middleware, ART y Framework.",
+        "b": "Core OS, Core Services, Media y Cocoa Touch.",
+        "c": "Cocoa Touch, Media, Core Services y Core OS.",
+        "d": "Core OS, Cocoa Touch, Media y Core Services."
+      },
+      "respuesta": "b",
+      "explicacion": "Cocoa Touch es la capa superior, con el framework de interfaz."
+    },
+    {
+      "pregunta": "El núcleo de iOS es:",
+      "opciones": {
+        "a": "Linux monolítico adaptado por Apple para el iPhone.",
+        "b": "XNU, de tipo híbrido, basado en Darwin (BSD).",
+        "c": "Un microkernel Mach puro sin BSD.",
+        "d": "Windows CE, como en los primeros PDA."
+      },
+      "respuesta": "b",
+      "explicacion": "iOS es un sistema similar a Unix derivado de macOS."
+    },
+    {
+      "pregunta": "Las dos grandes ramas históricas de Unix son:",
+      "opciones": {
+        "a": "GNOME y KDE.",
+        "b": "BSD y System V.",
+        "c": "POSIX y MULTICS.",
+        "d": "Debian y Red Hat."
+      },
+      "respuesta": "b",
+      "explicacion": "Debian y Red Hat son distribuciones de Linux."
+    },
+    {
+      "pregunta": "El sticky bit aplicado a un directorio como /tmp hace que:",
+      "opciones": {
+        "a": "Los ficheros nuevos se creen con el grupo del directorio en lugar del grupo del usuario.",
+        "b": "Los programas del directorio se ejecuten con los permisos del propietario del fichero.",
+        "c": "Todos puedan escribir en él, pero solo el propietario del fichero o del directorio pueda borrarlo.",
+        "d": "Nadie pueda escribir en el directorio."
+      },
+      "respuesta": "c",
+      "explicacion": "setuid ejecuta con los permisos del propietario; setgid hereda el grupo."
+    },
+    {
+      "pregunta": "El nivel de ejecución 1 de Linux corresponde a:",
+      "opciones": {
+        "a": "Multiusuario sin servicios de red.",
+        "b": "Multiusuario en modo texto con red.",
+        "c": "Parada completa del sistema (halt).",
+        "d": "Monousuario, para tareas de mantenimiento."
+      },
+      "respuesta": "d",
+      "explicacion": "También se denomina S. Solo entra root."
+    },
+    {
+      "pregunta": "El directorio /etc/skel de Linux contiene:",
+      "opciones": {
+        "a": "Los núcleos del sistema.",
+        "b": "Los ficheros de dispositivo de bloque y de carácter del sistema.",
+        "c": "Las contraseñas cifradas de los usuarios y los parámetros de caducidad.",
+        "d": "La plantilla de ficheros que se copia en el directorio personal al crear un usuario."
+      },
+      "respuesta": "d",
+      "explicacion": "Las contraseñas están en /etc/shadow; los núcleos, en /boot; los dispositivos, en /dev."
+    },
+    {
+      "pregunta": "El directorio de Linux destinado a los datos variables, como los logs, es:",
+      "opciones": {
+        "a": "/usr.",
+        "b": "/srv.",
+        "c": "/var.",
+        "d": "/sys."
+      },
+      "respuesta": "c",
+      "explicacion": "/usr: programas compartidos; /srv: datos que se sirven; /sys: información de dispositivos (sysfs)."
+    },
+    {
+      "pregunta": "Los niveles de severidad de syslog, de menor a mayor, son:",
+      "opciones": {
+        "a": "debug, info, notice, warning, err, crit, alert, emerg.",
+        "b": "debug, notice, info, warning, crit, err, emerg, alert.",
+        "c": "emerg, alert, crit, err, warning, notice, info, debug.",
+        "d": "info, debug, warning, notice, err, alert, crit, emerg."
+      },
+      "respuesta": "a",
+      "explicacion": "emerg es el nivel más grave."
+    },
+    {
+      "pregunta": "El comando uniq:",
+      "opciones": {
+        "a": "Selecciona columnas o campos de cada línea de un fichero.",
+        "b": "Elimina las líneas repetidas consecutivas, por lo que suele usarse tras sort.",
+        "c": "Ordena las líneas de un fichero alfabética o numéricamente, sin duplicados.",
+        "d": "Cuenta palabras, líneas y bytes."
+      },
+      "respuesta": "b",
+      "explicacion": "sort ordena; wc cuenta; cut selecciona columnas."
+    },
+    {
+      "pregunta": "En el editor vi, la orden para guardar y salir es:",
+      "opciones": {
+        "a": "dd.",
+        "b": "yy.",
+        "c": ":wq.",
+        "d": ":q!."
+      },
+      "respuesta": "c",
+      "explicacion": ":q! sale sin guardar; dd borra una línea; yy copia una línea."
+    },
+    {
+      "pregunta": "La sección 8 del manual de Unix (man) contiene:",
+      "opciones": {
+        "a": "Comandos de administración del sistema y demonios.",
+        "b": "Funciones de la biblioteca estándar de C y sus macros.",
+        "c": "Llamadas al sistema del núcleo.",
+        "d": "Juegos, salvapantallas y entretenimiento."
+      },
+      "respuesta": "a",
+      "explicacion": "2: llamadas al sistema; 3: biblioteca C; 6: juegos."
+    },
+    {
+      "pregunta": "El comando tar -czvf copia.tar.gz datos/:",
+      "opciones": {
+        "a": "Extrae el contenido de un archivo tar.gz en datos/.",
+        "b": "Comprime el directorio datos con bzip2.",
+        "c": "Muestra el contenido de un archivo tar.",
+        "d": "Empaqueta el directorio datos y lo comprime con gzip."
+      },
+      "respuesta": "d",
+      "explicacion": "-c crea, -z usa gzip, -v detallado, -f indica el fichero. Para extraer se usa -x."
+    },
+    {
+      "pregunta": "En la familia Windows, la versión de servidor equivalente a Windows 7 es:",
+      "opciones": {
+        "a": "Windows Server 2012 R2.",
+        "b": "Windows Server 2003 R2.",
+        "c": "Windows Server 2016.",
+        "d": "Windows Server 2008 R2."
+      },
+      "respuesta": "d",
+      "explicacion": "XP ↔ 2003; Vista ↔ 2008; 7 ↔ 2008 R2; 8 ↔ 2012; 8.1 ↔ 2012 R2; 10 ↔ 2016/2019."
+    },
+    {
+      "pregunta": "El sistema de archivos ReFS, introducido en Windows Server 2012, se caracteriza por:",
+      "opciones": {
+        "a": "Maximizar la disponibilidad e integridad con sumas de verificación y autorreparación.",
+        "b": "Ser el sistema de archivos para memorias flash, sin el límite de 4 GB por archivo de FAT32.",
+        "c": "Limitar los archivos a 4 GB.",
+        "d": "Ser el sistema de archivos de Linux basado en extents y con journaling."
+      },
+      "respuesta": "a",
+      "explicacion": "exFAT es el de memorias flash; ext4, el de Linux."
+    },
+    {
+      "pregunta": "En Active Directory, una unidad organizativa (OU) es:",
+      "opciones": {
+        "a": "Una relación de confianza entre dominios.",
+        "b": "Una división de un dominio que permite delegar su administración.",
+        "c": "Un conjunto de árboles de dominios con jerarquías DNS distintas.",
+        "d": "Un lugar físico donde residen uno o varios controladores de dominio."
+      },
+      "respuesta": "b",
+      "explicacion": "Sitio: lugar físico; bosque: árboles con DNS distintos."
+    },
+    {
+      "pregunta": "En los grupos de un dominio Windows, un grupo global puede contener:",
+      "opciones": {
+        "a": "Usuarios del mismo dominio.",
+        "b": "Usuarios, grupos globales y universales de distintos dominios.",
+        "c": "Usuarios y grupos globales de distintos dominios.",
+        "d": "Únicamente equipos."
+      },
+      "respuesta": "a",
+      "explicacion": "Local: usuarios y grupos globales de distintos dominios; universal: también grupos universales. Estrategia recomendada: AGDLP."
+    }
+  ]
+}

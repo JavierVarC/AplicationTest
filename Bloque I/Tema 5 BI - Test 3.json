@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 5 BI - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "En la evolución de las políticas de igualdad, las acciones positivas se caracterizan por ser:",
+      "opciones": {
+        "a": "Medidas de carácter penal frente a la violencia de género.",
+        "b": "Medidas permanentes que impregnan toda la actuación pública.",
+        "c": "Medidas exclusivamente legislativas de eliminación de discriminaciones formales.",
+        "d": "Medidas específicas, compensatorias y correctoras de carácter temporal."
+      },
+      "respuesta": "d",
+      "explicacion": "La acción positiva es temporal y cesa cuando desaparece la discriminación; el mainstreaming es permanente."
+    },
+    {
+      "pregunta": "La denominada estrategia dual en las políticas de igualdad consiste en:",
+      "opciones": {
+        "a": "La convivencia de acciones positivas específicas y de la transversalidad de género.",
+        "b": "La coordinación entre la AGE y las Comunidades Autónomas.",
+        "c": "La combinación de la igualdad formal ante la ley con la legislación penal específica.",
+        "d": "La aplicación conjunta y coordinada de la LO 3/2007 y de la LO 1/2004 por los poderes públicos."
+      },
+      "respuesta": "a",
+      "explicacion": "Hoy conviven las acciones positivas (específicas) y el mainstreaming (transversal)."
+    },
+    {
+      "pregunta": "Según su disposición final octava, la LO 3/2007 entró en vigor:",
+      "opciones": {
+        "a": "A los veinte días de su publicación en el BOE, salvo el artículo 71.2 sobre seguros, a los seis meses.",
+        "b": "A los treinta días de su publicación, salvo los Títulos IV y V, que entraron en vigor el 1 de enero de 2008.",
+        "c": "Al día siguiente de su publicación en el BOE, salvo el artículo 71.2 sobre seguros, en vigor el 31-12-2008.",
+        "d": "El 1 de enero de 2008."
+      },
+      "respuesta": "c",
+      "explicacion": "El art. 71.2 prohíbe diferencias en primas y prestaciones de seguros por embarazo y parto."
+    },
+    {
+      "pregunta": "Según el artículo 7.4 de la LO 3/2007, el condicionamiento de un derecho o de una expectativa de derecho a la aceptación de una situación constitutiva de acoso sexual o por razón de sexo:",
+      "opciones": {
+        "a": "Constituye una infracción administrativa leve.",
+        "b": "Se considerará también acto de discriminación por razón de sexo.",
+        "c": "Solo será discriminatorio si se produce en el ámbito laboral.",
+        "d": "No será discriminatorio si no llega a materializarse el acoso."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 7.4 LO 3/2007."
+    },
+    {
+      "pregunta": "Para una empresa de 30 trabajadores cuyo convenio colectivo no lo exige y que no ha sido sancionada, la elaboración de un plan de igualdad es:",
+      "opciones": {
+        "a": "Obligatoria, como para todas las empresas.",
+        "b": "Obligatoria si es una empresa de capital público, concesionaria o contratista de la Administración.",
+        "c": "Obligatoria si en su plantilla hay más de quince trabajadoras.",
+        "d": "Voluntaria, previa consulta a la representación legal de los trabajadores."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 45.5 LO 3/2007. Todas las empresas deben, no obstante, adoptar medidas contra la discriminación."
+    },
+    {
+      "pregunta": "Según el artículo 48 de la LO 3/2007, las empresas deberán promover condiciones de trabajo que eviten la comisión de delitos y conductas contra la libertad sexual y la integridad moral, prestando especial atención al acoso sexual y por razón de sexo:",
+      "opciones": {
+        "a": "Solo los cometidos dentro del centro de trabajo.",
+        "b": "Solo en las empresas con plan de igualdad.",
+        "c": "Incluidos los cometidos en el ámbito digital.",
+        "d": "Solo cuando el acosador sea un superior jerárquico."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 48 LO 3/2007 (redacción vigente)."
+    },
+    {
+      "pregunta": "Entre los criterios de actuación de las Administraciones Públicas en materia de empleo público del artículo 51 de la LO 3/2007 figura:",
+      "opciones": {
+        "a": "Suprimir la evaluación periódica de la igualdad para no burocratizar los procesos.",
+        "b": "Eximir a las mujeres de las pruebas físicas.",
+        "c": "Promover la presencia equilibrada de mujeres y hombres en los órganos de selección.",
+        "d": "Reservar a las mujeres los puestos de libre designación en los niveles superiores."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 51: remover obstáculos, conciliación, formación, presencia equilibrada en órganos de selección, protección frente al acoso, eliminar la discriminación retributiva y evaluar periódicamente."
+    },
+    {
+      "pregunta": "Según los artículos 37 y 38 de la LO 3/2007, la Corporación RTVE y la Agencia EFE perseguirán, entre otros objetivos:",
+      "opciones": {
+        "a": "La elaboración del informe de impacto de género de las leyes que se tramiten.",
+        "b": "Usar el lenguaje de forma no sexista y adoptar códigos de autorregulación.",
+        "c": "La prohibición de toda publicidad comercial.",
+        "d": "La reserva de la mitad de su programación a contenidos de igualdad de género."
+      },
+      "respuesta": "b",
+      "explicacion": "Sus cuatro objetivos: reflejar la presencia de las mujeres, lenguaje no sexista, códigos de autorregulación y colaboración con campañas institucionales."
+    },
+    {
+      "pregunta": "El Consejo de Participación de la Mujer (art. 78 LO 3/2007) es:",
+      "opciones": {
+        "a": "Un órgano colegiado de consulta y asesoramiento, cauce de participación de las mujeres y sus asociaciones.",
+        "b": "El órgano colegiado que coordina las políticas y medidas de igualdad de los distintos ministerios.",
+        "c": "El organismo autónomo que gestiona el Observatorio de la Imagen de las Mujeres y la publicidad sexista.",
+        "d": "El órgano directivo de igualdad existente en cada Ministerio."
+      },
+      "respuesta": "a",
+      "explicacion": "Comisión Interministerial: coordina; Unidades de Igualdad: en cada ministerio; Consejo de Participación: consulta; Instituto de las Mujeres: organismo autónomo."
+    },
+    {
+      "pregunta": "La Ley Orgánica 2/2024, de 1 de agosto, regula:",
+      "opciones": {
+        "a": "La interrupción voluntaria del embarazo y la salud sexual y reproductiva.",
+        "b": "La representación paritaria y la presencia equilibrada de mujeres y hombres.",
+        "c": "La protección integral de la infancia y la adolescencia frente a la violencia.",
+        "d": "La garantía integral de la libertad sexual."
+      },
+      "respuesta": "b",
+      "explicacion": "LO 2/2024: extiende la paridad a procesos electorales, órganos constitucionales, sector público y consejos de administración de cotizadas. La libertad sexual es la LO 10/2022 y la infancia la LO 8/2021."
+    },
+    {
+      "pregunta": "El IV Plan para la igualdad de género en la Administración General del Estado, plan vigente del artículo 64 de la LO 3/2007, fue aprobado por el Consejo de Ministros el:",
+      "opciones": {
+        "a": "7 de octubre de 2025.",
+        "b": "8 de marzo de 2022.",
+        "c": "25 de noviembre de 2024.",
+        "d": "10 de noviembre de 2026."
+      },
+      "respuesta": "a",
+      "explicacion": "8-3-2022: III PEIEMH 2022-2025; 10-11-2026: IV PEIEMH 2026-2029; 7-10-2025: IV Plan de igualdad de la AGE."
+    },
+    {
+      "pregunta": "Según el artículo 1.3 de la LO 1/2004, la violencia de género a que se refiere la Ley comprende:",
+      "opciones": {
+        "a": "Todo acto de violencia física y psicológica, incluidas las agresiones sexuales, amenazas, coacciones o privación arbitraria de libertad.",
+        "b": "La violencia física y las agresiones a la libertad sexual, pero no la violencia psicológica ni las amenazas o coacciones leves.",
+        "c": "Exclusivamente la violencia física que cause lesiones y requiera tratamiento médico o quirúrgico, así como las amenazas graves y las coacciones.",
+        "d": "Solo los actos constitutivos de delito grave."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 1.3 LO 1/2004."
+    },
+    {
+      "pregunta": "Respecto a la organización de los Juzgados de Violencia sobre la Mujer, la LO 1/2004 prevé que:",
+      "opciones": {
+        "a": "Habrá uno en cada provincia, dependiente de la Audiencia Provincial, y el Gobierno, a propuesta del CGPJ, podrá extender su jurisdicción a otras provincias.",
+        "b": "Habrá uno en cada Comunidad Autónoma, con sede en la capital autonómica, y el CGPJ podrá crear secciones en los partidos judiciales.",
+        "c": "Habrá un único Juzgado central con sede en Madrid.",
+        "d": "Uno o más por partido judicial, con sede en su capital, y el Gobierno, a propuesta del CGPJ, puede extenderlos a varios partidos de la provincia."
+      },
+      "respuesta": "d",
+      "explicacion": "LO 1/2004, Título V."
+    },
+    {
+      "pregunta": "Según la LO 1/2004, las mujeres víctimas de violencia de género tienen derecho, en materia de asistencia jurídica:",
+      "opciones": {
+        "a": "A asistencia jurídica gratuita especializada.",
+        "b": "A asistencia jurídica solo en el procedimiento penal.",
+        "c": "A asistencia jurídica prestada por el Ministerio Fiscal.",
+        "d": "A asistencia jurídica gratuita solo si acreditan insuficiencia de recursos."
+      },
+      "respuesta": "a",
+      "explicacion": "Título II: derecho a la información, a la asistencia social integral y a la asistencia jurídica gratuita."
+    },
+    {
+      "pregunta": "Entre los derechos económicos de las víctimas de violencia de género previstos en la LO 1/2004 se encuentra:",
+      "opciones": {
+        "a": "Una renta vitalicia equivalente al salario mínimo interprofesional.",
+        "b": "La adjudicación directa de una plaza de empleo público en su localidad de residencia o en la que elija.",
+        "c": "La prioridad en el acceso a viviendas protegidas y residencias públicas para mayores.",
+        "d": "La exención del IRPF durante cinco años."
+      },
+      "respuesta": "c",
+      "explicacion": "Además, ayudas sociales para víctimas con especiales dificultades para obtener empleo."
+    },
+    {
+      "pregunta": "Según la guía del tema, la Ley Orgánica 10/2022, de 6 de septiembre, es la de:",
+      "opciones": {
+        "a": "Protección integral a la infancia y la adolescencia frente a la violencia.",
+        "b": "Garantía integral de la libertad sexual.",
+        "c": "Representación paritaria y presencia equilibrada.",
+        "d": "Salud sexual y reproductiva y de la interrupción voluntaria del embarazo."
+      },
+      "respuesta": "b",
+      "explicacion": "LO 10/2022: libertad sexual; LO 8/2021: infancia y adolescencia; LO 1/2023: modifica la LO 2/2010 de salud sexual y reproductiva."
+    },
+    {
+      "pregunta": "Según el artículo 1 de la Ley 39/2006, la promoción de la autonomía personal y la atención a las personas en situación de dependencia se configura como:",
+      "opciones": {
+        "a": "Una prestación graciable de las Comunidades Autónomas, sometida a disponibilidad presupuestaria, con un contenido mínimo fijado por la AGE.",
+        "b": "Una prestación contributiva de la Seguridad Social, financiada con las cotizaciones de los trabajadores y garantizada en todo el territorio.",
+        "c": "Un principio rector sin eficacia directa.",
+        "d": "Un derecho subjetivo de ciudadanía, garantizado por el Sistema para la Autonomía y Atención a la Dependencia con un mínimo común fijado por la AGE."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 1 Ley 39/2006."
+    },
+    {
+      "pregunta": "Según el artículo 6 de la Ley 39/2006, el Sistema para la Autonomía y Atención a la Dependencia:",
+      "opciones": {
+        "a": "Solo integra centros y servicios de titularidad pública, ya que los privados se rigen por la legislación mercantil y de consumo.",
+        "b": "Es una red de utilización pública que integra centros y servicios públicos y privados, sin alterar el régimen jurídico de su titularidad.",
+        "c": "Implica la nacionalización de los centros privados concertados, que pasan a integrarse en la red pública de cada Comunidad Autónoma.",
+        "d": "Es gestionado exclusivamente por la AGE."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 6.2 Ley 39/2006."
+    },
+    {
+      "pregunta": "El Comité Consultivo del Sistema para la Autonomía y Atención a la Dependencia (art. 40 Ley 39/2006) tiene una composición:",
+      "opciones": {
+        "a": "Paritaria entre la AGE y las Comunidades Autónomas, con nueve representantes de cada una y la participación de las organizaciones sindicales con voz.",
+        "b": "Bipartita: nueve representantes de la AGE y nueve de las Comunidades Autónomas, sin participación de las Entidades Locales ni de los agentes sociales.",
+        "c": "Tripartita: seis representantes de la AGE, seis de los sindicatos y seis de las asociaciones de personas dependientes y de sus familias.",
+        "d": "Tripartita y paritaria: seis representantes de la AGE, seis de las CCAA y seis de las Entidades Locales, frente a nueve empresariales y nueve sindicales."
+      },
+      "respuesta": "d",
+      "explicacion": "Los acuerdos se adoptan por mayoría de cada una de las partes; lo preside el representante de la AGE que designe el Ministro."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es un órgano consultivo del Sistema para la Autonomía y Atención a la Dependencia según el artículo 41 de la Ley 39/2006?",
+      "opciones": {
+        "a": "El Consejo Estatal de Personas Mayores.",
+        "b": "El Consejo de Participación de la Mujer.",
+        "c": "El Consejo Nacional de la Discapacidad.",
+        "d": "El Consejo Estatal de Organizaciones no Gubernamentales de Acción Social."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 41: Comité Consultivo del SAAD, Consejo Estatal de Personas Mayores, Consejo Nacional de la Discapacidad y Consejo Estatal de ONG de Acción Social. El Consejo de Participación de la Mujer es de la LO 3/2007."
+    },
+    {
+      "pregunta": "Según la Ley 39/2006, las sanciones impuestas por infracciones graves prescriben a los:",
+      "opciones": {
+        "a": "Cuatro años.",
+        "b": "Dos años.",
+        "c": "Tres años.",
+        "d": "Cinco años."
+      },
+      "respuesta": "a",
+      "explicacion": "Sanciones: leves 1 año, graves 4 años, muy graves 5 años. Infracciones: 1/3/4 años."
+    },
+    {
+      "pregunta": "Según el artículo 26 de la Ley 39/2006, la gran dependencia (Grado III) se produce cuando la persona necesita ayuda para varias actividades básicas de la vida diaria varias veces al día y:",
+      "opciones": {
+        "a": "Tiene más de ochenta años.",
+        "b": "Por pérdida total de autonomía física, mental, intelectual o sensorial necesita el apoyo continuo de otra persona o apoyo generalizado.",
+        "c": "Tiene necesidades de apoyo intermitente o limitado, aunque conserva parte de su autonomía física, mental, intelectual o sensorial.",
+        "d": "No quiere el apoyo permanente de un cuidador, aunque tiene necesidades de apoyo extenso para su autonomía personal."
+      },
+      "respuesta": "b",
+      "explicacion": "Grado III: apoyo indispensable y continuo o generalizado. «No quiere el apoyo permanente de un cuidador» corresponde al Grado II."
+    },
+    {
+      "pregunta": "Según el temario, la Ley 4/2026, de 1 de octubre, que modifica el RDL 1/2013 y la Ley 39/2006, asimila los grados de dependencia a porcentajes de discapacidad del siguiente modo:",
+      "opciones": {
+        "a": "Grado I equivale al 33 % y los Grados II y III al 65 %.",
+        "b": "Todos los grados equivalen al 33 %.",
+        "c": "Grado I al 33 %, Grado II al 50 % y Grado III al 75 %.",
+        "d": "Grado I al 25 %, Grado II al 50 % y Grado III al 75 %."
+      },
+      "respuesta": "a",
+      "explicacion": "La reforma también reduce de 6 a 3 meses el plazo para resolver el reconocimiento de la dependencia."
+    },
+    {
+      "pregunta": "Según la Ley 39/2006, la atención prestada a personas en situación de dependencia en su domicilio por personas de la familia o de su entorno, no vinculadas a un servicio de atención profesionalizada, se denomina:",
+      "opciones": {
+        "a": "Asistencia personal familiar.",
+        "b": "Cuidados profesionales.",
+        "c": "Ayuda a domicilio informal.",
+        "d": "Cuidados no profesionales."
+      },
+      "respuesta": "d",
+      "explicacion": "La asistencia personal es el servicio de un asistente personal para fomentar la vida independiente; la ayuda a domicilio es un servicio del catálogo."
+    },
+    {
+      "pregunta": "Un organismo desarrolla desde el principio su sede electrónica conforme a las pautas de accesibilidad, de modo que pueda ser utilizada por todas las personas sin necesidad de adaptaciones. Según el RDL 1/2013, aplica:",
+      "opciones": {
+        "a": "El diálogo civil con las organizaciones.",
+        "b": "Una medida de acción positiva específica.",
+        "c": "El diseño universal o diseño para todas las personas.",
+        "d": "Un ajuste razonable de la sede electrónica para cada usuario."
+      },
+      "respuesta": "c",
+      "explicacion": "El diseño universal se concibe desde el origen y no excluye productos de apoyo; el ajuste razonable es una adaptación posterior para un caso particular."
+    },
+    {
+      "pregunta": "Según el RDL 1/2013, el principio en virtud del cual las organizaciones representativas de personas con discapacidad y de sus familias participan en la elaboración, ejecución, seguimiento y evaluación de las políticas que les afectan se denomina:",
+      "opciones": {
+        "a": "Diálogo civil.",
+        "b": "Vida independiente.",
+        "c": "Normalización.",
+        "d": "Transversalidad."
+      },
+      "respuesta": "a",
+      "explicacion": "Transversalidad: las necesidades de las personas con discapacidad se tienen en cuenta en todas las políticas generales."
+    },
+    {
+      "pregunta": "Según el RDL 1/2013, la situación en la que la persona con discapacidad ejerce el poder de decisión sobre su propia existencia y participa activamente en la vida de su comunidad se denomina:",
+      "opciones": {
+        "a": "Normalización.",
+        "b": "Accesibilidad universal.",
+        "c": "Inclusión social.",
+        "d": "Vida independiente."
+      },
+      "respuesta": "d",
+      "explicacion": "Normalización: llevar una vida en igualdad accediendo a los mismos lugares, bienes y servicios que cualquier persona."
+    },
+    {
+      "pregunta": "La Ley 4/2023 derogó:",
+      "opciones": {
+        "a": "La Ley 15/2022, de 12 de julio, integral para la igualdad de trato y la no discriminación.",
+        "b": "La Ley 13/2005, que permitió el matrimonio entre personas del mismo sexo.",
+        "c": "La Ley 3/2007, de rectificación registral de la mención relativa al sexo de las personas.",
+        "d": "La Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres."
+      },
+      "respuesta": "c",
+      "explicacion": "Ojo con la confusión: la Ley 3/2007 (rectificación registral) no es la LO 3/2007 (igualdad de mujeres y hombres), que sigue vigente."
+    },
+    {
+      "pregunta": "Según la Ley 4/2023, el Consejo de Participación de las Personas LGTBI y la Estrategia estatal se caracterizan por:",
+      "opciones": {
+        "a": "El Consejo es un órgano consultivo del Defensor del Pueblo que presenta una memoria anual a las Cortes, y la Estrategia estatal es anual.",
+        "b": "El Consejo es un órgano colegiado del Ministerio de Igualdad que presenta una memoria semestral a las Cortes, y la Estrategia es cuatrienal.",
+        "c": "El Consejo depende del Ministerio de Derechos Sociales y presenta una memoria anual al Gobierno, y la Estrategia estatal es quinquenal.",
+        "d": "Ser el Consejo un órgano de las Cortes Generales, sin Estrategia estatal."
+      },
+      "respuesta": "b",
+      "explicacion": "Arts. 9 y 10 Ley 4/2023."
+    },
+    {
+      "pregunta": "Según el artículo 3 de la Ley 4/2023, la manifestación que cada persona hace de su identidad sexual se denomina:",
+      "opciones": {
+        "a": "Características sexuales.",
+        "b": "Orientación sexual.",
+        "c": "Expresión de género.",
+        "d": "Identidad sexual."
+      },
+      "respuesta": "c",
+      "explicacion": "Identidad sexual: vivencia interna; expresión de género: su manifestación; orientación sexual: atracción física, sexual o afectiva."
+    }
+  ]
+}

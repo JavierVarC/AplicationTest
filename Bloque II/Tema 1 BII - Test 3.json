@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 1 BII - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, en la distribución vertical (jerárquica) de los sistemas informáticos, los niveles son:",
+      "opciones": {
+        "a": "Corporativo, departamental y puesto personal.",
+        "b": "Edge, fog y cloud, según la proximidad al dato.",
+        "c": "Cliente, servidor y nube pública o privada.",
+        "d": "Hardware, software y humanware."
+      },
+      "respuesta": "a",
+      "explicacion": "En la distribución horizontal todos los equipos tienen la misma categoría."
+    },
+    {
+      "pregunta": "La Ley de Moore, en su formulación corregida de 1975, predecía que el número de transistores de un chip se duplicaría:",
+      "opciones": {
+        "a": "Cada dos años.",
+        "b": "Cada seis meses.",
+        "c": "Cada año.",
+        "d": "Cada cinco años."
+      },
+      "respuesta": "a",
+      "explicacion": "En 1965 Moore dijo cada año; en 1975 lo corrigió a cada dos. Los 18 meses son una estimación posterior de David House."
+    },
+    {
+      "pregunta": "Una velocidad de transmisión se expresa habitualmente en:",
+      "opciones": {
+        "a": "Bits por segundo, mientras que la capacidad se expresa en bytes.",
+        "b": "Palabras por segundo, según el ancho del bus de datos.",
+        "c": "Bytes por segundo, igual que la capacidad de almacenamiento.",
+        "d": "Hercios."
+      },
+      "respuesta": "a",
+      "explicacion": "b ≠ B: 100 Mbps = 12,5 MB/s."
+    },
+    {
+      "pregunta": "El código BCD:",
+      "opciones": {
+        "a": "Es el juego de caracteres universal, con hasta 4 bytes por carácter.",
+        "b": "Codifica cada dígito decimal con 4 bits y permite operar aritméticamente.",
+        "c": "Es de longitud variable.",
+        "d": "Codifica cada carácter con 7 bits, como el código ASCII estándar."
+      },
+      "respuesta": "b",
+      "explicacion": "BCD = Binary-Coded Decimal."
+    },
+    {
+      "pregunta": "Los objetivos de Unicode son:",
+      "opciones": {
+        "a": "Universalidad, uniformidad y unicidad.",
+        "b": "Paridad, control de errores y sincronización.",
+        "c": "Compresión, cifrado e integridad.",
+        "d": "Rapidez, simplicidad y compatibilidad con EBCDIC."
+      },
+      "respuesta": "a",
+      "explicacion": "Unicode codifica cualquier símbolo de cualquier lengua, incluso de lenguas muertas."
+    },
+    {
+      "pregunta": "La principal ventaja de una imagen vectorial frente a una de mapa de bits es que:",
+      "opciones": {
+        "a": "Almacena cada píxel descompuesto en sus componentes RGB y alfa.",
+        "b": "Solo admite dos colores.",
+        "c": "Se escala sin perder calidad, porque está formada por objetos matemáticos.",
+        "d": "Ocupa siempre más espacio en disco, pero admite millones de colores."
+      },
+      "respuesta": "c",
+      "explicacion": "El mapa de bits pierde calidad al ampliarse."
+    },
+    {
+      "pregunta": "La frecuencia de muestreo del audio en un CD es de:",
+      "opciones": {
+        "a": "8 kHz.",
+        "b": "22,05 kHz.",
+        "c": "96 kHz.",
+        "d": "44,1 kHz."
+      },
+      "respuesta": "d",
+      "explicacion": "Telefonía: 8 kHz; radio: 22 kHz."
+    },
+    {
+      "pregunta": "El número hexadecimal 7F₁₆ expresado en decimal es:",
+      "opciones": {
+        "a": "137.",
+        "b": "255.",
+        "c": "117.",
+        "d": "127."
+      },
+      "respuesta": "d",
+      "explicacion": "7·16 + 15 = 112 + 15 = 127."
+    },
+    {
+      "pregunta": "El número 1.000₁₀ expresado en hexadecimal es:",
+      "opciones": {
+        "a": "1F4₁₆.",
+        "b": "3E8₁₆.",
+        "c": "3E0₁₆.",
+        "d": "3F8₁₆."
+      },
+      "respuesta": "b",
+      "explicacion": "1000 = 3·256 + 14·16 + 8 = 768 + 224 + 8."
+    },
+    {
+      "pregunta": "El número binario 101,11₂ expresado en decimal es:",
+      "opciones": {
+        "a": "5,5.",
+        "b": "6,75.",
+        "c": "5,75.",
+        "d": "5,3."
+      },
+      "respuesta": "c",
+      "explicacion": "4 + 1 = 5; 0,5 + 0,25 = 0,75."
+    },
+    {
+      "pregunta": "Para convertir un número de octal a hexadecimal, el método más sencillo es:",
+      "opciones": {
+        "a": "Dividirlo sucesivamente entre 16 y tomar los restos.",
+        "b": "Agrupar las cifras octales de dos en dos y convertirlas.",
+        "c": "Multiplicar cada cifra por 2.",
+        "d": "Pasarlo a binario y agrupar después los bits de 4 en 4."
+      },
+      "respuesta": "d",
+      "explicacion": "Binario ↔ octal: grupos de 3 bits; binario ↔ hexadecimal: grupos de 4 bits."
+    },
+    {
+      "pregunta": "En la arquitectura de Von Neumann, la memoria secundaria (disco duro, SSD) se considera:",
+      "opciones": {
+        "a": "Parte del subsistema de comunicaciones y de los buses.",
+        "b": "Parte de la memoria principal, junto con la RAM y la ROM.",
+        "c": "Parte de la CPU.",
+        "d": "Un periférico de almacenamiento dentro del subsistema de E/S."
+      },
+      "respuesta": "d",
+      "explicacion": "Desde ella no se ejecutan programas: hay que cargarlos en RAM."
+    },
+    {
+      "pregunta": "El problema de las arquitecturas de bus único, en las que todas las unidades comparten el mismo bus, se conoce como:",
+      "opciones": {
+        "a": "Efecto Meltdown.",
+        "b": "Latencia de Harvard o del bus único.",
+        "c": "Punto único de fallo del sistema.",
+        "d": "Cuello de botella de Von Neumann."
+      },
+      "respuesta": "d",
+      "explicacion": "Instrucciones y datos compiten por el mismo bus."
+    },
+    {
+      "pregunta": "Un backplane activo, a diferencia de uno pasivo:",
+      "opciones": {
+        "a": "Incluye lógica de control y puede ser un punto único de fallo (SPOF).",
+        "b": "Lleva siempre un procesador integrado y nunca supone un punto único de fallo.",
+        "c": "Se usa exclusivamente en portátiles.",
+        "d": "Solo contiene conectores y pistas, sin ningún tipo de lógica de control."
+      },
+      "respuesta": "a",
+      "explicacion": "En el backplane pasivo la CPU va en una tarjeta enchufada (SBC/SHB)."
+    },
+    {
+      "pregunta": "El formato de placa base Mini-ITX, creado por VIA, mide:",
+      "opciones": {
+        "a": "244 × 244 mm.",
+        "b": "120 × 120 mm.",
+        "c": "170 × 170 mm.",
+        "d": "100 × 72 mm."
+      },
+      "respuesta": "c",
+      "explicacion": "microATX: 244 × 244; Nano-ITX: 120 × 120; Pico-ITX: 100 × 72."
+    },
+    {
+      "pregunta": "El conector PS/2 es:",
+      "opciones": {
+        "a": "Un conector DB25 de 25 pines para impresoras y escáneres paralelos.",
+        "b": "Un conector de 68 pines para tarjetas de expansión de portátiles.",
+        "c": "Un conector mini-DIN de 6 pines para teclado (morado) y ratón (verde).",
+        "d": "Un conector de vídeo digital."
+      },
+      "respuesta": "c",
+      "explicacion": "DB25 era el paralelo; 68 pines, PCMCIA."
+    },
+    {
+      "pregunta": "El primer chipset lo creó, en 1985, la empresa:",
+      "opciones": {
+        "a": "Compaq.",
+        "b": "AMD.",
+        "c": "IBM.",
+        "d": "Intel."
+      },
+      "respuesta": "a",
+      "explicacion": "Fue para controlar componentes del 386. Intel lanzó chipsets para PCI en 1994."
+    },
+    {
+      "pregunta": "La técnica Hyper-Threading de Intel permite que:",
+      "opciones": {
+        "a": "Dos procesadores compartan una misma caché L1.",
+        "b": "La CPU funcione por encima de 10 GHz con varios hilos.",
+        "c": "Un núcleo físico ejecute dos hilos simultáneamente.",
+        "d": "La memoria DRAM no necesite refresco al ejecutar dos hilos."
+      },
+      "respuesta": "c",
+      "explicacion": "Se introdujo con el Pentium 4."
+    },
+    {
+      "pregunta": "La ejecución especulativa consiste en que el procesador:",
+      "opciones": {
+        "a": "Ejecuta siempre todas las ramas de un salto en procesadores físicos separados y descarta la errónea.",
+        "b": "Hace un trabajo antes de saber si será necesario y, si se equivoca, revierte los cambios.",
+        "c": "Elimina las instrucciones de salto del programa.",
+        "d": "Retrasa la ejecución de las instrucciones hasta tener todos los datos."
+      },
+      "respuesta": "b",
+      "explicacion": "Se apoya en la predicción de saltos basada en el historial."
+    },
+    {
+      "pregunta": "La memoria EEPROM se diferencia de la Flash en que:",
+      "opciones": {
+        "a": "La EEPROM se borra con luz ultravioleta y la Flash, eléctricamente.",
+        "b": "La EEPROM se borra y reprograma byte a byte; la Flash, por bloques.",
+        "c": "La EEPROM solo puede programarse una vez y la Flash, muchas veces.",
+        "d": "La Flash es volátil."
+      },
+      "respuesta": "b",
+      "explicacion": "Ambas se borran eléctricamente y son no volátiles."
+    },
+    {
+      "pregunta": "La memoria DRAM:",
+      "opciones": {
+        "a": "No necesita refresco, porque almacena los bits en biestables formados por transistores.",
+        "b": "Necesita refresco periódico, porque guarda los bits en condensadores que se descargan.",
+        "c": "Es no volátil.",
+        "d": "Es más rápida y más cara que la SRAM, por lo que se usa en la memoria caché."
+      },
+      "respuesta": "b",
+      "explicacion": "Truco: DRAM = Dinámica = necesita refresco."
+    },
+    {
+      "pregunta": "Una memoria es síncrona cuando:",
+      "opciones": {
+        "a": "Depende de relojes internos con tiempos mínimos por operación, lo que exige ciclos de espera.",
+        "b": "Transfiere los datos bit a bit.",
+        "c": "El intercambio con la CPU se rige por un reloj externo, lo que evita ciclos de espera.",
+        "d": "Solo puede leerse, nunca escribirse."
+      },
+      "respuesta": "c",
+      "explicacion": "Ejemplos: SDRAM y DDR. La DDR transfiere dos datos por ciclo."
+    },
+    {
+      "pregunta": "La política de reemplazo de caché que expulsa el bloque que hace más tiempo que no se usa es:",
+      "opciones": {
+        "a": "FIFO.",
+        "b": "Aleatoria.",
+        "c": "LRU (Least Recently Used).",
+        "d": "LFU (Least Frequently Used)."
+      },
+      "respuesta": "c",
+      "explicacion": "LFU expulsa el bloque con menos referencias; FIFO, el que entró primero."
+    },
+    {
+      "pregunta": "La arquitectura Harvard modificada, utilizada por ARM y x86, consiste en:",
+      "opciones": {
+        "a": "Memorias principales físicamente separadas para instrucciones y datos sin caché.",
+        "b": "Cachés L1 separadas para instrucciones y datos, con un espacio de direcciones común.",
+        "c": "Una única caché unificada para instrucciones y datos, sin memoria principal compartida.",
+        "d": "La ausencia total de buses."
+      },
+      "respuesta": "b",
+      "explicacion": "Mientras ejecuta desde la caché actúa como Harvard; al ir a la memoria de respaldo, como Von Neumann."
+    },
+    {
+      "pregunta": "El bus I²C, creado por Philips, se caracteriza por:",
+      "opciones": {
+        "a": "Usar dos líneas (SDA y SCL) para comunicar microcontroladores y periféricos embebidos.",
+        "b": "Alcanzar 40 Gbps mediante conector USB-C y transportar vídeo DisplayPort.",
+        "c": "Usar fibra óptica.",
+        "d": "Ser un bus paralelo de 32 bits para tarjetas gráficas y controladoras de disco."
+      },
+      "respuesta": "a",
+      "explicacion": "Admite maestro/esclavo y multimaestro, de 100 kbit/s a 3,4 Mbit/s."
+    },
+    {
+      "pregunta": "¿Cuántos dispositivos puede conectar como máximo un controlador USB?",
+      "opciones": {
+        "a": "127.",
+        "b": "128.",
+        "c": "63.",
+        "d": "255."
+      },
+      "respuesta": "a",
+      "explicacion": "Las direcciones son de 7 bits y una está reservada."
+    },
+    {
+      "pregunta": "PCI Express, frente a PCI-X:",
+      "opciones": {
+        "a": "Solo admite tarjetas gráficas.",
+        "b": "Es un bus paralelo half-duplex compartido por todas las tarjetas de expansión.",
+        "c": "Funciona siempre al ritmo del dispositivo más lento conectado al mismo bus.",
+        "d": "Es un bus serie punto a punto y full-duplex que negocia la velocidad con cada dispositivo."
+      },
+      "respuesta": "d",
+      "explicacion": "PCIe 1.0 x1 = 250 MB/s por sentido."
+    },
+    {
+      "pregunta": "En la taxonomía de Flynn, las máquinas vectoriales como la ILLIAC IV se clasifican como:",
+      "opciones": {
+        "a": "SISD.",
+        "b": "SIMD.",
+        "c": "MISD.",
+        "d": "MIMD."
+      },
+      "respuesta": "b",
+      "explicacion": "SISD: Von Neumann serie; MISD: arrays sistólicos; MIMD: multiprocesadores."
+    },
+    {
+      "pregunta": "El término Fog Computing, acuñado por Cisco, se refiere a:",
+      "opciones": {
+        "a": "Los centros de datos remotos de los proveedores de nube.",
+        "b": "La capa de red intermedia entre los dispositivos edge y la nube.",
+        "c": "El procesamiento en el propio dispositivo IoT o en un sensor.",
+        "d": "Un modelo de pago por ejecución de funciones sin servidor."
+      },
+      "respuesta": "b",
+      "explicacion": "Edge: en el dispositivo; Fog: capa intermedia; Cloud: centro de datos remoto."
+    },
+    {
+      "pregunta": "Un Zero Client se caracteriza por:",
+      "opciones": {
+        "a": "Arrancar un sistema operativo embebido y procesar aplicaciones en local.",
+        "b": "Procesar todo localmente y enviar al servidor solo los datos para almacenamiento.",
+        "c": "Acceder solo a aplicaciones web a través del navegador.",
+        "d": "Conectarse a un escritorio remoto sin sistema operativo ni almacenamiento local."
+      },
+      "respuesta": "d",
+      "explicacion": "Flexible Thin Client: SO embebido; Browser Thin Client: navegador; cliente pesado: procesa en local."
+    }
+  ]
+}

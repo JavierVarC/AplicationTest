@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 4 BI - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "La Agenda 2030 para el Desarrollo Sostenible fue adoptada:",
+      "opciones": {
+        "a": "El 25 de septiembre de 2000 por 189 países, con 8 Objetivos de Desarrollo del Milenio.",
+        "b": "El 25 de septiembre de 2015 por 193 países, con 17 ODS y 169 metas.",
+        "c": "El 25 de septiembre de 2015 por 193 países, con 17 Objetivos y 232 metas de seguimiento.",
+        "d": "En diciembre de 2015 por la Cumbre del Clima de París, con 17 Objetivos y 169 metas."
+      },
+      "respuesta": "b",
+      "explicacion": "Agenda 2030: 25-9-2015, 193 países, 17 ODS y 169 metas. Los 232 son los indicadores de seguimiento, no las metas."
+    },
+    {
+      "pregunta": "El ODS 16 de la Agenda 2030, al que se vinculan especialmente los Planes de Gobierno Abierto, se refiere a:",
+      "opciones": {
+        "a": "Paz, justicia e instituciones sólidas.",
+        "b": "Reducción de las desigualdades.",
+        "c": "Trabajo decente y crecimiento económico.",
+        "d": "Alianzas para lograr los objetivos."
+      },
+      "respuesta": "a",
+      "explicacion": "ODS 16: impulsar sociedades pacíficas (paz, justicia e instituciones sólidas). ODS 10: desigualdades; ODS 17: alianzas; ODS 8: trabajo decente."
+    },
+    {
+      "pregunta": "El V Plan de Gobierno Abierto de España (2025-2029):",
+      "opciones": {
+        "a": "Fue aprobado el 6 de octubre de 2025 y recoge 17 compromisos alineados con los ODS.",
+        "b": "Fue aprobado el 6 de octubre de 2025 y recoge 10 compromisos y 218 iniciativas.",
+        "c": "Fue aprobado el 29 de octubre de 2024 y recoge 10 compromisos en 4 objetivos.",
+        "d": "Fue aprobado por el Consejo de Ministros el 5 de mayo de 2026 y recoge 218 compromisos."
+      },
+      "respuesta": "b",
+      "explicacion": "V Plan: 6-10-2025, 10 compromisos y 218 iniciativas. El 5-5-2026 se aprobó el real decreto del Foro de Gobierno Abierto."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes es uno de los 10 compromisos del V Plan de Gobierno Abierto (2025-2029)?",
+      "opciones": {
+        "a": "Reforma del marco regulatorio de la transparencia.",
+        "b": "Huella normativa.",
+        "c": "Gobernanza digital e inteligencia artificial.",
+        "d": "Protección de denunciantes."
+      },
+      "respuesta": "c",
+      "explicacion": "El compromiso 5 del V Plan es gobernanza digital e IA. Huella normativa, protección de denunciantes y reforma del marco regulatorio eran compromisos del IV Plan."
+    },
+    {
+      "pregunta": "La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, se estructura en:",
+      "opciones": {
+        "a": "50 artículos distribuidos en un Título Preliminar y cuatro Títulos.",
+        "b": "40 artículos distribuidos en un Título Preliminar y tres Títulos.",
+        "c": "40 artículos distribuidos en tres Títulos, sin Título Preliminar.",
+        "d": "32 artículos distribuidos en un Título Preliminar y dos Títulos."
+      },
+      "respuesta": "b",
+      "explicacion": "Título Preliminar (objeto), Título I (transparencia), Título II (buen gobierno) y Título III (CTBG), con 40 artículos."
+    },
+    {
+      "pregunta": "Las sociedades mercantiles quedan sujetas al Título I de la Ley 19/2013 cuando la participación, directa o indirecta, de las entidades del artículo 2 en su capital social sea:",
+      "opciones": {
+        "a": "Superior al 25 por 100.",
+        "b": "Del 100 por 100.",
+        "c": "Superior al 50 por 100.",
+        "d": "Igual o superior al 40 por 100."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 2.1.g Ley 19/2013. El 40 % aparece en el art. 3.b, referido a los ingresos de entidades privadas que proceden de subvenciones."
+    },
+    {
+      "pregunta": "Según el artículo 3 de la Ley 19/2013, los partidos políticos, las organizaciones sindicales y las organizaciones empresariales:",
+      "opciones": {
+        "a": "Están sujetos únicamente a las obligaciones de publicidad activa.",
+        "b": "No están sujetos a la Ley 19/2013.",
+        "c": "Están sujetos a todo el Título I, incluido el derecho de acceso.",
+        "d": "Están sujetos únicamente al derecho de acceso a la información."
+      },
+      "respuesta": "a",
+      "explicacion": "El art. 3 extiende a estos sujetos y a ciertas entidades privadas subvencionadas solo el capítulo II (publicidad activa)."
+    },
+    {
+      "pregunta": "Una asociación privada tiene unos ingresos anuales de 8.000 euros, de los cuales 4.000 euros proceden de subvenciones públicas. ¿Está obligada a la publicidad activa de la Ley 19/2013?",
+      "opciones": {
+        "a": "No, porque aunque las subvenciones son al menos el 40 % de sus ingresos, no llegan a 5.000 euros.",
+        "b": "No, porque solo están obligadas las entidades que perciban más de 50.000 euros en subvenciones.",
+        "c": "Sí, porque toda entidad que perciba subvenciones públicas está obligada.",
+        "d": "Sí, porque las subvenciones públicas suponen más del 40 % de sus ingresos anuales totales."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 3.b: obligadas si perciben más de 100.000 € en un año o si al menos el 40 % de sus ingresos son ayudas, siempre que alcancen como mínimo 5.000 €."
+    },
+    {
+      "pregunta": "Según el artículo 9.3 de la Ley 19/2013, el incumplimiento reiterado de las obligaciones de publicidad activa:",
+      "opciones": {
+        "a": "Tendrá la consideración de infracción muy grave.",
+        "b": "Tendrá la consideración de infracción leve.",
+        "c": "Dará lugar a una multa impuesta por el Consejo de Transparencia y Buen Gobierno.",
+        "d": "Tendrá la consideración de infracción grave a efectos del régimen disciplinario."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 9.3. El incumplimiento reiterado del plazo para resolver solicitudes de acceso también es infracción grave (art. 20.6)."
+    },
+    {
+      "pregunta": "Los principios técnicos del Portal de la Transparencia según el artículo 11 de la Ley 19/2013 son:",
+      "opciones": {
+        "a": "Interoperabilidad, gratuidad y neutralidad tecnológica.",
+        "b": "Disponibilidad, integridad y confidencialidad.",
+        "c": "Accesibilidad, usabilidad y seguridad.",
+        "d": "Accesibilidad, interoperabilidad y reutilización."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 11: accesibilidad, interoperabilidad (conforme al ENI, RD 4/2010) y reutilización (Ley 37/2007)."
+    },
+    {
+      "pregunta": "El derecho de acceso a la información pública, según el artículo 12 de la Ley 19/2013, corresponde a:",
+      "opciones": {
+        "a": "Las personas que acrediten un interés legítimo y directo en la información solicitada.",
+        "b": "Los ciudadanos españoles mayores de edad que lo soliciten por escrito.",
+        "c": "Los ciudadanos de la Unión Europea residentes en España.",
+        "d": "Todas las personas, en los términos del artículo 105.b) de la Constitución."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 12: todas las personas. No es necesario motivar la solicitud ni acreditar interés."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes NO es uno de los límites al derecho de acceso del artículo 14 de la Ley 19/2013?",
+      "opciones": {
+        "a": "La política económica y monetaria del Estado y del Banco de España.",
+        "b": "Las funciones administrativas de vigilancia, inspección y control.",
+        "c": "El coste que suponga para la Administración facilitar la información.",
+        "d": "La protección del medio ambiente y de los recursos naturales."
+      },
+      "respuesta": "c",
+      "explicacion": "El art. 14 recoge 12 límites (a-l), entre ellos el medio ambiente, la política económica y monetaria y las funciones de vigilancia. El coste no es un límite."
+    },
+    {
+      "pregunta": "Según el artículo 18 de la Ley 19/2013, se inadmitirán a trámite las solicitudes:",
+      "opciones": {
+        "a": "Que no estén motivadas o no acrediten un interés legítimo del solicitante.",
+        "b": "Relativas a información que afecte a la seguridad nacional o a la defensa del Estado.",
+        "c": "Relativas a información cuya divulgación requiera una acción previa de reelaboración.",
+        "d": "Presentadas por personas extranjeras sin residencia legal en territorio español."
+      },
+      "respuesta": "c",
+      "explicacion": "La reelaboración es causa de inadmisión (art. 18.1.c). La seguridad nacional es un límite (art. 14), no una causa de inadmisión, y no hace falta motivar la solicitud."
+    },
+    {
+      "pregunta": "Según el artículo 20 de la Ley 19/2013, la resolución sobre una solicitud de acceso:",
+      "opciones": {
+        "a": "Debe notificarse en el plazo de tres meses desde la solicitud, y el silencio tiene sentido estimatorio.",
+        "b": "Debe notificarse en el plazo máximo de un mes, ampliable por otro mes, y el silencio es estimatorio.",
+        "c": "Debe notificarse en un mes, ampliable por otro mes, y el silencio tiene sentido desestimatorio.",
+        "d": "Debe notificarse en el plazo de quince días, ampliable por otros quince."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 20: un mes desde la recepción por el órgano competente, ampliable otro mes por volumen o complejidad; silencio negativo."
+    },
+    {
+      "pregunta": "La reclamación ante el Consejo de Transparencia y Buen Gobierno del artículo 24 de la Ley 19/2013:",
+      "opciones": {
+        "a": "Es potestativa y previa al contencioso, se interpone en tres meses y el Consejo resuelve en un mes.",
+        "b": "Es potestativa y previa al contencioso, se interpone en un mes y el Consejo resuelve en tres meses.",
+        "c": "Es obligatoria antes del recurso contencioso-administrativo y se interpone en el plazo de tres meses.",
+        "d": "Sustituye al recurso de alzada, se interpone en un mes y se resuelve en un mes con silencio estimatorio."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 24: reclamación potestativa, plazo de 1 mes, resolución en 3 meses; si no resuelve, se entiende desestimada."
+    },
+    {
+      "pregunta": "El Consejo de Transparencia y Buen Gobierno es, según su Estatuto aprobado por el Real Decreto 615/2024:",
+      "opciones": {
+        "a": "Un órgano de las Cortes Generales dependiente de la Comisión Constitucional del Congreso, con independencia orgánica y presupuesto propio.",
+        "b": "Una autoridad administrativa independiente estatal, con personalidad jurídica propia, vinculada a la AGE por el Ministerio para la Transformación Digital.",
+        "c": "Una agencia estatal adscrita al Ministerio de Hacienda.",
+        "d": "Un organismo autónomo adscrito al Ministerio de la Presidencia, con personalidad jurídica propia y plena autonomía funcional en el ejercicio de sus funciones."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 1 del Estatuto: A.A.I. (arts. 109 y 110 de la Ley 40/2015), con personalidad jurídica propia y plena capacidad de obrar."
+    },
+    {
+      "pregunta": "Según el artículo 32 de la Ley 19/2013, las infracciones en materia de buen gobierno prescriben:",
+      "opciones": {
+        "a": "A los cinco años las muy graves, a los tres años las graves y al año las leves.",
+        "b": "A los cuatro años las muy graves, a los dos años las graves y a los seis meses las leves.",
+        "c": "A los cinco años las muy graves, a los tres años las graves y a los seis meses las leves.",
+        "d": "A los tres años las muy graves, a los dos años las graves y a los seis meses las leves."
+      },
+      "respuesta": "a",
+      "explicacion": "Buen gobierno: 5/3/1 años (infracciones y sanciones). Los plazos 3 años / 2 años / 6 meses son los de las faltas del TREBEP."
+    },
+    {
+      "pregunta": "El Texto Refundido de la Ley del Estatuto Básico del Empleado Público fue aprobado por:",
+      "opciones": {
+        "a": "El Real Decreto 364/1995, de 10 de marzo.",
+        "b": "El Real Decreto Legislativo 2/2015, de 23 de octubre.",
+        "c": "La Ley 7/2007, de 12 de abril.",
+        "d": "El Real Decreto Legislativo 5/2015, de 30 de octubre."
+      },
+      "respuesta": "d",
+      "explicacion": "RDL 5/2015, de 30 de octubre (TREBEP). La Ley 7/2007 fue el EBEP original y el RD 364/1995 es el Reglamento de ingreso y provisión de la AGE."
+    },
+    {
+      "pregunta": "Según el artículo 8.2 del TREBEP, los empleados públicos se clasifican en:",
+      "opciones": {
+        "a": "Funcionarios de carrera, personal laboral fijo y personal eventual.",
+        "b": "Funcionarios de carrera, funcionarios interinos, personal laboral y personal eventual.",
+        "c": "Funcionarios de carrera, funcionarios en prácticas, funcionarios interinos y personal laboral.",
+        "d": "Funcionarios de carrera, funcionarios interinos, personal laboral, personal eventual y personal directivo."
+      },
+      "respuesta": "b",
+      "explicacion": "El art. 8.2 recoge cuatro clases. El personal directivo (art. 13) no es una quinta clase."
+    },
+    {
+      "pregunta": "El nombramiento de un funcionario interino para cubrir una plaza vacante, según el artículo 10 del TREBEP:",
+      "opciones": {
+        "a": "No tiene duración máxima mientras la plaza no se cubra por un funcionario de carrera de nuevo ingreso.",
+        "b": "Dura como máximo tres años, salvo que en ese plazo se haya publicado la convocatoria de la plaza.",
+        "c": "Tiene una duración máxima de nueve meses dentro de un período de dieciocho meses, prorrogable una vez.",
+        "d": "Tiene una duración máxima de tres años, ampliable doce meses más."
+      },
+      "respuesta": "b",
+      "explicacion": "Vacantes: máximo 3 años (art. 10.1.a y 10.4). Programas temporales: 3 años ampliables 12 meses. Acumulación de tareas: 9 meses en 18."
+    },
+    {
+      "pregunta": "Respecto al personal eventual, el artículo 12 del TREBEP establece que:",
+      "opciones": {
+        "a": "Su nombramiento y cese son libres, cesa con la autoridad a la que asesora y su condición no es mérito para acceder a la función pública.",
+        "b": "Puede ejercer funciones que impliquen participación en el ejercicio de potestades públicas y su nombramiento y cese son libres.",
+        "c": "Realiza funciones directivas profesionales y es evaluado por resultados.",
+        "d": "Se selecciona por mérito y capacidad, cesa con la autoridad a la que asesora y su condición constituye mérito para la promoción interna."
+      },
+      "respuesta": "a",
+      "explicacion": "El eventual solo realiza funciones de confianza o asesoramiento especial. Las potestades públicas están reservadas a los funcionarios (art. 9.2)."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es un derecho individual ejercido colectivamente según el artículo 15 del TREBEP?",
+      "opciones": {
+        "a": "El ejercicio de la huelga, con la garantía del mantenimiento de los servicios esenciales.",
+        "b": "La libre asociación profesional.",
+        "c": "El planteamiento de conflictos colectivos de trabajo.",
+        "d": "La libertad sindical."
+      },
+      "respuesta": "b",
+      "explicacion": "El art. 15 recoge libertad sindical, negociación colectiva, huelga, conflictos colectivos y reunión. La libre asociación profesional es un derecho individual (art. 14.p)."
+    },
+    {
+      "pregunta": "La carrera horizontal de los funcionarios de carrera consiste, según el artículo 16 del TREBEP, en:",
+      "opciones": {
+        "a": "El ascenso desde un cuerpo o escala de un Subgrupo a otro del Subgrupo inmediatamente superior.",
+        "b": "El acceso a cuerpos o escalas del mismo Subgrupo profesional.",
+        "c": "La progresión de grado, categoría, escalón u otros conceptos análogos sin cambiar de puesto.",
+        "d": "El ascenso en la estructura de puestos de trabajo por los procedimientos de provisión ordinarios."
+      },
+      "respuesta": "c",
+      "explicacion": "La carrera vertical es el ascenso en la estructura de puestos; la promoción interna vertical, el paso a un Subgrupo superior; la horizontal, a otro cuerpo del mismo Subgrupo."
+    },
+    {
+      "pregunta": "Para participar en la promoción interna, el artículo 18 del TREBEP exige, entre otros requisitos:",
+      "opciones": {
+        "a": "Cumplir los requisitos de ingreso, tener dos años de servicio activo en el Subgrupo inferior y superar las pruebas.",
+        "b": "Haber consolidado un grado personal igual o superior al nivel mínimo del Subgrupo de destino y superar las pruebas.",
+        "c": "Tener una antigüedad de al menos tres años en el cuerpo o escala de origen.",
+        "d": "Tener una antigüedad de al menos cinco años de servicio activo en el inferior Subgrupo y superar un curso selectivo."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 18 TREBEP: 2 años de servicio activo en el Subgrupo inferior (2 años en el cuerpo o escala, según el RD 364/1995)."
+    },
+    {
+      "pregunta": "Las retribuciones básicas de los funcionarios, según los artículos 22 y 23 del TREBEP, están integradas por:",
+      "opciones": {
+        "a": "El sueldo, el complemento específico y las pagas extraordinarias.",
+        "b": "El sueldo, los trienios y el complemento de destino correspondiente al nivel del puesto que se desempeñe.",
+        "c": "El sueldo y los complementos ligados al puesto de trabajo, incluidos en las pagas extraordinarias.",
+        "d": "El sueldo de cada Subgrupo o Grupo y los trienios, incluidos esos componentes en las pagas extraordinarias."
+      },
+      "respuesta": "d",
+      "explicacion": "Básicas: sueldo y trienios (y esos componentes de las pagas extra). Las complementarias retribuyen el puesto, la carrera y el desempeño (art. 24)."
+    },
+    {
+      "pregunta": "Según el RD 364/1995, ¿cuáles son las formas de provisión temporal de puestos de trabajo?",
+      "opciones": {
+        "a": "La comisión de servicios y la adscripción provisional.",
+        "b": "La redistribución y la reasignación de efectivos.",
+        "c": "La comisión de servicios y la libre designación.",
+        "d": "El concurso de méritos y la libre designación con convocatoria pública."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 36 RD 364/1995: concurso (sistema normal) y libre designación; por necesidades del servicio, redistribución o reasignación de efectivos; temporalmente, comisión de servicios y adscripción provisional."
+    },
+    {
+      "pregunta": "Según el artículo 50 del TREBEP, las vacaciones retribuidas de los funcionarios públicos son de:",
+      "opciones": {
+        "a": "Un mes natural por año completo de servicio, o los días proporcionales al tiempo trabajado.",
+        "b": "Treinta días hábiles por año natural.",
+        "c": "Veintidós días naturales por año natural, ampliables según la antigüedad del funcionario.",
+        "d": "Veintidós días hábiles por año natural, o los proporcionales si el tiempo de servicio es menor."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 50: 22 días hábiles (los sábados no son hábiles). No pueden sustituirse por dinero salvo fin de la relación por causas ajenas al funcionario."
+    },
+    {
+      "pregunta": "Según el artículo 56 del TREBEP, para participar en los procesos selectivos es necesario, entre otros requisitos:",
+      "opciones": {
+        "a": "Tener cumplidos dieciocho años y no exceder de sesenta y cinco, salvo lo que prevea la convocatoria.",
+        "b": "Tener cumplidos dieciséis años y no exceder de cincuenta y cinco años de edad en ningún caso.",
+        "c": "Tener dieciséis años cumplidos y no exceder, en su caso, la edad de jubilación forzosa.",
+        "d": "Ser mayor de edad, sin límite máximo de edad."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 56.1.c TREBEP. Solo por ley puede establecerse otra edad máxima distinta de la de jubilación forzosa."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes NO es una de las situaciones administrativas de los funcionarios de carrera enumeradas en el artículo 85.1 del TREBEP?",
+      "opciones": {
+        "a": "El servicio en otras Administraciones Públicas.",
+        "b": "Los servicios especiales.",
+        "c": "La suspensión de funciones.",
+        "d": "La jubilación parcial."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 85.1: servicio activo, servicios especiales, servicio en otras AA. PP., excedencia y suspensión de funciones. La jubilación es otra figura (art. 67)."
+    },
+    {
+      "pregunta": "Según el artículo 97 del TREBEP, las faltas prescriben:",
+      "opciones": {
+        "a": "Las muy graves a los tres años, las graves a los dos años y las leves a los seis meses.",
+        "b": "Las muy graves a los cinco años, las graves a los tres años y las leves al año.",
+        "c": "Las muy graves a los tres años, las graves a los dos años y las leves al año.",
+        "d": "Las muy graves a los seis años, las graves a los tres años y las leves a los seis meses."
+      },
+      "respuesta": "a",
+      "explicacion": "Faltas: 3 años / 2 años / 6 meses. Sanciones: 3 años / 2 años / 1 año. Buen gobierno (Ley 19/2013): 5/3/1."
+    }
+  ]
+}

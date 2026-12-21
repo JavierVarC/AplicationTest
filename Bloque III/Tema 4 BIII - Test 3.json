@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 4 BIII - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "La orientación a objetos se expandió de forma generalizada a mediados de los años:",
+      "opciones": {
+        "a": "80.",
+        "b": "90.",
+        "c": "70.",
+        "d": "60."
+      },
+      "respuesta": "a",
+      "explicacion": "Nació a mediados de los 60 con Simula."
+    },
+    {
+      "pregunta": "Entre las ventajas de la orientación a objetos figura:",
+      "opciones": {
+        "a": "Facilitar la reutilización de software y diseño, aumentar la productividad y permitir desarrollo iterativo.",
+        "b": "Producir siempre programas más rápidos y con menos memoria que los de la programación estructurada.",
+        "c": "Impedir la herencia de código.",
+        "d": "Eliminar la necesidad de pruebas unitarias, porque cada clase se valida al compilar su interfaz."
+      },
+      "respuesta": "a",
+      "explicacion": "También ofrece modelos similares al mundo real y sistemas más preparados para el cambio."
+    },
+    {
+      "pregunta": "Las variables de instancia se declaran:",
+      "opciones": {
+        "a": "Fuera de la clase.",
+        "b": "Solo en el constructor, y desaparecen cuando este termina su ejecución.",
+        "c": "Fuera de los métodos y dentro de la clase, y las usa cualquier método no estático.",
+        "d": "Dentro de cada método, y solo son visibles en el método donde se declaran."
+      },
+      "respuesta": "c",
+      "explicacion": "Su conjunto define el estado del objeto."
+    },
+    {
+      "pregunta": "En UML, el símbolo − delante de un atributo indica que:",
+      "opciones": {
+        "a": "Es accesible desde cualquier clase de cualquier paquete.",
+        "b": "Es accesible desde las clases del mismo paquete y sus subclases.",
+        "c": "Es accesible desde las subclases.",
+        "d": "Solo es accesible desde las operaciones de la propia clase."
+      },
+      "respuesta": "d",
+      "explicacion": "Es la visibilidad privada."
+    },
+    {
+      "pregunta": "La tarjeta CRC se utiliza para:",
+      "opciones": {
+        "a": "Representar el despliegue físico de los componentes en los nodos.",
+        "b": "Identificar clases, sus responsabilidades y sus colaboraciones.",
+        "c": "Calcular la complejidad ciclomática de los métodos de cada clase.",
+        "d": "Describir una base de datos."
+      },
+      "respuesta": "b",
+      "explicacion": "CRC = Clase-Responsabilidad-Colaboración."
+    },
+    {
+      "pregunta": "En el diagrama de clases UML, la dependencia (una clase usa temporalmente otra) se representa con:",
+      "opciones": {
+        "a": "Línea continua sin flecha.",
+        "b": "Línea discontinua y triángulo hueco.",
+        "c": "Línea discontinua y flecha abierta.",
+        "d": "Rombo hueco."
+      },
+      "respuesta": "c",
+      "explicacion": "La asociación es una línea continua; la realización, discontinua con triángulo hueco."
+    },
+    {
+      "pregunta": "La relación entre Equipo y Jugadores, en la que los jugadores pueden existir sin el equipo, es una:",
+      "opciones": {
+        "a": "Composición.",
+        "b": "Agregación.",
+        "c": "Herencia.",
+        "d": "Realización."
+      },
+      "respuesta": "b",
+      "explicacion": "Se representa con un rombo hueco."
+    },
+    {
+      "pregunta": "La herencia representa una relación de tipo:",
+      "opciones": {
+        "a": "«Usa-un».",
+        "b": "«Tiene-un».",
+        "c": "«Es-un».",
+        "d": "«Parte-de»."
+      },
+      "respuesta": "c",
+      "explicacion": "La composición y la agregación son relaciones «parte-de / tiene-un»."
+    },
+    {
+      "pregunta": "El destructor de una clase:",
+      "opciones": {
+        "a": "Modifica el estado del objeto.",
+        "b": "Copia el objeto en otro nuevo con los mismos valores de atributos.",
+        "c": "Destruye la instancia eliminando toda referencia al objeto.",
+        "d": "Crea una instancia de la clase e inicializa sus atributos."
+      },
+      "respuesta": "c",
+      "explicacion": "En C++ se escribe con ~ delante del nombre de la clase."
+    },
+    {
+      "pregunta": "La herencia de clase consiste en que la clase hija hereda:",
+      "opciones": {
+        "a": "Solo la implementación, sin la interfaz pública del padre.",
+        "b": "Tanto la implementación como la interfaz de la clase padre.",
+        "c": "Solo los constructores.",
+        "d": "Solo la interfaz, sin la implementación de los métodos."
+      },
+      "respuesta": "b",
+      "explicacion": "Es la combinación de la herencia de implementación y la de interfaz."
+    },
+    {
+      "pregunta": "En Java, los métodos que usan ligadura estática son:",
+      "opciones": {
+        "a": "Los métodos de las interfaces y los abstractos.",
+        "b": "Los static y los de instancia private o final.",
+        "c": "Todos los métodos públicos de la clase.",
+        "d": "Los métodos abstractos."
+      },
+      "respuesta": "b",
+      "explicacion": "No pueden redefinirse."
+    },
+    {
+      "pregunta": "El polimorfismo es consecuencia de:",
+      "opciones": {
+        "a": "La herencia: los métodos de la clase base se redefinen en las subclases.",
+        "b": "La sobrecarga de operadores exclusivamente, resuelta en tiempo de compilación.",
+        "c": "La persistencia.",
+        "d": "La encapsulación de los datos y la ocultación de su implementación."
+      },
+      "respuesta": "a",
+      "explicacion": "Un mismo mensaje origina conductas distintas en objetos distintos."
+    },
+    {
+      "pregunta": "El polimorfismo paramétrico consiste en:",
+      "opciones": {
+        "a": "Declarar explícitamente los tipos uno por uno antes de usarlos en cada función o método.",
+        "b": "Aceptar solo subtipos del tipo definido.",
+        "c": "Cambiar el número de parámetros de un método para que acepte distintos tipos de datos.",
+        "d": "Escribir funciones o tipos genéricos que manejan valores uniformemente sin depender del tipo."
+      },
+      "respuesta": "d",
+      "explicacion": "Por ejemplo, List<T> en Java."
+    },
+    {
+      "pregunta": "La persistencia en orientación a objetos se refiere a:",
+      "opciones": {
+        "a": "La capacidad de ejecutar varios objetos en paralelo de forma segura.",
+        "b": "La capacidad de heredar métodos.",
+        "c": "La capacidad de ocultar los datos del objeto tras su interfaz.",
+        "d": "La capacidad de un objeto de sobrevivir al programa que lo creó."
+      },
+      "respuesta": "d",
+      "explicacion": "Se relaciona con el almacenamiento de objetos."
+    },
+    {
+      "pregunta": "Según el temario, en la composición/agregación, el agregado (por ejemplo, Gráfico):",
+      "opciones": {
+        "a": "Destruye siempre sus partes al crearse.",
+        "b": "No puede usar los métodos de sus partes y debe implementarlos todos de nuevo.",
+        "c": "Hereda de sus partes todos sus métodos y atributos, como en la herencia múltiple.",
+        "d": "Delega parte de su implementación en sus partes, obteniendo comportamiento sin herencia."
+      },
+      "respuesta": "d",
+      "explicacion": "Su area() se calcula con las de las figuras que contiene."
+    },
+    {
+      "pregunta": "Los criterios de calidad de las relaciones entre clases y objetos incluyen:",
+      "opciones": {
+        "a": "Acoplamiento, cohesión, suficiencia, completitud y primitividad.",
+        "b": "Público, privado y protegido.",
+        "c": "Identidad, estado, comportamiento, persistencia y concurrencia.",
+        "d": "Herencia simple, herencia múltiple, interfaz, agregación y composición."
+      },
+      "respuesta": "a",
+      "explicacion": "Son criterios de calidad del diseño."
+    },
+    {
+      "pregunta": "Según el GoF, un patrón de diseño para considerarse como tal debe:",
+      "opciones": {
+        "a": "Ser obligatorio en todos los diseños orientados a objetos del proyecto.",
+        "b": "Haber probado su eficacia en problemas similares y ser reutilizable.",
+        "c": "Estar escrito en Java.",
+        "d": "Aplicarse siempre, aunque el problema no sea similar, para unificar el código."
+      },
+      "respuesta": "b",
+      "explicacion": "Abusar o forzar el uso de los patrones puede ser un error."
+    },
+    {
+      "pregunta": "En la plantilla de descripción de patrones del GoF, el apartado «Intención» indica:",
+      "opciones": {
+        "a": "Los efectos positivos y negativos de aplicarlo.",
+        "b": "Qué problema pretende resolver el patrón.",
+        "c": "Otros nombres con los que se conoce el patrón.",
+        "d": "Sistemas reales que lo usan."
+      },
+      "respuesta": "b",
+      "explicacion": "Nombre alternativo, usos conocidos y consecuencias son otros apartados."
+    },
+    {
+      "pregunta": "El patrón creacional que abstrae el proceso de creación de un objeto complejo construyéndolo paso a paso es:",
+      "opciones": {
+        "a": "Prototype.",
+        "b": "Singleton.",
+        "c": "Adapter.",
+        "d": "Builder."
+      },
+      "respuesta": "d",
+      "explicacion": "Ejemplo: construcción de consultas SQL."
+    },
+    {
+      "pregunta": "El patrón estructural que desacopla una abstracción de su implementación es:",
+      "opciones": {
+        "a": "Bridge.",
+        "b": "Facade.",
+        "c": "Adapter.",
+        "d": "Decorator."
+      },
+      "respuesta": "a",
+      "explicacion": "Ejemplo: drivers de base de datos."
+    },
+    {
+      "pregunta": "El patrón estructural que mantiene un representante o sustituto de otro objeto, por ejemplo para caché o control de acceso, es:",
+      "opciones": {
+        "a": "Flyweight.",
+        "b": "Facade.",
+        "c": "Proxy.",
+        "d": "Composite."
+      },
+      "respuesta": "c",
+      "explicacion": "Es uno de los 7 estructurales."
+    },
+    {
+      "pregunta": "El patrón de comportamiento que permite elegir en tiempo de ejecución entre varios algoritmos para resolver un problema es:",
+      "opciones": {
+        "a": "Template Method.",
+        "b": "Chain of Responsibility.",
+        "c": "Strategy.",
+        "d": "Mediator."
+      },
+      "respuesta": "c",
+      "explicacion": "Template Method define el esqueleto de un algoritmo con pasos redefinibles."
+    },
+    {
+      "pregunta": "El patrón Chain of Responsibility:",
+      "opciones": {
+        "a": "Notifica los cambios de estado de un objeto a todos sus observadores registrados.",
+        "b": "Recorre objetos compuestos.",
+        "c": "Establece el recorrido de los mensajes por una cadena de manejadores.",
+        "d": "Coordina la comunicación entre objetos de distintas clases mediante un mediador central."
+      },
+      "respuesta": "c",
+      "explicacion": "Ejemplo: un sistema de aprobaciones."
+    },
+    {
+      "pregunta": "Según el ámbito, el GoF clasifica los patrones en:",
+      "opciones": {
+        "a": "De arquitectura, de diseño y dialectos, según su escala o nivel de abstracción dentro del sistema software.",
+        "b": "De clase (relaciones por herencia, fijadas al compilar) y de objeto (relaciones entre objetos, que cambian al ejecutar).",
+        "c": "Simples y compuestos.",
+        "d": "Públicos y privados, según la visibilidad de sus participantes, y abstractos o concretos según su implementación."
+      },
+      "respuesta": "b",
+      "explicacion": "Es la segunda clasificación del «A destacar» n.º 2."
+    },
+    {
+      "pregunta": "El antipatrón «objeto todopoderoso» (God object) consiste en:",
+      "opciones": {
+        "a": "Una clase que lo sabe y lo hace todo, con cohesión nula.",
+        "b": "Mantener código que ya no se usa.",
+        "c": "Usar siempre la misma tecnología para resolver cualquier problema.",
+        "d": "Abusar del patrón Singleton para compartir objetos globales."
+      },
+      "respuesta": "a",
+      "explicacion": "Abusar de Singleton es la «singletonitis»."
+    },
+    {
+      "pregunta": "UML fue concebido por:",
+      "opciones": {
+        "a": "Peter Chen.",
+        "b": "Erich Gamma, Richard Helm, Ralph Johnson y John Vlissides.",
+        "c": "Edgar F. Codd y Raymond Boyce.",
+        "d": "Grady Booch, James Rumbaugh e Ivar Jacobson."
+      },
+      "respuesta": "d",
+      "explicacion": "El GoF está formado por Gamma, Helm, Johnson y Vlissides."
+    },
+    {
+      "pregunta": "UML 2.0 introdujo, entre otros, los diagramas de:",
+      "opciones": {
+        "a": "Estructura compuesta, tiempos y global de interacciones.",
+        "b": "Casos de uso y actividades.",
+        "c": "Entidad/relación, flujo de datos y estados.",
+        "d": "Clases, objetos, paquetes, componentes y despliegue."
+      },
+      "respuesta": "a",
+      "explicacion": "UML 2.5 introdujo el de perfiles. El diagrama E/R no está en UML."
+    },
+    {
+      "pregunta": "El diagrama de objetos de UML es:",
+      "opciones": {
+        "a": "Una fotografía del estado del sistema en un momento, con objetos, valores y vínculos.",
+        "b": "Un diagrama de comportamiento con líneas de vida y mensajes ordenados en el tiempo.",
+        "c": "La distribución física de los componentes software en los nodos de hardware.",
+        "d": "Un diagrama de procesos de negocio."
+      },
+      "respuesta": "a",
+      "explicacion": "Los objetos se representan con el nombre y la clase subrayados."
+    },
+    {
+      "pregunta": "Los mecanismos de extensión de UML mediante perfiles son:",
+      "opciones": {
+        "a": "Clases, interfaces y paquetes.",
+        "b": "Estereotipos, valores etiquetados y restricciones.",
+        "c": "Actores, casos de uso, relaciones y fronteras.",
+        "d": "Herencia, composición, agregación y asociación."
+      },
+      "respuesta": "b",
+      "explicacion": "Los estereotipos se escriben <<nombre>>."
+    },
+    {
+      "pregunta": "El diagrama UML que muestra los cambios en el estado o condición de una línea de vida a lo largo de un tiempo lineal es el de:",
+      "opciones": {
+        "a": "Máquina de estados.",
+        "b": "Global de interacciones.",
+        "c": "Secuencia.",
+        "d": "Tiempos."
+      },
+      "respuesta": "d",
+      "explicacion": "Es uno de los 4 diagramas de interacción."
+    }
+  ]
+}

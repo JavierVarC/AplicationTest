@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 5 BI - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "El título exacto de la Ley Orgánica 3/2007, de 22 de marzo, es:",
+      "opciones": {
+        "a": "Ley Orgánica para la igualdad real y efectiva entre hombres y mujeres.",
+        "b": "Ley Orgánica de igualdad de trato y no discriminación entre mujeres y hombres.",
+        "c": "Ley Orgánica para la igualdad efectiva de mujeres y hombres.",
+        "d": "Ley Orgánica de medidas de igualdad de oportunidades entre mujeres y hombres."
+      },
+      "respuesta": "c",
+      "explicacion": "La guía exige conocer los títulos exactos: LO 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres."
+    },
+    {
+      "pregunta": "Según la disposición adicional primera de la LO 3/2007, se entiende por composición equilibrada la presencia de mujeres y hombres de forma que, en el conjunto a que se refiera:",
+      "opciones": {
+        "a": "Las personas de cada sexo representen exactamente el cincuenta por ciento.",
+        "b": "Las personas de cada sexo no superen el setenta por ciento ni sean menos del treinta por ciento.",
+        "c": "Las mujeres representen al menos el cuarenta por ciento, sin límite máximo.",
+        "d": "Las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento."
+      },
+      "respuesta": "d",
+      "explicacion": "DA 1.ª LO 3/2007: regla del 60-40, aplicable a ambos sexos."
+    },
+    {
+      "pregunta": "Según el artículo 6.2 de la LO 3/2007, la discriminación indirecta por razón de sexo es:",
+      "opciones": {
+        "a": "Cuando una disposición, criterio o práctica aparentemente neutros pone a personas de un sexo en desventaja particular, salvo que se justifique por una finalidad legítima con medios necesarios y adecuados.",
+        "b": "La situación en que una persona es tratada, en atención a su sexo, de manera menos favorable que otra en situación comparable, aunque la diferencia se justifique por una finalidad legítima y proporcionada.",
+        "c": "Cualquier comportamiento, verbal o físico, realizado en función del sexo de una persona con el propósito o el efecto de atentar contra su dignidad y de crear un entorno intimidatorio, degradante u ofensivo.",
+        "d": "Todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad."
+      },
+      "respuesta": "a",
+      "explicacion": "Indirecta = criterio aparentemente neutro. El trato menos favorable por el sexo es discriminación directa (art. 6.1); el trato por embarazo es directa (art. 8)."
+    },
+    {
+      "pregunta": "Según el artículo 8 de la LO 3/2007, todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye:",
+      "opciones": {
+        "a": "Una infracción laboral grave, pero no discriminación.",
+        "b": "Acoso por razón de sexo.",
+        "c": "Discriminación indirecta por razón de sexo.",
+        "d": "Discriminación directa por razón de sexo."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 8 LO 3/2007."
+    },
+    {
+      "pregunta": "Unas burlas reiteradas a una compañera «por ser mujer», sin contenido sexual, que crean un entorno intimidatorio, constituyen según la LO 3/2007:",
+      "opciones": {
+        "a": "Acoso por razón de sexo.",
+        "b": "Discriminación indirecta.",
+        "c": "Acoso sexual.",
+        "d": "Una conducta no discriminatoria si no hay intención de ofender."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 7: el acoso sexual tiene naturaleza sexual; el acoso por razón de sexo se realiza en función del sexo. Ambos son en todo caso discriminatorios, y basta el propósito o el efecto."
+    },
+    {
+      "pregunta": "Según el artículo 15 de la LO 3/2007, el principio de igualdad de trato y oportunidades entre mujeres y hombres informará la actuación de todos los Poderes Públicos:",
+      "opciones": {
+        "a": "Con carácter transversal.",
+        "b": "Solo en el ámbito laboral y del empleo público.",
+        "c": "Con carácter subsidiario.",
+        "d": "Con carácter temporal, mientras persistan las desigualdades."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 15: transversalidad. Las Administraciones lo integran en sus normas, en la definición y presupuestación de políticas y en todas sus actividades."
+    },
+    {
+      "pregunta": "Según el artículo 19 de la LO 3/2007, deberán incorporar un informe sobre su impacto por razón de género:",
+      "opciones": {
+        "a": "Los proyectos de disposiciones generales y los planes de especial relevancia económica, social, cultural y artística que apruebe el Consejo de Ministros.",
+        "b": "Todos los actos administrativos y resoluciones de las Administraciones Públicas que afecten a derechos e intereses de los ciudadanos, sin excepción.",
+        "c": "Únicamente los anteproyectos de ley orgánica.",
+        "d": "Los convenios colectivos de las empresas de más de cincuenta trabajadores y los planes de igualdad registrados ante la autoridad laboral."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 19 LO 3/2007. Las Unidades de Igualdad asesoran en su elaboración (art. 77)."
+    },
+    {
+      "pregunta": "Según el artículo 45 de la LO 3/2007, las empresas están obligadas a elaborar y aplicar un plan de igualdad cuando tengan:",
+      "opciones": {
+        "a": "Más de doscientos cincuenta trabajadores.",
+        "b": "Cincuenta o más trabajadores.",
+        "c": "Más de cien trabajadores.",
+        "d": "Veinticinco o más trabajadores."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 45.2. También es obligatorio si lo establece el convenio o si la autoridad laboral sustituye sanciones accesorias por su elaboración; en el resto, voluntario."
+    },
+    {
+      "pregunta": "El distintivo empresarial en materia de igualdad del artículo 50 de la LO 3/2007:",
+      "opciones": {
+        "a": "Lo concede el Instituto de las Mujeres con carácter vitalicio y puede utilizarse en el tráfico comercial y con fines publicitarios.",
+        "b": "Lo crea el Ministerio de Trabajo, puede usarse en el tráfico comercial y con fines publicitarios, y se retira si la empresa incumple.",
+        "c": "Solo pueden solicitarlo las empresas de capital público.",
+        "d": "Es obligatorio para las empresas con plan de igualdad registrado y no puede utilizarse con fines publicitarios ni comerciales."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 50: lo puede pedir cualquier empresa, pública o privada, presentando un balance; criterios: presencia equilibrada, planes de igualdad y publicidad no sexista."
+    },
+    {
+      "pregunta": "El órgano colegiado responsable de la coordinación de las políticas y medidas de los distintos ministerios en materia de igualdad, según la LO 3/2007, es:",
+      "opciones": {
+        "a": "El Consejo de Participación de la Mujer, adscrito al Ministerio de Igualdad.",
+        "b": "Las Unidades de Igualdad.",
+        "c": "El Observatorio Estatal de Violencia sobre la Mujer y la Comisión de Igualdad.",
+        "d": "La Comisión Interministerial de Igualdad entre mujeres y hombres."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 76. Las Unidades de Igualdad (art. 77) están en cada ministerio y el Consejo de Participación de la Mujer (art. 78) es consultivo."
+    },
+    {
+      "pregunta": "Según la disposición final segunda de la LO 3/2007, tienen carácter orgánico:",
+      "opciones": {
+        "a": "Los Títulos I y V y las disposiciones adicionales relativas a la LOREG.",
+        "b": "Todos sus preceptos, al desarrollar el derecho fundamental a la igualdad.",
+        "c": "Únicamente las disposiciones adicionales primera, segunda y tercera.",
+        "d": "Los artículos 1 a 13 y la disposición adicional primera."
+      },
+      "respuesta": "c",
+      "explicacion": "DF 2.ª: solo las DA 1.ª, 2.ª y 3.ª son orgánicas; el resto de la Ley es ordinaria."
+    },
+    {
+      "pregunta": "La Ley Orgánica 1/2004, de 28 de diciembre, se denomina:",
+      "opciones": {
+        "a": "Ley Orgánica de Protección Integral contra la Violencia Doméstica.",
+        "b": "Ley Orgánica de garantía integral de la libertad sexual y contra la violencia de género.",
+        "c": "Ley Orgánica de Medidas de Prevención de la Violencia contra la Mujer.",
+        "d": "Ley Orgánica de Medidas de Protección Integral contra la Violencia de Género."
+      },
+      "respuesta": "d",
+      "explicacion": "LO 1/2004. La de garantía integral de la libertad sexual es la LO 10/2022."
+    },
+    {
+      "pregunta": "Según el artículo 1 de la LO 1/2004, su objeto es actuar contra la violencia que se ejerce sobre las mujeres por parte de:",
+      "opciones": {
+        "a": "Cualquier miembro de su unidad familiar con el que convivan o hayan convivido, incluidos ascendientes, descendientes y hermanos.",
+        "b": "Quienes sean o hayan sido sus cónyuges o estén o hayan estado ligados a ellas por relaciones similares de afectividad, aun sin convivencia.",
+        "c": "Sus cónyuges o parejas de hecho inscritas en un registro oficial, siempre que exista o haya existido convivencia en el mismo domicilio.",
+        "d": "Cualquier hombre, con independencia de la relación que mantengan."
+      },
+      "respuesta": "b",
+      "explicacion": "La LO 1/2004 se centra en la violencia en la pareja o expareja, aun sin convivencia."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es un título de acreditación de la situación de violencia de género según el artículo 23 de la LO 1/2004?",
+      "opciones": {
+        "a": "La sentencia condenatoria.",
+        "b": "La orden de protección a favor de la víctima.",
+        "c": "La declaración jurada de la víctima ante la Administración.",
+        "d": "El informe de los servicios sociales, especializados o de acogida."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 23: sentencia, orden de protección u otra resolución judicial con medida cautelar, informe del Ministerio Fiscal e informe de los servicios sociales, entre otros."
+    },
+    {
+      "pregunta": "La competencia territorial de los Juzgados de Violencia sobre la Mujer se determina, según la LO 1/2004, por:",
+      "opciones": {
+        "a": "El domicilio de la víctima, sin perjuicio de las medidas urgentes que adopte el juez del lugar de los hechos.",
+        "b": "El domicilio del agresor, sin perjuicio de la orden de protección que adopte el juez del lugar de los hechos.",
+        "c": "El lugar de comisión de los hechos en todo caso, aunque la víctima tenga su domicilio en otro partido judicial.",
+        "d": "El lugar donde se presente la denuncia, sea un juzgado, una comisaría o un cuartel de la Guardia Civil."
+      },
+      "respuesta": "a",
+      "explicacion": "LO 1/2004, Título V."
+    },
+    {
+      "pregunta": "El Fiscal contra la Violencia sobre la Mujer:",
+      "opciones": {
+        "a": "Es nombrado por el Fiscal General del Estado con categoría de Fiscal Jefe provincial.",
+        "b": "Lo nombra el Fiscal General del Estado, oído el Consejo Fiscal, con categoría de Fiscal de Sala, e informa semestralmente al Fiscal General.",
+        "c": "Es elegido por el Consejo General del Poder Judicial, oído el Consejo Fiscal, y presenta un informe trimestral al Fiscal General del Estado.",
+        "d": "Es nombrado por el Gobierno a propuesta del Ministerio de Igualdad, con categoría de Fiscal de Sala, y presenta un informe anual a las Cortes."
+      },
+      "respuesta": "b",
+      "explicacion": "LO 1/2004: Fiscal de Sala, informe semestral; supervisa y coordina las Secciones contra la Violencia sobre la Mujer."
+    },
+    {
+      "pregunta": "La Ley 39/2006, de 14 de diciembre, se denomina:",
+      "opciones": {
+        "a": "Ley General de derechos de las personas con discapacidad y de su inclusión social y laboral.",
+        "b": "Ley del Sistema Nacional de Servicios Sociales y Dependencia.",
+        "c": "Ley de Atención a la Dependencia, de Protección de las Personas Mayores y de los cuidadores familiares.",
+        "d": "Ley de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia."
+      },
+      "respuesta": "d",
+      "explicacion": "La Ley General de derechos de las personas con discapacidad es el texto refundido aprobado por el RDL 1/2013."
+    },
+    {
+      "pregunta": "Según el artículo 2 de la Ley 39/2006, la dependencia es:",
+      "opciones": {
+        "a": "La situación de toda persona mayor de 65 años que viva sola.",
+        "b": "El estado permanente de quienes, por razón de edad, enfermedad o discapacidad, precisan la atención de otras personas o ayudas importantes para las actividades básicas de la vida diaria.",
+        "c": "El estado transitorio de quienes, por razón de edad o enfermedad, necesitan ayuda de otra persona para realizar las tareas domésticas y las actividades instrumentales de la vida diaria.",
+        "d": "La capacidad de controlar, afrontar y tomar por propia iniciativa decisiones personales acerca de cómo vivir de acuerdo con las normas y preferencias propias de cada persona."
+      },
+      "respuesta": "b",
+      "explicacion": "La dependencia es un estado permanente. La capacidad de tomar decisiones es la definición de autonomía."
+    },
+    {
+      "pregunta": "Según el artículo 26 de la Ley 39/2006, la dependencia moderada (Grado I) se da cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria:",
+      "opciones": {
+        "a": "Varias veces al día, por la pérdida total de autonomía física, mental o sensorial.",
+        "b": "Dos o tres veces al día, o tiene necesidades de apoyo extenso para su autonomía personal.",
+        "c": "Al menos una vez al día, o tiene necesidades de apoyo intermitente o limitado.",
+        "d": "Al menos una vez a la semana."
+      },
+      "respuesta": "c",
+      "explicacion": "Grado I: una vez al día; Grado II: 2 o 3 veces al día; Grado III: varias veces al día con apoyo continuo."
+    },
+    {
+      "pregunta": "Los niveles de protección del Sistema para la Autonomía y Atención a la Dependencia (art. 7 Ley 39/2006) son:",
+      "opciones": {
+        "a": "Un nivel básico, otro intermedio y otro avanzado según el grado de dependencia, todos ellos financiados íntegramente por la Administración General del Estado.",
+        "b": "Un nivel mínimo fijado por cada Comunidad Autónoma, otro acordado en convenios con las Entidades Locales y un nivel adicional que puede fijar la AGE.",
+        "c": "Un nivel mínimo fijado por la AGE, otro acordado en convenios entre la AGE y cada Comunidad y un nivel adicional que puede fijar cada Comunidad.",
+        "d": "Un nivel estatal, un nivel autonómico y un nivel local."
+      },
+      "respuesta": "c",
+      "explicacion": "Arts. 7, 9 y 10 Ley 39/2006."
+    },
+    {
+      "pregunta": "El Consejo Territorial de Servicios Sociales y del Sistema para la Autonomía y Atención a la Dependencia:",
+      "opciones": {
+        "a": "Es un órgano consultivo de participación de sindicatos y empresarios.",
+        "b": "Lo preside un Consejero autonómico de forma rotatoria y en él la AGE tiene mayoría.",
+        "c": "Lo preside el Ministro competente y en él tienen mayoría las Comunidades Autónomas.",
+        "d": "Está compuesto de forma paritaria por representantes de la AGE y de las Entidades Locales."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 8: instrumento de cooperación; uno de los Consejeros ostenta la Vicepresidencia. El órgano tripartito con sindicatos y empresarios es el Comité Consultivo."
+    },
+    {
+      "pregunta": "Según el artículo 46 de la Ley 39/2006, las infracciones prescriben:",
+      "opciones": {
+        "a": "Al año las leves, a los tres años las graves y a los cuatro años las muy graves.",
+        "b": "A los seis meses las leves, a los dos años las graves y a los tres años las muy graves.",
+        "c": "Al año las leves, a los cuatro años las graves y a los cinco años las muy graves.",
+        "d": "A los nueve meses las leves, a los dos años las graves y a los tres años las muy graves."
+      },
+      "respuesta": "a",
+      "explicacion": "Infracciones: 1/3/4 años; sanciones: 1/4/5 años. Los 9 meses son de la Ley 4/2023 (LGTBI)."
+    },
+    {
+      "pregunta": "El Real Decreto Legislativo 1/2013, de 29 de noviembre, aprueba:",
+      "opciones": {
+        "a": "La Ley de Integración Social de los Minusválidos y su Reglamento de desarrollo.",
+        "b": "El Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social.",
+        "c": "El Reglamento de la Ley de Dependencia y del baremo de valoración de la situación de dependencia.",
+        "d": "El Texto Refundido de la Ley de Igualdad de Oportunidades, no Discriminación y Accesibilidad Universal de las personas."
+      },
+      "respuesta": "b",
+      "explicacion": "RDL 1/2013: 105 artículos en un Título Preliminar y 3 Títulos."
+    },
+    {
+      "pregunta": "Según el artículo 2 del RDL 1/2013, la discapacidad es:",
+      "opciones": {
+        "a": "La situación que resulta de la interacción entre personas con deficiencias previsiblemente permanentes y barreras que limitan su participación plena en igualdad de condiciones.",
+        "b": "La deficiencia física, psíquica, intelectual o sensorial reconocida oficialmente con un grado igual o superior al 33 por ciento, con independencia de las barreras del entorno.",
+        "c": "La pérdida de autonomía física, mental, intelectual o sensorial, previsiblemente permanente, que exige la ayuda de otra persona para las actividades básicas de la vida diaria.",
+        "d": "El estado permanente derivado de la edad que impide la participación social."
+      },
+      "respuesta": "a",
+      "explicacion": "El RDL 1/2013 adopta el modelo social: la discapacidad nace de la interacción con las barreras. La pérdida de autonomía que exige ayuda de otra persona es la dependencia."
+    },
+    {
+      "pregunta": "Según el RDL 1/2013, las modificaciones y adaptaciones necesarias y adecuadas del ambiente físico, social y actitudinal que no impongan una carga desproporcionada, cuando se requieran en un caso particular, se denominan:",
+      "opciones": {
+        "a": "Medidas de acción positiva.",
+        "b": "Accesibilidad universal.",
+        "c": "Diseño universal.",
+        "d": "Ajustes razonables."
+      },
+      "respuesta": "d",
+      "explicacion": "El diseño universal se concibe desde el origen para todos; el ajuste razonable es posterior y para un caso particular."
+    },
+    {
+      "pregunta": "La Ley 4/2023, de 28 de febrero, se denomina:",
+      "opciones": {
+        "a": "Ley integral para la igualdad de trato y la no discriminación de las personas LGTBI y sus familias.",
+        "b": "Ley para la igualdad real y efectiva de las personas trans y la garantía de los derechos LGTBI.",
+        "c": "Ley reguladora de la rectificación registral de la mención relativa al sexo de las personas.",
+        "d": "Ley de identidad de género, expresión de género y protección de los derechos de las personas LGTBI."
+      },
+      "respuesta": "b",
+      "explicacion": "La Ley integral para la igualdad de trato es la Ley 15/2022 y la de rectificación registral era la Ley 3/2007, derogada por la Ley 4/2023."
+    },
+    {
+      "pregunta": "Según el artículo 3 de la Ley 4/2023, la vivencia interna e individual del sexo tal y como cada persona la siente y autodefine, pudiendo o no corresponder con el sexo asignado al nacer, es:",
+      "opciones": {
+        "a": "La intersexualidad.",
+        "b": "La identidad sexual.",
+        "c": "La orientación sexual.",
+        "d": "La expresión de género."
+      },
+      "respuesta": "b",
+      "explicacion": "Identidad sexual = vivencia interna; expresión de género = manifestación externa; orientación sexual = atracción."
+    },
+    {
+      "pregunta": "Según el artículo 81 de la Ley 4/2023, las infracciones leves prescriben a los:",
+      "opciones": {
+        "a": "Seis meses.",
+        "b": "Doce meses.",
+        "c": "Tres meses.",
+        "d": "Nueve meses."
+      },
+      "respuesta": "d",
+      "explicacion": "Ley 4/2023: infracciones 3 años / 2 años / 9 meses; sanciones 2 años / 1 año / 6 meses."
+    },
+    {
+      "pregunta": "Según el Consejo de Europa, la incorporación de la perspectiva de igualdad de género en todas las políticas, a todos los niveles y en todas las etapas, por los actores normalmente involucrados en la adopción de medidas, se denomina:",
+      "opciones": {
+        "a": "Acción positiva o discriminación inversa.",
+        "b": "Discriminación positiva temporal.",
+        "c": "Mainstreaming o transversalidad de género.",
+        "d": "Igualdad formal ante la ley y las políticas."
+      },
+      "respuesta": "c",
+      "explicacion": "El mainstreaming es permanente; la acción positiva es específica y temporal."
+    },
+    {
+      "pregunta": "El Día Internacional de la Eliminación de la Violencia contra la Mujer se celebra el:",
+      "opciones": {
+        "a": "25 de noviembre.",
+        "b": "25 de octubre.",
+        "c": "28 de diciembre.",
+        "d": "8 de marzo."
+      },
+      "respuesta": "a",
+      "explicacion": "8 de marzo: Día Internacional de la Mujer; 25 de noviembre: eliminación de la violencia contra la mujer."
+    }
+  ]
+}

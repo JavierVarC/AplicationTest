@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 6 BIV - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Según el teorema de Nyquist, el número máximo de baudios de un canal:",
+      "opciones": {
+        "a": "Es igual a la mitad del ancho de banda del canal.",
+        "b": "No tiene límite si no hay ruido.",
+        "c": "Depende solo de la relación señal/ruido del canal.",
+        "d": "No puede superar el doble de su ancho de banda."
+      },
+      "respuesta": "d",
+      "explicacion": "Shannon añade el límite que impone la relación señal/ruido."
+    },
+    {
+      "pregunta": "Si una señal cambia de estado cada 2 ms, su velocidad de modulación es de:",
+      "opciones": {
+        "a": "2000 baudios.",
+        "b": "200 baudios.",
+        "c": "2 baudios.",
+        "d": "500 baudios."
+      },
+      "respuesta": "d",
+      "explicacion": "1 / 0,002 s = 500 símbolos por segundo."
+    },
+    {
+      "pregunta": "La ley de Shannon-Hartley establece que la capacidad máxima de un canal depende de:",
+      "opciones": {
+        "a": "El número de niveles de la señal y el ruido: C = 2 · BW · log₂ M.",
+        "b": "La frecuencia de la portadora y la atenuación: C = f · log₂(1 + A).",
+        "c": "El ancho de banda y la relación señal/ruido: C = BW · log₂(1 + S/N).",
+        "d": "Solo de la longitud del cable."
+      },
+      "respuesta": "c",
+      "explicacion": "Es de 1948; Nyquist es de 1924."
+    },
+    {
+      "pregunta": "La diafonía (crosstalk) es:",
+      "opciones": {
+        "a": "La aparición en un circuito de parte de la señal de otro por acoplamiento.",
+        "b": "La pérdida de potencia con la distancia.",
+        "c": "La distinta velocidad de propagación de cada frecuencia de la señal en el medio.",
+        "d": "Una perturbación aleatoria con la misma densidad espectral en toda la banda."
+      },
+      "respuesta": "a",
+      "explicacion": "Se mide como NEXT y FEXT, y el trenzado la reduce."
+    },
+    {
+      "pregunta": "La impedancia característica del cable UTP es de:",
+      "opciones": {
+        "a": "150 Ω.",
+        "b": "100 Ω.",
+        "c": "120 Ω.",
+        "d": "50 Ω."
+      },
+      "respuesta": "b",
+      "explicacion": "FTP: 120 Ω; STP: 150 Ω."
+    },
+    {
+      "pregunta": "La categoría 6A de par trenzado tiene un ancho de banda de:",
+      "opciones": {
+        "a": "500 MHz, con 10GBASE-T hasta 100 m.",
+        "b": "100 MHz, con 1000BASE-T hasta 100 m.",
+        "c": "250 MHz, con 10GBASE-T hasta 100 m.",
+        "d": "2 GHz, con 40GBASE-T hasta 30 m."
+      },
+      "respuesta": "a",
+      "explicacion": "Cat 6 tiene 250 MHz y solo llega a 10G hasta 55 m."
+    },
+    {
+      "pregunta": "En la nomenclatura ISO/IEC 11801 x/xTP, el cable U/FTP tiene:",
+      "opciones": {
+        "a": "Ningún blindaje.",
+        "b": "Lámina global y los pares sin blindaje propio.",
+        "c": "Ningún blindaje global y una lámina en cada par.",
+        "d": "Malla global y una lámina en cada par trenzado."
+      },
+      "respuesta": "c",
+      "explicacion": "La primera letra es el blindaje global y la segunda, el de cada par."
+    },
+    {
+      "pregunta": "La diferencia entre categoría y clase en el cableado es que:",
+      "opciones": {
+        "a": "La categoría (ANSI/TIA) se refiere a cada componente y la clase (ISO 11801), al enlace.",
+        "b": "La clase (ANSI/TIA) se refiere solo al conector y la categoría (ISO), al cable completo.",
+        "c": "Son sinónimos.",
+        "d": "La categoría es la norma europea (EN 50173) y la clase, la norma americana (TIA-568)."
+      },
+      "respuesta": "a",
+      "explicacion": "La clase E equivale a Cat 6, y la E_A, a Cat 6A."
+    },
+    {
+      "pregunta": "Las tres ventanas clásicas de transmisión en fibra óptica son:",
+      "opciones": {
+        "a": "850, 1310 y 1550 nm.",
+        "b": "1000, 2000 y 3000 nm.",
+        "c": "125, 250 y 500 nm.",
+        "d": "400, 600 y 800 nm."
+      },
+      "respuesta": "a",
+      "explicacion": "La tercera es la de larga distancia en monomodo."
+    },
+    {
+      "pregunta": "La fibra monomodo se caracteriza por:",
+      "opciones": {
+        "a": "Un núcleo de 62,5 µm, varios modos de propagación y el uso de LED para distancias cortas.",
+        "b": "Ser la más barata para distancias cortas, con LED y un núcleo de 50 µm.",
+        "c": "Sufrir dispersión modal.",
+        "d": "Un núcleo de unos 9 µm, un único modo y el uso de láser para largas distancias."
+      },
+      "respuesta": "d",
+      "explicacion": "La dispersión modal solo afecta a la multimodo."
+    },
+    {
+      "pregunta": "La dispersión intermodal en la fibra óptica:",
+      "opciones": {
+        "a": "Se elimina usando láser en la fibra multimodo de salto de índice clásica.",
+        "b": "Solo ocurre en la monomodo y la reduce el láser.",
+        "c": "Se debe al calor y a las curvaturas del cable.",
+        "d": "Solo ocurre en la fibra multimodo y la reduce el índice gradual."
+      },
+      "respuesta": "d",
+      "explicacion": "Se produce porque los modos recorren caminos de distinta longitud."
+    },
+    {
+      "pregunta": "La norma de GPON es la:",
+      "opciones": {
+        "a": "ITU-T G.989.",
+        "b": "ITU-T G.983.",
+        "c": "ITU-T G.984.",
+        "d": "IEEE 802.3ah."
+      },
+      "respuesta": "c",
+      "explicacion": "G.983: APON/BPON; 802.3ah: EPON; G.989: NG-PON2."
+    },
+    {
+      "pregunta": "En un sistema de cableado estructurado, el subsistema que une el distribuidor de edificio con los de planta es:",
+      "opciones": {
+        "a": "El horizontal (de planta).",
+        "b": "El vertical o troncal (backbone).",
+        "c": "El de puesto de trabajo.",
+        "d": "El de campus (entre edificios distintos)."
+      },
+      "respuesta": "b",
+      "explicacion": "El de campus une edificios; el horizontal va a las tomas de usuario."
+    },
+    {
+      "pregunta": "La órbita geoestacionaria se sitúa a una altura de:",
+      "opciones": {
+        "a": "Unos 400 km (órbita baja, como la ISS).",
+        "b": "Unos 20 200 km (órbita media, con un periodo de 12 h).",
+        "c": "Unos 2000 km sobre el ecuador (periodo de 2 h).",
+        "d": "Unos 35 786 km sobre el ecuador (periodo de 24 h)."
+      },
+      "respuesta": "d",
+      "explicacion": "Es el Cinturón de Clarke; GPS está en órbita media."
+    },
+    {
+      "pregunta": "La banda de satélite Ku trabaja en:",
+      "opciones": {
+        "a": "1,5/1,6 GHz.",
+        "b": "20 GHz de bajada y 30 GHz de subida; es la banda Ka.",
+        "c": "11 GHz de bajada y 14 GHz de subida; le afecta la lluvia.",
+        "d": "4 GHz de bajada y 6 GHz de subida; apenas le afecta la lluvia."
+      },
+      "respuesta": "c",
+      "explicacion": "Banda C: 4/6 GHz; Ka: 20/30 GHz; L: 1,5/1,6 GHz."
+    },
+    {
+      "pregunta": "Un hub (concentrador):",
+      "opciones": {
+        "a": "Separa dominios de broadcast.",
+        "b": "Trabaja en el nivel de red y encamina los paquetes por la dirección IP.",
+        "c": "Trabaja en el nivel físico y forma un único dominio de colisión.",
+        "d": "Crea un dominio de colisión por puerto (microsegmentación)."
+      },
+      "respuesta": "c",
+      "explicacion": "El switch crea un dominio de colisión por puerto."
+    },
+    {
+      "pregunta": "El único dispositivo, de los siguientes, que separa dominios de broadcast es:",
+      "opciones": {
+        "a": "El bridge.",
+        "b": "El repetidor.",
+        "c": "El hub.",
+        "d": "El router."
+      },
+      "respuesta": "d",
+      "explicacion": "Las VLAN también dividen el dominio de broadcast."
+    },
+    {
+      "pregunta": "El modo de conmutación cut-through de un switch:",
+      "opciones": {
+        "a": "Empieza a reenviar la trama tras leer los 6 bytes de la MAC de destino.",
+        "b": "Espera a los primeros 64 bytes para descartar los fragmentos de colisión.",
+        "c": "Reenvía la trama a todos los puertos.",
+        "d": "Recibe la trama entera y comprueba el CRC antes de reenviarla al puerto."
+      },
+      "respuesta": "a",
+      "explicacion": "Store-and-forward comprueba el CRC; fragment-free espera 64 bytes."
+    },
+    {
+      "pregunta": "La norma del protocolo Rapid Spanning Tree (RSTP) es la:",
+      "opciones": {
+        "a": "IEEE 802.1s.",
+        "b": "IEEE 802.1w.",
+        "c": "IEEE 802.1Q.",
+        "d": "IEEE 802.1D."
+      },
+      "respuesta": "b",
+      "explicacion": "802.1D: STP; 802.1s: MSTP; 802.1Q: VLAN."
+    },
+    {
+      "pregunta": "La etiqueta 802.1Q de VLAN añade a la trama Ethernet:",
+      "opciones": {
+        "a": "8 bytes, y el tamaño máximo pasa de 1500 a 1508 bytes.",
+        "b": "12 bytes, y el tamaño máximo pasa a 1530 bytes.",
+        "c": "4 bytes, y el tamaño máximo pasa de 1518 a 1522 bytes.",
+        "d": "2 bytes, y el tamaño máximo pasa de 1518 a 1520 bytes."
+      },
+      "respuesta": "c",
+      "explicacion": "El tamaño de 1522 bytes lo recoge 802.3ac."
+    },
+    {
+      "pregunta": "La conmutación de mensajes se caracteriza por:",
+      "opciones": {
+        "a": "Usar celdas de longitud fija de 53 bytes con circuitos virtuales, con retardos muy pequeños.",
+        "b": "Almacenar el mensaje completo en cada nodo y reenviarlo (store-and-forward), con grandes retardos.",
+        "c": "No almacenar nada en los nodos.",
+        "d": "Reservar un camino físico dedicado durante toda la comunicación, con un retardo pequeño y constante."
+      },
+      "respuesta": "b",
+      "explicacion": "Es la más antigua (telégrafo); hoy la siguen el correo electrónico y los SMS."
+    },
+    {
+      "pregunta": "En la conmutación de paquetes con datagramas:",
+      "opciones": {
+        "a": "Cada paquete se encamina de forma independiente y puede llegar desordenado.",
+        "b": "Solo se lleva el número de circuito virtual.",
+        "c": "Todos los paquetes siguen la misma ruta establecida previamente y llegan en orden.",
+        "d": "Hace falta establecer un circuito virtual."
+      },
+      "respuesta": "a",
+      "explicacion": "IP es el ejemplo típico; ATM y Frame Relay usan circuitos virtuales."
+    },
+    {
+      "pregunta": "La recomendación ITU de ADSL2+ es la:",
+      "opciones": {
+        "a": "G.992.3, con hasta 12 Mbps de bajada.",
+        "b": "G.992.1, con hasta 8 Mbps de bajada.",
+        "c": "G.993.2, con hasta 100 Mbps simétricos.",
+        "d": "G.992.5, con hasta 24 Mbps de bajada."
+      },
+      "respuesta": "d",
+      "explicacion": "G.992.1: ADSL; G.993.2: VDSL2; G.992.3: ADSL2."
+    },
+    {
+      "pregunta": "Frente a CWDM, la tecnología DWDM:",
+      "opciones": {
+        "a": "Admite más canales y distancia, usa amplificadores EDFA y es más cara.",
+        "b": "Tiene canales separados 20 nm, no admite EDFA y es más barata.",
+        "c": "No admite amplificación.",
+        "d": "Se limita a 18 longitudes de onda entre 1271 y 1611 nm, sin amplificación EDFA."
+      },
+      "respuesta": "a",
+      "explicacion": "CWDM tiene 18 λ separadas 20 nm según G.694.2."
+    },
+    {
+      "pregunta": "MPLS se considera un protocolo de nivel:",
+      "opciones": {
+        "a": "4, porque trabaja sobre el nivel de transporte.",
+        "b": "2,5, porque trabaja entre el enlace y la red.",
+        "c": "1, porque trabaja sobre el medio físico.",
+        "d": "3, porque encamina por la dirección IP."
+      },
+      "respuesta": "b",
+      "explicacion": "Conmuta por etiquetas en lugar de consultar la IP en cada salto."
+    },
+    {
+      "pregunta": "En MPLS, el LSP es:",
+      "opciones": {
+        "a": "La tabla de etiquetas de cada router, que indica qué etiqueta poner a cada FEC.",
+        "b": "El router de borde.",
+        "c": "El camino unidireccional de los paquetes de una FEC, equivalente a un circuito virtual.",
+        "d": "El protocolo de distribución de etiquetas entre routers vecinos, sobre el puerto 646."
+      },
+      "respuesta": "c",
+      "explicacion": "La tabla es la LIB; el router de borde, el LER; el protocolo, LDP."
+    },
+    {
+      "pregunta": "Bluetooth se estandarizó como:",
+      "opciones": {
+        "a": "IEEE 802.15.1.",
+        "b": "IEEE 802.11.",
+        "c": "IEEE 802.16.",
+        "d": "IEEE 802.15.4."
+      },
+      "respuesta": "a",
+      "explicacion": "802.15.4 es ZigBee."
+    },
+    {
+      "pregunta": "La versión de Bluetooth que adoptó Bluetooth Low Energy fue la:",
+      "opciones": {
+        "a": "3.0.",
+        "b": "4.0.",
+        "c": "5.0.",
+        "d": "2.0."
+      },
+      "respuesta": "b",
+      "explicacion": "2.0 introdujo EDR y 3.0, la alta velocidad (HS)."
+    },
+    {
+      "pregunta": "El estándar 802.11ax corresponde a:",
+      "opciones": {
+        "a": "Wi-Fi 4, que introduce MIMO.",
+        "b": "Wi-Fi 6, que introduce OFDMA.",
+        "c": "Wi-Fi 5, que introduce MU-MIMO.",
+        "d": "Wi-Fi 7, que introduce MLO."
+      },
+      "respuesta": "b",
+      "explicacion": "802.11n es Wi-Fi 4; 802.11ac, Wi-Fi 5; 802.11be, Wi-Fi 7."
+    },
+    {
+      "pregunta": "Ethernet utiliza como método de acceso al medio:",
+      "opciones": {
+        "a": "ALOHA ranurado con reintentos.",
+        "b": "CSMA/CD, que detecta las colisiones.",
+        "c": "CSMA/CA, que evita las colisiones.",
+        "d": "Paso de testigo (token passing)."
+      },
+      "respuesta": "b",
+      "explicacion": "CSMA/CA es el de Wi-Fi."
+    }
+  ]
+}

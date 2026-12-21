@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 3 BIII - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "Las sentencias SQL manejan:",
+      "opciones": {
+        "a": "Un único registro por cada sentencia ejecutada.",
+        "b": "Conjuntos de registros, no un registro cada vez.",
+        "c": "Objetos con herencia.",
+        "d": "Ficheros secuenciales exclusivamente, registro a registro."
+      },
+      "respuesta": "b",
+      "explicacion": "SQL opera sobre bases de datos relacionales."
+    },
+    {
+      "pregunta": "Según el temario, el lenguaje de consulta QBE está basado en:",
+      "opciones": {
+        "a": "El álgebra relacional exclusivamente.",
+        "b": "La programación orientada a objetos.",
+        "c": "El cálculo relacional de tuplas.",
+        "d": "El cálculo relacional de dominios."
+      },
+      "respuesta": "d",
+      "explicacion": "Quel se basa en el cálculo de tuplas."
+    },
+    {
+      "pregunta": "Según el temario, el primer producto comercial basado en SQL fue lanzado en 1982 por:",
+      "opciones": {
+        "a": "Informix, con Informix-SQL.",
+        "b": "Oracle (entonces Relational Software).",
+        "c": "Microsoft, con SQL Server 1.0 para OS/2.",
+        "d": "Sybase, con Sybase SQL Server."
+      },
+      "respuesta": "b",
+      "explicacion": "IBM comercializó SQL/DS ese mismo año. El nombre SEQUEL cambió a SQL por problemas de marca."
+    },
+    {
+      "pregunta": "La versión SQL:1999 (SQL3) se asocia a la incorporación de:",
+      "opciones": {
+        "a": "El outer join y los dominios.",
+        "b": "Características orientadas a objetos.",
+        "c": "Los datos temporales, el MERGE y las tablas versionadas.",
+        "d": "El soporte JSON nativo."
+      },
+      "respuesta": "b",
+      "explicacion": "SQL-92: outer join; SQL:2016: JSON; SQL:2011: datos temporales."
+    },
+    {
+      "pregunta": "Las sentencias CREATE, ALTER, RENAME y DROP pertenecen al subconjunto:",
+      "opciones": {
+        "a": "DDL.",
+        "b": "DCL.",
+        "c": "DML.",
+        "d": "DQL."
+      },
+      "respuesta": "a",
+      "explicacion": "TRUNCATE también se incluye en DDL."
+    },
+    {
+      "pregunta": "Las sentencias INSERT, UPDATE y DELETE pertenecen al subconjunto:",
+      "opciones": {
+        "a": "CCL.",
+        "b": "DDL.",
+        "c": "DML.",
+        "d": "DCL."
+      },
+      "respuesta": "c",
+      "explicacion": "Según el autor, SELECT se incluye en DQL o en DML."
+    },
+    {
+      "pregunta": "En SQL Server, además de GRANT y REVOKE, existe la sentencia de control de datos:",
+      "opciones": {
+        "a": "DENY.",
+        "b": "FETCH.",
+        "c": "TRUNCATE.",
+        "d": "SAVEPOINT."
+      },
+      "respuesta": "a",
+      "explicacion": "SAVEPOINT es de control de transacciones; TRUNCATE, DDL; FETCH, de cursores."
+    },
+    {
+      "pregunta": "En el SQL modular:",
+      "opciones": {
+        "a": "Las sentencias SQL se escriben y ejecutan directamente desde la consola, y el gestor responde al momento.",
+        "b": "Las sentencias se incrustan en HTML.",
+        "c": "Las sentencias SQL se construyen como cadenas en tiempo de ejecución y se envían al gestor para compilarlas.",
+        "d": "Las sentencias SQL se compilan aparte del lenguaje de programación y después se enlazan con los demás módulos."
+      },
+      "respuesta": "d",
+      "explicacion": "Interactivo, embebido y modular son tipos de SQL estático."
+    },
+    {
+      "pregunta": "En SQL, los datos de texto se escriben:",
+      "opciones": {
+        "a": "Entre almohadillas, por ejemplo #Madrid#.",
+        "b": "Entre corchetes, por ejemplo [Madrid].",
+        "c": "Entre apóstrofes, por ejemplo 'Madrid'.",
+        "d": "Sin delimitadores."
+      },
+      "respuesta": "c",
+      "explicacion": "Toda sentencia empieza por una palabra reservada."
+    },
+    {
+      "pregunta": "El tipo SMALLINT almacena enteros en el rango:",
+      "opciones": {
+        "a": "0 a 255.",
+        "b": "−32.768 a 32.767.",
+        "c": "0 o 1.",
+        "d": "−2.147.483.648 a 2.147.483.647."
+      },
+      "respuesta": "b",
+      "explicacion": "INT: entero largo; BIT: 0 o 1."
+    },
+    {
+      "pregunta": "Dada la tabla Arboles (Clave, Tipo, Altura, Precio, Vendido) con las filas: 1 pino 2 10 No · 2 abeto 3 12 Sí · 3 pino 2 15 No · 4 cerezo 3 14 No · 5 pino 4 13 Sí · 6 abeto 3 18 No · 7 pino 2 15 No · 8 pino 5 14 No · 9 abeto 6 16 No · 10 cerezo 4 17 Sí. ¿Cuántas filas devuelve SELECT * FROM Arboles WHERE Altura BETWEEN 3 AND 4?",
+      "opciones": {
+        "a": "6.",
+        "b": "4.",
+        "c": "5.",
+        "d": "3."
+      },
+      "respuesta": "c",
+      "explicacion": "Alturas 3 o 4: claves 2, 4, 5, 6 y 10 (BETWEEN incluye los extremos)."
+    },
+    {
+      "pregunta": "Dada la tabla Arboles (Clave, Tipo, Altura, Precio, Vendido) con las filas: 1 pino 2 10 No · 2 abeto 3 12 Sí · 3 pino 2 15 No · 4 cerezo 3 14 No · 5 pino 4 13 Sí · 6 abeto 3 18 No · 7 pino 2 15 No · 8 pino 5 14 No · 9 abeto 6 16 No · 10 cerezo 4 17 Sí. ¿Qué devuelve SELECT SUM(Precio) FROM Arboles WHERE Tipo = 'cerezo'?",
+      "opciones": {
+        "a": "17.",
+        "b": "14.",
+        "c": "31.",
+        "d": "2."
+      },
+      "respuesta": "c",
+      "explicacion": "14 + 17 = 31."
+    },
+    {
+      "pregunta": "Dada la tabla Arboles (Clave, Tipo, Altura, Precio, Vendido) con las filas: 1 pino 2 10 No · 2 abeto 3 12 Sí · 3 pino 2 15 No · 4 cerezo 3 14 No · 5 pino 4 13 Sí · 6 abeto 3 18 No · 7 pino 2 15 No · 8 pino 5 14 No · 9 abeto 6 16 No · 10 cerezo 4 17 Sí. ¿Qué tipo devuelve SELECT Tipo FROM Arboles GROUP BY Tipo HAVING COUNT(*) < 3?",
+      "opciones": {
+        "a": "pino y abeto.",
+        "b": "abeto.",
+        "c": "pino.",
+        "d": "cerezo."
+      },
+      "respuesta": "d",
+      "explicacion": "Hay 5 pinos, 3 abetos y 2 cerezos."
+    },
+    {
+      "pregunta": "Dada la tabla Arboles (Clave, Tipo, Altura, Precio, Vendido) con las filas: 1 pino 2 10 No · 2 abeto 3 12 Sí · 3 pino 2 15 No · 4 cerezo 3 14 No · 5 pino 4 13 Sí · 6 abeto 3 18 No · 7 pino 2 15 No · 8 pino 5 14 No · 9 abeto 6 16 No · 10 cerezo 4 17 Sí. ¿Cuántas filas devuelve SELECT * FROM Arboles WHERE Tipo LIKE 'p%'?",
+      "opciones": {
+        "a": "5.",
+        "b": "1.",
+        "c": "10.",
+        "d": "3."
+      },
+      "respuesta": "a",
+      "explicacion": "Son los cinco pinos."
+    },
+    {
+      "pregunta": "La condición «Tipo IN ('pino', 'abeto')» equivale a:",
+      "opciones": {
+        "a": "Tipo LIKE 'pino%abeto'.",
+        "b": "Tipo = 'pino' AND Tipo = 'abeto'.",
+        "c": "Tipo BETWEEN 'pino' AND 'abeto'.",
+        "d": "Tipo = 'pino' OR Tipo = 'abeto'."
+      },
+      "respuesta": "d",
+      "explicacion": "IN comprueba la pertenencia a una lista de valores."
+    },
+    {
+      "pregunta": "El predicado TOP de SQL Server:",
+      "opciones": {
+        "a": "Devuelve un número de registros del principio o del final de un rango fijado por ORDER BY, sin distinguir iguales.",
+        "b": "Elimina los registros duplicados del resultado y devuelve solo el primero de cada grupo de valores iguales.",
+        "c": "Devuelve todos los registros.",
+        "d": "Ordena siempre el resultado de forma descendente y devuelve el porcentaje de filas indicado."
+      },
+      "respuesta": "a",
+      "explicacion": "En el estándar se usa FETCH FIRST n ROWS ONLY."
+    },
+    {
+      "pregunta": "Si no se indica ASC ni DESC en ORDER BY, el orden es:",
+      "opciones": {
+        "a": "Descendente.",
+        "b": "Ascendente.",
+        "c": "El de inserción, obligatoriamente.",
+        "d": "Aleatorio."
+      },
+      "respuesta": "b",
+      "explicacion": "ASC es el valor por defecto."
+    },
+    {
+      "pregunta": "La función AVG:",
+      "opciones": {
+        "a": "Devuelve el valor más alto del campo, sin incluir nulos.",
+        "b": "Calcula la media incluyendo los valores nulos como ceros.",
+        "c": "Calcula la media aritmética de un campo sin incluir los nulos.",
+        "d": "Cuenta los registros."
+      },
+      "respuesta": "c",
+      "explicacion": "Las funciones de agregado ignoran los nulos."
+    },
+    {
+      "pregunta": "La condición NOT EXISTS (subconsulta) es verdadera cuando:",
+      "opciones": {
+        "a": "La subconsulta devuelve valores nulos.",
+        "b": "La subconsulta devuelve exactamente una fila.",
+        "c": "La subconsulta devuelve al menos una fila.",
+        "d": "La subconsulta no devuelve ninguna fila."
+      },
+      "respuesta": "d",
+      "explicacion": "Ejemplo: clientes sin pedidos."
+    },
+    {
+      "pregunta": "Para combinar dos consultas con UNION, ambas deben:",
+      "opciones": {
+        "a": "Consultar la misma tabla.",
+        "b": "Tener la misma clave primaria y los mismos índices.",
+        "c": "Tener el mismo número de columnas con tipos compatibles.",
+        "d": "Tener la misma cláusula WHERE y el mismo ORDER BY."
+      },
+      "respuesta": "c",
+      "explicacion": "Es la compatibilidad del álgebra relacional."
+    },
+    {
+      "pregunta": "Con las tablas Departamentos (Informática, Ventas, Calidad) y Empleados (Ana y Luis en Informática, Eva en Ventas, Pablo sin departamento), un INNER JOIN por IdDep devuelve:",
+      "opciones": {
+        "a": "4 filas.",
+        "b": "12 filas.",
+        "c": "5 filas.",
+        "d": "3 filas."
+      },
+      "respuesta": "d",
+      "explicacion": "Solo los empleados con departamento: Ana, Luis y Eva."
+    },
+    {
+      "pregunta": "Un CROSS JOIN produce:",
+      "opciones": {
+        "a": "El producto cartesiano: cada fila de una tabla con todas las de la otra.",
+        "b": "Todas las filas de la tabla izquierda, con NULL en las que no coinciden.",
+        "c": "Solo las filas que coinciden en las columnas de combinación indicadas.",
+        "d": "La unión sin duplicados."
+      },
+      "respuesta": "a",
+      "explicacion": "Es equivalente a × del álgebra relacional."
+    },
+    {
+      "pregunta": "Una autocombinación (SELF JOIN) consiste en:",
+      "opciones": {
+        "a": "Combinar una tabla con una vista creada sobre ella.",
+        "b": "Combinar una tabla consigo misma usando alias distintos.",
+        "c": "Crear una tabla temporal.",
+        "d": "Combinar dos bases de datos en una sola consulta."
+      },
+      "respuesta": "b",
+      "explicacion": "Ejemplo del tema: parejas de coautores de cada libro."
+    },
+    {
+      "pregunta": "La función FLOOR(4,8) devuelve:",
+      "opciones": {
+        "a": "4,8.",
+        "b": "4,5.",
+        "c": "4.",
+        "d": "5."
+      },
+      "respuesta": "c",
+      "explicacion": "FLOOR redondea hacia abajo."
+    },
+    {
+      "pregunta": "La función SUBSTRING('OPOSICION', 3, 4) devuelve:",
+      "opciones": {
+        "a": "'OSIC'.",
+        "b": "'SICI'.",
+        "c": "'POSI'.",
+        "d": "'OPOS'."
+      },
+      "respuesta": "a",
+      "explicacion": "4 caracteres desde la posición 3: O, S, I, C."
+    },
+    {
+      "pregunta": "La sentencia MERGE:",
+      "opciones": {
+        "a": "Actualiza las filas que coinciden (WHEN MATCHED) e inserta las que no (WHEN NOT MATCHED).",
+        "b": "Borra duplicados.",
+        "c": "Une dos bases de datos en una sola, eliminando las tablas duplicadas entre ellas.",
+        "d": "Combina dos índices de una misma tabla para acelerar las consultas con JOIN."
+      },
+      "respuesta": "a",
+      "explicacion": "Se introdujo en SQL:2008."
+    },
+    {
+      "pregunta": "En la cláusula CONSTRAINT, un índice PRIMARY KEY:",
+      "opciones": {
+        "a": "Permite valores duplicados pero no nulos, y puede haber varios por tabla.",
+        "b": "Puede haber varios por tabla.",
+        "c": "Toma sus valores de los campos de otras tablas y garantiza la integridad referencial.",
+        "d": "Exige que sus campos sean únicos y no nulos, y solo puede haber uno por tabla."
+      },
+      "respuesta": "d",
+      "explicacion": "FOREIGN KEY toma valores de otras tablas; UNIQUE no admite repetidos."
+    },
+    {
+      "pregunta": "No conviene indexar muchos campos de una tabla porque:",
+      "opciones": {
+        "a": "Los índices borran datos.",
+        "b": "El registro interno se alarga y las búsquedas pueden volverse más lentas.",
+        "c": "Los índices solo pueden ser únicos y obligan a que no haya valores repetidos.",
+        "d": "Los índices impiden las consultas que no utilizan todos los campos indexados."
+      },
+      "respuesta": "b",
+      "explicacion": "Las búsquedas sobre campos indexados son más rápidas."
+    },
+    {
+      "pregunta": "En SQL, CASE es:",
+      "opciones": {
+        "a": "Una función que se usa dentro de un SELECT o un UPDATE, no un comando aparte.",
+        "b": "Un comando independiente que sustituye a IF en los procedimientos almacenados.",
+        "c": "Un tipo de bucle que recorre las filas de una tabla hasta que se cumple una condición.",
+        "d": "Una sentencia DDL."
+      },
+      "respuesta": "a",
+      "explicacion": "La cláusula ELSE es opcional."
+    },
+    {
+      "pregunta": "Un trigger, a diferencia de un procedimiento almacenado:",
+      "opciones": {
+        "a": "Se ejecuta con EXECUTE desde otro procedimiento y admite parámetros de entrada.",
+        "b": "Se ejecuta solo ante INSERT, UPDATE o DELETE y no admite parámetros.",
+        "c": "Devuelve siempre un entero.",
+        "d": "Se crea con CREATE PROCEDURE y devuelve siempre un valor entero al terminar."
+      },
+      "respuesta": "b",
+      "explicacion": "Es un tipo especial de procedimiento almacenado."
+    }
+  ]
+}

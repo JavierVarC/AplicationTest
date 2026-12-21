@@ -1,0 +1,335 @@
+{
+  "titulo": "AJAX - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "El término AJAX, acuñado por Jesse James Garrett en 2005, significa:",
+      "opciones": {
+        "a": "Asynchronous Java Applets and XHTML.",
+        "b": "Advanced Java Application eXtensions.",
+        "c": "Application JSON And XHTML integration.",
+        "d": "Asynchronous JavaScript and XML."
+      },
+      "respuesta": "d",
+      "explicacion": "Describe una técnica, no un lenguaje: pedir datos al servidor en segundo plano y actualizar parte de la página."
+    },
+    {
+      "pregunta": "El objeto del navegador que se usa tradicionalmente para hacer peticiones AJAX es:",
+      "opciones": {
+        "a": "HttpURLConnection.",
+        "b": "WebSocketRequest.",
+        "c": "XMLHttpRequest.",
+        "d": "ActiveXHttpClient."
+      },
+      "respuesta": "c",
+      "explicacion": "Las versiones antiguas de Internet Explorer usaban ActiveXObject(\"Microsoft.XMLHTTP\"); hoy existe también la API fetch."
+    },
+    {
+      "pregunta": "El valor 4 de la propiedad readyState de un XMLHttpRequest indica que:",
+      "opciones": {
+        "a": "La operación ha terminado (DONE).",
+        "b": "Se han recibido las cabeceras de la respuesta.",
+        "c": "Se está descargando el cuerpo de la respuesta.",
+        "d": "Se ha llamado a open() pero no a send()."
+      },
+      "respuesta": "a",
+      "explicacion": "Los valores son 0 UNSENT, 1 OPENED, 2 HEADERS_RECEIVED, 3 LOADING y 4 DONE."
+    },
+    {
+      "pregunta": "El orden correcto para lanzar una petición con XMLHttpRequest es:",
+      "opciones": {
+        "a": "Crear el objeto, llamar a open(método, url, async) y después a send(cuerpo).",
+        "b": "Crear el objeto, llamar a send(cuerpo) y después a open(método, url, async).",
+        "c": "Crear el objeto con la URL en el constructor y llamar solo a send(cuerpo).",
+        "d": "Llamar a open(método, url, async) sin crear el objeto y después a send()."
+      },
+      "respuesta": "a",
+      "explicacion": "Los manejadores (onload, onreadystatechange) y las cabeceras se configuran entre open() y send()."
+    },
+    {
+      "pregunta": "Para enviar por POST datos con formato de formulario con XMLHttpRequest hay que:",
+      "opciones": {
+        "a": "Llamar a setRequestHeader(\"Content-Type\", \"text/html\") después de send() y antes de recibir.",
+        "b": "Usar responseType = \"form\" para que el navegador codifique los datos automáticamente al enviar.",
+        "c": "Incluir los datos en la URL de open(), porque send() no admite cuerpo con el método POST.",
+        "d": "Llamar a setRequestHeader(\"Content-Type\", \"application/x-www-form-urlencoded\") antes de send()."
+      },
+      "respuesta": "d",
+      "explicacion": "Los valores deben codificarse con encodeURIComponent; con FormData el navegador fija la cabecera multipart."
+    },
+    {
+      "pregunta": "La diferencia entre responseText y responseXML es que:",
+      "opciones": {
+        "a": "responseXML convierte automáticamente cualquier respuesta JSON en un objeto JavaScript.",
+        "b": "responseText devuelve la respuesta como cadena y responseXML, como documento DOM si es XML.",
+        "c": "responseText solo está disponible en peticiones GET y responseXML solo en peticiones POST.",
+        "d": "responseXML devuelve la respuesta como cadena y responseText, como documento DOM si es XML."
+      },
+      "respuesta": "b",
+      "explicacion": "Para una respuesta JSON se suele usar JSON.parse(xhr.responseText) o responseType = \"json\"."
+    },
+    {
+      "pregunta": "La política del mismo origen (same-origin policy) impide, por defecto, que un script:",
+      "opciones": {
+        "a": "Cargue imágenes, hojas de estilo o scripts que estén alojados en otros dominios.",
+        "b": "Lea la respuesta de una petición a otro origen (esquema, host y puerto distintos).",
+        "c": "Envíe cualquier tipo de petición HTTP a un servidor situado en otro dominio distinto.",
+        "d": "Haga peticiones asíncronas al mismo servidor desde el que se cargó la página web."
+      },
+      "respuesta": "b",
+      "explicacion": "Las imágenes o scripts de otros dominios sí se cargan; lo que se restringe es leer la respuesta desde JavaScript."
+    },
+    {
+      "pregunta": "Para permitir que una página de https://app.ejemplo.es lea respuestas AJAX de https://api.otro.es, el servidor de la API debe enviar:",
+      "opciones": {
+        "a": "La cabecera X-Frame-Options con el valor ALLOW-FROM y el origen.",
+        "b": "La cabecera Content-Security-Policy con el origen de la página web.",
+        "c": "La cabecera Access-Control-Allow-Origin con ese origen (o *).",
+        "d": "La cabecera Strict-Transport-Security con el dominio de la página."
+      },
+      "respuesta": "c",
+      "explicacion": "Es el mecanismo CORS (Cross-Origin Resource Sharing); lo aplica el navegador, no el servidor."
+    },
+    {
+      "pregunta": "En CORS, una petición de comprobación previa (preflight) es:",
+      "opciones": {
+        "a": "Una petición OPTIONS que el navegador envía antes de ciertas peticiones no simples.",
+        "b": "Una petición POST vacía que se envía al cargar la página para abrir la conexión.",
+        "c": "Una petición HEAD que el servidor envía al navegador antes de responder a cada GET.",
+        "d": "Una petición GET que se repite dos veces para comprobar que la respuesta es la misma."
+      },
+      "respuesta": "a",
+      "explicacion": "La provocan, por ejemplo, métodos como PUT o DELETE, cabeceras personalizadas o Content-Type: application/json."
+    },
+    {
+      "pregunta": "La técnica JSONP para obtener datos de otro dominio:",
+      "opciones": {
+        "a": "Admite cualquier método HTTP, incluidos POST y PUT, a través de un iframe oculto.",
+        "b": "Inserta una etiqueta <script> cuya respuesta llama a una función del cliente, y solo admite GET.",
+        "c": "Envía los datos cifrados en formato JSON para que el navegador permita leer la respuesta del otro dominio.",
+        "d": "Usa XMLHttpRequest con una cabecera especial que desactiva la política del mismo origen."
+      },
+      "respuesta": "b",
+      "explicacion": "Es una técnica antigua e insegura, sustituida hoy por CORS."
+    },
+    {
+      "pregunta": "Frente a XMLHttpRequest, la API fetch:",
+      "opciones": {
+        "a": "Usa llamadas de retorno (callbacks) y rechaza siempre ante cualquier código de error HTTP.",
+        "b": "Es síncrona por defecto y bloquea la interfaz hasta recibir la respuesta del servidor.",
+        "c": "Solo puede hacer peticiones GET y no permite enviar cabeceras personalizadas al servidor.",
+        "d": "Devuelve promesas y no rechaza ante códigos HTTP de error como 404 o 500."
+      },
+      "respuesta": "d",
+      "explicacion": "Se rechaza solo ante fallos de red; los errores HTTP se detectan con response.ok o response.status."
+    },
+    {
+      "pregunta": "Una ventaja principal de AJAX en las aplicaciones web es que:",
+      "opciones": {
+        "a": "Actualiza parte de la página sin recargarla entera, mejorando la experiencia del usuario.",
+        "b": "Elimina la necesidad de validar los datos en el servidor, porque se validan en el cliente.",
+        "c": "Permite que la página funcione sin conexión, sin necesidad de ningún servidor web.",
+        "d": "Hace que los buscadores indexen mejor el contenido cargado dinámicamente en la página."
+      },
+      "respuesta": "a",
+      "explicacion": "Uno de sus inconvenientes clásicos es precisamente la indexación y la gestión del historial y los marcadores."
+    },
+    {
+      "pregunta": "Un inconveniente clásico de las aplicaciones basadas en AJAX es que:",
+      "opciones": {
+        "a": "Obligan a recargar la página completa cada vez que se pide un dato al servidor.",
+        "b": "El botón Atrás y los marcadores no reflejan los cambios si no se gestiona el historial.",
+        "c": "Requieren instalar un complemento en el navegador de cada usuario para poder funcionar bien.",
+        "d": "No pueden enviar datos al servidor, sino únicamente recibirlos desde él."
+      },
+      "respuesta": "b",
+      "explicacion": "La API History (pushState) permite actualizar la URL y el historial sin recargar."
+    },
+    {
+      "pregunta": "Para enviar un formulario que incluye ficheros mediante AJAX se usa:",
+      "opciones": {
+        "a": "Un objeto FormData pasado a send() o a fetch.",
+        "b": "El método encodeURIComponent sobre cada fichero.",
+        "c": "La propiedad responseXML del objeto XMLHttpRequest.",
+        "d": "La función JSON.stringify sobre el formulario."
+      },
+      "respuesta": "a",
+      "explicacion": "El navegador construye un cuerpo multipart/form-data con los campos y los ficheros."
+    },
+    {
+      "pregunta": "El método abort() de XMLHttpRequest:",
+      "opciones": {
+        "a": "Reintenta la petición fallida.",
+        "b": "Cancela la petición en curso.",
+        "c": "Vacía la caché del navegador.",
+        "d": "Cierra la sesión del usuario."
+      },
+      "respuesta": "b",
+      "explicacion": "Con fetch se consigue lo mismo con un AbortController."
+    },
+    {
+      "pregunta": "Para limitar el tiempo de espera de una petición XMLHttpRequest asíncrona se usa:",
+      "opciones": {
+        "a": "La propiedad timeout, en milisegundos, y el evento ontimeout.",
+        "b": "La cabecera HTTP Keep-Alive con el número de segundos.",
+        "c": "El método setTimeout() llamado dentro del método open() del objeto.",
+        "d": "El tercer parámetro de send(), que indica los segundos."
+      },
+      "respuesta": "a",
+      "explicacion": "Si se supera el tiempo, la petición se cancela y se dispara el evento timeout."
+    },
+    {
+      "pregunta": "Para que una petición AJAX a otro origen envíe las cookies del usuario hay que:",
+      "opciones": {
+        "a": "Activar withCredentials (o credentials: \"include\") y que el servidor devuelva Access-Control-Allow-Credentials: true.",
+        "b": "Copiar manualmente document.cookie en el cuerpo de la petición y enviarlo con el método POST al servidor.",
+        "c": "Usar el método OPTIONS en lugar de GET, porque es el único que envía cookies a otros orígenes.",
+        "d": "No hacer nada, porque las cookies se envían siempre a cualquier origen en todas las peticiones AJAX que hace el navegador."
+      },
+      "respuesta": "a",
+      "explicacion": "En ese caso el servidor no puede responder Access-Control-Allow-Origin: *, sino el origen concreto."
+    },
+    {
+      "pregunta": "Hacer peticiones XMLHttpRequest síncronas (open con async a false) en el hilo principal:",
+      "opciones": {
+        "a": "Es obligatorio cuando la respuesta tiene formato JSON en lugar de XML.",
+        "b": "Solo es posible con el método POST y nunca con peticiones de tipo GET.",
+        "c": "Es la forma recomendada, porque evita los problemas de anidar las funciones de retorno.",
+        "d": "Está desaconsejado y obsoleto, porque bloquea la interfaz hasta recibir la respuesta."
+      },
+      "respuesta": "d",
+      "explicacion": "Los navegadores muestran avisos y algunas funciones no están disponibles en modo síncrono."
+    },
+    {
+      "pregunta": "Frente a AJAX con sondeo periódico, los WebSockets permiten:",
+      "opciones": {
+        "a": "Una conexión unidireccional en la que solo el cliente puede enviar datos al servidor, nunca al revés.",
+        "b": "Leer respuestas de otros orígenes sin que el servidor tenga que permitirlo.",
+        "c": "Una conexión bidireccional persistente en la que el servidor puede enviar datos cuando quiera.",
+        "d": "Peticiones HTTP más rápidas porque eliminan las cabeceras de cada petición enviada."
+      },
+      "respuesta": "c",
+      "explicacion": "Server-Sent Events (EventSource) ofrece un canal solo del servidor al cliente sobre HTTP."
+    },
+    {
+      "pregunta": "Para evitar que el navegador sirva desde la caché la respuesta de una petición GET repetida se puede:",
+      "opciones": {
+        "a": "Añadir a la URL un parámetro variable, como una marca de tiempo, o enviar cabeceras de no caché.",
+        "b": "Poner el tercer parámetro de open() a true, que desactiva la caché para esa petición concreta.",
+        "c": "Usar el método HEAD en lugar de GET, porque nunca se guarda en la caché del navegador del usuario.",
+        "d": "Enviar la petición con responseType igual a \"nocache\" para que el navegador ignore la caché."
+      },
+      "respuesta": "a",
+      "explicacion": "Lo más correcto es que el servidor envíe Cache-Control adecuado; el parámetro variable es una solución del cliente."
+    },
+    {
+      "pregunta": "A pesar de su nombre, en AJAX:",
+      "opciones": {
+        "a": "Solo se puede usar con servidores escritos en Java.",
+        "b": "El formato de datos más usado hoy es JSON, no XML.",
+        "c": "Solo se puede intercambiar información en XML.",
+        "d": "No se puede usar JavaScript, sino solo XSLT."
+      },
+      "respuesta": "b",
+      "explicacion": "AJAX puede intercambiar XML, JSON, HTML o texto plano."
+    },
+    {
+      "pregunta": "Para mostrar una barra de progreso al subir un fichero con XMLHttpRequest se usa:",
+      "opciones": {
+        "a": "El evento readystatechange con readyState 3.",
+        "b": "La propiedad status mientras vale 100.",
+        "c": "La cabecera Content-Length de la respuesta.",
+        "d": "El evento progress de xhr.upload."
+      },
+      "respuesta": "d",
+      "explicacion": "El evento progress de xhr (sin upload) informa de la descarga de la respuesta."
+    },
+    {
+      "pregunta": "El evento onerror de un XMLHttpRequest se dispara cuando:",
+      "opciones": {
+        "a": "El usuario cierra la pestaña antes de que termine de descargarse la respuesta.",
+        "b": "El servidor responde con cualquier código de error HTTP, como 404 Not Found o 500 Internal.",
+        "c": "Se produce un error de red, pero no cuando el servidor responde con un 404 o un 500.",
+        "d": "La respuesta no es un documento XML válido que pueda convertirse en un DOM."
+      },
+      "respuesta": "c",
+      "explicacion": "Una respuesta 404 es una respuesta completa: se dispara onload y hay que comprobar status."
+    },
+    {
+      "pregunta": "En una aplicación de página única (SPA):",
+      "opciones": {
+        "a": "No se usa JavaScript y la navegación se hace solo con formularios HTML clásicos.",
+        "b": "Cada acción del usuario provoca la recarga completa de la página desde el servidor.",
+        "c": "Toda la aplicación debe caber en una única página HTML estática sin ninguna petición posterior.",
+        "d": "Se carga una página inicial y el contenido se actualiza con peticiones asíncronas sin recargar."
+      },
+      "respuesta": "d",
+      "explicacion": "Frameworks como Angular, React o Vue se basan en este modelo."
+    },
+    {
+      "pregunta": "En jQuery, una petición AJAX genérica se hace con:",
+      "opciones": {
+        "a": "$(document).xhr(url, metodo, function () { ... })",
+        "b": "$.request({ href: ..., type: ..., done: ... })",
+        "c": "$.ajax({ url: ..., method: ..., success: ... })",
+        "d": "jQuery.fetch(url).then(function (datos) { ... })"
+      },
+      "respuesta": "c",
+      "explicacion": "jQuery ofrece además atajos como $.get, $.post y $.getJSON."
+    },
+    {
+      "pregunta": "Con fetch, para enviar un objeto como JSON se indica:",
+      "opciones": {
+        "a": "method: \"POST\" y body: objeto, porque fetch lo convierte automáticamente al formato JSON.",
+        "b": "method: \"JSON\" y data: objeto, que fetch codifica y envía en la cabecera de la petición.",
+        "c": "method: \"POST\", headers con Content-Type application/json y body: JSON.stringify(objeto).",
+        "d": "method: \"GET\" y body: JSON.stringify(objeto), porque GET siempre admite un cuerpo en fetch."
+      },
+      "respuesta": "c",
+      "explicacion": "Las peticiones GET y HEAD no pueden llevar cuerpo con fetch."
+    },
+    {
+      "pregunta": "La cabecera X-Requested-With: XMLHttpRequest, que añaden algunas bibliotecas:",
+      "opciones": {
+        "a": "Es obligatoria en todas las peticiones AJAX según el estándar XMLHttpRequest del WHATWG.",
+        "b": "Indica al servidor que debe responder siempre en XML en lugar de usar el formato JSON.",
+        "c": "Permite al servidor distinguir peticiones AJAX, aunque en otro origen provoca un preflight CORS.",
+        "d": "Desactiva la política del mismo origen para esa petición concreta en todos los navegadores modernos."
+      },
+      "respuesta": "c",
+      "explicacion": "Al no ser una cabecera simple, su uso en peticiones a otros orígenes requiere permiso previo del servidor."
+    },
+    {
+      "pregunta": "La técnica long polling consiste en que:",
+      "opciones": {
+        "a": "El cliente pide datos al servidor cada pocos milisegundos con peticiones muy cortas.",
+        "b": "El cliente hace una petición que el servidor mantiene abierta hasta tener datos nuevos.",
+        "c": "El navegador guarda las peticiones fallidas y las reenvía cuando vuelve la conexión.",
+        "d": "El servidor abre una conexión WebSocket con el cliente al recibir la primera petición de este."
+      },
+      "respuesta": "b",
+      "explicacion": "Al recibir la respuesta, el cliente lanza inmediatamente otra petición de espera."
+    },
+    {
+      "pregunta": "La propiedad status de un XMLHttpRequest contiene:",
+      "opciones": {
+        "a": "El tiempo en milisegundos que ha tardado la respuesta.",
+        "b": "El código de estado HTTP de la respuesta, como 200 o 404.",
+        "c": "El estado interno de la petición, con valores de 0 a 4.",
+        "d": "El texto completo de la respuesta enviada por el servidor."
+      },
+      "respuesta": "b",
+      "explicacion": "El estado interno de 0 a 4 es readyState; statusText contiene el texto del estado."
+    },
+    {
+      "pregunta": "¿Qué protege la cabecera Access-Control-Allow-Origin enviada por un servidor?",
+      "opciones": {
+        "a": "Impide que cualquier cliente, incluido curl, pueda acceder a los recursos del servidor.",
+        "b": "Autentica a los usuarios del origen indicado sin necesidad de usar contraseñas.",
+        "c": "Cifra las respuestas para que solo los orígenes autorizados puedan descifrarlas.",
+        "d": "Indica a los navegadores qué orígenes pueden leer sus respuestas desde JavaScript."
+      },
+      "respuesta": "d",
+      "explicacion": "CORS no es un mecanismo de control de acceso al servidor: un cliente que no sea un navegador puede ignorarlo."
+    }
+  ]
+}

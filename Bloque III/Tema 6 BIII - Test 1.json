@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 6 BIII - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "En el modelo centralizado:",
+      "opciones": {
+        "a": "Todos los nodos son clientes y servidores a la vez, sin un host central.",
+        "b": "La lógica se reparte entre el cliente y el servidor según la carga de cada uno.",
+        "c": "Un host ejecuta el 100 % de la lógica y el terminal solo hace la presentación.",
+        "d": "Cada servicio tiene su propia base de datos."
+      },
+      "respuesta": "c",
+      "explicacion": "Es sencillo, pero poco escalable, caro y sin tolerancia a fallos."
+    },
+    {
+      "pregunta": "En el diseño por capas, cada capa:",
+      "opciones": {
+        "a": "Puede usar los servicios de cualquier otra capa, superior o inferior.",
+        "b": "Se ejecuta obligatoriamente en un servidor físico distinto de las demás.",
+        "c": "Contiene toda la lógica de la aplicación.",
+        "d": "Solo usa los servicios de la capa inmediatamente inferior."
+      },
+      "respuesta": "d",
+      "explicacion": "El diseño por capas no implica distribución hardware."
+    },
+    {
+      "pregunta": "Las tres capas clásicas de una arquitectura de 3 capas son:",
+      "opciones": {
+        "a": "Presentación, lógica de negocio y gestión de datos.",
+        "b": "Cliente, middleware y red de comunicaciones entre ambos.",
+        "c": "Front-end, back-end y DNS.",
+        "d": "Hardware, sistema operativo y aplicación de usuario final."
+      },
+      "respuesta": "a",
+      "explicacion": "Ventajas: menos tráfico, escalabilidad, portabilidad y menos licencias de BD."
+    },
+    {
+      "pregunta": "En la arquitectura cliente/servidor, los protocolos son asimétricos porque:",
+      "opciones": {
+        "a": "El servidor siempre inicia la comunicación y el cliente espera sus mensajes.",
+        "b": "Los clientes inician las conversaciones y los servidores esperan pasivamente.",
+        "c": "Solo se usa cifrado asimétrico.",
+        "d": "Cliente y servidor envían siempre el mismo volumen de datos en cada sentido."
+      },
+      "respuesta": "b",
+      "explicacion": "El cliente es activo (front-end) y el servidor pasivo (back-end, demonio)."
+    },
+    {
+      "pregunta": "En una arquitectura fat client (thin server):",
+      "opciones": {
+        "a": "Toda la lógica está en el servidor de aplicaciones y el cliente es un navegador web.",
+        "b": "No existe servidor.",
+        "c": "El cliente solo realiza la presentación y toda la lógica se ejecuta en el servidor central.",
+        "d": "La presentación y la lógica están en el cliente y el servidor solo gestiona la base de datos."
+      },
+      "respuesta": "d",
+      "explicacion": "Es adecuada para DSS y EIS. El fat server es lo contrario."
+    },
+    {
+      "pregunta": "Según la clasificación de Gartner, el tipo de cliente/servidor en el que toda la presentación está en el cliente y la lógica y los datos en el servidor, como en las aplicaciones web, es la:",
+      "opciones": {
+        "a": "Presentación distribuida.",
+        "b": "Lógica distribuida.",
+        "c": "Acceso a datos remoto.",
+        "d": "Presentación remota."
+      },
+      "respuesta": "d",
+      "explicacion": "Orden de cliente más ligero a más pesado: presentación distribuida, presentación remota, lógica distribuida, acceso a datos remoto, BD distribuidas."
+    },
+    {
+      "pregunta": "El middleware se define como:",
+      "opciones": {
+        "a": "La base de datos del servidor, que almacena las peticiones de los clientes.",
+        "b": "El sistema operativo del cliente, que gestiona la conexión con el servidor.",
+        "c": "El navegador web.",
+        "d": "Un nivel de indirección o módulo intermedio que conecta clientes y servidores."
+      },
+      "respuesta": "d",
+      "explicacion": "Simplifica el diseño de los clientes y da acceso transparente a los sistemas subyacentes."
+    },
+    {
+      "pregunta": "El Enterprise Service Bus (ESB):",
+      "opciones": {
+        "a": "Una infraestructura de integración para SOA que escala a la organización extendida, con enrutamiento y transformación de mensajes.",
+        "b": "Un tipo de bus físico de la placa base que conecta los servidores de una organización mediante un cableado de alta velocidad.",
+        "c": "Es un lenguaje de programación.",
+        "d": "Un servidor web de páginas estáticas que distribuye los mensajes entre las aplicaciones de la organización extendida."
+      },
+      "respuesta": "a",
+      "explicacion": "Surgió hacia 2002, frente a las limitaciones de los motores de integración."
+    },
+    {
+      "pregunta": "SOA (Service Oriented Architecture) es:",
+      "opciones": {
+        "a": "Un protocolo de mensajería basado en XML que se transporta habitualmente sobre HTTP.",
+        "b": "Un lenguaje de descripción de servicios web que define sus operaciones y mensajes.",
+        "c": "Un servidor de aplicaciones.",
+        "d": "Un paradigma de arquitectura software basado en la orientación a servicios."
+      },
+      "respuesta": "d",
+      "explicacion": "SOAP es el protocolo y WSDL el lenguaje de descripción."
+    },
+    {
+      "pregunta": "Respecto a SOA y los servicios web:",
+      "opciones": {
+        "a": "SOA define el «qué» y los servicios web el «cómo»: cabe SOA sin servicios web.",
+        "b": "Los servicios web definen el «qué» y SOA define el «cómo» de la implementación técnica.",
+        "c": "No puede haber servicios web sin SOA.",
+        "d": "Son exactamente lo mismo, y no puede haber SOA sin servicios web SOAP."
+      },
+      "respuesta": "a",
+      "explicacion": "Asociar Web Services = SOA es una fuente habitual de confusión."
+    },
+    {
+      "pregunta": "En la identificación de servicios SOA, la técnica bottom-up parte de:",
+      "opciones": {
+        "a": "Los sistemas existentes.",
+        "b": "Los requisitos del usuario final.",
+        "c": "Los casos de uso de negocio.",
+        "d": "Lo que falta por cubrir."
+      },
+      "respuesta": "a",
+      "explicacion": "Top-down: casos de uso de negocio; middle-out: lo que falta."
+    },
+    {
+      "pregunta": "Un mensaje SOAP está formado por:",
+      "opciones": {
+        "a": "Request, response y status code obligatorios.",
+        "b": "Envelope, header (opcional) y body.",
+        "c": "Types, message y binding.",
+        "d": "Head, body y footer obligatorios."
+      },
+      "respuesta": "b",
+      "explicacion": "Types, message y binding son elementos de WSDL."
+    },
+    {
+      "pregunta": "El lenguaje XML que describe la interfaz de un servicio web es:",
+      "opciones": {
+        "a": "UDDI.",
+        "b": "SAML.",
+        "c": "WSDL.",
+        "d": "SOAP."
+      },
+      "respuesta": "c",
+      "explicacion": "UDDI es el registro; SOAP, el protocolo de mensajes; SAML, aserciones de seguridad."
+    },
+    {
+      "pregunta": "En UDDI, las páginas amarillas contienen:",
+      "opciones": {
+        "a": "Los datos de contacto de la empresa proveedora del servicio.",
+        "b": "La información técnica necesaria para invocar los servicios publicados.",
+        "c": "La clasificación de los servicios por categorías o sectores.",
+        "d": "Las claves de cifrado."
+      },
+      "respuesta": "c",
+      "explicacion": "Blancas: datos de la empresa; verdes: información técnica."
+    },
+    {
+      "pregunta": "El registro UDDI está estandarizado por:",
+      "opciones": {
+        "a": "ISO/IEC.",
+        "b": "OASIS.",
+        "c": "IETF.",
+        "d": "W3C."
+      },
+      "respuesta": "b",
+      "explicacion": "SOAP, WSDL y XML son del W3C."
+    },
+    {
+      "pregunta": "REST, frente a SOAP:",
+      "opciones": {
+        "a": "Es un protocolo que solo admite XML, que se describe siempre mediante WSDL y que necesita UDDI.",
+        "b": "Usa siempre WSDL para describir los servicios.",
+        "c": "Es un estilo sin estado que identifica recursos por URL y usa los métodos HTTP estándar.",
+        "d": "Mantiene siempre el estado de la sesión en el servidor y usa solo el método POST."
+      },
+      "respuesta": "c",
+      "explicacion": "REST admite JSON, XML o texto; se documenta con OpenAPI/Swagger."
+    },
+    {
+      "pregunta": "La especificación que gestiona la seguridad a nivel de mensaje en los servicios SOAP es:",
+      "opciones": {
+        "a": "OpenAPI 3.",
+        "b": "JWT firmado.",
+        "c": "OAuth 2.0.",
+        "d": "WS-Security."
+      },
+      "respuesta": "d",
+      "explicacion": "OAuth y JWT se usan habitualmente en REST."
+    },
+    {
+      "pregunta": "SAML se utiliza para:",
+      "opciones": {
+        "a": "Describir la interfaz de los servicios web, sus operaciones y sus mensajes en XML.",
+        "b": "Gestionar las colas de mensajes asíncronos entre las aplicaciones de distintos dominios de seguridad.",
+        "c": "Intercambiar aserciones XML de seguridad, por ejemplo para SSO y federación de identidades.",
+        "d": "Comprimir mensajes SOAP."
+      },
+      "respuesta": "c",
+      "explicacion": "XKMS gestiona claves públicas mediante servicios web."
+    },
+    {
+      "pregunta": "En la arquitectura de microservicios, cada servicio:",
+      "opciones": {
+        "a": "Debe estar escrito en el mismo lenguaje y desplegarse junto con el resto.",
+        "b": "Corre en su propio proceso, se despliega aparte y gestiona su propia base de datos.",
+        "c": "Comparte una única base de datos con todos los demás servicios de la aplicación.",
+        "d": "Se comunica únicamente por SOAP."
+      },
+      "respuesta": "b",
+      "explicacion": "Se habla de persistencia políglota y gobierno descentralizado."
+    },
+    {
+      "pregunta": "El patrón de tolerancia a fallos de los microservicios que, si los fallos superan un umbral, «salta» y hace que las llamadas fallen sin intentarlo es el:",
+      "opciones": {
+        "a": "Bulkhead (compartimentos).",
+        "b": "Circuit breaker (disyuntor).",
+        "c": "Load balancer (balanceador).",
+        "d": "Timeout (tiempo de espera)."
+      },
+      "respuesta": "b",
+      "explicacion": "Tras un tiempo pasa a semiabierto para probar si el servicio se ha recuperado."
+    },
+    {
+      "pregunta": "En la integración de microservicios, la coreografía, frente a la orquestación:",
+      "opciones": {
+        "a": "Se basa en eventos asíncronos a los que se suscriben los servicios y está menos acoplada.",
+        "b": "Requiere peticiones síncronas entre los servicios y un coordinador de transacciones.",
+        "c": "Impide la escalabilidad.",
+        "d": "Usa un servicio central que dirige todo el proceso y llama a los demás de forma síncrona."
+      },
+      "respuesta": "a",
+      "explicacion": "La coreografía es la preferida en microservicios."
+    },
+    {
+      "pregunta": "En la arquitectura web P / L+D:",
+      "opciones": {
+        "a": "Hay tres capas separadas.",
+        "b": "La lógica se lleva al servidor y queda embebida en la persistencia.",
+        "c": "La lógica se reparte entre cliente y servidor.",
+        "d": "Presentación y lógica están en el cliente y los datos en el servidor."
+      },
+      "respuesta": "b",
+      "explicacion": "P+L / D: datos separados; P+L / L+D: lógica repartida; P / L / D: tres capas."
+    },
+    {
+      "pregunta": "Una red P2P se caracteriza por:",
+      "opciones": {
+        "a": "Funcionar peor cuantos más nodos haya, porque se satura el servidor que los coordina.",
+        "b": "No permitir compartir ficheros.",
+        "c": "No tener clientes ni servidores fijos: todos los nodos son a la vez clientes y servidores.",
+        "d": "Tener un servidor central imprescindible que coordina a los nodos clientes conectados."
+      },
+      "respuesta": "c",
+      "explicacion": "Cuantos más nodos, mejor funciona."
+    },
+    {
+      "pregunta": "Las cinco características de las redes P2P según el temario son:",
+      "opciones": {
+        "a": "Atomicidad, consistencia, aislamiento, durabilidad y disponibilidad.",
+        "b": "Velocidad, variedad, volumen, veracidad y valor.",
+        "c": "Centralización, jerarquía, sincronía, coste reducido y control de los nodos.",
+        "d": "Escalabilidad, robustez, descentralización, reparto de costes y seguridad."
+      },
+      "respuesta": "d",
+      "explicacion": "No hay punto único de fallo."
+    },
+    {
+      "pregunta": "AJAX permite:",
+      "opciones": {
+        "a": "Comunicarse de forma asíncrona con el servidor y actualizar partes de la página sin recargarla.",
+        "b": "Crear animaciones vectoriales y gráficos interactivos sin necesidad de plugins.",
+        "c": "Ejecutar código Java en el servidor y devolver la página HTML completa en cada petición del usuario.",
+        "d": "Compilar JavaScript a código nativo."
+      },
+      "respuesta": "a",
+      "explicacion": "AJAX = Asynchronous JavaScript And XML. Hoy se usa también la Fetch API."
+    },
+    {
+      "pregunta": "Una SPA (Single Page Application) es:",
+      "opciones": {
+        "a": "Una aplicación web que carga una sola página y actualiza su contenido dinámicamente.",
+        "b": "Un servidor de aplicaciones que ejecuta una sola aplicación web.",
+        "c": "Una página HTML estática que se sirve igual a todos los usuarios, sin JavaScript ni peticiones.",
+        "d": "Un tipo de base de datos."
+      },
+      "respuesta": "a",
+      "explicacion": "Es la evolución de las webs con AJAX."
+    },
+    {
+      "pregunta": "La especificación estándar de JavaScript, publicada por ECMA International, es:",
+      "opciones": {
+        "a": "TypeScript.",
+        "b": "JScript.",
+        "c": "ECMAScript.",
+        "d": "VBScript."
+      },
+      "respuesta": "c",
+      "explicacion": "JScript fue la implementación de Microsoft; TypeScript es un superset con tipado."
+    },
+    {
+      "pregunta": "PHP se diferencia de JavaScript en el navegador en que:",
+      "opciones": {
+        "a": "Es un lenguaje compilado a código nativo antes de desplegarse.",
+        "b": "Se ejecuta en el servidor y el cliente solo recibe el resultado.",
+        "c": "No puede incrustarse en HTML.",
+        "d": "Se ejecuta en el navegador del cliente, como JavaScript."
+      },
+      "respuesta": "b",
+      "explicacion": "PHP significa «PHP: Hypertext Preprocessor» (acrónimo recursivo)."
+    },
+    {
+      "pregunta": "Thymeleaf es un motor de plantillas habitual en:",
+      "opciones": {
+        "a": "Java, con Spring Boot.",
+        "b": "Ruby on Rails.",
+        "c": "PHP, con Symfony y Laravel.",
+        "d": "Python, con Flask y Django."
+      },
+      "respuesta": "a",
+      "explicacion": "Twig es de Symfony (PHP); Jinja2, de Flask (Python)."
+    },
+    {
+      "pregunta": "Según el temario, Bootstrap es:",
+      "opciones": {
+        "a": "Un framework de JavaScript del lado del servidor basado en Node.js.",
+        "b": "Una librería CSS para móviles con una rejilla de 12 columnas.",
+        "c": "Un motor de plantillas de Python para generar HTML dinámico.",
+        "d": "Un servidor web."
+      },
+      "respuesta": "b",
+      "explicacion": "Facilita el diseño responsive."
+    }
+  ]
+}

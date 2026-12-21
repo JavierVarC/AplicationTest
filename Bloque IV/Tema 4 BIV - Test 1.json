@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 4 BIV - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "En Windows Server, la cuenta predeterminada Administrador:",
+      "opciones": {
+        "a": "Está deshabilitada por defecto y se activa al unirse al dominio.",
+        "b": "No se puede eliminar ni bloquear, pero sí renombrar o deshabilitar.",
+        "c": "Puede eliminarse libremente una vez creado otro administrador.",
+        "d": "Solo se habilita durante la asistencia remota."
+      },
+      "respuesta": "b",
+      "explicacion": "La cuenta Invitado es la que viene deshabilitada por defecto."
+    },
+    {
+      "pregunta": "La cuenta KRBTGT de Active Directory es:",
+      "opciones": {
+        "a": "La cuenta de invitado.",
+        "b": "La cuenta de la asistencia remota, que se deshabilita sola cuando no se usa.",
+        "c": "La cuenta de servicio del KDC de Kerberos; no se puede eliminar ni renombrar.",
+        "d": "Una cuenta de usuario estándar que se crea al instalar el primer controlador."
+      },
+      "respuesta": "c",
+      "explicacion": "Los tickets TGT se firman con una clave derivada de su contraseña."
+    },
+    {
+      "pregunta": "Kerberos es un protocolo de autenticación creado por el MIT que se caracteriza por:",
+      "opciones": {
+        "a": "Enviar las contraseñas en texto claro por la red, protegidas solo por la sincronización horaria.",
+        "b": "Usar exclusivamente criptografía asimétrica, sin terceros de confianza ni tickets de sesión.",
+        "c": "Autenticación mutua de cliente y servidor con criptografía simétrica y un tercero de confianza.",
+        "d": "No requerir sincronización horaria."
+      },
+      "respuesta": "c",
+      "explicacion": "El tercero de confianza es el KDC."
+    },
+    {
+      "pregunta": "En el fichero /etc/passwd de Linux, una «x» en el segundo campo indica que:",
+      "opciones": {
+        "a": "El usuario no tiene contraseña y entra sin ella.",
+        "b": "El usuario es root.",
+        "c": "La cuenta está bloqueada y no puede iniciar sesión.",
+        "d": "La contraseña cifrada está en /etc/shadow."
+      },
+      "respuesta": "d",
+      "explicacion": "/etc/passwd tiene 7 campos separados por «:»."
+    },
+    {
+      "pregunta": "En /etc/passwd, el UID del superusuario root es:",
+      "opciones": {
+        "a": "1000.",
+        "b": "0.",
+        "c": "1.",
+        "d": "100."
+      },
+      "respuesta": "b",
+      "explicacion": "Es el tercer campo."
+    },
+    {
+      "pregunta": "El fichero /etc/shadow tiene:",
+      "opciones": {
+        "a": "7 campos, entre ellos el shell de inicio y el directorio home.",
+        "b": "9 campos, entre ellos la contraseña cifrada y la caducidad.",
+        "c": "12 campos.",
+        "d": "4 campos, entre ellos el GID y la lista de miembros."
+      },
+      "respuesta": "b",
+      "explicacion": "/etc/passwd tiene 7 campos."
+    },
+    {
+      "pregunta": "El comando usermod -L:",
+      "opciones": {
+        "a": "Bloquea la cuenta del usuario.",
+        "b": "Cambia el shell.",
+        "c": "Cambia el login (nombre) del usuario.",
+        "d": "Desbloquea la cuenta del usuario."
+      },
+      "respuesta": "a",
+      "explicacion": "-U desbloquea; -l cambia el login."
+    },
+    {
+      "pregunta": "El comando userdel sin opciones:",
+      "opciones": {
+        "a": "Borra la cuenta de passwd y shadow y también todo su directorio home.",
+        "b": "Solo bloquea la cuenta, sin borrarla de passwd ni de shadow.",
+        "c": "No hace nada sin opciones.",
+        "d": "Borra la cuenta de passwd y shadow, pero conserva el directorio home."
+      },
+      "respuesta": "d",
+      "explicacion": "Con -r borra también el home y el buzón."
+    },
+    {
+      "pregunta": "El comando chage permite:",
+      "opciones": {
+        "a": "Cambiar el shell de inicio de sesión de un usuario.",
+        "b": "Crear usuarios en lote.",
+        "c": "Modificar los parámetros de caducidad de la contraseña.",
+        "d": "Cambiar el grupo propietario de un fichero o directorio."
+      },
+      "respuesta": "c",
+      "explicacion": "chgrp cambia el grupo; chsh, el shell; newusers crea en lote."
+    },
+    {
+      "pregunta": "PAM (Pluggable Authentication Modules) es:",
+      "opciones": {
+        "a": "El fichero de contraseñas cifradas de Linux, que sustituye a /etc/shadow en los sistemas modernos integrados con LDAP.",
+        "b": "Un protocolo de gestión de red que autentica a los gestores SNMP mediante módulos cargables en el agente.",
+        "c": "Un sistema de impresión.",
+        "d": "Un mecanismo que integra varios esquemas de autenticación bajo una API, independizando a los programas del método."
+      },
+      "respuesta": "d",
+      "explicacion": "Se configura mediante ficheros."
+    },
+    {
+      "pregunta": "En Linux, un disco SATA se identifica habitualmente con el prefijo:",
+      "opciones": {
+        "a": "fd (por ejemplo, /dev/fd0).",
+        "b": "sd (por ejemplo, /dev/sda).",
+        "c": "nvme (por ejemplo, /dev/nvme0).",
+        "d": "hd (por ejemplo, /dev/hda)."
+      },
+      "respuesta": "b",
+      "explicacion": "hd: IDE; fd: disquete; lp: puerto paralelo."
+    },
+    {
+      "pregunta": "Los dispositivos de bloque en Linux:",
+      "opciones": {
+        "a": "Trabajan por bloques y permiten acceso aleatorio, como los discos.",
+        "b": "Leen carácter a carácter sin acceso aleatorio, como las terminales.",
+        "c": "No aparecen en /dev.",
+        "d": "Son siempre terminales o puertos serie, sin acceso aleatorio."
+      },
+      "respuesta": "a",
+      "explicacion": "Los de carácter, como el teclado, no permiten acceso aleatorio."
+    },
+    {
+      "pregunta": "El protocolo estándar para compartir archivos en UNIX/Linux es:",
+      "opciones": {
+        "a": "AFP (Apple Filing Protocol), de Apple.",
+        "b": "SMB (Server Message Block), de IBM.",
+        "c": "NFS (Network File System), de Sun.",
+        "d": "IPP (Internet Printing Protocol)."
+      },
+      "respuesta": "c",
+      "explicacion": "SMB es el de Windows."
+    },
+    {
+      "pregunta": "El modelo FCAPS de gestión de redes de ISO (ISO 7498-4) divide la gestión en las áreas de:",
+      "opciones": {
+        "a": "Fallos, costes, aplicaciones, personal y sistemas.",
+        "b": "Fallos, configuración, contabilidad, prestaciones y seguridad.",
+        "c": "Fiabilidad, capacidad, auditoría, privacidad y servicio al usuario.",
+        "d": "Firewall, cifrado, acceso, protocolos y switches."
+      },
+      "respuesta": "b",
+      "explicacion": "FCAPS = Fault, Configuration, Accounting, Performance, Security."
+    },
+    {
+      "pregunta": "En un sistema de gestión de red, el NMS es:",
+      "opciones": {
+        "a": "La estación que ejecuta la aplicación de gestión y recoge el estado de los elementos gestionados.",
+        "b": "El lenguaje de definición de los objetos.",
+        "c": "El agente instalado en cada dispositivo gestionado, que responde a las consultas del gestor.",
+        "d": "La base de datos jerárquica con la información de gestión de cada elemento de la red."
+      },
+      "respuesta": "a",
+      "explicacion": "MIB: base de datos; SMI: lenguaje."
+    },
+    {
+      "pregunta": "La MIB (Management Information Base):",
+      "opciones": {
+        "a": "Una base de datos relacional en la que cada objeto se identifica por una clave.",
+        "b": "Una base de datos jerárquica en árbol en la que cada objeto tiene un OID.",
+        "c": "El agente SNMP que se instala en cada elemento gestionado de la red.",
+        "d": "Es un protocolo de transporte."
+      },
+      "respuesta": "b",
+      "explicacion": "Se define con el lenguaje SMI."
+    },
+    {
+      "pregunta": "SMI (Structure of Management Information) es:",
+      "opciones": {
+        "a": "Un protocolo de seguridad de SNMPv3 con autenticación y cifrado.",
+        "b": "Una herramienta de monitorización que recorre el árbol de la MIB.",
+        "c": "Un tipo de PDU.",
+        "d": "Un subconjunto adaptado de ASN.1 que define los objetos de la MIB."
+      },
+      "respuesta": "d",
+      "explicacion": "SMIv2 se define en la RFC 2578."
+    },
+    {
+      "pregunta": "SNMP funciona habitualmente sobre:",
+      "opciones": {
+        "a": "UDP, con el puerto 53 para peticiones y el 69 para traps.",
+        "b": "TCP, con el puerto 443.",
+        "c": "TCP, con el puerto 23 para peticiones y el 25 para traps.",
+        "d": "UDP, con el puerto 161 para peticiones y el 162 para traps."
+      },
+      "respuesta": "d",
+      "explicacion": "Es un protocolo de la capa de aplicación."
+    },
+    {
+      "pregunta": "La PDU de SNMP que es una notificación asíncrona no solicitada del agente al gestor es:",
+      "opciones": {
+        "a": "Response.",
+        "b": "SetRequest.",
+        "c": "Trap.",
+        "d": "GetRequest."
+      },
+      "respuesta": "c",
+      "explicacion": "En v2 cambió de formato y se llama SNMPv2-Trap."
+    },
+    {
+      "pregunta": "La PDU GetBulkRequest se introdujo en:",
+      "opciones": {
+        "a": "SNMPv2, y equivale a muchas GetNextRequest seguidas.",
+        "b": "CMIP.",
+        "c": "SNMPv3, y equivale a muchas SetRequest seguidas.",
+        "d": "SNMPv1, y equivale a varias GetRequest en paralelo."
+      },
+      "respuesta": "a",
+      "explicacion": "InformRequest también es de v2."
+    },
+    {
+      "pregunta": "La diferencia entre un Trap y un InformRequest de SNMP es que:",
+      "opciones": {
+        "a": "El InformRequest requiere acuse de recibo y el Trap no.",
+        "b": "El InformRequest solo existe en SNMPv1 y el Trap en v3.",
+        "c": "Son idénticos.",
+        "d": "El Trap requiere acuse de recibo y el InformRequest no."
+      },
+      "respuesta": "a",
+      "explicacion": "InformRequest resuelve la falta de confirmación de los traps."
+    },
+    {
+      "pregunta": "La PDU Report se añadió en:",
+      "opciones": {
+        "a": "SNMPv2u.",
+        "b": "SNMPv1.",
+        "c": "SNMPv3.",
+        "d": "SNMPv2c."
+      },
+      "respuesta": "c",
+      "explicacion": "SNMPv3 es la versión segura."
+    },
+    {
+      "pregunta": "SNMPv3 aporta:",
+      "opciones": {
+        "a": "El transporte sobre IPX.",
+        "b": "La PDU GetBulkRequest y el transporte sobre IPX, CLNS y AppleTalk.",
+        "c": "La seguridad basada en comunidades en texto plano, con lectura y escritura.",
+        "d": "Seguridad con autenticación, cifrado y control de acceso, mediante USM y VACM."
+      },
+      "respuesta": "d",
+      "explicacion": "USM: modelo de seguridad basado en el usuario; VACM: control de acceso por vistas."
+    },
+    {
+      "pregunta": "SNMPv2c se caracteriza por:",
+      "opciones": {
+        "a": "Usar seguridad basada en el usuario y ser un punto intermedio con v3.",
+        "b": "Usar seguridad basada en «parties» y ser el SNMPv2 original de 1993.",
+        "c": "Incluir cifrado obligatorio.",
+        "d": "Usar la seguridad basada en comunidades de v1 y ser el SNMPv2 de facto."
+      },
+      "respuesta": "d",
+      "explicacion": "v2p: parties; v2u: usuario."
+    },
+    {
+      "pregunta": "En SNMPv1 y v2c, las comunidades sirven para:",
+      "opciones": {
+        "a": "Cifrar los mensajes entre gestor y agente con una clave secreta compartida por cada grupo.",
+        "b": "Establecer la confianza entre gestor y agente (solo lectura, lectura y escritura, y trap).",
+        "c": "Agrupar las MIB de los agentes en árboles independientes por cada fabricante.",
+        "d": "Definir los OID."
+      },
+      "respuesta": "b",
+      "explicacion": "Viajan en texto plano."
+    },
+    {
+      "pregunta": "El comando snmpwalk:",
+      "opciones": {
+        "a": "Modifica el valor de una variable del agente indicando su OID, tipo y valor.",
+        "b": "Hace una serie de getnext y se detiene al salir del rango del OID indicado.",
+        "c": "Traduce un OID a su nombre.",
+        "d": "Muestra una tabla de la MIB en filas y columnas, con sus índices ordenados."
+      },
+      "respuesta": "b",
+      "explicacion": "snmpset modifica; snmptranslate traduce; snmptable muestra tablas."
+    },
+    {
+      "pregunta": "El OID de MIB-2 en el árbol SMI es:",
+      "opciones": {
+        "a": ".1.3.6.1.2.1.",
+        "b": ".1.3.6.1.4.1.",
+        "c": ".2.16.840.1.",
+        "d": ".1.2.840.113549."
+      },
+      "respuesta": "a",
+      "explicacion": "iso(1).org(3).dod(6).internet(1).mgmt(2).mib-2(1)."
+    },
+    {
+      "pregunta": "RMON (Remote Monitoring) es:",
+      "opciones": {
+        "a": "Una extensión de SNMP que permite observar la red como un todo, incluidos segmentos remotos.",
+        "b": "Un analizador de paquetes de línea de comandos que captura el tráfico de segmentos remotos.",
+        "c": "Un protocolo de compartición de archivos que monitoriza los accesos remotos a los recursos.",
+        "d": "Un sistema de impresión."
+      },
+      "respuesta": "a",
+      "explicacion": "Actúa como intermediario (proxy) entre los dispositivos y el gestor."
+    },
+    {
+      "pregunta": "El comando de Linux lsof:",
+      "opciones": {
+        "a": "Lista los archivos abiertos y los procesos que los usan.",
+        "b": "Captura paquetes de red.",
+        "c": "Muestra el espacio libre en disco de cada sistema de ficheros.",
+        "d": "Muestra la tabla de enrutamiento y las conexiones abiertas."
+      },
+      "respuesta": "a",
+      "explicacion": "Útil cuando un disco no se puede desmontar."
+    },
+    {
+      "pregunta": "El comando iftop de Linux:",
+      "opciones": {
+        "a": "Muestra la memoria virtual.",
+        "b": "Muestra la E/S de disco por proceso (el «top» de los discos).",
+        "c": "Muestra el uso del ancho de banda por hosts (el «top» de la red).",
+        "d": "Registra la actividad de los usuarios: comandos y tiempo de conexión."
+      },
+      "respuesta": "c",
+      "explicacion": "iotop muestra la E/S de disco; vmstat, la memoria virtual."
+    }
+  ]
+}

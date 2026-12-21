@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 8 BIV - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "El motivo militar de ARPANET era:",
+      "opciones": {
+        "a": "Difundir la televisión.",
+        "b": "Conectar las universidades europeas con los centros de investigación de EE. UU.",
+        "c": "Vender acceso comercial a la red a las empresas de defensa y a los particulares.",
+        "d": "Disponer de una red de mando y control que sobreviviera a una guerra nuclear."
+      },
+      "respuesta": "d",
+      "explicacion": "La red telefónica jerárquica era vulnerable."
+    },
+    {
+      "pregunta": "La ARPA la creó Eisenhower tras:",
+      "opciones": {
+        "a": "El lanzamiento del Sputnik en 1957.",
+        "b": "La llegada a la Luna.",
+        "c": "La creación de la ONU.",
+        "d": "La crisis de los misiles de Cuba en 1962."
+      },
+      "respuesta": "a",
+      "explicacion": "No tenía laboratorios propios: financiaba a universidades y empresas."
+    },
+    {
+      "pregunta": "El triple play consiste en:",
+      "opciones": {
+        "a": "Ofrecer telefonía, televisión e Internet por la misma conexión.",
+        "b": "Contratar tres ISP distintos para tener redundancia en el acceso.",
+        "c": "Usar tres puertos.",
+        "d": "Combinar tres protocolos de encaminamiento en la red troncal."
+      },
+      "respuesta": "a",
+      "explicacion": "Es un ejemplo de convergencia de servicios."
+    },
+    {
+      "pregunta": "El POP de un ISP es:",
+      "opciones": {
+        "a": "El servidor de correo.",
+        "b": "La red troncal internacional que une a los ISP de nivel 1 entre sí.",
+        "c": "El punto donde los paquetes del cliente entran en la red del ISP.",
+        "d": "El punto neutro de intercambio de tráfico entre varios operadores."
+      },
+      "respuesta": "c",
+      "explicacion": "A partir de ahí todo es digital y con conmutación de paquetes."
+    },
+    {
+      "pregunta": "El peering es:",
+      "opciones": {
+        "a": "La asignación de direcciones IP y números de AS entre ISP.",
+        "b": "El pago de un ISP pequeño a uno grande para obtener tránsito.",
+        "c": "El intercambio de tráfico entre ISP, a menudo sin pago.",
+        "d": "La resolución de nombres."
+      },
+      "respuesta": "c",
+      "explicacion": "El tránsito sí se paga."
+    },
+    {
+      "pregunta": "La ISO es:",
+      "opciones": {
+        "a": "Una agencia de la ONU desde 1947 cuyos miembros son los gobiernos y las empresas del sector.",
+        "b": "Un organismo voluntario de 1946 cuyos miembros son los organismos nacionales de normalización.",
+        "c": "La sociedad de usuarios de Internet de 1992 cuyos miembros son personas y organizaciones.",
+        "d": "Un consorcio de empresas web."
+      },
+      "respuesta": "b",
+      "explicacion": "Sus normas siguen el proceso CD → DIS → IS."
+    },
+    {
+      "pregunta": "El antiguo CCITT es hoy:",
+      "opciones": {
+        "a": "La ISO/IEC.",
+        "b": "El ETSI.",
+        "c": "El IETF.",
+        "d": "La ITU-T."
+      },
+      "respuesta": "d",
+      "explicacion": "La ITU tiene los sectores ITU-T, ITU-R e ITU-D."
+    },
+    {
+      "pregunta": "El organismo que estandarizó GSM y TETRA es:",
+      "opciones": {
+        "a": "El IEEE.",
+        "b": "El ETSI.",
+        "c": "El NIST.",
+        "d": "El W3C."
+      },
+      "respuesta": "b",
+      "explicacion": "También participa en el 3GPP."
+    },
+    {
+      "pregunta": "El IRTF se ocupa de:",
+      "opciones": {
+        "a": "Los problemas de ingeniería a corto plazo.",
+        "b": "Las recomendaciones web.",
+        "c": "La investigación a largo plazo.",
+        "d": "La asignación de direcciones."
+      },
+      "respuesta": "c",
+      "explicacion": "Es subsidiaria del IAB."
+    },
+    {
+      "pregunta": "La filosofía del IETF para aprobar estándares se resume en:",
+      "opciones": {
+        "a": "Consenso aproximado y código en ejecución.",
+        "b": "Patentes obligatorias para cada implementación.",
+        "c": "Votación por países con un voto cada uno.",
+        "d": "Aprobación por tratado entre los gobiernos."
+      },
+      "respuesta": "a",
+      "explicacion": "Los RFC pasan de propuesta a borrador y a Estándar de Internet."
+    },
+    {
+      "pregunta": "El RIR responsable de Europa, Oriente Medio y Asia Central es:",
+      "opciones": {
+        "a": "APNIC (Asia).",
+        "b": "AFRINIC.",
+        "c": "RIPE NCC.",
+        "d": "ARIN."
+      },
+      "respuesta": "c",
+      "explicacion": "Desde 2005 hay cinco RIR."
+    },
+    {
+      "pregunta": "El W3C se creó en:",
+      "opciones": {
+        "a": "1994, entre el CERN y el MIT, encabezado por Tim Berners-Lee.",
+        "b": "1947, como agencia de la ONU, con sede en Ginebra.",
+        "c": "1983, a partir de un comité del DoD y del IAB.",
+        "d": "1998, por contrato con el Departamento de Comercio de EE. UU."
+      },
+      "respuesta": "a",
+      "explicacion": "Publica recomendaciones como HTML, CSS y XML."
+    },
+    {
+      "pregunta": "En la URL «…/test.php?n=666&dir=1», el carácter «?»:",
+      "opciones": {
+        "a": "Introduce las variables, separadas por «&».",
+        "b": "Indica el puerto del servidor al que se conecta.",
+        "c": "Marca un ancla o fragmento dentro de la página.",
+        "d": "Separa el usuario de la contraseña en la URL."
+      },
+      "respuesta": "a",
+      "explicacion": "El «#» marca un ancla dentro de la página."
+    },
+    {
+      "pregunta": "El primer navegador gráfico fue:",
+      "opciones": {
+        "a": "Internet Explorer, en 1990.",
+        "b": "Mosaic, en 1993.",
+        "c": "Lynx, en 1991.",
+        "d": "Netscape, en 1989."
+      },
+      "respuesta": "b",
+      "explicacion": "De Mosaic nació Netscape."
+    },
+    {
+      "pregunta": "NTP usa:",
+      "opciones": {
+        "a": "TCP 119 y una jerarquía de servidores.",
+        "b": "UDP 123 y una jerarquía de estratos.",
+        "c": "TCP 123 y un único servidor raíz.",
+        "d": "UDP 69 y una relación cliente-servidor."
+      },
+      "respuesta": "b",
+      "explicacion": "El estrato 1 se sincroniza con un reloj externo, como un GPS o un reloj atómico."
+    },
+    {
+      "pregunta": "SNTP es:",
+      "opciones": {
+        "a": "Un servidor de nombres.",
+        "b": "Una versión simplificada de NTP para equipos embebidos.",
+        "c": "Una versión segura de SNMP con cifrado de los mensajes.",
+        "d": "El protocolo de noticias seguro (NNTP sobre TLS)."
+      },
+      "respuesta": "b",
+      "explicacion": "Se define en la RFC 4330."
+    },
+    {
+      "pregunta": "FTPS en modo implícito usa el puerto:",
+      "opciones": {
+        "a": "21.",
+        "b": "989.",
+        "c": "22.",
+        "d": "990."
+      },
+      "respuesta": "d",
+      "explicacion": "El modo explícito usa el 21 con AUTH TLS."
+    },
+    {
+      "pregunta": "SCP se diferencia de SFTP en que:",
+      "opciones": {
+        "a": "Es más simple y no permite explorar directorios.",
+        "b": "Va sobre UDP y no necesita autenticación del usuario.",
+        "c": "No va cifrado y envía la contraseña en texto plano.",
+        "d": "Usa el puerto 21 y un canal de datos separado."
+      },
+      "respuesta": "a",
+      "explicacion": "Ambos van sobre SSH en el puerto 22."
+    },
+    {
+      "pregunta": "Entre las funciones de SSH está:",
+      "opciones": {
+        "a": "La sincronización horaria de los equipos de la red.",
+        "b": "La asignación dinámica de direcciones IP a los clientes.",
+        "c": "La resolución de nombres de dominio a direcciones.",
+        "d": "El reenvío de puertos, los túneles y el reenvío X11."
+      },
+      "respuesta": "d",
+      "explicacion": "Sustituye a Telnet."
+    },
+    {
+      "pregunta": "Una consulta DNS recursiva es aquella en la que:",
+      "opciones": {
+        "a": "Se transfiere la zona completa.",
+        "b": "Se resuelve una dirección IP a su nombre de dominio.",
+        "c": "El servidor responde con el siguiente servidor al que hay que consultar.",
+        "d": "El servidor hace todo el trabajo hasta obtener la respuesta final."
+      },
+      "respuesta": "d",
+      "explicacion": "En la iterativa responde con la mejor pista posible."
+    },
+    {
+      "pregunta": "La resolución inversa en DNS usa:",
+      "opciones": {
+        "a": "Registros CNAME en el dominio reverse.arpa.",
+        "b": "Registros PTR en el dominio in-addr.arpa.",
+        "c": "Registros MX en el dominio ip6.arpa.",
+        "d": "Registros SOA en el dominio raíz."
+      },
+      "respuesta": "b",
+      "explicacion": "Traduce una IP a un nombre."
+    },
+    {
+      "pregunta": "DNSSEC:",
+      "opciones": {
+        "a": "Cifra las consultas DNS con TLS en el puerto 853.",
+        "b": "Sustituye al DNS por un sistema de nombres seguro.",
+        "c": "Cifra y firma las respuestas con HTTPS (DoH).",
+        "d": "Firma las respuestas DNS, pero no las cifra."
+      },
+      "respuesta": "d",
+      "explicacion": "DoT y DoH sí cifran."
+    },
+    {
+      "pregunta": "El registro DNS SOA indica:",
+      "opciones": {
+        "a": "El inicio de autoridad de la zona y sus parámetros técnicos.",
+        "b": "El servidor de correo de la zona y su prioridad de entrega.",
+        "c": "Una política SPF de los servidores de correo.",
+        "d": "Un alias de otro nombre canónico definido en la misma zona."
+      },
+      "respuesta": "a",
+      "explicacion": "Start of Authority."
+    },
+    {
+      "pregunta": "El método HTTP que modifica parcialmente un recurso es:",
+      "opciones": {
+        "a": "POST.",
+        "b": "PUT.",
+        "c": "DELETE.",
+        "d": "PATCH."
+      },
+      "respuesta": "d",
+      "explicacion": "PUT reemplaza el recurso o lo crea."
+    },
+    {
+      "pregunta": "El código HTTP 304 significa:",
+      "opciones": {
+        "a": "Moved Permanently: el recurso se ha trasladado a otra URL de forma definitiva.",
+        "b": "Partial Content: se devuelve solo una parte del recurso solicitado.",
+        "c": "Not Modified: el recurso no ha cambiado desde la última petición.",
+        "d": "Error del servidor intermedio."
+      },
+      "respuesta": "c",
+      "explicacion": "Se usa con la caché."
+    },
+    {
+      "pregunta": "El código HTTP 502 significa:",
+      "opciones": {
+        "a": "Gateway Timeout: el servidor intermedio no responde.",
+        "b": "Internal Server Error: fallo del servidor final.",
+        "c": "Bad Gateway: error en el servidor intermedio.",
+        "d": "Service Unavailable: el servidor está sobrecargado."
+      },
+      "respuesta": "c",
+      "explicacion": "504 es Gateway Timeout; 503, Service Unavailable."
+    },
+    {
+      "pregunta": "HTTP/1.1 introdujo:",
+      "opciones": {
+        "a": "El formato binario de las tramas y la multiplexación de peticiones en una sola conexión.",
+        "b": "Las conexiones persistentes y la cabecera Host obligatoria, que permite hosts virtuales.",
+        "c": "El transporte QUIC.",
+        "d": "La compresión de cabeceras HPACK y el envío de recursos desde el servidor (server push)."
+      },
+      "respuesta": "b",
+      "explicacion": "Sufre bloqueo de cabeza de línea."
+    },
+    {
+      "pregunta": "En HTTP/2, el identificador ALPN «h2c» indica:",
+      "opciones": {
+        "a": "HTTP/1.1 con keep-alive activo.",
+        "b": "HTTP/2 sobre TCP sin cifrar.",
+        "c": "HTTP/3 sobre QUIC y UDP.",
+        "d": "HTTP/2 sobre TLS (cifrado)."
+      },
+      "respuesta": "b",
+      "explicacion": "«h2» indica HTTP/2 sobre TLS."
+    },
+    {
+      "pregunta": "La autenticación mTLS consiste en:",
+      "opciones": {
+        "a": "Autenticar tanto al servidor como al cliente, que necesita un certificado propio.",
+        "b": "Autenticar con usuario y contraseña en texto plano.",
+        "c": "Autenticar solo al servidor con su certificado X.509, sin identificar al cliente.",
+        "d": "No usar certificados y autenticar a ambos con una clave precompartida (PSK)."
+      },
+      "respuesta": "a",
+      "explicacion": "En el modo simple solo se autentica el servidor."
+    },
+    {
+      "pregunta": "6LoWPAN permite:",
+      "opciones": {
+        "a": "Cifrar el correo.",
+        "b": "Asignar direcciones IPv4 privadas a los sensores de una red IEEE 802.15.4.",
+        "c": "Encapsular y comprimir IPv6 sobre redes IEEE 802.15.4 de bajo consumo.",
+        "d": "Transmitir vídeo en alta definición sobre redes inalámbricas de bajo consumo."
+      },
+      "respuesta": "c",
+      "explicacion": "Thread se basa en 802.15.4 y 6LoWPAN."
+    }
+  ]
+}

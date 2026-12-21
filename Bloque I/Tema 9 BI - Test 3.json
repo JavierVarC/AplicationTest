@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 9 BI - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, ¿para qué sirve cada instrumento de acceso electrónico?",
+      "opciones": {
+        "a": "En el PAGe se firman los documentos, en el portal se registran y en la sede se consulta la información.",
+        "b": "En el PAGe se descubre qué existe, en el portal se informa y en la sede se tramita y registra.",
+        "c": "En el portal se tramita y se registra, en la sede se obtiene información y en el PAGe se notifica.",
+        "d": "Los tres instrumentos sirven indistintamente para tramitar."
+      },
+      "respuesta": "b",
+      "explicacion": "Ejemplos: administracion.gob.es (PAGe), interior.gob.es (portal), sede.agenciatributaria.gob.es (sede)."
+    },
+    {
+      "pregunta": "Según el artículo 13 de la Ley 39/2015, el derecho de las personas a comunicarse con las Administraciones a través de un Punto de Acceso General electrónico se recoge en su letra:",
+      "opciones": {
+        "a": "g).",
+        "b": "a).",
+        "c": "d).",
+        "d": "h)."
+      },
+      "respuesta": "b",
+      "explicacion": "13.a: PAGe; 13.d: acceso a la información pública; 13.g: medios de identificación y firma; 13.h: protección de datos."
+    },
+    {
+      "pregunta": "El acto de creación de una sede electrónica debe determinar, según el artículo 10 del RD 203/2021:",
+      "opciones": {
+        "a": "La relación nominal de usuarios autorizados, la dirección electrónica de referencia y el código seguro de verificación aplicable.",
+        "b": "El proveedor de alojamiento contratado.",
+        "c": "El presupuesto anual de la sede, el proveedor de alojamiento contratado y la relación nominal de los empleados que la gestionan.",
+        "d": "El ámbito de aplicación, la dirección electrónica de referencia, su titular y los órganos responsables de la gestión y los servicios."
+      },
+      "respuesta": "d",
+      "explicacion": "La creación se publica en el boletín oficial que corresponda y en el directorio del PAGe."
+    },
+    {
+      "pregunta": "Según la disposición adicional sexta del RD 203/2021, las sedes electrónicas de los departamentos ministeriales existentes cuando entró en vigor el Real Decreto:",
+      "opciones": {
+        "a": "Pasaron a ser subsedes de la sede de la Agencia Tributaria, salvo las de los organismos autónomos.",
+        "b": "Pasaron a ser portales de internet.",
+        "c": "Pasaron a ser sedes asociadas de la sede del PAGe; las de los organismos públicos siguen siendo sedes.",
+        "d": "Fueron suprimidas y sustituidas por la sede del PAGe, incluidas las de los organismos públicos."
+      },
+      "respuesta": "c",
+      "explicacion": "Las antiguas subsedes también pasaron a ser sedes asociadas."
+    },
+    {
+      "pregunta": "Según el artículo 11.3 del RD 203/2021, además de los contenidos y servicios mínimos, las sedes electrónicas deben publicar:",
+      "opciones": {
+        "a": "El listado de códigos de identificación vigentes de sus órganos, centros u oficinas (DIR3).",
+        "b": "La relación de empleados públicos que prestan servicio en la sede, con su DNI y su puesto.",
+        "c": "Las contraseñas de los servicios web.",
+        "d": "El inventario de equipos informáticos y servidores en los que se aloja la sede electrónica."
+      },
+      "respuesta": "a",
+      "explicacion": "Los códigos DIR3 se usan, por ejemplo, para dirigir las solicitudes al órgano destinatario."
+    },
+    {
+      "pregunta": "Los portales de internet de la AGE deben:",
+      "opciones": {
+        "a": "Estar identificados con un certificado cualificado de sello y registrados en el directorio DIR3.",
+        "b": "Estar registrados en el Registro Mercantil.",
+        "c": "Usar el dominio «.gob.es», estar referenciados en el PAGe y aplicar las medidas del ENS.",
+        "d": "Usar el dominio «.es» y estar alojados en servidores privados certificados conforme al ENS."
+      },
+      "respuesta": "c",
+      "explicacion": "Arts. 5-6 RD 203/2021."
+    },
+    {
+      "pregunta": "Según el temario, para acceder a la Carpeta Ciudadana:",
+      "opciones": {
+        "a": "Es necesario registrarse previamente en una oficina de la Seguridad Social.",
+        "b": "Solo se puede acceder con el DNIe y un lector de tarjetas, previa activación en una comisaría.",
+        "c": "No requiere registro previo: se accede con Cl@ve Móvil, Cl@ve Permanente o certificado.",
+        "d": "Es necesario un poder notarial."
+      },
+      "respuesta": "c",
+      "explicacion": "Se nutre de la PID y permite consultar notificaciones (DEHú), citas previas y expedientes abiertos."
+    },
+    {
+      "pregunta": "El certificado electrónico cualificado de sello que utilicen las Administraciones debe contener como mínimo, según el temario:",
+      "opciones": {
+        "a": "El domicilio de la sede electrónica, su dirección IP y el código DIR3 del órgano.",
+        "b": "El tipo de certificado («sello electrónico»), el nombre del suscriptor y su NIF.",
+        "c": "El nombre y DNI del funcionario que lo solicitó y la fecha de su nombramiento.",
+        "d": "La firma manuscrita del Subsecretario."
+      },
+      "respuesta": "b",
+      "explicacion": "En los sellos de órganos se incluye además la identidad del titular."
+    },
+    {
+      "pregunta": "La relación de sellos electrónicos utilizados por cada Administración Pública, según el artículo 40 de la Ley 40/2015:",
+      "opciones": {
+        "a": "Se publica únicamente en el Diario Oficial de la Unión Europea, en la lista de confianza de cada Estado.",
+        "b": "Solo la conoce el CCN.",
+        "c": "Es reservada por razones de seguridad y solo pueden consultarla el CCN y los órganos de control interno.",
+        "d": "Será pública y accesible electrónicamente, y cada Administración facilitará la verificación de sus sellos."
+      },
+      "respuesta": "d",
+      "explicacion": "Incluye las características de los certificados y los prestadores que los expiden."
+    },
+    {
+      "pregunta": "En una actuación administrativa automatizada, debe establecerse previamente el órgano competente para, entre otras cuestiones:",
+      "opciones": {
+        "a": "La auditoría del sistema y de su código fuente, y el órgano responsable a efectos de impugnación.",
+        "b": "La aprobación del presupuesto de la sede.",
+        "c": "La designación del Delegado de Protección de Datos y del responsable de seguridad del sistema.",
+        "d": "La contratación del personal que vigile el funcionamiento del sistema y la aprobación de su presupuesto."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 41.2 L40: especificaciones, programación, mantenimiento, supervisión, control de calidad y auditoría."
+    },
+    {
+      "pregunta": "Según el artículo 21 del RD 203/2021, el acceso a un documento mediante su código seguro de verificación:",
+      "opciones": {
+        "a": "Es libre para cualquier ciudadano sin necesidad de código, a través del buscador de la sede.",
+        "b": "Estará restringido a quien tenga el código, y la verificación será directa y gratuita.",
+        "c": "Requiere el pago de una tasa.",
+        "d": "Solo puede hacerlo el órgano emisor, previa solicitud motivada del interesado o de un tercero."
+      },
+      "respuesta": "b",
+      "explicacion": "Salvo las excepciones de la normativa de transparencia y protección de datos."
+    },
+    {
+      "pregunta": "Según el artículo 43 de la Ley 40/2015, cuando la actuación de una Administración se realice por medios electrónicos, firmará:",
+      "opciones": {
+        "a": "Siempre el Ministro del Departamento o el titular del organismo, con su certificado cualificado.",
+        "b": "El titular del órgano o empleado público, con los sistemas de firma que fije cada Administración.",
+        "c": "Siempre un sello electrónico de órgano, sin intervención del titular ni de ningún empleado público.",
+        "d": "El ciudadano destinatario."
+      },
+      "respuesta": "b",
+      "explicacion": "El personal de la AGE se identifica según el nivel de seguridad del ENS y puede usar repositorios de identidades de empleados."
+    },
+    {
+      "pregunta": "Respecto a los certificados de empleado público con seudónimo, es correcto que:",
+      "opciones": {
+        "a": "Los pide la Subsecretaría o la dirección del organismo, la Administración custodia la identidad real y jueces y autoridades pueden pedir conocerla.",
+        "b": "Solo pueden usarse en el ámbito privado.",
+        "c": "Los solicita directamente el empleado a cualquier prestador cualificado, que custodia su identidad real y solo la revela con autorización judicial.",
+        "d": "Son anónimos y nadie puede conocer la identidad real del empleado, ni siquiera los jueces, para proteger su seguridad personal y familiar."
+      },
+      "respuesta": "a",
+      "explicacion": "Se usan para información clasificada, seguridad pública, defensa u otros casos de anonimato justificado."
+    },
+    {
+      "pregunta": "El servicio online de validación de certificados y firmas electrónicas de la AGE, basado en @firma, es:",
+      "opciones": {
+        "a": "VALIDe.",
+        "b": "AutoFirma.",
+        "c": "Port@firmas.",
+        "d": "eVisor."
+      },
+      "respuesta": "a",
+      "explicacion": "AutoFirma es el cliente de firma; Port@firmas, la firma del empleado en flujos de trabajo; eVisor genera copias auténticas en papel y justificantes."
+    },
+    {
+      "pregunta": "Según el artículo 9.3 de la Ley 39/2015, la aceptación de un sistema de identificación por parte de la AGE:",
+      "opciones": {
+        "a": "Obliga a las Comunidades Autónomas a aceptarlo sin posibilidad de prueba en contrario, pero no a las Entidades Locales.",
+        "b": "Solo surte efectos ante la AGE y sus organismos públicos, de modo que cada Comunidad Autónoma debe aceptarlo de forma expresa.",
+        "c": "Debe ratificarse por cada Entidad Local.",
+        "d": "Servirá para acreditar ante todas las Administraciones, salvo prueba en contrario, la identificación electrónica de los interesados."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 9.3 Ley 39/2015."
+    },
+    {
+      "pregunta": "Según el artículo 11.1 de la Ley 39/2015, con carácter general, para realizar cualquier actuación prevista en el procedimiento administrativo:",
+      "opciones": {
+        "a": "Será necesario un certificado de representante o la comparecencia personal en la oficina de asistencia.",
+        "b": "Será necesaria la comparecencia personal.",
+        "c": "Basta con que los interesados acrediten antes su identidad por cualquiera de los medios de identificación de la Ley.",
+        "d": "Será necesaria siempre la firma electrónica cualificada del interesado, además de su identificación previa por cualquier medio."
+      },
+      "respuesta": "c",
+      "explicacion": "La firma solo es obligatoria en los cinco supuestos del art. 11.2."
+    },
+    {
+      "pregunta": "Según el artículo 29 del RD 203/2021, la firma electrónica de un interesado:",
+      "opciones": {
+        "a": "Sustituye a cualquier otro dato identificativo que deba constar en el documento.",
+        "b": "Debe renovarse cada año.",
+        "c": "No exime de incluir en el documento los datos de identificación necesarios.",
+        "d": "Solo es válida si se realiza en presencia de un funcionario público habilitado."
+      },
+      "respuesta": "c",
+      "explicacion": "Los sistemas de firma deben permitir verificarla y vincularla con la identidad del firmante."
+    },
+    {
+      "pregunta": "Según el temario, la herramienta del CCN que es una plataforma de análisis avanzado de malware con sandbox automatizado, que integra MARTA y MARIA, es:",
+      "opciones": {
+        "a": "ÁNGELES.",
+        "b": "ATENEA.",
+        "c": "ELENA.",
+        "d": "ADA."
+      },
+      "respuesta": "d",
+      "explicacion": "ATENEA: desafíos de seguridad; ELENA: simulador de incidentes; ÁNGELES: formación."
+    },
+    {
+      "pregunta": "¿Qué pareja de herramientas del CCN se corresponde, respectivamente, con el borrado seguro de dispositivos y con la limpieza de metadatos de ficheros ofimáticos?",
+      "opciones": {
+        "a": "CLAUDIA y microCLAUDIA.",
+        "b": "OLVIDO y METAOLVIDO.",
+        "c": "INES e IRIS.",
+        "d": "LORETO y LUCIA."
+      },
+      "respuesta": "b",
+      "explicacion": "LORETO: nube; LUCIA: incidentes; CLAUDIA: endpoint; microCLAUDIA: ransomware; INES: informe del estado; IRIS: estado en tiempo real."
+    },
+    {
+      "pregunta": "La herramienta del CCN que ofrece el Entorno de Validación del ENS, con recursos, guías y herramientas para cumplirlo, es:",
+      "opciones": {
+        "a": "ELSA.",
+        "b": "EVENS.",
+        "c": "ENMA.",
+        "d": "CARLA."
+      },
+      "respuesta": "b",
+      "explicacion": "ENMA: visibilidad y control sobre la red; ELSA: superficie de exposición; CARLA: protección del dato (obsoleta)."
+    },
+    {
+      "pregunta": "El origen de las infraestructuras y servicios comunes de administración electrónica se sitúa, según el temario, en:",
+      "opciones": {
+        "a": "La CORA, creada por el Consejo de Ministros el 26-10-2012, cuyo informe de 2013 tenía 218 propuestas.",
+        "b": "La Ley 11/2007, de acceso electrónico de los ciudadanos a los Servicios Públicos, y su Reglamento de 2009.",
+        "c": "El Plan Avanza de 2006.",
+        "d": "El Plan de Digitalización de las AAPP 2021-2025, dentro del Plan de Recuperación, Transformación y Resiliencia."
+      },
+      "respuesta": "a",
+      "explicacion": "También el RD 806/2014 sobre gobernanza TIC y el Marco Regulador de la Declaración de Servicios Compartidos de la CETIC (2015)."
+    },
+    {
+      "pregunta": "Según el temario, la hora oficial que distribuye la Red SARA procede de:",
+      "opciones": {
+        "a": "El Real Instituto y Observatorio de la Armada, por NTP (hora.roa.es, Stratum 1).",
+        "b": "El Centro Español de Metrología, mediante NTP con servidores de Stratum 2.",
+        "c": "La Agencia Estatal de Meteorología, mediante el protocolo PTP sobre la Red SARA.",
+        "d": "El reloj atómico de la NASA."
+      },
+      "respuesta": "a",
+      "explicacion": "Conforme al art. 15 del ENI. TS@ ofrece el sellado de tiempo."
+    },
+    {
+      "pregunta": "El servicio transversal NubeSARA es:",
+      "opciones": {
+        "a": "Un sistema de videoconferencia.",
+        "b": "La red troncal europea de la Comisión que conecta los CPD de los Estados miembros con nubes públicas certificadas.",
+        "c": "Un servicio de correo electrónico unificado en la nube para todos los Ministerios, con almacenamiento compartido.",
+        "d": "Una nube híbrida (IaaS, con previsión de PaaS) en CPD propios y nubes públicas, con máquinas virtuales y contenedores."
+      },
+      "respuesta": "d",
+      "explicacion": "Correo gob.es: correo unificado; TESTA-ng: red europea; REÚNETE: videoconferencia."
+    },
+    {
+      "pregunta": "La Seguridad Gestionada de la AGE, servicio transversal, se presta a través de:",
+      "opciones": {
+        "a": "El INCIBE-CERT exclusivamente, como CERT de referencia para el sector público.",
+        "b": "El COCS (SOC de la AGE), dirigido por la AEAD con capacidades del CCN-CERT.",
+        "c": "La Guardia Civil.",
+        "d": "La AEPD, mediante su unidad de evaluación de brechas de seguridad de la AGE."
+      },
+      "respuesta": "b",
+      "explicacion": "Presta prevención, protección, detección y respuesta y complementa al SUT."
+    },
+    {
+      "pregunta": "El servicio común Autentica proporciona:",
+      "opciones": {
+        "a": "La identificación de los ciudadanos con claves concertadas en las sedes electrónicas de la AGE.",
+        "b": "La validación de los certificados electrónicos de los ciudadanos y el sellado de tiempo de documentos.",
+        "c": "Autenticación, autorización y Single Sign On de los empleados públicos en aplicaciones internas.",
+        "d": "El sellado de tiempo de los documentos."
+      },
+      "respuesta": "c",
+      "explicacion": "Cl@ve es para ciudadanos; @firma y VALIDe, validación; TS@, sellado de tiempo."
+    },
+    {
+      "pregunta": "El Sistema de Interconexión de Registros (SIR) permite el intercambio de asientos registrales entre Administraciones con cualquier aplicación certificada en:",
+      "opciones": {
+        "a": "ENS categoría ALTA.",
+        "b": "ISO 27001.",
+        "c": "eIDAS 2.0.",
+        "d": "SICRES 4.0."
+      },
+      "respuesta": "d",
+      "explicacion": "La NTI de SICRES 4 se aprobó en agosto de 2021."
+    },
+    {
+      "pregunta": "El servicio Habilit@ corresponde a:",
+      "opciones": {
+        "a": "El registro electrónico de apoderamientos de la AGE y de sus organismos públicos vinculados.",
+        "b": "La consulta de poderes notariales.",
+        "c": "La validación de colectivos profesionales habilitados para presentar documentos.",
+        "d": "El Registro de Funcionarios Habilitados para actuar por ciudadanos sin medios de firma."
+      },
+      "respuesta": "d",
+      "explicacion": "Apodera: apoderamientos; Representa: colectivos profesionales; Notaría: subsistencia de poderes notariales."
+    },
+    {
+      "pregunta": "¿Cuál es la diferencia entre SIA, DIR3 y DIRe?",
+      "opciones": {
+        "a": "Son tres versiones del mismo directorio de unidades orgánicas: SIA para la AGE, DIR3 para las CC. AA. y DIRe para las EE. LL.",
+        "b": "SIA y DIR3 son servicios transversales y DIRe no existe.",
+        "c": "SIA inventaría procedimientos y servicios; DIR3 es el directorio de unidades y oficinas; DIRe, el de identidades del sector privado.",
+        "d": "SIA es el directorio de unidades orgánicas; DIR3, el inventario de procedimientos; y DIRe, el directorio de empleados públicos."
+      },
+      "respuesta": "c",
+      "explicacion": "Son «sistemas de información transversales», que no deben confundirse con los 14 «servicios transversales»."
+    },
+    {
+      "pregunta": "El servicio transversal que gestiona el archivo definitivo de expedientes y documentos electrónicos en formato ENI es:",
+      "opciones": {
+        "a": "Archive.",
+        "b": "Acceda.",
+        "c": "InSiDe.",
+        "d": "CIRCABC."
+      },
+      "respuesta": "a",
+      "explicacion": "InSiDe gestiona la fase viva; Acceda es una solución de sede y tramitación; CIRCABC, trabajo colaborativo."
+    },
+    {
+      "pregunta": "El servicio transversal NEDAES se utiliza para:",
+      "opciones": {
+        "a": "La gestión de la nómina, integrada con el Registro Central de Personal.",
+        "b": "La consulta de la nómina por el propio empleado desde el portal Funciona.",
+        "c": "La gestión de los permisos, vacaciones e incidencias horarias del personal.",
+        "d": "El portal del empleado público."
+      },
+      "respuesta": "a",
+      "explicacion": "TRAMA: permisos e incidencias; ServiNómina: consulta de la nómina; FUNCIONA: portal del empleado."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 5 BIII - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, el lenguaje Java es:",
+      "opciones": {
+        "a": "De propósito general, de alto nivel, orientado a objetos, compilado e interpretado y fuertemente tipado.",
+        "b": "Un lenguaje de marcado.",
+        "c": "De bajo nivel, cercano al hardware, débilmente tipado y orientado a la programación de sistemas embebidos.",
+        "d": "Exclusivamente interpretado, de tipado dinámico y orientado a scripts de páginas web en el navegador."
+      },
+      "respuesta": "a",
+      "explicacion": "Se compila a bytecode que se interpreta en la JVM."
+    },
+    {
+      "pregunta": "La sintaxis de Java procede principalmente de:",
+      "opciones": {
+        "a": "C y C++.",
+        "b": "Visual Basic.",
+        "c": "Pascal.",
+        "d": "COBOL."
+      },
+      "respuesta": "a",
+      "explicacion": "El texto afirma que procede de Visual Basic, pero no es correcto."
+    },
+    {
+      "pregunta": "La característica introducida en Java 8 que permite escribir funciones anónimas es:",
+      "opciones": {
+        "a": "Los records y las clases selladas.",
+        "b": "Las expresiones lambda.",
+        "c": "La palabra clave var.",
+        "d": "Los módulos (JPMS)."
+      },
+      "respuesta": "b",
+      "explicacion": "Módulos: Java 9; var: Java 10; records: Java 16; virtual threads: Java 21."
+    },
+    {
+      "pregunta": "El fichero EAR:",
+      "opciones": {
+        "a": "Contiene una única aplicación web con su web.xml y se despliega en cualquier contenedor web.",
+        "b": "Es un ejecutable nativo de Windows.",
+        "c": "Agrupa varios módulos (WAR, ejb-jar y JAR) y se despliega en un servidor Java EE completo.",
+        "d": "Contiene solo clases y librerías Java SE y se ejecuta con el comando java -jar."
+      },
+      "respuesta": "c",
+      "explicacion": "Su descriptor es application.xml (estándar desde J2EE 1.3)."
+    },
+    {
+      "pregunta": "Según el temario, el formato JAR está basado en:",
+      "opciones": {
+        "a": "El formato 7z con el algoritmo LZMA.",
+        "b": "El formato ZIP, que comprime con DEFLATE.",
+        "c": "El formato RAR.",
+        "d": "El formato TAR sin compresión, como en Unix."
+      },
+      "respuesta": "b",
+      "explicacion": "El texto dice LZW, pero ZIP usa DEFLATE (LZ77 + Huffman)."
+    },
+    {
+      "pregunta": "Java Web Start permitía:",
+      "opciones": {
+        "a": "Ejecutar servlets y páginas JSP directamente en el navegador del cliente sin necesidad de servidor.",
+        "b": "Ejecutar una aplicación Java desde un enlace web, con actualizaciones incrementales y sandboxing.",
+        "c": "Compilar las aplicaciones Java a código nativo para ejecutarlas sin JVM desde la web.",
+        "d": "Crear bases de datos."
+      },
+      "respuesta": "b",
+      "explicacion": "Se basaba en JNLP y fue eliminado en Java 11."
+    },
+    {
+      "pregunta": "La compilación JIT (Just-In-Time) en Java:",
+      "opciones": {
+        "a": "La realiza el programador manualmente marcando los métodos críticos.",
+        "b": "Solo existe en .NET.",
+        "c": "Se realiza antes de ejecutar, generando un ejecutable nativo.",
+        "d": "La hace la propia JVM durante la ejecución con el código más usado."
+      },
+      "respuesta": "d",
+      "explicacion": "La JVM HotSpot aplica JIT."
+    },
+    {
+      "pregunta": "En JavaFX, la ventana principal de la aplicación se denomina:",
+      "opciones": {
+        "a": "Node.",
+        "b": "Stage.",
+        "c": "JFrame.",
+        "d": "Scene."
+      },
+      "respuesta": "b",
+      "explicacion": "Scene contiene los nodos gráficos; Node es la clase base; JFrame es de Swing."
+    },
+    {
+      "pregunta": "El formato FXML de JavaFX sirve para:",
+      "opciones": {
+        "a": "Definir servicios web SOAP.",
+        "b": "Definir en XML, de forma declarativa, la estructura visual, separada del código Java.",
+        "c": "Empaquetar aplicaciones web JavaFX con sus recursos y su descriptor de despliegue.",
+        "d": "Conectar las interfaces JavaFX con bases de datos mediante mapeos en XML."
+      },
+      "respuesta": "b",
+      "explicacion": "JavaFX también admite estilos con CSS."
+    },
+    {
+      "pregunta": "SWT (Standard Widget Toolkit) es una librería gráfica:",
+      "opciones": {
+        "a": "Creada por IBM para Eclipse, que usa componentes nativos y requiere librerías nativas por sistema.",
+        "b": "Que dibuja componentes ligeros independientes del sistema operativo, con Look and Feel intercambiable.",
+        "c": "Incluida en Java 1.0 junto con AWT, que usa componentes nativos y librerías del sistema operativo.",
+        "d": "Basada en scene graph y CSS."
+      },
+      "respuesta": "a",
+      "explicacion": "AWT es de Java 1.0; Swing dibuja componentes ligeros; JavaFX usa scene graph."
+    },
+    {
+      "pregunta": "El paquete java.lang:",
+      "opciones": {
+        "a": "Contiene JDBC.",
+        "b": "Contiene las clases fundamentales (Object, String, Math…) y se importa sola.",
+        "c": "Contiene las colecciones, como List y Map, y se importa de forma automática.",
+        "d": "Contiene las clases de entrada y salida, como File y los streams."
+      },
+      "respuesta": "b",
+      "explicacion": "Las colecciones están en java.util; la E/S, en java.io; JDBC, en java.sql."
+    },
+    {
+      "pregunta": "El driver JDBC de tipo I:",
+      "opciones": {
+        "a": "Usa un servidor intermedio que traduce las peticiones al protocolo del SGBD.",
+        "b": "Se ejecuta en el navegador.",
+        "c": "Es 100 % Java y usa directamente el protocolo nativo del SGBD, sin software adicional.",
+        "d": "Es un puente JDBC-ODBC que exige tener ODBC configurado en la máquina."
+      },
+      "respuesta": "d",
+      "explicacion": "Añade tres niveles de software."
+    },
+    {
+      "pregunta": "En JDBC, la interfaz que se usa para invocar procedimientos almacenados es:",
+      "opciones": {
+        "a": "DriverManager.",
+        "b": "ResultSet.",
+        "c": "CallableStatement.",
+        "d": "PreparedStatement."
+      },
+      "respuesta": "c",
+      "explicacion": "PreparedStatement es para sentencias parametrizadas; ResultSet, para los resultados; DriverManager es una clase."
+    },
+    {
+      "pregunta": "La API de Java para acceder a servicios de directorio y de nombres como LDAP o DNS es:",
+      "opciones": {
+        "a": "JNDI.",
+        "b": "JNI (Java Native Interface).",
+        "c": "JTA.",
+        "d": "JMS."
+      },
+      "respuesta": "a",
+      "explicacion": "Permite descubrir y buscar objetos por nombre."
+    },
+    {
+      "pregunta": "El paquete javax.crypto de Java proporciona:",
+      "opciones": {
+        "a": "Autenticación y autorización de usuarios mediante JAAS.",
+        "b": "Acceso a bases de datos.",
+        "c": "Gestión de certificados X.509 y de almacenes de claves exclusivamente.",
+        "d": "Cifrado y descifrado con algoritmos como AES, DES o RSA."
+      },
+      "respuesta": "d",
+      "explicacion": "JAAS está en javax.security.auth; los certificados, en java.security.cert."
+    },
+    {
+      "pregunta": "El patrón DAO (Data Access Object):",
+      "opciones": {
+        "a": "Es el controlador del patrón MVC, que recibe las peticiones del usuario y decide qué vista mostrar en cada caso.",
+        "b": "Es una librería gráfica.",
+        "c": "Crea una capa de acceso a datos con objetos que dan una vista orientada a objetos de una entidad y gestionan su persistencia.",
+        "d": "Es un tipo de EJB de entidad que representa una tabla de la base de datos y gestiona sus transacciones."
+      },
+      "respuesta": "c",
+      "explicacion": "Aísla la tecnología de persistencia del resto de la aplicación."
+    },
+    {
+      "pregunta": "El patrón MVC fue formulado por Trygve Reenskaug en Xerox PARC e implementado en:",
+      "opciones": {
+        "a": "Java 1.0.",
+        "b": "Simula 67.",
+        "c": "C++ de Stroustrup.",
+        "d": "Smalltalk-80."
+      },
+      "respuesta": "d",
+      "explicacion": "Muchas fuentes lo datan en 1979."
+    },
+    {
+      "pregunta": "Según la especificación Java EE, ¿cuál de los siguientes NO se considera componente web?",
+      "opciones": {
+        "a": "Las páginas JSP.",
+        "b": "Las páginas JSF.",
+        "c": "Los applets.",
+        "d": "Los servlets."
+      },
+      "respuesta": "c",
+      "explicacion": "Tampoco lo son los clientes web."
+    },
+    {
+      "pregunta": "Una página JSP se ejecuta en dos fases:",
+      "opciones": {
+        "a": "Se convierte en un EJB.",
+        "b": "Primero se ejecuta el código en el cliente y después se envía el resultado al servidor.",
+        "c": "Se interpreta directamente sin compilar, línea a línea, en cada petición recibida.",
+        "d": "Primero se genera y compila el código del servlet; después se carga la clase y se ejecuta."
+      },
+      "respuesta": "d",
+      "explicacion": "Su principal crítica es mezclar muchos lenguajes en la página."
+    },
+    {
+      "pregunta": "En JSP, el elemento <%= expresión %> sirve para:",
+      "opciones": {
+        "a": "Declarar variables o métodos de la clase del servlet.",
+        "b": "Dar instrucciones al contenedor sobre la generación del servlet.",
+        "c": "Evaluar la expresión e insertar el resultado en la página.",
+        "d": "Incluir una librería de etiquetas."
+      },
+      "respuesta": "c",
+      "explicacion": "<%! %> declara; <%@ %> son directivas; taglib incluye etiquetas."
+    },
+    {
+      "pregunta": "JSF (JavaServer Faces) es:",
+      "opciones": {
+        "a": "Un framework ORM.",
+        "b": "Una librería de acceso a datos por componentes, cuya implementación de referencia es Hibernate ORM.",
+        "c": "Un servidor de aplicaciones Java EE cuya implementación de referencia es GlassFish.",
+        "d": "Una especificación Java EE para interfaces web por componentes, cuya implementación de referencia es Mojarra."
+      },
+      "respuesta": "d",
+      "explicacion": "Apache MyFaces es otra implementación."
+    },
+    {
+      "pregunta": "Un session bean singleton:",
+      "opciones": {
+        "a": "Tiene una sola instancia por aplicación, compartida por todos los clientes en todo su ciclo de vida.",
+        "b": "No mantiene estado entre llamadas y se gestiona con un pool de instancias compartido.",
+        "c": "Procesa mensajes JMS.",
+        "d": "Tiene una instancia por cliente que mantiene su estado conversacional durante toda la sesión."
+      },
+      "respuesta": "a",
+      "explicacion": "Ejemplo: una lista de productos común cargada una vez."
+    },
+    {
+      "pregunta": "La API de Java EE que gestiona transacciones, incluidas las distribuidas en las que participan varios componentes, es:",
+      "opciones": {
+        "a": "JACC.",
+        "b": "JPA.",
+        "c": "JTA.",
+        "d": "JAF."
+      },
+      "respuesta": "c",
+      "explicacion": "JAF determina tipos MIME; JACC es un contrato de autorización."
+    },
+    {
+      "pregunta": "La API de Java EE que asocia clases Java a representaciones XML es:",
+      "opciones": {
+        "a": "JAXB.",
+        "b": "JAX-RS.",
+        "c": "SAAJ.",
+        "d": "StAX."
+      },
+      "respuesta": "a",
+      "explicacion": "JAX-RS: servicios REST; SAAJ: mensajes SOAP; StAX: procesamiento XML iterativo."
+    },
+    {
+      "pregunta": "El servidor de aplicaciones Java EE que fue la implementación de referencia oficial y hoy es un proyecto de la Eclipse Foundation es:",
+      "opciones": {
+        "a": "GlassFish.",
+        "b": "WebSphere.",
+        "c": "Tomcat.",
+        "d": "IIS."
+      },
+      "respuesta": "a",
+      "explicacion": "Payara es un fork de GlassFish."
+    },
+    {
+      "pregunta": "La característica principal de Spring Framework es:",
+      "opciones": {
+        "a": "Sustituir a la JVM.",
+        "b": "Ser una librería gráfica de escritorio basada en Swing.",
+        "c": "La inyección de dependencias (inversión de control).",
+        "d": "Ser un servidor de aplicaciones Java EE completo."
+      },
+      "respuesta": "c",
+      "explicacion": "Spring Boot facilita los microservicios con configuración mínima."
+    },
+    {
+      "pregunta": "MyBatis (antes iBATIS) se diferencia de Hibernate en que:",
+      "opciones": {
+        "a": "No es un ORM completo: mapea a objetos sentencias SQL escritas por el programador.",
+        "b": "Solo funciona con .NET y no permite escribir sentencias SQL personalizadas.",
+        "c": "Es un ORM completo que genera automáticamente todo el SQL a partir de las entidades.",
+        "d": "Es un contenedor web."
+      },
+      "respuesta": "a",
+      "explicacion": "Es un framework de persistencia de Apache."
+    },
+    {
+      "pregunta": "En el contexto de las aplicaciones .NET, una capa (layer) se diferencia de un tier en que:",
+      "opciones": {
+        "a": "El tier agrupa componentes por funcionalidad y es lógico, mientras que la layer es la capa física de ejecución.",
+        "b": "La layer agrupa componentes por funcionalidad y no tiene por qué ir en un solo servidor; el tier es la capa física.",
+        "c": "Son sinónimos que designan la capa física en la que se despliega cada grupo de componentes de la aplicación.",
+        "d": "La layer solo existe en Java."
+      },
+      "respuesta": "b",
+      "explicacion": "Una aplicación puede tener 3 layers en 1 tier."
+    },
+    {
+      "pregunta": "En .NET, el ensamblado (assembly) es:",
+      "opciones": {
+        "a": "Un fichero de configuración web en XML que define los módulos y recursos de la aplicación.",
+        "b": "La unidad de ejecución del CLR: agrupa módulos administrados y recursos con un manifiesto.",
+        "c": "Un tipo de servlet.",
+        "d": "Una tabla de una base de datos SQL Server mapeada a una clase mediante ADO.NET."
+      },
+      "respuesta": "b",
+      "explicacion": "Puede ser .exe o .dll en formato PE."
+    },
+    {
+      "pregunta": "En el acoplamiento por contenido:",
+      "opciones": {
+        "a": "Se pasan flags de control.",
+        "b": "Se pasan registros o estructuras completas aunque solo se use una parte.",
+        "c": "Los módulos se comunican solo mediante parámetros elementales, lo que es lo ideal.",
+        "d": "Un módulo referencia el interior de otro, lo que es totalmente inaceptable."
+      },
+      "respuesta": "d",
+      "explicacion": "Es el peor tipo de acoplamiento. El de datos es el más deseable."
+    }
+  ]
+}

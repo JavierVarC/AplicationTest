@@ -1,0 +1,335 @@
+{
+  "titulo": "CSS - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué selector tiene mayor especificidad?",
+      "opciones": {
+        "a": "body nav ul li a",
+        "b": "nav ul li a.activo",
+        "c": "#menu .activo a",
+        "d": ".menu .activo a:hover"
+      },
+      "respuesta": "c",
+      "explicacion": "Un selector de id pesa más que cualquier número de clases, pseudoclases o elementos: (1,1,1) frente a (0,3,1), (0,1,4) y (0,0,5)."
+    },
+    {
+      "pregunta": "Con box-sizing: content-box (valor por defecto), un elemento con width: 200px, padding: 10px y border: 5px ocupa en horizontal:",
+      "opciones": {
+        "a": "210 px.",
+        "b": "200 px.",
+        "c": "230 px.",
+        "d": "215 px."
+      },
+      "respuesta": "c",
+      "explicacion": "Se suman al ancho el relleno y el borde de ambos lados (200 + 20 + 10); con border-box ocuparía 200 px."
+    },
+    {
+      "pregunta": "La diferencia entre display: none y visibility: hidden es que:",
+      "opciones": {
+        "a": "visibility: hidden quita el elemento del flujo y display: none lo oculta pero conserva su espacio.",
+        "b": "display: none solo oculta el contenido de texto y deja visibles los bordes y el fondo del elemento.",
+        "c": "Son equivalentes, pero visibility: hidden solo funciona en elementos de bloque y no en los de línea.",
+        "d": "display: none quita el elemento del flujo y visibility: hidden lo oculta pero conserva su espacio."
+      },
+      "respuesta": "d",
+      "explicacion": "Con visibility: hidden el elemento sigue ocupando su hueco en la maquetación."
+    },
+    {
+      "pregunta": "Un elemento con position: absolute se posiciona respecto de:",
+      "opciones": {
+        "a": "La ventana del navegador, y no se mueve aunque el usuario desplace la página.",
+        "b": "Su elemento padre directo, aunque este no tenga ningún tipo de posición declarada.",
+        "c": "Su posición original en el flujo, que conserva el hueco que ocupaba el elemento.",
+        "d": "Su ancestro posicionado más cercano o, si no hay, el bloque contenedor inicial."
+      },
+      "respuesta": "d",
+      "explicacion": "Un ancestro posicionado es el que tiene position distinta de static; fixed se posiciona respecto a la ventana."
+    },
+    {
+      "pregunta": "position: sticky hace que un elemento:",
+      "opciones": {
+        "a": "Se pegue al elemento anterior del flujo y se mueva siempre junto con él.",
+        "b": "Se comporte como relativo hasta alcanzar un umbral de desplazamiento y luego quede fijo.",
+        "c": "Ignore la propiedad top y se coloque siempre en la parte inferior de la página.",
+        "d": "Quede fijo respecto a la ventana desde el principio de la carga, igual que position: fixed."
+      },
+      "respuesta": "b",
+      "explicacion": "Necesita un valor como top: 0 y queda limitado por su bloque contenedor."
+    },
+    {
+      "pregunta": "La propiedad z-index:",
+      "opciones": {
+        "a": "Solo afecta a elementos posicionados (o hijos de flex o grid) dentro de su contexto de apilamiento.",
+        "b": "Define el nivel de zoom con el que se muestra el elemento en las pantallas táctiles.",
+        "c": "Indica el orden de tabulación con el teclado entre los elementos interactivos de la página.",
+        "d": "Afecta a todos los elementos de la página, incluidos los de posición estática, de forma global y única."
+      },
+      "respuesta": "a",
+      "explicacion": "Un z-index muy alto no supera a elementos de otro contexto de apilamiento con mayor nivel."
+    },
+    {
+      "pregunta": "En un contenedor con display: flex y flex-direction: row, justify-content controla:",
+      "opciones": {
+        "a": "La alineación de los elementos en el eje transversal (vertical).",
+        "b": "La alineación de los elementos en el eje principal (horizontal).",
+        "c": "El orden en que aparecen los elementos hijos del contenedor flex.",
+        "d": "El tamaño mínimo que puede tener cada elemento hijo del contenedor."
+      },
+      "respuesta": "b",
+      "explicacion": "align-items controla el eje transversal; con flex-direction: column los ejes se intercambian."
+    },
+    {
+      "pregunta": "La declaración grid-template-columns: repeat(3, 1fr); crea:",
+      "opciones": {
+        "a": "Tres columnas que se reparten a partes iguales el espacio disponible.",
+        "b": "Tres columnas de 1 píxel de ancho que se repiten hasta llenar la fila.",
+        "c": "Tres filas de igual altura que ocupan todo el alto del contenedor grid.",
+        "d": "Una columna de 3 fracciones de ancho que se repite en cada fila nueva."
+      },
+      "respuesta": "a",
+      "explicacion": "La unidad fr representa una fracción del espacio libre del contenedor grid."
+    },
+    {
+      "pregunta": "La diferencia entre las unidades em y rem es que:",
+      "opciones": {
+        "a": "em es relativa al ancho de la ventana del navegador y rem, a la altura de la ventana del navegador.",
+        "b": "Son equivalentes y siempre valen 16 píxeles, sea cual sea la configuración del navegador del usuario.",
+        "c": "rem es relativa al tamaño de fuente del elemento (o del padre en font-size) y em, al del elemento raíz.",
+        "d": "em es relativa al tamaño de fuente del elemento (o del padre en font-size) y rem, al del elemento raíz."
+      },
+      "respuesta": "d",
+      "explicacion": "Las em se acumulan en elementos anidados; rem evita ese efecto. vw y vh son relativas a la ventana."
+    },
+    {
+      "pregunta": "La regla @media (max-width: 600px) { ... } aplica sus estilos:",
+      "opciones": {
+        "a": "Cuando el ancho del área de visualización es de 600 px o más.",
+        "b": "Solo en dispositivos móviles, sin importar el ancho de su pantalla.",
+        "c": "Solo cuando la página se imprime en papel de 600 píxeles de ancho.",
+        "d": "Cuando el ancho del área de visualización es de 600 px o menos."
+      },
+      "respuesta": "d",
+      "explicacion": "El enfoque mobile-first usa min-width para añadir estilos a medida que la pantalla crece."
+    },
+    {
+      "pregunta": "El selector li:nth-child(2n+1) selecciona:",
+      "opciones": {
+        "a": "El segundo elemento li y todos los que aparecen después de él.",
+        "b": "Los elementos li que ocupan posiciones pares entre todos sus hermanos.",
+        "c": "Los elementos li que ocupan posiciones impares entre sus hermanos.",
+        "d": "Solo el primer elemento li de cada lista ordenada o desordenada."
+      },
+      "respuesta": "c",
+      "explicacion": "Equivale a :nth-child(odd); 2n equivale a even. La cuenta empieza en 1."
+    },
+    {
+      "pregunta": "Para que un pseudoelemento ::before se muestre es necesario:",
+      "opciones": {
+        "a": "Añadir un elemento vacío en el código HTML justo antes del elemento.",
+        "b": "Declarar la propiedad content, aunque sea con una cadena vacía.",
+        "c": "Declarar display: block y una anchura fija en píxeles.",
+        "d": "Usarlo solo en elementos vacíos como img o input."
+      },
+      "respuesta": "b",
+      "explicacion": "Los elementos sustituidos como <img> o <input> no admiten ::before ni ::after."
+    },
+    {
+      "pregunta": "El selector div > p selecciona:",
+      "opciones": {
+        "a": "Los p que son hijos directos de un div.",
+        "b": "Los p descendientes de un div a cualquier nivel.",
+        "c": "Todos los p hermanos que siguen a un div.",
+        "d": "El primer p que aparece justo después de un div."
+      },
+      "respuesta": "a",
+      "explicacion": "div p selecciona descendientes; div + p, el hermano inmediato; div ~ p, todos los hermanos posteriores."
+    },
+    {
+      "pregunta": "El selector a[href^=\"https\"] selecciona los enlaces cuyo atributo href:",
+      "opciones": {
+        "a": "Empieza por https.",
+        "b": "Es exactamente igual a la cadena https.",
+        "c": "Termina en https.",
+        "d": "Contiene https en cualquier posición."
+      },
+      "respuesta": "a",
+      "explicacion": "$= comprueba el final, *= cualquier posición y = la igualdad exacta."
+    },
+    {
+      "pregunta": "Si dos reglas con la misma especificidad y el mismo origen se contradicen, se aplica:",
+      "opciones": {
+        "a": "La que tiene más propiedades.",
+        "b": "La que aparece en primer lugar.",
+        "c": "La que usa la unidad más precisa.",
+        "d": "La que aparece en último lugar."
+      },
+      "respuesta": "d",
+      "explicacion": "La cascada considera origen e importancia, después especificidad y, por último, el orden de aparición."
+    },
+    {
+      "pregunta": "¿Cuál de estas propiedades se hereda por defecto de padres a hijos?",
+      "opciones": {
+        "a": "color",
+        "b": "background-image",
+        "c": "border",
+        "d": "margin"
+      },
+      "respuesta": "a",
+      "explicacion": "Las propiedades de texto, como color, font-family o line-height, se heredan; las de caja, como border o margin, no."
+    },
+    {
+      "pregunta": "El colapso de márgenes (margin collapsing) consiste en que:",
+      "opciones": {
+        "a": "Los márgenes horizontales de los elementos en línea se suman al doble de su valor.",
+        "b": "Los márgenes verticales contiguos entre bloques se fusionan en el mayor de ellos.",
+        "c": "Los márgenes de un elemento flotante se anulan cuando el elemento tiene un borde.",
+        "d": "Los márgenes negativos se convierten automáticamente en márgenes de valor cero."
+      },
+      "respuesta": "b",
+      "explicacion": "No ocurre con los márgenes horizontales ni entre elementos de un contenedor flex o grid."
+    },
+    {
+      "pregunta": "La declaración margin: 10px 20px 5px; asigna:",
+      "opciones": {
+        "a": "10 px arriba y abajo, 20 px a la derecha y 5 px a la izquierda.",
+        "b": "10 px arriba, 20 px a izquierda y derecha y 5 px abajo.",
+        "c": "10 px a la izquierda, 20 px arriba y 5 px a la derecha y abajo.",
+        "d": "10 px arriba, 20 px a la derecha, 5 px abajo y 0 a la izquierda."
+      },
+      "respuesta": "b",
+      "explicacion": "Con tres valores: superior, horizontales e inferior. Con cuatro, el orden es el de las agujas del reloj: arriba, derecha, abajo, izquierda."
+    },
+    {
+      "pregunta": "Las propiedades personalizadas (variables) de CSS se declaran y se usan así:",
+      "opciones": {
+        "a": "var principal = #036; y color: principal(var);",
+        "b": "@principal: #036; y color: @principal;",
+        "c": "--principal: #036; y color: var(--principal);",
+        "d": "$principal: #036; y color: $principal;"
+      },
+      "respuesta": "c",
+      "explicacion": "Las variables de CSS se heredan y pueden cambiarse en tiempo de ejecución; $ y @ son sintaxis de Sass y Less."
+    },
+    {
+      "pregunta": "La diferencia entre transition y animation es que:",
+      "opciones": {
+        "a": "transition solo funciona con JavaScript y animation solo funciona con propiedades de color y fondo.",
+        "b": "Son sinónimos y la diferencia es solo de nombre entre las versiones antiguas y modernas de CSS.",
+        "c": "transition anima el cambio entre dos estados y animation sigue fotogramas clave definidos con @keyframes.",
+        "d": "animation anima el cambio entre dos estados y transition sigue fotogramas clave definidos con @keyframes."
+      },
+      "respuesta": "c",
+      "explicacion": "Una transición necesita un cambio de valor (por ejemplo, con :hover); una animación puede ejecutarse sola y repetirse."
+    },
+    {
+      "pregunta": "La propiedad clear: both aplicada a un elemento hace que:",
+      "opciones": {
+        "a": "Se eliminen todos los estilos heredados de los elementos padre del elemento.",
+        "b": "Se coloque debajo de todos los elementos flotantes anteriores, a izquierda y derecha.",
+        "c": "Se borren los márgenes y el relleno del elemento en sus dos lados horizontales, a izquierda y derecha.",
+        "d": "El elemento flote a la vez a izquierda y derecha, ocupando todo el ancho."
+      },
+      "respuesta": "b",
+      "explicacion": "Se usaba para contener flotantes; hoy suele preferirse display: flow-root o flexbox."
+    },
+    {
+      "pregunta": "Con overflow: auto, si el contenido no cabe en el elemento:",
+      "opciones": {
+        "a": "El elemento crece automáticamente hasta que cabe todo el contenido.",
+        "b": "Aparecen siempre las barras de desplazamiento, quepa o no el contenido.",
+        "c": "El contenido que sobra se recorta y no puede verse de ninguna forma.",
+        "d": "Aparecen barras de desplazamiento solo cuando son necesarias."
+      },
+      "respuesta": "d",
+      "explicacion": "hidden recorta, scroll muestra siempre las barras y visible (por defecto) deja desbordar el contenido."
+    },
+    {
+      "pregunta": "La función calc() permite:",
+      "opciones": {
+        "a": "Combinar unidades distintas en una expresión, como width: calc(100% - 2rem).",
+        "b": "Ejecutar código JavaScript dentro de una hoja de estilos para calcular valores.",
+        "c": "Convertir los colores hexadecimales a RGB y aplicar una transparencia calculada.",
+        "d": "Calcular la especificidad de un selector y mostrarla en la consola del navegador."
+      },
+      "respuesta": "a",
+      "explicacion": "Los operadores + y - deben ir rodeados de espacios."
+    },
+    {
+      "pregunta": "El selector :root representa:",
+      "opciones": {
+        "a": "El primer elemento hijo de cualquier contenedor de la página.",
+        "b": "El elemento que tiene el foco del teclado en cada momento.",
+        "c": "El elemento raíz del documento, que en HTML es <html>.",
+        "d": "El elemento <body> de la página, contenedor de todo el contenido."
+      },
+      "respuesta": "c",
+      "explicacion": "Se usa habitualmente para declarar variables globales de CSS, ya que tiene más especificidad que html."
+    },
+    {
+      "pregunta": "¿Cuál es la principal diferencia entre opacity: 0 y visibility: hidden?",
+      "opciones": {
+        "a": "Con visibility: hidden el elemento sigue respondiendo a clics; con opacity: 0 no.",
+        "b": "Con opacity: 0 el elemento sigue respondiendo a clics; con visibility: hidden no.",
+        "c": "Ninguna, porque los navegadores tratan las dos declaraciones de la misma forma.",
+        "d": "opacity: 0 quita el elemento del flujo y visibility: hidden conserva su espacio."
+      },
+      "respuesta": "b",
+      "explicacion": "Ambas conservan el espacio del elemento, pero el elemento transparente sigue siendo interactivo."
+    },
+    {
+      "pregunta": "La propiedad transform: translate(20px, 0):",
+      "opciones": {
+        "a": "Cambia el elemento de posición en el árbol del DOM de la página.",
+        "b": "Desplaza visualmente el elemento sin afectar a la maquetación de los demás.",
+        "c": "Traduce el texto del elemento al idioma indicado en el atributo lang.",
+        "d": "Desplaza el elemento y empuja a los elementos vecinos 20 píxeles a la derecha."
+      },
+      "respuesta": "b",
+      "explicacion": "Las transformaciones no alteran el flujo y suelen animarse de forma eficiente."
+    },
+    {
+      "pregunta": "Para que un elemento en línea, como <span>, acepte width y height sin dejar de fluir con el texto se usa:",
+      "opciones": {
+        "a": "display: inline-table-cell",
+        "b": "display: contents",
+        "c": "display: inline",
+        "d": "display: inline-block"
+      },
+      "respuesta": "d",
+      "explicacion": "Los elementos inline ignoran width, height y los márgenes verticales; inline-block los respeta."
+    },
+    {
+      "pregunta": "Una declaración marcada con !important:",
+      "opciones": {
+        "a": "Prevalece sobre las declaraciones normales, sea cual sea su especificidad.",
+        "b": "Tiene menos prioridad que los estilos del navegador por defecto.",
+        "c": "Se aplica solo si ninguna otra regla de la hoja declara la misma propiedad para él.",
+        "d": "Solo funciona dentro de los atributos style del propio HTML."
+      },
+      "respuesta": "a",
+      "explicacion": "Entre dos declaraciones !important se vuelve a aplicar la especificidad; conviene usarlo lo menos posible."
+    },
+    {
+      "pregunta": "La especificación de CSS desde CSS3:",
+      "opciones": {
+        "a": "La mantiene el WHATWG junto con HTML en un único estándar vivo para todo el navegador.",
+        "b": "Se publica como un único documento cada cinco años con todas las propiedades del lenguaje incluidas.",
+        "c": "Se divide en módulos independientes con su propio nivel de madurez, como Selectors Level 4.",
+        "d": "Está congelada desde 2011 y las novedades se añaden solo mediante prefijos de fabricante."
+      },
+      "respuesta": "c",
+      "explicacion": "El W3C (CSS Working Group) mantiene los módulos; no existe una única «CSS4»."
+    },
+    {
+      "pregunta": "La pseudoclase :focus-visible se diferencia de :focus en que:",
+      "opciones": {
+        "a": "Solo aplica el estilo cuando el navegador considera que debe mostrarse el foco, como al usar el teclado.",
+        "b": "Se aplica a cualquier elemento visible de la página, tenga o no el foco del teclado o del ratón.",
+        "c": "Solo se aplica a los enlaces ya visitados que además tienen el foco en ese momento concreto de la navegación.",
+        "d": "Se aplica al contenedor de un elemento enfocado, igual que la pseudoclase :focus-within."
+      },
+      "respuesta": "a",
+      "explicacion": "Permite quitar el contorno al hacer clic con el ratón sin perder la accesibilidad para quien usa el teclado."
+    }
+  ]
+}

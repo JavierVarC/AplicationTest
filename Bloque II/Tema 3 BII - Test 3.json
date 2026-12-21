@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 3 BII - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Un dato de tipo estructurado es:",
+      "opciones": {
+        "a": "Un dato que no se puede descomponer en otros más simples, como un entero o un carácter.",
+        "b": "Una dirección de memoria que apunta a otro dato del mismo o de distinto tipo.",
+        "c": "Una entidad con un solo identificador formada por datos de otro tipo, como una cadena o matriz.",
+        "d": "Un valor booleano."
+      },
+      "respuesta": "c",
+      "explicacion": "Un dato simple, en cambio, no se compone de otros."
+    },
+    {
+      "pregunta": "Una lista contigua se caracteriza por:",
+      "opciones": {
+        "a": "Guardarse en un vector del tamaño máximo, en el que el índice hace de puntero.",
+        "b": "Guardar cada nodo en posiciones dispersas de memoria unidas mediante punteros.",
+        "c": "No permitir añadir elementos.",
+        "d": "Ser una estructura no lineal."
+      },
+      "respuesta": "a",
+      "explicacion": "Es intermedia entre estática y dinámica."
+    },
+    {
+      "pregunta": "En un árbol, la altura es:",
+      "opciones": {
+        "a": "El número total de nodos.",
+        "b": "El máximo nivel del árbol.",
+        "c": "El número de hojas.",
+        "d": "El número de hijos de la raíz."
+      },
+      "respuesta": "b",
+      "explicacion": "El nivel es el número de arcos desde la raíz."
+    },
+    {
+      "pregunta": "La representación de un árbol como A(B, C(E, F), D(G)) corresponde a la forma de:",
+      "opciones": {
+        "a": "Anidación de paréntesis.",
+        "b": "Diagrama de Venn o de conjuntos.",
+        "c": "Notación indentada por niveles.",
+        "d": "Matriz de adyacencia."
+      },
+      "respuesta": "a",
+      "explicacion": "Otras formas: grafo, diagrama de Venn y notación indentada."
+    },
+    {
+      "pregunta": "En el árbol A(B(D, E), C(F)), siendo F hijo derecho de C, el recorrido en inorden es:",
+      "opciones": {
+        "a": "A, B, D, E, C, F.",
+        "b": "D, B, E, A, C, F.",
+        "c": "A, B, C, D, E, F.",
+        "d": "D, E, B, F, C, A."
+      },
+      "respuesta": "b",
+      "explicacion": "Izquierdo, raíz, derecho: D B E, luego A, y C sin hijo izquierdo seguido de F."
+    },
+    {
+      "pregunta": "Si el preorden de un árbol binario es A B D E C F y su inorden es D B E A C F, su postorden es:",
+      "opciones": {
+        "a": "D B E F C A.",
+        "b": "E D B F C A.",
+        "c": "A C F B E D.",
+        "d": "D E B F C A."
+      },
+      "respuesta": "d",
+      "explicacion": "La raíz A va al final; el subárbol izquierdo es B(D, E) y el derecho C con hijo derecho F."
+    },
+    {
+      "pregunta": "Dado el árbol binario de búsqueda con raíz 50, cuyo hijo izquierdo es 30 (con hijos 20 y 40) y cuyo hijo derecho es 70 (con hijos 60 y 80), su recorrido en anchura (por niveles) es:",
+      "opciones": {
+        "a": "20, 40, 30, 60, 80, 70, 50.",
+        "b": "20, 30, 40, 50, 60, 70, 80.",
+        "c": "50, 30, 20, 40, 70, 60, 80.",
+        "d": "50, 30, 70, 20, 40, 60, 80."
+      },
+      "respuesta": "d",
+      "explicacion": "Se visita nivel a nivel usando una cola."
+    },
+    {
+      "pregunta": "En el árbol de expresión de (a + b) * c, el recorrido en postorden es:",
+      "opciones": {
+        "a": "a b + c *.",
+        "b": "a + b * c.",
+        "c": "+ a b * c.",
+        "d": "* + a b c."
+      },
+      "respuesta": "a",
+      "explicacion": "Postorden = notación polaca inversa: la raíz (*) al final."
+    },
+    {
+      "pregunta": "Un grafo dirigido (dígrafo) es aquel en el que:",
+      "opciones": {
+        "a": "Todas las aristas tienen un peso.",
+        "b": "Las aristas están asociadas a una probabilidad.",
+        "c": "No existen ciclos.",
+        "d": "Las aristas tienen dirección."
+      },
+      "respuesta": "d",
+      "explicacion": "Ponderado: aristas con peso; aleatorio: con probabilidad."
+    },
+    {
+      "pregunta": "El problema del viajante, en el que ciudades se unen por carreteras con su distancia, se modela con un grafo:",
+      "opciones": {
+        "a": "Bipartito y no dirigido.",
+        "b": "Hipergrafo no dirigido.",
+        "c": "Regular de grado dos.",
+        "d": "Ponderado (etiquetado)."
+      },
+      "respuesta": "d",
+      "explicacion": "Las aristas tienen un peso o coste."
+    },
+    {
+      "pregunta": "Para comprobar si un grafo es conexo se pueden usar los recorridos:",
+      "opciones": {
+        "a": "BFS (en anchura) o DFS (en profundidad).",
+        "b": "Preorden e inorden exclusivamente.",
+        "c": "Quicksort y mergesort sobre los vértices.",
+        "d": "Búsqueda binaria sobre la matriz."
+      },
+      "respuesta": "a",
+      "explicacion": "Si desde un vértice se alcanzan todos, el grafo es conexo."
+    },
+    {
+      "pregunta": "La lista de adyacencia de un grafo:",
+      "opciones": {
+        "a": "Es la secuencia de los grados de los vértices, ordenada de mayor a menor grado.",
+        "b": "Es una matriz de vértices por aristas.",
+        "c": "Es una matriz n × n con un 1 por cada arista, adecuada para grafos densos.",
+        "d": "Asocia a cada vértice la lista de sus vecinos y ahorra memoria en grafos dispersos."
+      },
+      "respuesta": "d",
+      "explicacion": "La matriz de incidencia es vértices × aristas."
+    },
+    {
+      "pregunta": "El principio de invarianza establece que:",
+      "opciones": {
+        "a": "Dos implementaciones de un mismo algoritmo solo difieren en eficiencia en una constante.",
+        "b": "La complejidad de un algoritmo no depende del tamaño de la entrada, sino del lenguaje elegido.",
+        "c": "Todos los algoritmos de ordenación son O(n log n).",
+        "d": "Un algoritmo siempre produce el mismo resultado ante los mismos datos de entrada, sea cual sea su implementación."
+      },
+      "respuesta": "a",
+      "explicacion": "Que responda igual ante las mismas condiciones es el determinismo."
+    },
+    {
+      "pregunta": "Un bucle que se ejecuta n veces y contiene en su interior otro bucle de complejidad O(log n) tiene una complejidad:",
+      "opciones": {
+        "a": "O(log n).",
+        "b": "O(n + log n).",
+        "c": "O(n log n).",
+        "d": "O(n²)."
+      },
+      "respuesta": "c",
+      "explicacion": "Se multiplican las complejidades de los bucles anidados."
+    },
+    {
+      "pregunta": "La complejidad de una estructura de selección (if/else) es:",
+      "opciones": {
+        "a": "La suma de las complejidades de todas las ramas.",
+        "b": "La de la rama de menor complejidad, más la condición.",
+        "c": "La de la condición más la de la rama de mayor complejidad.",
+        "d": "Siempre O(1)."
+      },
+      "respuesta": "c",
+      "explicacion": "En una secuencia manda la mayor de las complejidades."
+    },
+    {
+      "pregunta": "El coste medio de la búsqueda secuencial sin centinela es:",
+      "opciones": {
+        "a": "(n + 1)/2 comparaciones, es decir, O(n).",
+        "b": "Una comparación.",
+        "c": "log₂ n comparaciones, es decir, O(log n).",
+        "d": "n² comparaciones, es decir, O(n²)."
+      },
+      "respuesta": "a",
+      "explicacion": "Mejor caso 1, peor caso n."
+    },
+    {
+      "pregunta": "El algoritmo quicksort fue creado por:",
+      "opciones": {
+        "a": "C. A. R. Hoare.",
+        "b": "Edsger Dijkstra.",
+        "c": "Donald Shell.",
+        "d": "John von Neumann."
+      },
+      "respuesta": "a",
+      "explicacion": "Shell creó el shellsort en 1959. A Von Neumann se atribuye el mergesort."
+    },
+    {
+      "pregunta": "Para evitar el peor caso de quicksort, la mejor elección práctica del pivote es:",
+      "opciones": {
+        "a": "Siempre el último elemento.",
+        "b": "La mediana de tres (por ejemplo, del primero, el central y el último).",
+        "c": "Siempre el primer elemento del vector, por ser el más sencillo de obtener.",
+        "d": "El elemento máximo del vector, para que la partición sea siempre equilibrada."
+      },
+      "respuesta": "b",
+      "explicacion": "El primer elemento da la peor partición si los datos ya están ordenados."
+    },
+    {
+      "pregunta": "Shellsort es una mejora del algoritmo de:",
+      "opciones": {
+        "a": "Selección, extrayendo el máximo de un montículo binario en cada paso.",
+        "b": "Inserción, comparando elementos separados por un salto que se reduce a 1.",
+        "c": "Burbuja, recorriendo el vector en ambos sentidos de forma alternativa.",
+        "d": "Mezcla, sin array auxiliar."
+      },
+      "respuesta": "b",
+      "explicacion": "Su complejidad depende de la secuencia de saltos."
+    },
+    {
+      "pregunta": "El algoritmo binsort ordena en O(n) cuando:",
+      "opciones": {
+        "a": "Se dispone de una pila auxiliar.",
+        "b": "Se elige bien el pivote, de modo que cada partición divide el vector en dos mitades.",
+        "c": "Las claves son enteros de 0 a N − 1 sin duplicados y cada elemento va directo a su posición.",
+        "d": "Los datos están casi ordenados y se comparan solo elementos adyacentes en cada pasada."
+      },
+      "respuesta": "c",
+      "explicacion": "Es un caso especial."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes algoritmos de ordenación NO es estable?",
+      "opciones": {
+        "a": "Burbuja.",
+        "b": "Mergesort.",
+        "c": "Inserción.",
+        "d": "Quicksort."
+      },
+      "respuesta": "d",
+      "explicacion": "Tampoco lo son selección, heapsort ni shellsort."
+    },
+    {
+      "pregunta": "El coste de un acceso a disco se compone de:",
+      "opciones": {
+        "a": "Tiempo de hashing y de ordenación.",
+        "b": "Tiempo de compilación, tiempo de ejecución y tiempo de enlace del programa.",
+        "c": "Únicamente el tiempo de transferencia de los bloques entre el disco y la memoria.",
+        "d": "Tiempo de búsqueda, tiempo de rotación (latencia) y tiempo de transferencia."
+      },
+      "respuesta": "d",
+      "explicacion": "El disco es el cuello de botella, que se mitiga con caché, striping y discos RAM."
+    },
+    {
+      "pregunta": "En un fichero ordenado (secuencial):",
+      "opciones": {
+        "a": "El acceso por clave es directo mediante hash.",
+        "b": "La búsqueda por el campo de ordenación puede ser binaria, pero insertar es caro porque hay que hacer hueco.",
+        "c": "La lectura en orden requiere una ordenación externa previa del fichero en cada acceso.",
+        "d": "Insertar al final es muy eficiente y la búsqueda por el campo de ordenación es siempre lineal."
+      },
+      "respuesta": "b",
+      "explicacion": "Se suele usar para construir índices."
+    },
+    {
+      "pregunta": "En la dispersión extensible:",
+      "opciones": {
+        "a": "No existe la posibilidad de colisión porque cada clave tiene asignado un bloque propio.",
+        "b": "Usa un directorio de 2^d entradas (profundidad global d) que apunta a bloques, y el fichero puede crecer.",
+        "c": "El espacio de direcciones es fijo y no puede ampliarse, lo que constituye su gran inconveniente.",
+        "d": "Los registros se guardan siempre en orden."
+      },
+      "respuesta": "b",
+      "explicacion": "El espacio fijo es el inconveniente de la dispersión estática."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es un método de resolución de colisiones en hashing?",
+      "opciones": {
+        "a": "Dispersión múltiple.",
+        "b": "Búsqueda binaria.",
+        "c": "Encadenamiento.",
+        "d": "Direccionamiento abierto."
+      },
+      "respuesta": "b",
+      "explicacion": "Direccionamiento abierto: siguiente posición libre; encadenamiento: lista de desbordamiento; múltiple: otra función."
+    },
+    {
+      "pregunta": "El formato SVG es:",
+      "opciones": {
+        "a": "Un formato de intercambio CAD de Autodesk.",
+        "b": "Un formato de mapa de bits comprimido con pérdida, como JPEG.",
+        "c": "Un formato de imagen vectorial basado en XML y definido por el W3C.",
+        "d": "El formato nativo de Photoshop."
+      },
+      "respuesta": "c",
+      "explicacion": "PSD es de Photoshop; DXF, el de intercambio CAD de Autodesk."
+    },
+    {
+      "pregunta": "El formato RAW de las cámaras fotográficas es:",
+      "opciones": {
+        "a": "Un formato comprimido con pérdida, como JPEG, pero con más color.",
+        "b": "Un negativo digital con los datos directos del sensor.",
+        "c": "Un formato de animación con capas y transparencias.",
+        "d": "Un formato vectorial."
+      },
+      "respuesta": "b",
+      "explicacion": "NEF es el RAW de Nikon; incluye datos Exif."
+    },
+    {
+      "pregunta": "El sistema de ficheros exFAT:",
+      "opciones": {
+        "a": "Es el sistema de ficheros resiliente de Windows Server, con integridad y copy-on-write.",
+        "b": "Sustituye a HFS+ en los equipos Apple.",
+        "c": "Está pensado para memorias flash y no tiene el límite de 4 GB por archivo de FAT32.",
+        "d": "Es el sistema de ficheros de Linux basado en extents y con journaling, sucesor de ext3."
+      },
+      "respuesta": "c",
+      "explicacion": "ext4 es de Linux; ReFS, de Windows Server; APFS sustituye a HFS+."
+    },
+    {
+      "pregunta": "El sistema de ficheros F2FS, creado por Samsung, está diseñado para:",
+      "opciones": {
+        "a": "Bases de datos Oracle.",
+        "b": "Clústeres de máquinas virtuales VMware con almacenamiento compartido.",
+        "c": "Almacenamiento basado en flash NAND (SSD, eMMC, tarjetas SD).",
+        "d": "Big Data distribuido sin punto único de fallo entre nodos."
+      },
+      "respuesta": "c",
+      "explicacion": "VMFS es de VMware; ACFS, de Oracle; Ceph, distribuido para Big Data."
+    },
+    {
+      "pregunta": "La técnica de journaling en un sistema de ficheros consiste en:",
+      "opciones": {
+        "a": "Anotar en un diario los cambios antes de hacerlos, para recuperar la coherencia tras un fallo.",
+        "b": "Comprimir automáticamente los ficheros modificados para reducir el espacio ocupado en el disco.",
+        "c": "Cifrar todos los datos del disco.",
+        "d": "Escribir siempre la nueva versión de los datos en otro lugar del disco y actualizar después los punteros."
+      },
+      "respuesta": "a",
+      "explicacion": "La tienen NTFS, ext3, ext4, ReiserFS, JFS o XFS. Lo otro es copy-on-write."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 1 BIII - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "El grupo ANSI/X3/SPARC, que definió la arquitectura de tres niveles de las bases de datos, se creó en:",
+      "opciones": {
+        "a": "1975.",
+        "b": "1984.",
+        "c": "1970.",
+        "d": "1972."
+      },
+      "respuesta": "d",
+      "explicacion": "Su informe provisional es de 1975."
+    },
+    {
+      "pregunta": "Un mismo esquema externo de la arquitectura ANSI/SPARC:",
+      "opciones": {
+        "a": "Solo puede usarlo un usuario, que no puede acceder a ningún otro esquema externo.",
+        "b": "Lo define cada usuario por sí mismo, sin intervención del SGBD ni del administrador.",
+        "c": "Puede compartirlo varios usuarios, y un usuario puede acceder a más de uno.",
+        "d": "Coincide siempre con el esquema interno."
+      },
+      "respuesta": "c",
+      "explicacion": "Distintas vistas externas pueden usar la misma descripción conceptual."
+    },
+    {
+      "pregunta": "Según el temario, el Modelo Conceptual de Datos se corresponde con el nivel conceptual y se obtiene aplicando:",
+      "opciones": {
+        "a": "El álgebra relacional.",
+        "b": "La normalización hasta 5FN.",
+        "c": "El modelo E/R de Peter Chen.",
+        "d": "El modelo jerárquico de IBM."
+      },
+      "respuesta": "c",
+      "explicacion": "El modelo E/R es una técnica de Métrica v3."
+    },
+    {
+      "pregunta": "Los elementos del modelo E/R son:",
+      "opciones": {
+        "a": "Nodos, aristas, pesos y caminos.",
+        "b": "Entidades, relaciones, atributos y restricciones.",
+        "c": "Clases, objetos, métodos, mensajes y herencia.",
+        "d": "Tablas, filas, columnas, índices y vistas."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo primero es terminología relacional; lo segundo, de objetos; lo tercero, de grafos."
+    },
+    {
+      "pregunta": "En el modelo E/R, un dominio es:",
+      "opciones": {
+        "a": "El número de entidades que participan en una relación concreta.",
+        "b": "El conjunto de posibles valores de una característica.",
+        "c": "El conjunto de entidades de la base de datos y sus relaciones.",
+        "d": "El nombre de la base de datos."
+      },
+      "respuesta": "b",
+      "explicacion": "Cada atributo se define sobre un dominio."
+    },
+    {
+      "pregunta": "En una tabla con los atributos (NIF, Nombre, Departamento, Teléfono), en la que un mismo NIF aparece con dos departamentos, ¿cuál de los siguientes conjuntos NO puede ser superclave?",
+      "opciones": {
+        "a": "(NIF).",
+        "b": "(NIF, Nombre, Departamento).",
+        "c": "(NIF, Departamento).",
+        "d": "(NIF, Nombre, Departamento, Teléfono)."
+      },
+      "respuesta": "a",
+      "explicacion": "Si un NIF se repite en dos tuplas, no las distingue por sí solo."
+    },
+    {
+      "pregunta": "Con dos claves candidatas, DNI y Pasaporte, que identifican a una persona, la clave primaria será:",
+      "opciones": {
+        "a": "Siempre el DNI, por ley.",
+        "b": "Ambas a la vez, obligatoriamente, como clave primaria compuesta.",
+        "c": "La que elija el diseñador; la otra pasa a ser clave alternativa.",
+        "d": "Ninguna: hay que crear una clave artificial autonumérica."
+      },
+      "respuesta": "c",
+      "explicacion": "La clave primaria es la candidata seleccionada por el diseñador."
+    },
+    {
+      "pregunta": "Un atributo simple es aquel que:",
+      "opciones": {
+        "a": "Solo admite valores numéricos o de fecha.",
+        "b": "No se puede descomponer en atributos más pequeños.",
+        "c": "Tiene un único dominio booleano de verdadero o falso.",
+        "d": "Es siempre clave primaria."
+      },
+      "respuesta": "b",
+      "explicacion": "El que se descompone es compuesto."
+    },
+    {
+      "pregunta": "Las restricciones semánticas de usuario del modelo E/R:",
+      "opciones": {
+        "a": "Las genera automáticamente el SGBD a partir de los tipos de datos de los atributos.",
+        "b": "Son inherentes al modelo, como los tipos de entidades y de relaciones, y no aportan semántica.",
+        "c": "Son propias del universo modelizado y aportan semántica sobre estados y transiciones prohibidos.",
+        "d": "Solo afectan al nivel interno."
+      },
+      "respuesta": "c",
+      "explicacion": "Las inherentes al modelo son las estructurales."
+    },
+    {
+      "pregunta": "La cardinalidad (1,n) junto a una entidad indica que:",
+      "opciones": {
+        "a": "Solo puede haber una ocurrencia de esta entidad asociada a cada una de la otra.",
+        "b": "No hay restricción alguna.",
+        "c": "La participación es opcional, de modo que puede no haber ninguna ocurrencia asociada.",
+        "d": "Cada ocurrencia de la otra entidad se asocia con al menos una y como máximo varias de esta."
+      },
+      "respuesta": "d",
+      "explicacion": "El primer valor es la cardinalidad mínima y el segundo, la máxima."
+    },
+    {
+      "pregunta": "En el E/R extendido, una jerarquía con solapamiento se representa con:",
+      "opciones": {
+        "a": "La letra d en el triángulo.",
+        "b": "Un círculo o una O en el triángulo.",
+        "c": "La letra U en el triángulo.",
+        "d": "Una doble línea hacia la superentidad."
+      },
+      "respuesta": "b",
+      "explicacion": "d: disjunta; U: unión por categorías; doble línea: total."
+    },
+    {
+      "pregunta": "Una jerarquía de unión por categorías es aquella en la que:",
+      "opciones": {
+        "a": "Todas las subentidades tienen exactamente los mismos atributos.",
+        "b": "Cada elemento está como mucho en una sola subentidad.",
+        "c": "Una subentidad agrupa elementos de varias superentidades.",
+        "d": "No hay herencia de atributos."
+      },
+      "respuesta": "c",
+      "explicacion": "Se representa con la letra U."
+    },
+    {
+      "pregunta": "En una jerarquía, la herencia significa que:",
+      "opciones": {
+        "a": "Cada subentidad hereda las relaciones y atributos de la superentidad.",
+        "b": "Las subentidades no pueden tener atributos propios distintos de los heredados.",
+        "c": "Las relaciones no se heredan.",
+        "d": "La superentidad hereda todos los atributos y relaciones de sus subentidades."
+      },
+      "respuesta": "a",
+      "explicacion": "Las subentidades pueden tener además atributos propios."
+    },
+    {
+      "pregunta": "La dependencia en existencia se da cuando:",
+      "opciones": {
+        "a": "La entidad débil no puede identificarse solo con sus propios atributos y necesita los de la fuerte.",
+        "b": "Un atributo no principal depende transitivamente de la clave primaria de la entidad.",
+        "c": "Las ocurrencias de la entidad débil no tienen sentido sin la de la entidad de la que dependen.",
+        "d": "Dos entidades fuertes se relacionan N:M."
+      },
+      "respuesta": "c",
+      "explicacion": "Ejemplo: al borrar un EMPLEADO, sus FAMILIARES dejan de tener sentido."
+    },
+    {
+      "pregunta": "Al pasar a tablas la relación N:M «ESTUDIANTE inscribe CURSO» con el atributo Fecha, la tabla INSCRIBE tendrá como clave primaria:",
+      "opciones": {
+        "a": "(Matrícula, Código, Fecha) obligatoriamente.",
+        "b": "(Matrícula, Código), y la Fecha será una columna más.",
+        "c": "Solo la Fecha, por ser el atributo propio de la relación.",
+        "d": "Solo la Matrícula del estudiante, como clave ajena."
+      },
+      "respuesta": "b",
+      "explicacion": "La clave es la concatenación de los identificadores, cada uno clave ajena."
+    },
+    {
+      "pregunta": "En una relación 1:1, la clave:",
+      "opciones": {
+        "a": "No puede propagarse.",
+        "b": "Se propaga obligatoriamente en ambas direcciones a la vez, para garantizar la integridad referencial.",
+        "c": "Siempre genera una tabla nueva cuya clave es la concatenación de ambos identificadores.",
+        "d": "Puede propagarse en cualquier dirección, analizando el caso para recoger más semántica y evitar nulos."
+      },
+      "respuesta": "d",
+      "explicacion": "Es un caso particular de la 1:N."
+    },
+    {
+      "pregunta": "En el modelo relacional, una tupla es:",
+      "opciones": {
+        "a": "Una columna de la tabla con su dominio.",
+        "b": "El conjunto de valores válidos de un atributo.",
+        "c": "Un conjunto ordenado de valores atómicos (una fila).",
+        "d": "El nombre de la relación y de todos sus atributos."
+      },
+      "respuesta": "c",
+      "explicacion": "La columna es el atributo; el conjunto de valores, el dominio."
+    },
+    {
+      "pregunta": "Una tabla de profesores tiene 4 columnas y 5 filas. Su grado y su cardinalidad son, respectivamente:",
+      "opciones": {
+        "a": "9 y 20.",
+        "b": "5 y 4.",
+        "c": "4 y 4.",
+        "d": "4 y 5."
+      },
+      "respuesta": "d",
+      "explicacion": "Grado = número de columnas; cardinalidad = número de filas."
+    },
+    {
+      "pregunta": "En la lógica trivaluada, el resultado de FALSE AND NULL es:",
+      "opciones": {
+        "a": "NULL.",
+        "b": "Error.",
+        "c": "TRUE.",
+        "d": "FALSE."
+      },
+      "respuesta": "d",
+      "explicacion": "FALSE AND cualquier cosa = FALSE."
+    },
+    {
+      "pregunta": "En la lógica trivaluada, el resultado de NULL = NULL es:",
+      "opciones": {
+        "a": "NULL.",
+        "b": "FALSE.",
+        "c": "TRUE.",
+        "d": "Error de sintaxis."
+      },
+      "respuesta": "a",
+      "explicacion": "Cualquier comparación con NULL da NULL, incluso entre dos nulos."
+    },
+    {
+      "pregunta": "Según el temario, los componentes de una base de datos relacional son:",
+      "opciones": {
+        "a": "Metadatos (catálogo), objetos (tablas, vistas, índices, secuencias) y reglas de integridad.",
+        "b": "Clases, objetos y métodos.",
+        "c": "Nodos, enlaces y punteros entre registros, organizados en conjuntos CODASYL.",
+        "d": "Esquema interno, ficheros, sectores y bloques del disco del servidor de bases de datos."
+      },
+      "respuesta": "a",
+      "explicacion": "Las reglas de integridad ayudan a definir el dominio de conocimiento almacenado."
+    },
+    {
+      "pregunta": "La restricción de integridad referencial establece que:",
+      "opciones": {
+        "a": "Los valores de todos los atributos deben ser atómicos e indivisibles.",
+        "b": "No puede haber tuplas repetidas.",
+        "c": "Ninguna tupla puede tener valores nulos en los atributos de su clave primaria.",
+        "d": "Si una tupla de R1 referencia a R2, debe referirse a una tupla que exista en R2."
+      },
+      "respuesta": "d",
+      "explicacion": "Se implementa con claves foráneas."
+    },
+    {
+      "pregunta": "La regla 3 de Codd establece:",
+      "opciones": {
+        "a": "El tratamiento sistemático de los nulos, sea cual sea el tipo de dato.",
+        "b": "La actualización de todas las vistas teóricamente actualizables.",
+        "c": "El acceso garantizado a cada dato mediante punteros físicos.",
+        "d": "La independencia de integridad."
+      },
+      "respuesta": "a",
+      "explicacion": "Los nulos representan la falta de información o información desconocida."
+    },
+    {
+      "pregunta": "Según la regla 9 de Codd, la independencia lógica de los datos se consigue habitualmente mediante:",
+      "opciones": {
+        "a": "Lenguajes de bajo nivel.",
+        "b": "Vistas.",
+        "c": "Particiones de disco.",
+        "d": "Índices."
+      },
+      "respuesta": "b",
+      "explicacion": "Es más compleja que la independencia física."
+    },
+    {
+      "pregunta": "La regla 11 de Codd (independencia de distribución) implica las transparencias de:",
+      "opciones": {
+        "a": "Localización, fragmentación y replicación.",
+        "b": "Hardware, software y red de comunicaciones.",
+        "c": "Cifrado, compresión e indexación de los datos.",
+        "d": "Usuario, grupo y rol."
+      },
+      "respuesta": "a",
+      "explicacion": "Se consulta igual si la base de datos está centralizada o distribuida."
+    },
+    {
+      "pregunta": "La dependencia funcional (NumeroPedido, Artículo) → Cantidad es completa porque:",
+      "opciones": {
+        "a": "La cantidad depende solo del artículo, cuyo precio determina la cantidad pedida.",
+        "b": "La cantidad depende del par, pero no de NumeroPedido ni de Artículo por separado.",
+        "c": "La cantidad no depende de ningún atributo.",
+        "d": "La cantidad depende solo del número de pedido, que determina el resto de atributos."
+      },
+      "respuesta": "b",
+      "explicacion": "La dependencia completa es la base de la 2FN."
+    },
+    {
+      "pregunta": "En una tabla con IDMatricula, Nombre, CréditosMatrícula e ImporteMatrícula, el importe depende de los créditos y estos de la matrícula. Esto es una dependencia:",
+      "opciones": {
+        "a": "Multivaluada, que impide que la tabla esté en 4FN.",
+        "b": "Funcional completa, propia de la 2FN, que no afecta a la 3FN.",
+        "c": "Trivial, que no afecta a la normalización.",
+        "d": "Transitiva, que impide que la tabla esté en 3FN."
+      },
+      "respuesta": "d",
+      "explicacion": "IDMatricula → CréditosMatrícula → ImporteMatrícula."
+    },
+    {
+      "pregunta": "Una tabla está en 4FN si está en 3FN y además:",
+      "opciones": {
+        "a": "Toda dependencia multivaluada no trivial la determina una clave candidata.",
+        "b": "No puede descomponerse en tablas más pequeñas sin pérdida de información.",
+        "c": "Todos los determinantes son claves candidatas.",
+        "d": "No tiene grupos repetitivos."
+      },
+      "respuesta": "a",
+      "explicacion": "Ejemplo de dependencia multivaluada: Ciudad →→ NombreAeropuerto."
+    },
+    {
+      "pregunta": "La sexta forma normal (6FN) está pensada especialmente para:",
+      "opciones": {
+        "a": "Eliminar los grupos repetitivos.",
+        "b": "Gestionar información temporal que cambia con el tiempo.",
+        "c": "Indexar las claves foráneas.",
+        "d": "Eliminar las dependencias transitivas y parciales de la clave."
+      },
+      "respuesta": "b",
+      "explicacion": "Una tabla está en 6FN si no puede descomponerse sin pérdida de información."
+    },
+    {
+      "pregunta": "La operación de división del álgebra relacional:",
+      "opciones": {
+        "a": "Es la única sin operador específico en el estándar SQL, por lo que se simula, por ejemplo, con un doble NOT EXISTS.",
+        "b": "Equivale al producto cartesiano.",
+        "c": "Es una de las seis operaciones fundamentales del álgebra relacional y SQL la implementa con el operador EXCEPT.",
+        "d": "Se implementa en SQL con la cláusula DIVIDE BY, introducida en el estándar SQL:1999 junto con las consultas recursivas."
+      },
+      "respuesta": "a",
+      "explicacion": "R / S devuelve los valores de x de R emparejados con todos los valores de y de S."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 2 BI - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "La norma que regula el Régimen Electoral General es la:",
+      "opciones": {
+        "a": "Ley Orgánica 5/1982, de 10 de febrero.",
+        "b": "Ley Orgánica 2/1979, de 3 de octubre.",
+        "c": "Ley Orgánica 3/1981, de 6 de abril.",
+        "d": "Ley Orgánica 5/1985, de 19 de junio."
+      },
+      "respuesta": "d",
+      "explicacion": "LOREG: LO 5/1985, de 19 de junio. La LO 2/1979 es la del Tribunal Constitucional y la LO 3/1981 la del Defensor del Pueblo."
+    },
+    {
+      "pregunta": "Según el artículo 68.4 de la Constitución, el mandato de los Diputados termina:",
+      "opciones": {
+        "a": "Con la toma de posesión de los nuevos Diputados.",
+        "b": "Cuatro años después de la constitución de la Cámara.",
+        "c": "Cuatro años después de su elección o el día de la disolución de la Cámara.",
+        "d": "Cinco años después de su elección o el día de la disolución de la Cámara."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 68.4 CE (y art. 69.6 para los Senadores)."
+    },
+    {
+      "pregunta": "Respecto al número total de Senadores, la Constitución:",
+      "opciones": {
+        "a": "Lo fija en cuatro por provincia y dos por isla, sin otros senadores designados.",
+        "b": "No fija una cifra total, porque los senadores autonómicos dependen de la población.",
+        "c": "Lo fija en 266 Senadores, de los que 208 son elegidos por sufragio universal.",
+        "d": "Fija un mínimo de 208 y un máximo de 266 Senadores en cada legislatura."
+      },
+      "respuesta": "b",
+      "explicacion": "La CE fija cuántos se eligen en cada circunscripción, pero los autonómicos (1 + 1 por millón) varían con la población. El esquema del tema da 208 + 58 = 266, cifra que no es necesario memorizar."
+    },
+    {
+      "pregunta": "Según el temario, la reforma del artículo 69.3 de la Constitución de 2026:",
+      "opciones": {
+        "a": "Atribuyó tres Senadores a Ibiza por considerarla isla mayor, como Gran Canaria, Mallorca y Tenerife.",
+        "b": "Hizo que Ibiza y Formentera elijan un Senador cada una, y los electos pasan de 208 a 209.",
+        "c": "Hizo que Ibiza y Formentera elijan dos Senadores cada una, de modo que los electos pasan de 208 a 210.",
+        "d": "Eliminó el Senador de Formentera, que pasó a integrarse en la circunscripción electoral de Mallorca."
+      },
+      "respuesta": "b",
+      "explicacion": "Antes la agrupación Ibiza-Formentera elegía un senador; desde la reforma (BOE 20-5-2026), cada isla elige uno. Surte efecto en las siguientes elecciones al Senado."
+    },
+    {
+      "pregunta": "La designación de los Senadores que corresponden a las Comunidades Autónomas se realiza:",
+      "opciones": {
+        "a": "Por la Asamblea legislativa o, en su defecto, por el órgano colegiado superior, asegurando una adecuada representación proporcional.",
+        "b": "Por el Presidente de la Comunidad Autónoma, oído el Consejo de Gobierno y los grupos parlamentarios de la Asamblea legislativa.",
+        "c": "Por el Gobierno de la Nación a propuesta de la Asamblea legislativa, asegurando la adecuada representación proporcional.",
+        "d": "Por sufragio universal directo de los ciudadanos de la Comunidad Autónoma, en la misma jornada que las elecciones generales."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 69.5 CE. Los senadores autonómicos no se eligen por sufragio directo, sino que los designa la Asamblea legislativa."
+    },
+    {
+      "pregunta": "¿Puede un Ministro ser al mismo tiempo Diputado del Congreso?",
+      "opciones": {
+        "a": "Sí, pero solo si renuncia a su asignación económica como Diputado mientras ejerza el cargo de Ministro.",
+        "b": "No, porque el artículo 67.1 prohíbe acumular el acta de Diputado con cualquier cargo ejecutivo del Estado.",
+        "c": "Sí, porque el artículo 70.1.b) exceptúa a los miembros del Gobierno de la incompatibilidad de los altos cargos.",
+        "d": "No, porque el artículo 70.1 declara incompatibles con el escaño a todos los altos cargos de la Administración del Estado."
+      },
+      "respuesta": "c",
+      "explicacion": "Los miembros del Gobierno sí pueden ser parlamentarios. El art. 67.1 solo prohíbe la doble acta de Cámara y la de Diputado con la de una Asamblea autonómica."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes supuestos figura expresamente en el artículo 70.1 de la Constitución como causa de inelegibilidad e incompatibilidad?",
+      "opciones": {
+        "a": "Ser miembro del Consejo de Ministros.",
+        "b": "Ser miembro de las Juntas Electorales.",
+        "c": "Ser alcalde de un municipio de más de 50.000 habitantes.",
+        "d": "Ser funcionario público en activo de cualquier Administración."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 70.1: TC, altos cargos (salvo el Gobierno), Defensor del Pueblo, magistrados, jueces y fiscales en activo, militares profesionales y miembros de las Fuerzas y Cuerpos de Seguridad y Policía en activo, y miembros de las Juntas Electorales."
+    },
+    {
+      "pregunta": "La autorización de la Cámara respectiva necesaria para inculpar o procesar a un Diputado o Senador recibe el nombre de:",
+      "opciones": {
+        "a": "Suplicatorio.",
+        "b": "Habeas corpus.",
+        "c": "Aforamiento.",
+        "d": "Inviolabilidad."
+      },
+      "respuesta": "a",
+      "explicacion": "El suplicatorio forma parte de la inmunidad (art. 71.2). El aforamiento es la competencia de la Sala de lo Penal del TS (art. 71.3)."
+    },
+    {
+      "pregunta": "Las sesiones extraordinarias de las Cámaras, según el artículo 73.2 de la Constitución:",
+      "opciones": {
+        "a": "Solo podrán celebrarse en los meses de enero y julio, fuera de los períodos ordinarios.",
+        "b": "Requieren la autorización del Rey y se clausuran en todo caso a los quince días de su apertura.",
+        "c": "Pueden tratar cualquier asunto que propongan los grupos parlamentarios durante su celebración.",
+        "d": "Se convocarán sobre un orden del día determinado y se clausurarán cuando este se agote."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 73.2 CE literal."
+    },
+    {
+      "pregunta": "Si una Cámara ha delegado en una Comisión Legislativa Permanente la aprobación de un proyecto de ley, el Pleno:",
+      "opciones": {
+        "a": "Podrá recabar en cualquier momento el debate y votación de dicho proyecto.",
+        "b": "Solo podrá recabarlo por mayoría de tres quintos de los miembros de la Cámara.",
+        "c": "Solo podrá recabarlo con el acuerdo expreso del Gobierno de la Nación.",
+        "d": "No podrá recabar el debate una vez acordada la delegación en la Comisión."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 75.2 CE in fine."
+    },
+    {
+      "pregunta": "Respecto a las Comisiones de investigación, el artículo 76.2 de la Constitución establece que:",
+      "opciones": {
+        "a": "La comparecencia es voluntaria para los particulares y obligatoria solo para los miembros del Gobierno.",
+        "b": "La negativa a comparecer será sancionada directamente por la Mesa de la Cámara sin necesidad de ley.",
+        "c": "Solo están obligados a comparecer los funcionarios públicos y las autoridades de la Administración.",
+        "d": "Será obligatorio comparecer a requerimiento de las Cámaras, y la ley regulará las sanciones por incumplimiento."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 76.2 CE literal."
+    },
+    {
+      "pregunta": "Expirado el mandato o en caso de disolución, las Diputaciones Permanentes seguirán ejerciendo sus funciones:",
+      "opciones": {
+        "a": "Hasta la celebración de las nuevas elecciones.",
+        "b": "Hasta la investidura del nuevo Presidente del Gobierno.",
+        "c": "Durante un plazo máximo de sesenta días.",
+        "d": "Hasta la constitución de las nuevas Cortes Generales."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 78.3 CE. Reunida la nueva Cámara, la Diputación Permanente dará cuenta de los asuntos tratados y de sus decisiones (art. 78.4)."
+    },
+    {
+      "pregunta": "Según el artículo 78.2 de la Constitución, las Diputaciones Permanentes estarán presididas por:",
+      "opciones": {
+        "a": "El Presidente de la Cámara respectiva.",
+        "b": "El portavoz del grupo parlamentario mayoritario.",
+        "c": "El Vicepresidente primero de la Cámara.",
+        "d": "El Diputado o Senador de mayor edad."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 78.2 CE."
+    },
+    {
+      "pregunta": "Para adoptar acuerdos, el artículo 79.1 de la Constitución exige que las Cámaras estén reunidas reglamentariamente y con asistencia de:",
+      "opciones": {
+        "a": "La totalidad de los miembros de la Mesa.",
+        "b": "Un tercio de sus miembros.",
+        "c": "Los tres quintos de sus miembros.",
+        "d": "La mayoría de sus miembros."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 79.1 CE: quórum de la mayoría de sus miembros. Los acuerdos se aprueban por mayoría de los presentes (79.2)."
+    },
+    {
+      "pregunta": "El artículo 79.3 de la Constitución establece que el voto de Senadores y Diputados es:",
+      "opciones": {
+        "a": "Secreto e indelegable.",
+        "b": "Personal e indelegable.",
+        "c": "Personal y delegable en el portavoz del grupo.",
+        "d": "Personal, pudiendo delegarse en caso de enfermedad grave."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 79.3 CE. Los Reglamentos admiten el voto telemático en supuestos tasados (maternidad o paternidad, enfermedad grave…), que sigue siendo personal."
+    },
+    {
+      "pregunta": "En cuanto a la naturaleza del Tribunal Constitucional, es correcto que:",
+      "opciones": {
+        "a": "Es la Sala de lo Constitucional del Tribunal Supremo, con jurisdicción en todo el territorio nacional.",
+        "b": "Forma parte del Poder Judicial, su órgano de gobierno es el Consejo General del Poder Judicial y tiene sede en Madrid.",
+        "c": "Es un órgano jurisdiccional independiente, sometido solo a la Constitución y a su ley orgánica, con sede en Madrid.",
+        "d": "Es un órgano político que resuelve según criterios de oportunidad y está sometido al control de las Cortes Generales."
+      },
+      "respuesta": "c",
+      "explicacion": "El TC es un órgano jurisdiccional, ajeno al Poder Judicial, instancia suprema en materia constitucional y con sede en Madrid."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes NO es causa de cese de los magistrados del Tribunal Constitucional según la LOTC?",
+      "opciones": {
+        "a": "Haber sido condenado por delito doloso mediante sentencia firme.",
+        "b": "La incompatibilidad sobrevenida con otro cargo o actividad.",
+        "c": "La renuncia aceptada por el Presidente del Tribunal Constitucional.",
+        "d": "La pérdida de la confianza del órgano que propuso su nombramiento."
+      },
+      "respuesta": "d",
+      "explicacion": "Causas de cese: renuncia, expiración del plazo, incapacidad, incompatibilidad sobrevenida, falta de diligencia, violación de la reserva y responsabilidad civil por dolo o condena por delito doloso o culpa grave. Son inamovibles."
+    },
+    {
+      "pregunta": "Según el artículo 159.5 de la Constitución, los miembros del Tribunal Constitucional serán:",
+      "opciones": {
+        "a": "Independientes e inamovibles en el ejercicio de su mandato.",
+        "b": "Inviolables e inmunes, aforados ante la Sala de lo Penal del Tribunal Supremo.",
+        "c": "Responsables ante el órgano que los propuso.",
+        "d": "Independientes, pero cesables por las Cortes Generales por mayoría absoluta."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 159.5 CE. Según la LOTC, tampoco pueden ser perseguidos por las opiniones expresadas en el ejercicio de sus funciones."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes NO es una atribución del Tribunal Constitucional según el artículo 2 de la LOTC?",
+      "opciones": {
+        "a": "Conocer de los conflictos en defensa de la autonomía local planteados por los entes locales.",
+        "b": "Conocer de los recursos de casación contra las sentencias del Tribunal Supremo.",
+        "c": "Conocer de los conflictos de atribuciones entre los órganos constitucionales del Estado.",
+        "d": "Declarar la constitucionalidad de los tratados internacionales antes de su ratificación."
+      },
+      "respuesta": "b",
+      "explicacion": "La casación corresponde al Tribunal Supremo. El TC conoce, entre otros, de los recursos y cuestiones de inconstitucionalidad, el amparo y los conflictos de competencia, entre órganos constitucionales y de autonomía local."
+    },
+    {
+      "pregunta": "El control previo de inconstitucionalidad que corresponde al Tribunal Constitucional según la LOTC recae sobre:",
+      "opciones": {
+        "a": "Los Presupuestos Generales del Estado antes de su aprobación.",
+        "b": "Todos los proyectos de ley orgánica antes de su votación final.",
+        "c": "Los Proyectos de Estatutos de Autonomía y de sus reformas.",
+        "d": "Los decretos-ley antes de su convalidación."
+      },
+      "respuesta": "c",
+      "explicacion": "El art. 79 LOTC prevé el recurso previo contra Proyectos de Estatutos y sus reformas. También existe el control previo de los tratados internacionales."
+    },
+    {
+      "pregunta": "El Pleno del Tribunal Constitucional puede recabar para sí el conocimiento de cualquier otro asunto que sea competencia del Tribunal a propuesta de:",
+      "opciones": {
+        "a": "Cualquiera de las Salas por mayoría.",
+        "b": "Cincuenta Diputados o cincuenta Senadores.",
+        "c": "Su Presidente o de tres Magistrados.",
+        "d": "El Gobierno o el Ministerio Fiscal."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 10 LOTC: el Pleno conoce de cualquier asunto que recabe para sí a propuesta del Presidente o de tres Magistrados."
+    },
+    {
+      "pregunta": "Las Secciones del Tribunal Constitucional están compuestas por:",
+      "opciones": {
+        "a": "Tres Magistrados, y se ocupan del despacho ordinario y de la admisión o inadmisión de los procesos.",
+        "b": "Cuatro Magistrados, y resuelven las cuestiones de inconstitucionalidad planteadas por los jueces.",
+        "c": "Tres Magistrados, y resuelven en única instancia los conflictos de competencia entre el Estado y las CCAA.",
+        "d": "Seis Magistrados, y resuelven todos los recursos de amparo que se interpongan ante el Tribunal."
+      },
+      "respuesta": "a",
+      "explicacion": "Organización: Pleno (12), dos Salas (6 cada una) y Secciones (3) para el despacho ordinario y la admisión."
+    },
+    {
+      "pregunta": "El presupuesto del Tribunal Constitucional:",
+      "opciones": {
+        "a": "Lo elabora el Pleno y es una sección independiente de los Presupuestos Generales del Estado.",
+        "b": "Lo aprueban las Cortes Generales en una ley específica distinta de los Presupuestos Generales.",
+        "c": "Forma parte del presupuesto del Consejo General del Poder Judicial como sección propia.",
+        "d": "Lo elabora el Ministerio de Justicia y se integra en su sección de los Presupuestos Generales."
+      },
+      "respuesta": "a",
+      "explicacion": "El Pleno elabora el presupuesto del Tribunal, que figura como sección independiente de los PGE."
+    },
+    {
+      "pregunta": "Según la LOTC, el plazo para interponer el recurso de inconstitucionalidad es, con carácter general, de:",
+      "opciones": {
+        "a": "Nueve meses desde la publicación de la ley, en todo caso.",
+        "b": "Seis meses desde la entrada en vigor de la ley impugnada.",
+        "c": "Tres meses desde la publicación de la ley o norma impugnada.",
+        "d": "Un mes desde la publicación de la ley o norma impugnada."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 33 LOTC: tres meses; puede ampliarse a nueve meses si hay negociación previa entre el Estado y una Comunidad Autónoma (art. 33.2)."
+    },
+    {
+      "pregunta": "Según la LOTC, el recurso de amparo contra violaciones de derechos con origen inmediato y directo en un acto u omisión de un órgano judicial debe interponerse en el plazo de:",
+      "opciones": {
+        "a": "Treinta días desde la notificación de la resolución recaída en el proceso.",
+        "b": "Tres meses desde que la resolución judicial que agota la vía sea firme.",
+        "c": "Veinte días desde la notificación de la resolución recaída en el proceso.",
+        "d": "Diez días hábiles desde la notificación de la resolución judicial firme."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 44 LOTC: 30 días contra actos judiciales. Contra actos del Gobierno o la Administración: 20 días tras agotar la vía judicial (art. 43). Contra actos sin valor de ley de las Cortes o Asambleas: 3 meses (art. 42)."
+    },
+    {
+      "pregunta": "Cuando el Tribunal Constitucional declara inconstitucional una norma con rango de ley interpretada por la jurisprudencia, según el artículo 161.1.a) de la Constitución:",
+      "opciones": {
+        "a": "Las sentencias firmes dictadas aplicando la norma deberán revisarse de oficio por los tribunales.",
+        "b": "La declaración no afecta a la jurisprudencia, que mantiene su valor de fuente del Derecho.",
+        "c": "Todas las sentencias dictadas aplicando esa norma quedarán anuladas de pleno derecho.",
+        "d": "Afectará a la jurisprudencia, pero las sentencias recaídas no perderán el valor de cosa juzgada."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 161.1.a CE in fine."
+    },
+    {
+      "pregunta": "Según el artículo 164.2 de la Constitución, cuando el Tribunal Constitucional declara inconstitucional parte de una ley:",
+      "opciones": {
+        "a": "Quedará derogada la ley en su totalidad, aunque el resto de sus preceptos sean constitucionales.",
+        "b": "Subsistirá la vigencia de la parte no afectada, salvo que el fallo disponga otra cosa.",
+        "c": "La parte no afectada deberá ser aprobada de nuevo por las Cortes Generales en el plazo de un año.",
+        "d": "La ley quedará suspendida en su totalidad hasta que las Cortes adapten su contenido al fallo."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 164.2 CE literal."
+    },
+    {
+      "pregunta": "En el procedimiento de elección del Defensor del Pueblo de la LO 3/1981, si en la primera propuesta no se alcanzan las mayorías exigidas, en la nueva propuesta basta con:",
+      "opciones": {
+        "a": "La mayoría absoluta de ambas Cámaras en sesión conjunta.",
+        "b": "La mayoría de tres quintos del Congreso y la mayoría absoluta del Senado.",
+        "c": "La mayoría de tres quintos del Congreso, sin intervención del Senado.",
+        "d": "La mayoría absoluta del Congreso y la mayoría simple del Senado."
+      },
+      "respuesta": "b",
+      "explicacion": "Primero se exigen 3/5 del Congreso y la ratificación por 3/5 del Senado en 20 días; si no, en un mes se hace nueva propuesta y bastan 3/5 del Congreso y la mayoría absoluta del Senado."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes NO es causa de cese del Defensor del Pueblo según la LO 3/1981?",
+      "opciones": {
+        "a": "Haber sido condenado por sentencia firme por delito doloso.",
+        "b": "La disolución anticipada de las Cortes Generales.",
+        "c": "Actuar con notoria negligencia en el cumplimiento de sus obligaciones.",
+        "d": "La renuncia."
+      },
+      "respuesta": "b",
+      "explicacion": "Causas de cese: renuncia, expiración del plazo, muerte o incapacidad sobrevenida, notoria negligencia y condena firme por delito doloso. Su mandato de cinco años es independiente de la legislatura."
+    },
+    {
+      "pregunta": "En el ejercicio de sus funciones, el Defensor del Pueblo:",
+      "opciones": {
+        "a": "Puede anular los actos administrativos contrarios a los derechos del Título I tras la tramitación de una queja.",
+        "b": "Puede imponer sanciones disciplinarias a las autoridades y funcionarios que no colaboren con su investigación.",
+        "c": "Puede formular advertencias, recomendaciones, recordatorios de deberes legales y sugerencias, que no son vinculantes.",
+        "d": "Puede suspender cautelarmente la ejecución de los actos administrativos mientras investiga la queja presentada."
+      },
+      "respuesta": "c",
+      "explicacion": "El Defensor supervisa, pero no es un órgano de la Administración y sus resoluciones no son actos administrativos ni vinculantes. Rinde cuentas a las Cortes en su informe anual."
+    }
+  ]
+}

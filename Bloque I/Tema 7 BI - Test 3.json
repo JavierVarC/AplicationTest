@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 7 BI - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Según el artículo 1 de la LOPDGDD, su objeto es:",
+      "opciones": {
+        "a": "Sustituir al RGPD en España.",
+        "b": "Adaptar el ordenamiento español al RGPD, completar sus disposiciones y garantizar los derechos digitales conforme al artículo 18.4 CE.",
+        "c": "Regular exclusivamente la videovigilancia, los sistemas de información crediticia y los derechos digitales de los trabajadores.",
+        "d": "Transponer la Directiva 95/46/CE al ordenamiento español y regular los ficheros de titularidad pública y privada."
+      },
+      "respuesta": "b",
+      "explicacion": "El RGPD derogó la Directiva 95/46/CE y es directamente aplicable; la LOPDGDD lo adapta y completa."
+    },
+    {
+      "pregunta": "Según el RGPD, el marcado de los datos de carácter personal conservados con el fin de limitar su tratamiento en el futuro se denomina:",
+      "opciones": {
+        "a": "Supresión condicionada de los datos.",
+        "b": "Limitación del tratamiento.",
+        "c": "Bloqueo de los datos.",
+        "d": "Seudonimización."
+      },
+      "respuesta": "b",
+      "explicacion": "Definición del art. 4.3 RGPD. El bloqueo del art. 32 LOPDGDD es una obligación distinta tras rectificar o suprimir."
+    },
+    {
+      "pregunta": "Según el RGPD, el tratamiento automatizado de datos para evaluar o predecir aspectos como el rendimiento profesional, la situación económica, la salud, las preferencias o la ubicación de una persona se denomina:",
+      "opciones": {
+        "a": "Observación sistemática.",
+        "b": "Decisión individual automatizada.",
+        "c": "Elaboración de perfiles.",
+        "d": "Tratamiento transfronterizo."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 4.4 RGPD."
+    },
+    {
+      "pregunta": "Según el artículo 27 del RGPD, cuando un responsable o encargado no está establecido en la Unión pero le es aplicable el Reglamento, debe designar:",
+      "opciones": {
+        "a": "Una autoridad de control principal.",
+        "b": "Por escrito, un representante establecido en la Unión.",
+        "c": "Un encargado del tratamiento en cada Estado miembro.",
+        "d": "Un DPD establecido en su país de origen."
+      },
+      "respuesta": "b",
+      "explicacion": "Salvo tratamiento ocasional y de bajo riesgo, o si se trata de autoridades públicas. Según la LOPDGDD (art. 30), el representante responde solidariamente."
+    },
+    {
+      "pregunta": "Según el principio de limitación de la finalidad (art. 5.1.b RGPD), el tratamiento ulterior de los datos con fines de archivo en interés público, investigación científica o histórica o fines estadísticos:",
+      "opciones": {
+        "a": "Requiere autorización previa de la autoridad de control.",
+        "b": "Requiere en todo caso un nuevo consentimiento del interesado.",
+        "c": "No se considerará incompatible con los fines iniciales.",
+        "d": "Está prohibido."
+      },
+      "respuesta": "c",
+      "explicacion": "Los datos deben recogerse con fines determinados, explícitos y legítimos y no tratarse después de forma incompatible."
+    },
+    {
+      "pregunta": "Según el artículo 4 de la LOPDGDD, el responsable NO será imputable de la inexactitud de los datos cuando, entre otros casos:",
+      "opciones": {
+        "a": "Los datos hubiesen sido obtenidos directamente del afectado.",
+        "b": "El responsable no haya designado un Delegado de Protección de Datos.",
+        "c": "Los datos tengan más de cinco años de antigüedad desde su recogida.",
+        "d": "El tratamiento se realice en papel."
+      },
+      "respuesta": "a",
+      "explicacion": "Tampoco si proceden de un mediador, de un registro público o se obtuvieron por portabilidad."
+    },
+    {
+      "pregunta": "Según el artículo 5 de la LOPDGDD, el deber de confidencialidad de los responsables, encargados y personas que intervengan en el tratamiento:",
+      "opciones": {
+        "a": "Se mantiene aunque haya finalizado la relación del obligado con el responsable o encargado.",
+        "b": "Finaliza al terminar la relación laboral o mercantil con el responsable o el encargado.",
+        "c": "Solo se aplica a las categorías especiales de datos y a los datos relativos a infracciones penales.",
+        "d": "Solo afecta al Delegado de Protección de Datos."
+      },
+      "respuesta": "a",
+      "explicacion": "Complementa el principio de integridad y confidencialidad del art. 5.1.f RGPD."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes es una excepción a la prohibición de tratar categorías especiales de datos según el artículo 9.2 del RGPD?",
+      "opciones": {
+        "a": "Que el responsable sea una gran empresa con un Delegado de Protección de Datos.",
+        "b": "Que se trate de datos que el interesado haya hecho manifiestamente públicos.",
+        "c": "Que el tratamiento sea necesario para el interés legítimo del responsable.",
+        "d": "Que los datos se traten en papel."
+      },
+      "respuesta": "b",
+      "explicacion": "Otras excepciones: consentimiento explícito, obligaciones laborales, intereses vitales, fundaciones y asociaciones respecto de sus miembros, reclamaciones, interés público esencial, salud y archivo o investigación."
+    },
+    {
+      "pregunta": "Según el artículo 10 de la LOPDGDD, los abogados y procuradores:",
+      "opciones": {
+        "a": "No pueden tratar datos penales en ningún caso.",
+        "b": "Pueden mantener un registro completo de condenas e infracciones penales de cualquier persona física.",
+        "c": "Necesitan autorización previa de la AEPD para tratar los datos penales que les faciliten sus clientes.",
+        "d": "Pueden tratar los datos penales que les faciliten sus clientes para el ejercicio de sus funciones."
+      },
+      "respuesta": "d",
+      "explicacion": "El registro completo de condenas penales solo puede llevarse bajo control de las autoridades públicas."
+    },
+    {
+      "pregunta": "Según el artículo 17 del RGPD, el derecho de supresión NO procede cuando el tratamiento sea necesario para:",
+      "opciones": {
+        "a": "Mejorar la experiencia de usuario de la web del responsable.",
+        "b": "Elaborar perfiles comerciales del interesado.",
+        "c": "Ejecutar acciones de mercadotecnia directa.",
+        "d": "Ejercer el derecho a la libertad de expresión e información."
+      },
+      "respuesta": "d",
+      "explicacion": "Tampoco procede para cumplir una obligación legal o misión de interés público, por razones de salud pública, con fines de archivo o investigación, o para reclamaciones."
+    },
+    {
+      "pregunta": "Según el artículo 19 del RGPD, el responsable comunicará cualquier rectificación o supresión de datos o limitación del tratamiento:",
+      "opciones": {
+        "a": "A cada destinatario al que se hayan comunicado los datos, salvo imposibilidad o esfuerzo desproporcionado.",
+        "b": "Exclusivamente a la autoridad de control, que se encarga de trasladarla a los destinatarios afectados.",
+        "c": "A ningún destinatario, al tratarse de una relación exclusiva entre el responsable y el interesado.",
+        "d": "Solo al encargado del tratamiento."
+      },
+      "respuesta": "a",
+      "explicacion": "Es la obligación de notificación del art. 19 RGPD."
+    },
+    {
+      "pregunta": "Según el artículo 20 del RGPD, en el ejercicio del derecho a la portabilidad, el interesado tiene derecho a recibir sus datos:",
+      "opciones": {
+        "a": "En formato estructurado, de uso común y lectura mecánica, y a transmitirlos a otro responsable, directamente si es posible.",
+        "b": "En papel, firmado por el responsable, y a exigir que este los transmita a otro responsable en el plazo de un mes.",
+        "c": "Solo mediante comparecencia personal en las oficinas del responsable.",
+        "d": "En el formato propietario del sistema del responsable, que deberá facilitar gratuitamente el software necesario para leerlos."
+      },
+      "respuesta": "a",
+      "explicacion": "La portabilidad en redes sociales se regula también en el art. 95 LOPDGDD."
+    },
+    {
+      "pregunta": "El derecho de oposición por motivos relacionados con la situación particular del interesado, frente a un tratamiento basado en el interés legítimo, implica que el responsable dejará de tratar los datos:",
+      "opciones": {
+        "a": "Salvo que acredite motivos legítimos imperiosos que prevalezcan sobre los del interesado, o para formular, ejercer o defender reclamaciones.",
+        "b": "En todo caso y sin excepción alguna, del mismo modo que ocurre cuando el tratamiento de los datos tiene fines de mercadotecnia directa.",
+        "c": "Solo si la AEPD lo ordena.",
+        "d": "Solo si el interesado acredita un daño económico o moral, salvo que el responsable demuestre un interés legítimo superior."
+      },
+      "respuesta": "a",
+      "explicacion": "La oposición es absoluta solo frente a la mercadotecnia directa."
+    },
+    {
+      "pregunta": "Según el artículo 30 del RGPD, ¿cuál de los siguientes contenidos debe figurar en el registro de actividades de tratamiento del responsable?",
+      "opciones": {
+        "a": "El nombre y los datos de contacto de cada uno de los interesados afectados por el tratamiento.",
+        "b": "Las contraseñas de acceso a los sistemas de información y la facturación anual del responsable del tratamiento de los datos.",
+        "c": "Los fines del tratamiento y, cuando sea posible, los plazos previstos para suprimir las distintas categorías de datos.",
+        "d": "La facturación anual del responsable."
+      },
+      "respuesta": "c",
+      "explicacion": "También: identificación del responsable y del DPD, categorías de interesados, datos y destinatarios, transferencias internacionales y, si es posible, las medidas de seguridad."
+    },
+    {
+      "pregunta": "Según el artículo 31.2 de la LOPDGDD, los sujetos del artículo 77.1 (Administraciones y entidades del sector público) deben:",
+      "opciones": {
+        "a": "Solicitar autorización previa a la AEPD para cada tratamiento.",
+        "b": "Inscribir sus ficheros en el Registro General de Protección de Datos de la AEPD antes de iniciar el tratamiento.",
+        "c": "Publicar los datos personales que tratan en el Portal de la Transparencia, con su base legal y su finalidad.",
+        "d": "Publicar un inventario de sus actividades de tratamiento, accesible por medios electrónicos, con su base legal."
+      },
+      "respuesta": "d",
+      "explicacion": "Además, la LOPDGDD obliga a comunicar al DPD los cambios en el registro."
+    },
+    {
+      "pregunta": "Según el artículo 33 del RGPD, cuando el encargado del tratamiento tenga conocimiento de una violación de la seguridad:",
+      "opciones": {
+        "a": "Notificará sin dilación indebida al responsable del tratamiento.",
+        "b": "No tiene ninguna obligación al respecto.",
+        "c": "Informará directamente a los interesados.",
+        "d": "Notificará directamente a la autoridad de control en 72 horas, sin informar al responsable."
+      },
+      "respuesta": "a",
+      "explicacion": "Quien notifica a la autoridad de control es el responsable, que además documenta toda brecha."
+    },
+    {
+      "pregunta": "Según el artículo 28 de la LOPDGDD, ¿cuál de los siguientes supuestos se considera de mayor riesgo a efectos de las medidas de responsabilidad activa?",
+      "opciones": {
+        "a": "El tratamiento de datos anonimizados con fines estadísticos.",
+        "b": "El tratamiento de datos de contacto de empresarios individuales y profesionales liberales con fines comerciales.",
+        "c": "El tratamiento de datos de grupos especialmente vulnerables, en particular menores y personas con discapacidad.",
+        "d": "El tratamiento de datos de clientes de una pequeña tienda con fines de facturación y de gestión contable."
+      },
+      "respuesta": "c",
+      "explicacion": "Otros: discriminación, usurpación de identidad, pérdidas financieras, categorías especiales no incidentales, perfiles, tratamiento masivo y transferencias habituales a países sin nivel adecuado."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes es una función del Delegado de Protección de Datos según el artículo 39 del RGPD?",
+      "opciones": {
+        "a": "Imponer sanciones disciplinarias a los empleados que incumplan el RGPD en la organización.",
+        "b": "Realizar personalmente la evaluación de impacto en sustitución del responsable del tratamiento.",
+        "c": "Decidir los fines y medios del tratamiento.",
+        "d": "Asesorar, si se le solicita, sobre la evaluación de impacto y supervisar su aplicación."
+      },
+      "respuesta": "d",
+      "explicacion": "Funciones: informar y asesorar, supervisar el cumplimiento, asesorar sobre la EIPD, cooperar con la autoridad de control y actuar como su punto de contacto."
+    },
+    {
+      "pregunta": "Según el artículo 37 del RGPD y el 35 de la LOPDGDD, el Delegado de Protección de Datos:",
+      "opciones": {
+        "a": "Debe ser licenciado o graduado en Derecho, estar certificado obligatoriamente y puede actuar mediante un contrato de servicios externo.",
+        "b": "Solo puede ser una persona física con dedicación exclusiva.",
+        "c": "Puede ser persona física o jurídica, de la plantilla o externo por contrato de servicios, y su certificación por el esquema de la AEPD es voluntaria.",
+        "d": "Debe ser siempre un funcionario o empleado de la plantilla del responsable, y su certificación conforme al esquema de la AEPD es obligatoria."
+      },
+      "respuesta": "c",
+      "explicacion": "Se designa por sus cualidades profesionales; un grupo empresarial puede nombrar un único DPD."
+    },
+    {
+      "pregunta": "Según el artículo 52 del RGPD, los miembros de las autoridades de control:",
+      "opciones": {
+        "a": "Pueden recibir instrucciones del Gobierno en materia sancionadora, aunque actúan con independencia en el resto de funciones.",
+        "b": "Son elegidos por el Comité Europeo de Protección de Datos.",
+        "c": "Actúan con total independencia y solo pueden ser destituidos por conducta irregular grave o si dejan de cumplir las condiciones.",
+        "d": "Dependen jerárquicamente del Ministro competente, que puede destituirlos por pérdida de confianza en cualquier momento."
+      },
+      "respuesta": "c",
+      "explicacion": "Los nombra el Parlamento, el Gobierno, el Jefe del Estado o un organismo independiente, mediante un procedimiento transparente."
+    },
+    {
+      "pregunta": "Según el artículo 48 de la LOPDGDD, el Adjunto de la AEPD puede recibir delegaciones de la Presidencia:",
+      "opciones": {
+        "a": "Solo en materia de relaciones internacionales y cooperación.",
+        "b": "Salvo en los procedimientos sancionadores del Título VIII.",
+        "c": "En cualquier materia, sin excepción alguna.",
+        "d": "Solo en los procedimientos sancionadores."
+      },
+      "respuesta": "b",
+      "explicacion": "En ausencia, vacante o abstención de la Presidencia, las competencias del Título VIII las asume el titular del órgano de inspección."
+    },
+    {
+      "pregunta": "Según el temario, la ratificación por el Congreso de la Presidencia y del Adjunto de la AEPD corresponde a:",
+      "opciones": {
+        "a": "El Pleno del Congreso por mayoría absoluta en primera votación o por mayoría simple en segunda, sin requisito de grupos.",
+        "b": "Las Cortes Generales en sesión conjunta, por mayoría de dos tercios en primera votación o tres quintos en la segunda.",
+        "c": "La Comisión de Justicia, por tres quintos en primera votación o mayoría absoluta en segunda, con apoyo de al menos dos grupos.",
+        "d": "La Comisión Constitucional por mayoría simple."
+      },
+      "respuesta": "c",
+      "explicacion": "Procedimiento del art. 48: convocatoria pública en el BOE, comité de selección, propuesta del Gobierno, audiencia y ratificación en la Comisión de Justicia y real decreto."
+    },
+    {
+      "pregunta": "Según el artículo 57 de la LOPDGDD, las autoridades autonómicas de protección de datos pueden ejercer sus funciones sobre:",
+      "opciones": {
+        "a": "Los tratamientos de la AGE en su territorio.",
+        "b": "Todos los tratamientos realizados en el territorio de su Comunidad, ya sean de titularidad pública o privada.",
+        "c": "Exclusivamente los tratamientos de los Parlamentos autonómicos y de los órganos estatutarios de su Comunidad.",
+        "d": "Los tratamientos de las entidades del sector público de su Comunidad Autónoma y de sus entidades locales."
+      },
+      "respuesta": "d",
+      "explicacion": "Existen en Cataluña, País Vasco y Andalucía. En el resto, la competencia corresponde a la AEPD."
+    },
+    {
+      "pregunta": "Según el artículo 78 de la LOPDGDD, una sanción de 250.000 euros prescribe a los:",
+      "opciones": {
+        "a": "Cinco años.",
+        "b": "Un año.",
+        "c": "Tres años.",
+        "d": "Dos años."
+      },
+      "respuesta": "d",
+      "explicacion": "40.001 a 300.000 € → 2 años. Más de 300.000 € → 3 años. Hasta 40.000 € → 1 año."
+    },
+    {
+      "pregunta": "Según el RGPD, el incumplimiento de una resolución o de una limitación temporal o definitiva del tratamiento ordenada por la autoridad de control se sanciona con multa de hasta:",
+      "opciones": {
+        "a": "10.000.000 euros o el 2 % del volumen de negocio total anual global.",
+        "b": "20.000.000 euros o el 4 % del volumen de negocio total anual global.",
+        "c": "300.000 euros.",
+        "d": "40.000 euros."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 83.5.e y 83.6 RGPD."
+    },
+    {
+      "pregunta": "El derecho de los trabajadores a la intimidad frente al uso de dispositivos de videovigilancia y de grabación de sonidos en el lugar de trabajo (art. 89 LOPDGDD) implica que:",
+      "opciones": {
+        "a": "En ningún caso se admitirán sistemas de grabación de sonidos ni de videovigilancia en vestuarios, aseos, comedores y análogos.",
+        "b": "Basta la autorización del comité de empresa para instalar cámaras en los aseos y vestuarios cuando existan sospechas fundadas de hurto.",
+        "c": "La videovigilancia está prohibida en todo caso en el ámbito laboral.",
+        "d": "La grabación de sonidos es libre en todo el centro de trabajo, incluidos vestuarios y comedores, si se informa previamente a los trabajadores."
+      },
+      "respuesta": "a",
+      "explicacion": "Si se capta un ilícito flagrante, basta el cartel informativo del art. 22.4; el sonido solo se admite ante riesgos relevantes para la seguridad."
+    },
+    {
+      "pregunta": "El testamento digital del artículo 96 de la LOPDGDD permite que, salvo prohibición del fallecido o de la ley:",
+      "opciones": {
+        "a": "Que los prestadores eliminen automáticamente los perfiles del fallecido tras un año de inactividad, sin necesidad de intervención de los herederos.",
+        "b": "Que las personas vinculadas al fallecido y sus herederos accedan a sus contenidos y gestionen sus perfiles, decidiendo mantenerlos o eliminarlos.",
+        "c": "Que la AEPD gestione de oficio los perfiles en redes sociales de los fallecidos y decida su mantenimiento o eliminación.",
+        "d": "Solo el albacea acceda a los contenidos, con exclusión de los herederos."
+      },
+      "respuesta": "b",
+      "explicacion": "También el albacea o la persona designada; en el caso de menores, sus representantes o el Ministerio Fiscal."
+    },
+    {
+      "pregunta": "Según el artículo 94 de la LOPDGDD, los datos que el usuario hubiera facilitado a una red social durante su minoría de edad:",
+      "opciones": {
+        "a": "Se suprimirán automáticamente al cumplir los 18 años.",
+        "b": "No podrán suprimirse si ya se han hecho públicos o se han compartido con otros usuarios.",
+        "c": "Solo podrán suprimirse si son inexactos o han dejado de ser necesarios para sus fines.",
+        "d": "Se suprimirán a su simple solicitud, sin que deban concurrir otras circunstancias."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 94.3 LOPDGDD (derecho al olvido en redes sociales y servicios equivalentes)."
+    },
+    {
+      "pregunta": "Según la disposición adicional primera de la LOPDGDD, las medidas de seguridad de los tratamientos del sector público son las del:",
+      "opciones": {
+        "a": "Esquema Nacional de Interoperabilidad.",
+        "b": "Esquema Nacional de Seguridad.",
+        "c": "Código de buenas prácticas de la AEPD.",
+        "d": "Reglamento eIDAS."
+      },
+      "respuesta": "b",
+      "explicacion": "Los responsables del art. 77.1 aplican el ENS e impulsan medidas equivalentes en sus empresas y fundaciones vinculadas."
+    },
+    {
+      "pregunta": "¿Qué herramienta de la AEPD ayuda a los responsables a llevar el registro de actividades de tratamiento y a realizar el análisis y la gestión del riesgo?",
+      "opciones": {
+        "a": "GESTIONA RGPD.",
+        "b": "FACILITA RGPD.",
+        "c": "ASESORA BRECHA.",
+        "d": "EVALÚA-RIESGO RGPD v2."
+      },
+      "respuesta": "a",
+      "explicacion": "Gestiona: RAT, inventario, análisis y gestión del riesgo y soporte a la EIPD. Facilita: pymes con tratamientos de escaso riesgo. Evalúa-Riesgo: si hace falta una EIPD."
+    }
+  ]
+}

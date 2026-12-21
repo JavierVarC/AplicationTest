@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 7 BIII - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "En la arquitectura web, el navegador:",
+      "opciones": {
+        "a": "Espera pasivamente las conexiones de los servidores y les envía documentos.",
+        "b": "Conecta con los servidores, solicita documentos y los procesa y presenta.",
+        "c": "Almacena las bases de datos del sitio y ejecuta su lógica de negocio.",
+        "d": "Ejecuta los servlets."
+      },
+      "respuesta": "b",
+      "explicacion": "El servidor web acepta las peticiones y devuelve documentos."
+    },
+    {
+      "pregunta": "HTTP/2 se caracteriza por:",
+      "opciones": {
+        "a": "Ser binario y comprimir las cabeceras con HPACK.",
+        "b": "Funcionar solo sobre UDP.",
+        "c": "Eliminar los métodos GET y POST y funcionar solo sobre UDP.",
+        "d": "Ser un protocolo de texto sin compresión de cabeceras."
+      },
+      "respuesta": "a",
+      "explicacion": "Se publicó en 2015 (RFC 7540) y se basó en SPDY."
+    },
+    {
+      "pregunta": "En el método HTTP GET de un formulario, los datos:",
+      "opciones": {
+        "a": "No se envían.",
+        "b": "Viajan en el cuerpo del mensaje, ocultos en la URL.",
+        "c": "Viajan en la URL, como parámetros de la consulta.",
+        "d": "Viajan cifrados obligatoriamente en la cabecera Cookie."
+      },
+      "respuesta": "c",
+      "explicacion": "Con method=\"post\" los datos van en el cuerpo de la petición."
+    },
+    {
+      "pregunta": "La sintaxis básica de una URL es:",
+      "opciones": {
+        "a": "esquema://host:puerto/ruta?consulta.",
+        "b": "ruta:host//esquema#puerto.",
+        "c": "esquema@host/ruta:puerto?consulta#fragmento.",
+        "d": "puerto/host?esquema:ruta."
+      },
+      "respuesta": "a",
+      "explicacion": "El host es el servidor y el puerto, el puerto TCP donde escucha."
+    },
+    {
+      "pregunta": "HTML 4.0 (1998) supuso un gran avance al incorporar:",
+      "opciones": {
+        "a": "Los applets de Java.",
+        "b": "Las hojas de estilo CSS, tablas complejas, accesibilidad y formularios.",
+        "c": "El vídeo y el audio nativos con las etiquetas video, audio y source.",
+        "d": "Las etiquetas semánticas header, nav, article y footer."
+      },
+      "respuesta": "b",
+      "explicacion": "Los applets llegaron con HTML 3.2; las etiquetas semánticas y el multimedia, con HTML5."
+    },
+    {
+      "pregunta": "XHTML es:",
+      "opciones": {
+        "a": "Una versión de HTML con etiquetas de presentación ampliadas.",
+        "b": "Un motor de renderizado.",
+        "c": "Un lenguaje de estilos.",
+        "d": "HTML expresado en XML, más riguroso."
+      },
+      "respuesta": "d",
+      "explicacion": "El W3C apostó por él tras HTML 4.01, con poco éxito."
+    },
+    {
+      "pregunta": "En un formulario HTML, el input de tipo radio:",
+      "opciones": {
+        "a": "Permite elegir varias opciones a la vez dentro del mismo grupo.",
+        "b": "Permite elegir una sola opción por grupo (con el mismo name).",
+        "c": "Envía el formulario.",
+        "d": "Borra todos los datos del formulario y lo deja en su estado inicial."
+      },
+      "respuesta": "b",
+      "explicacion": "Checkbox: varias opciones; submit: envía; reset: borra."
+    },
+    {
+      "pregunta": "La etiqueta HTML5 que representa contenido independiente, como una entrada de blog, es:",
+      "opciones": {
+        "a": "<section>.",
+        "b": "<aside>.",
+        "c": "<article>.",
+        "d": "<figure>."
+      },
+      "respuesta": "c",
+      "explicacion": "aside: contenido lateral relacionado; nav: navegación; figure: multimedia con su pie."
+    },
+    {
+      "pregunta": "La API de HTML5 que permite que el servidor envíe actualizaciones a la página sin que esta tenga que preguntar es:",
+      "opciones": {
+        "a": "Web Workers en segundo plano.",
+        "b": "Server-Sent Events (SSE).",
+        "c": "Application Cache.",
+        "d": "Drag and Drop nativo."
+      },
+      "respuesta": "b",
+      "explicacion": "Antes había que sondear al servidor periódicamente."
+    },
+    {
+      "pregunta": "La API Application Cache de HTML5:",
+      "opciones": {
+        "a": "Sustituye a las cookies.",
+        "b": "Es la base de las PWA actuales junto con el manifiesto web.",
+        "c": "Está obsoleta y eliminada; la sustituyen los Service Workers.",
+        "d": "Permite geolocalizar al usuario y guardar su posición en caché."
+      },
+      "respuesta": "c",
+      "explicacion": "Los Service Workers son la base de las Progressive Web Apps."
+    },
+    {
+      "pregunta": "CSS3 introdujo la maquetación con:",
+      "opciones": {
+        "a": "Etiquetas <font> y <center>.",
+        "b": "Flexbox (cajas flexibles).",
+        "c": "Tablas HTML anidadas.",
+        "d": "Frames y iframes."
+      },
+      "respuesta": "b",
+      "explicacion": "Hoy se le suma CSS Grid para la maquetación bidimensional."
+    },
+    {
+      "pregunta": "En CSS3, las animaciones se definen con:",
+      "opciones": {
+        "a": "La etiqueta <animate> de HTML5 y su atributo duration.",
+        "b": "La función setInterval obligatoriamente.",
+        "c": "El atributo onload de la etiqueta body.",
+        "d": "La propiedad animation y las reglas @keyframes."
+      },
+      "respuesta": "d",
+      "explicacion": "En @keyframes, 0 % = from y 100 % = to."
+    },
+    {
+      "pregunta": "Diferencia entre diseño responsive y adaptive:",
+      "opciones": {
+        "a": "El adaptive cambia de forma continua y fluida, mientras que el responsive solo cambia al saltar de rango.",
+        "b": "Son sinónimos exactos.",
+        "c": "El responsive cambia de forma continua; el adaptive define rangos de resolución y cambia al saltar de rango.",
+        "d": "El responsive no usa media queries, sino JavaScript, y el adaptive usa media queries para cada rango."
+      },
+      "respuesta": "c",
+      "explicacion": "El adaptive es más sencillo y rápido de implementar."
+    },
+    {
+      "pregunta": "JavaScript lo creó en 1995:",
+      "opciones": {
+        "a": "Brendan Eich, en Netscape.",
+        "b": "James Gosling, en Sun.",
+        "c": "Tim Berners-Lee, en el CERN.",
+        "d": "Microsoft, como JScript."
+      },
+      "respuesta": "a",
+      "explicacion": "Se estandarizó en ECMA como ECMAScript."
+    },
+    {
+      "pregunta": "En JavaScript, la expresión \"5\" + 3 devuelve:",
+      "opciones": {
+        "a": "NaN (Not a Number).",
+        "b": "8.",
+        "c": "2.",
+        "d": "\"53\"."
+      },
+      "respuesta": "d",
+      "explicacion": "El + con una cadena concatena."
+    },
+    {
+      "pregunta": "En JavaScript, la expresión \"5\" - 3 devuelve:",
+      "opciones": {
+        "a": "\"2\".",
+        "b": "\"53\".",
+        "c": "NaN.",
+        "d": "2."
+      },
+      "respuesta": "d",
+      "explicacion": "El operador − convierte la cadena en número."
+    },
+    {
+      "pregunta": "Desde ES2015, en JavaScript se recomienda usar:",
+      "opciones": {
+        "a": "Solo var en todas las declaraciones, por compatibilidad con ES5.",
+        "b": "let (ámbito de bloque) y const (no reasignable) en vez de var.",
+        "c": "Variables globales siempre.",
+        "d": "La declaración implícita de variables sin palabra clave."
+      },
+      "respuesta": "b",
+      "explicacion": "La declaración implícita es mala práctica."
+    },
+    {
+      "pregunta": "Node.js es:",
+      "opciones": {
+        "a": "Un entorno para ejecutar JavaScript en el servidor, basado en V8, orientado a eventos y con E/S no bloqueante.",
+        "b": "Un framework CSS.",
+        "c": "Un motor de renderizado de Mozilla que ejecuta JavaScript en el navegador con E/S bloqueante.",
+        "d": "Un servidor web exclusivo de PHP, basado en Apache, orientado a procesos y con una E/S bloqueante por petición."
+      },
+      "respuesta": "a",
+      "explicacion": "Es una de las tecnologías de generación dinámica en el servidor."
+    },
+    {
+      "pregunta": "El stack LAMP está formado por:",
+      "opciones": {
+        "a": "Linux, Apache, MySQL y PHP.",
+        "b": "Linux, Angular, MongoDB y Python.",
+        "c": "Linux, ASP, MySQL y PowerShell.",
+        "d": "Lisp, Apache, MariaDB y Perl."
+      },
+      "respuesta": "a",
+      "explicacion": "PHP es un lenguaje interpretado de código abierto incrustado en HTML."
+    },
+    {
+      "pregunta": "La Web 3.0 o Web Semántica se caracteriza por:",
+      "opciones": {
+        "a": "Usar solo páginas estáticas con metadatos en la cabecera de cada documento.",
+        "b": "Eliminar HTML.",
+        "c": "Añadir metadatos semánticos para que las máquinas comprendan la información.",
+        "d": "Permitir que el usuario participe y genere contenido en redes sociales y blogs."
+      },
+      "respuesta": "c",
+      "explicacion": "Usa tecnologías como RDF y OWL."
+    },
+    {
+      "pregunta": "Un documento XML bien formado:",
+      "opciones": {
+        "a": "Puede tener etiquetas sin cerrar.",
+        "b": "Puede tener varios elementos raíz siempre que todas las etiquetas estén cerradas y bien anidadas.",
+        "c": "Respeta la sintaxis: un único elemento raíz, etiquetas cerradas y bien anidadas, y distinción de mayúsculas.",
+        "d": "Cumple obligatoriamente una DTD o un XML Schema, aunque tenga varios elementos raíz o etiquetas sin cerrar."
+      },
+      "respuesta": "c",
+      "explicacion": "Válido = bien formado + conforme a DTD/XSD."
+    },
+    {
+      "pregunta": "Según la analogía del temario, la DTD y el documento XML se relacionan como:",
+      "opciones": {
+        "a": "La tabla y la base de datos.",
+        "b": "El servidor que valida y el cliente que envía el documento.",
+        "c": "El objeto (instancia) y la clase (patrón) que lo define.",
+        "d": "La clase (patrón) y el objeto (instancia del patrón)."
+      },
+      "respuesta": "d",
+      "explicacion": "Es preferible definir la DTD en un fichero aparte."
+    },
+    {
+      "pregunta": "En XML Schema, la cardinalidad de un elemento se define con los atributos:",
+      "opciones": {
+        "a": "?, * y + como en la DTD.",
+        "b": "min y max del elemento.",
+        "c": "minOccurs y maxOccurs.",
+        "d": "required e implied."
+      },
+      "respuesta": "c",
+      "explicacion": "?, * y + son los operadores de cardinalidad de la DTD."
+    },
+    {
+      "pregunta": "XPath sirve para:",
+      "opciones": {
+        "a": "Referenciar o seleccionar partes de un documento XML con expresiones de ruta.",
+        "b": "Validar el documento.",
+        "c": "Transformar documentos XML en HTML o en otros formatos de salida.",
+        "d": "Dar formato de página a los documentos XML para generar ficheros PDF imprimibles."
+      },
+      "respuesta": "a",
+      "explicacion": "Lo usan XSLT, XQuery y XPointer."
+    },
+    {
+      "pregunta": "XLL (eXtensible Linking Language) se dividió en:",
+      "opciones": {
+        "a": "DTD y XML Schema.",
+        "b": "XLink y XPointer.",
+        "c": "SAX y DOM.",
+        "d": "XSLT y XPath."
+      },
+      "respuesta": "b",
+      "explicacion": "XLink define enlaces entre recursos; XPointer apunta a partes concretas de un documento."
+    },
+    {
+      "pregunta": "El servicio del OGC que genera mapas en formato imagen bajo demanda es:",
+      "opciones": {
+        "a": "WCS.",
+        "b": "WFS.",
+        "c": "CSW.",
+        "d": "WMS."
+      },
+      "respuesta": "d",
+      "explicacion": "WFS: entidades vectoriales; WCS: coberturas ráster; CSW: catálogo."
+    },
+    {
+      "pregunta": "Según el temario, en el Catálogo de estándares de la NTI:",
+      "opciones": {
+        "a": "Solo figura JSON.",
+        "b": "No figuran las DTD ni JSON.",
+        "c": "No figura ningún lenguaje XML.",
+        "d": "Figuran tanto las DTD como JSON."
+      },
+      "respuesta": "b",
+      "explicacion": "Es una pregunta trampa del temario."
+    },
+    {
+      "pregunta": "El motor de renderizado Blink es:",
+      "opciones": {
+        "a": "El motor de renderizado de Firefox, derivado de Gecko y desarrollado por Mozilla desde 2017.",
+        "b": "El motor de Internet Explorer y del antiguo Edge, desarrollado por Microsoft desde 1997.",
+        "c": "Un motor JavaScript.",
+        "d": "Un fork de WebCore (WebKit) iniciado en 2013 por Google y Opera en Chromium."
+      },
+      "respuesta": "d",
+      "explicacion": "Hoy es el líder: Chrome, Edge, Opera, Brave…"
+    },
+    {
+      "pregunta": "Un sitio multi-browser, frente a uno cross-browser:",
+      "opciones": {
+        "a": "Da soporte específico a varios navegadores, pero no a todos.",
+        "b": "Solo funciona en un navegador.",
+        "c": "Es una vulnerabilidad de seguridad que afecta a varios navegadores.",
+        "d": "Funciona correctamente en todos los navegadores existentes."
+      },
+      "respuesta": "a",
+      "explicacion": "La vulnerabilidad es el cross-site scripting (XSS)."
+    },
+    {
+      "pregunta": "La regla 90/9/1 del cross-browsing indica que:",
+      "opciones": {
+        "a": "El 90 % de los problemas se resuelve con una solución, menos del 9 % con dos y menos del 1 % con más.",
+        "b": "El 90 % de los usuarios usa Chrome, el 9 % Firefox y el 1 % restante otros navegadores minoritarios.",
+        "c": "El 90 % del código es CSS.",
+        "d": "El 90 % de los navegadores cumple los estándares, el 9 % en parte y el 1 % no los cumple."
+      },
+      "respuesta": "a",
+      "explicacion": "Es la regla del temario para resolver incompatibilidades."
+    }
+  ]
+}

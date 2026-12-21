@@ -1,0 +1,335 @@
+{
+  "titulo": "JSON - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Las especificaciones que normalizan el formato JSON son:",
+      "opciones": {
+        "a": "El RFC 2616 del IETF y la norma ECMA-262.",
+        "b": "La Recomendación XML 1.0 del W3C.",
+        "c": "El RFC 8259 del IETF y la norma ECMA-404.",
+        "d": "La norma ISO/IEC 9075 y el RFC 7231."
+      },
+      "respuesta": "c",
+      "explicacion": "JSON lo popularizó Douglas Crockford a partir de la sintaxis de literales de JavaScript."
+    },
+    {
+      "pregunta": "¿Cuál de estos NO es un tipo de valor de JSON?",
+      "opciones": {
+        "a": "Cadena (string).",
+        "b": "Fecha (date).",
+        "c": "Nulo (null).",
+        "d": "Número (number)."
+      },
+      "respuesta": "b",
+      "explicacion": "JSON tiene cadenas, números, objetos, arrays, true, false y null; las fechas se suelen representar como cadenas ISO 8601."
+    },
+    {
+      "pregunta": "¿Cuál de estos textos es JSON válido?",
+      "opciones": {
+        "a": "{\"nombre\": \"Ana\", \"edad\": 30,}",
+        "b": "{\"nombre\": \"Ana\", \"edad\": 30}",
+        "c": "{'nombre': 'Ana', 'edad': 30}",
+        "d": "{nombre: \"Ana\", edad: 30}"
+      },
+      "respuesta": "b",
+      "explicacion": "Los nombres de las claves deben ir entre comillas dobles; no se admiten comillas simples ni comas finales."
+    },
+    {
+      "pregunta": "Respecto a los comentarios en JSON:",
+      "opciones": {
+        "a": "Se admiten solo con el carácter #.",
+        "b": "Se admiten con // y con /* */.",
+        "c": "Se admiten con <!-- -->, como en XML.",
+        "d": "No están permitidos en el estándar."
+      },
+      "respuesta": "d",
+      "explicacion": "Variantes como JSON5 o JSONC admiten comentarios, pero no son JSON estándar."
+    },
+    {
+      "pregunta": "¿Cuál de estos números es válido en JSON?",
+      "opciones": {
+        "a": "0x1F",
+        "b": "NaN",
+        "c": "007.50",
+        "d": "-2.5e3"
+      },
+      "respuesta": "d",
+      "explicacion": "JSON no admite hexadecimales, NaN, Infinity ni ceros a la izquierda."
+    },
+    {
+      "pregunta": "El tipo MIME registrado para JSON es:",
+      "opciones": {
+        "a": "application/json",
+        "b": "text/json-data",
+        "c": "application/x-json",
+        "d": "text/javascript"
+      },
+      "respuesta": "a",
+      "explicacion": "Para el intercambio entre sistemas, el RFC 8259 exige la codificación UTF-8."
+    },
+    {
+      "pregunta": "En JavaScript, JSON.stringify(obj, null, 2):",
+      "opciones": {
+        "a": "Serializa solo las 2 primeras propiedades de obj y omite el resto.",
+        "b": "Convierte un texto JSON en objeto con 2 niveles de profundidad.",
+        "c": "Serializa obj y devuelve null si ocupa más de 2 kilobytes.",
+        "d": "Serializa obj a texto JSON con una sangría de 2 espacios."
+      },
+      "respuesta": "d",
+      "explicacion": "El segundo argumento puede ser una función o un array para filtrar las propiedades serializadas."
+    },
+    {
+      "pregunta": "El segundo parámetro de JSON.parse(texto, reviver):",
+      "opciones": {
+        "a": "Es una función que puede transformar cada valor durante el análisis, por ejemplo en fechas.",
+        "b": "Es el número máximo de niveles de anidamiento que se aceptan al analizar el texto JSON recibido.",
+        "c": "Es una cadena con la codificación de caracteres del texto, como \"utf-8\" o \"latin1\".",
+        "d": "Es un booleano que indica si se admiten comentarios y comas finales en el texto JSON."
+      },
+      "respuesta": "a",
+      "explicacion": "La función recibe cada clave y valor y devuelve el valor que debe quedar en el resultado."
+    },
+    {
+      "pregunta": "En JSON Schema, la palabra clave required:",
+      "opciones": {
+        "a": "Indica que el documento entero debe tener al menos un valor válido.",
+        "b": "Define el tipo de dato de cada propiedad del objeto.",
+        "c": "Lista las propiedades que deben estar presentes en un objeto.",
+        "d": "Obliga a que todos los valores sean distintos de null."
+      },
+      "respuesta": "c",
+      "explicacion": "El tipo se define con type y las propiedades, con properties."
+    },
+    {
+      "pregunta": "Frente a XML, JSON:",
+      "opciones": {
+        "a": "Admite atributos, espacios de nombres y validación con DTD, pero ocupa más espacio que XML.",
+        "b": "Es más ligero y se corresponde con objetos y arrays, pero no tiene atributos ni espacios de nombres.",
+        "c": "Solo puede usarse desde JavaScript y no existen bibliotecas para procesarlo en otros lenguajes de programación.",
+        "d": "Permite incluir comentarios y secciones CDATA, a diferencia de lo que ocurre en XML."
+      },
+      "respuesta": "b",
+      "explicacion": "Los esquemas JSON se validan con JSON Schema, que no es parte del estándar del formato."
+    },
+    {
+      "pregunta": "El formato JSON Lines (o NDJSON) consiste en:",
+      "opciones": {
+        "a": "Un objeto JSON cuyas claves son los números de línea del fichero.",
+        "b": "Un valor JSON completo por línea, útil para registros y procesamiento en flujo.",
+        "c": "Un fichero JSON con números de línea delante de cada objeto del array.",
+        "d": "Un único array JSON que ocupa varias líneas con una sangría de dos espacios por nivel."
+      },
+      "respuesta": "b",
+      "explicacion": "Permite añadir registros al final y procesarlos uno a uno sin cargar todo el fichero."
+    },
+    {
+      "pregunta": "Según el RFC 8259, si un objeto JSON tiene claves repetidas:",
+      "opciones": {
+        "a": "Se conserva siempre el primer valor y se descartan los siguientes sin avisar.",
+        "b": "Se combinan automáticamente todos los valores de las claves repetidas en un array.",
+        "c": "Los nombres deberían ser únicos; si no, el comportamiento de los analizadores es impredecible.",
+        "d": "El documento es siempre inválido y todos los analizadores deben rechazarlo con un error de sintaxis."
+      },
+      "respuesta": "c",
+      "explicacion": "Muchos analizadores, como JSON.parse, conservan el último valor, pero no está garantizado."
+    },
+    {
+      "pregunta": "¿Cuál es la secuencia de escape correcta para incluir una comilla doble dentro de una cadena JSON?",
+      "opciones": {
+        "a": "\"\"",
+        "b": "\\'",
+        "c": "&quot;",
+        "d": "\\\""
+      },
+      "respuesta": "d",
+      "explicacion": "También se escapan la barra invertida (\\\\), los caracteres de control y cualquier carácter con \\uXXXX."
+    },
+    {
+      "pregunta": "Según el RFC 8259, un texto JSON válido puede ser:",
+      "opciones": {
+        "a": "Solo un objeto o un array en el nivel superior del documento.",
+        "b": "Solo un array de objetos con las mismas claves en todos ellos.",
+        "c": "Cualquier valor JSON, incluido un número o una cadena sueltos.",
+        "d": "Solo un objeto entre llaves en el nivel superior del documento."
+      },
+      "respuesta": "c",
+      "explicacion": "El antiguo RFC 4627 exigía un objeto o un array; el RFC 7159 y el 8259 lo ampliaron."
+    },
+    {
+      "pregunta": "En JSON Pointer (RFC 6901), la expresión /pedidos/0/importe hace referencia a:",
+      "opciones": {
+        "a": "El elemento 0 del array importe dentro del objeto pedidos.",
+        "b": "La propiedad importe del primer elemento del array pedidos.",
+        "c": "La ruta de un fichero llamado importe en la carpeta pedidos.",
+        "d": "La propiedad importe de todos los elementos del array pedidos."
+      },
+      "respuesta": "b",
+      "explicacion": "Los índices de array empiezan en 0; JSON Patch (RFC 6902) usa estos punteros en sus operaciones."
+    },
+    {
+      "pregunta": "Un JSON Web Token (JWT) está formado por:",
+      "opciones": {
+        "a": "Un único objeto JSON cifrado con AES y enviado en el cuerpo de cada petición HTTP.",
+        "b": "Cabecera, carga útil y firma, codificadas en Base64url y separadas por puntos.",
+        "c": "Una cookie de sesión que contiene la contraseña del usuario codificada.",
+        "d": "Un certificado X.509 con los datos del usuario en formato JSON sin firmar."
+      },
+      "respuesta": "b",
+      "explicacion": "Un JWT firmado (JWS) no oculta su contenido: cualquiera puede decodificar la carga útil."
+    },
+    {
+      "pregunta": "GeoJSON (RFC 7946) es:",
+      "opciones": {
+        "a": "Un formato basado en JSON para representar geometrías y entidades geográficas.",
+        "b": "Una extensión de JSON que añade el tipo de dato fecha y hora local.",
+        "c": "Una base de datos espacial que almacena todos sus documentos en formato JSON.",
+        "d": "Un servicio web que traduce direcciones postales a coordenadas en JSON."
+      },
+      "respuesta": "a",
+      "explicacion": "Define tipos como Point, LineString, Polygon y FeatureCollection, con coordenadas WGS 84."
+    },
+    {
+      "pregunta": "En JavaScript, un número entero de JSON mayor que 2^53 (por ejemplo, un identificador de 19 cifras):",
+      "opciones": {
+        "a": "Puede perder precisión al analizarse, porque se convierte a un número de doble precisión.",
+        "b": "Se convierte automáticamente en un BigInt al analizarse con JSON.parse, sin indicar más opciones.",
+        "c": "Se guarda como cadena de texto, porque JSON.parse detecta que no cabe en un número.",
+        "d": "Provoca un error de sintaxis porque JSON no admite números de más de 15 cifras."
+      },
+      "respuesta": "a",
+      "explicacion": "Por eso muchas API envían los identificadores grandes como cadenas."
+    },
+    {
+      "pregunta": "Respecto al orden de las propiedades de un objeto JSON:",
+      "opciones": {
+        "a": "El orden lo fija el esquema JSON y los analizadores deben respetarlo.",
+        "b": "El orden es significativo y dos objetos con distinto orden son siempre diferentes.",
+        "c": "Las propiedades deben ir en orden alfabético para que el documento sea válido.",
+        "d": "El estándar no le da significado: los objetos son colecciones no ordenadas."
+      },
+      "respuesta": "d",
+      "explicacion": "Los arrays, en cambio, sí son colecciones ordenadas."
+    },
+    {
+      "pregunta": "BSON, usado por MongoDB, es:",
+      "opciones": {
+        "a": "Una versión de JSON con comentarios y comas finales pensada para ficheros de configuración.",
+        "b": "Un esquema de validación de documentos JSON publicado por el IETF como RFC.",
+        "c": "Una serialización binaria inspirada en JSON con tipos adicionales, como fechas o ObjectId.",
+        "d": "Un formato de texto que sustituye las llaves de JSON por sangrías, como YAML."
+      },
+      "respuesta": "c",
+      "explicacion": "Añade también tipos numéricos de distintos tamaños y datos binarios."
+    },
+    {
+      "pregunta": "Analizar un texto JSON recibido de la red con eval() es mala práctica porque:",
+      "opciones": {
+        "a": "Solo funciona con arrays y no puede analizar objetos con claves entre comillas.",
+        "b": "No admite cadenas con acentos ni caracteres Unicode fuera del juego ASCII básico.",
+        "c": "Es más lento que JSON.parse, aunque el resultado es igual de seguro en todos los casos posibles.",
+        "d": "Ejecuta cualquier código JavaScript que contenga el texto, lo que permite inyectar código."
+      },
+      "respuesta": "d",
+      "explicacion": "JSON.parse solo acepta la gramática de JSON y nunca ejecuta código."
+    },
+    {
+      "pregunta": "¿Qué produce JSON.stringify(new Date(Date.UTC(2026, 11, 21)))?",
+      "opciones": {
+        "a": "Un objeto con las propiedades year, month y day de la fecha.",
+        "b": "El número de milisegundos desde 1970 como número JSON.",
+        "c": "La cadena \"2026-12-21T00:00:00.000Z\" (formato ISO 8601).",
+        "d": "Un error, porque las fechas no pueden serializarse en JSON."
+      },
+      "respuesta": "c",
+      "explicacion": "Date tiene un método toJSON que devuelve la fecha en formato ISO; al analizarla se obtiene una cadena, no una fecha."
+    },
+    {
+      "pregunta": "En PHP, para obtener un array asociativo (y no un objeto) al decodificar JSON se usa:",
+      "opciones": {
+        "a": "unserialize($texto, true)",
+        "b": "json_decode($texto, true)",
+        "c": "json_decode($texto, false)",
+        "d": "json_encode($texto, true)"
+      },
+      "respuesta": "b",
+      "explicacion": "Sin el segundo parámetro a true, los objetos JSON se convierten en objetos stdClass."
+    },
+    {
+      "pregunta": "JSON Patch (RFC 6902) describe los cambios de un documento JSON mediante:",
+      "opciones": {
+        "a": "Un array de operaciones como add, remove o replace, con rutas en formato JSON Pointer.",
+        "b": "Una expresión JSONPath que selecciona los nodos que deben borrarse del documento.",
+        "c": "Un documento parcial que se fusiona con el original sustituyendo las claves coincidentes.",
+        "d": "Un fichero de diferencias línea a línea en el formato de la herramienta diff de Unix."
+      },
+      "respuesta": "a",
+      "explicacion": "El documento parcial que se fusiona corresponde a JSON Merge Patch (RFC 7396)."
+    },
+    {
+      "pregunta": "En JSON, el valor true:",
+      "opciones": {
+        "a": "Se escribe en minúsculas y sin comillas.",
+        "b": "Debe ir entre comillas: \"true\".",
+        "c": "Se representa con el número 1.",
+        "d": "Se escribe en mayúsculas y sin comillas: TRUE."
+      },
+      "respuesta": "a",
+      "explicacion": "\"true\" entre comillas sería una cadena, no un booleano."
+    },
+    {
+      "pregunta": "Una herramienta de línea de comandos muy usada para consultar y transformar JSON es:",
+      "opciones": {
+        "a": "xmllint.",
+        "b": "awk -j.",
+        "c": "jq.",
+        "d": "sed -json."
+      },
+      "respuesta": "c",
+      "explicacion": "xmllint trabaja con XML; jq permite filtros como .pedidos[0].importe."
+    },
+    {
+      "pregunta": "JSON-LD es:",
+      "opciones": {
+        "a": "Un formato para expresar datos enlazados (Linked Data) en JSON, con la clave @context.",
+        "b": "Una variante de JSON que permite cargar datos de forma diferida, línea a línea.",
+        "c": "Un lenguaje de consultas sobre JSON equivalente a SQL para bases de datos documentales.",
+        "d": "Un JSON comprimido con el algoritmo LZ para reducir el tamaño de los datos enviados."
+      },
+      "respuesta": "a",
+      "explicacion": "Es una Recomendación del W3C y se usa, por ejemplo, para datos estructurados de schema.org en páginas web."
+    },
+    {
+      "pregunta": "Si se serializa con JSON.stringify un objeto que se referencia a sí mismo (referencia circular):",
+      "opciones": {
+        "a": "Se omite la propiedad circular.",
+        "b": "Se lanza un TypeError.",
+        "c": "Se escribe la cadena [Circular].",
+        "d": "Se entra en un bucle infinito."
+      },
+      "respuesta": "b",
+      "explicacion": "Hay que eliminar el ciclo o usar una función de sustitución que lo gestione."
+    },
+    {
+      "pregunta": "La cadena JSON \"caf\\u00e9\" representa el texto:",
+      "opciones": {
+        "a": "cafe9.",
+        "b": "caf00e9.",
+        "c": "caf\\u00e9 literal.",
+        "d": "café."
+      },
+      "respuesta": "d",
+      "explicacion": "\\uXXXX escapa un carácter Unicode por su código hexadecimal; 00E9 es la é."
+    },
+    {
+      "pregunta": "¿Cuál de estos documentos es JSON válido?",
+      "opciones": {
+        "a": "[1, \"dos\", {\"tres\": [true, null]}]",
+        "b": "[1, \"dos\", {tres: [true, null]}]",
+        "c": "[1, 'dos', {\"tres\": [true, null]}]",
+        "d": "[1, \"dos\", {\"tres\": [true, undefined]}]"
+      },
+      "respuesta": "a",
+      "explicacion": "undefined no es un valor JSON y las cadenas y claves deben ir entre comillas dobles."
+    }
+  ]
+}

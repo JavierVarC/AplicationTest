@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 4 BI - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "En la implementación de la Agenda 2030 en España, la Estrategia de Desarrollo Sostenible 2030, presentada en junio de 2021, identifica:",
+      "opciones": {
+        "a": "5 retos país agrupados en personas, planeta, prosperidad, paz y alianzas.",
+        "b": "8 retos país y 8 políticas aceleradoras.",
+        "c": "17 retos país, uno por cada ODS.",
+        "d": "10 retos país coincidentes con los compromisos del Plan de Gobierno Abierto."
+      },
+      "respuesta": "b",
+      "explicacion": "La EDS 2030 identifica 8 retos país y 8 políticas aceleradoras. El Plan de Acción para la Implementación de la Agenda es de 2018."
+    },
+    {
+      "pregunta": "Según el artículo 90 del TREBEP, la suspensión de funciones:",
+      "opciones": {
+        "a": "Solo puede imponerse por sanción disciplinaria y su duración máxima es de un año.",
+        "b": "Priva al funcionario de sus retribuciones durante su duración, pero mantiene en todo caso la reserva del puesto de trabajo.",
+        "c": "Determina la pérdida del puesto de trabajo si dura más de tres meses, y solo cabe como medida cautelar.",
+        "d": "Priva al funcionario del ejercicio de sus funciones y de sus derechos, y si supera seis meses supone perder el puesto."
+      },
+      "respuesta": "d",
+      "explicacion": "La suspensión firme (por sentencia penal o sanción disciplinaria) no puede superar los 6 años; si dura más de 6 meses, conlleva la pérdida del puesto."
+    },
+    {
+      "pregunta": "La ratificación del Convenio de Tromsø sobre acceso a los documentos públicos fue una de las principales medidas del:",
+      "opciones": {
+        "a": "III Plan de Gobierno Abierto (2017-2019).",
+        "b": "IV Plan de Gobierno Abierto (2020-2024).",
+        "c": "I Plan de Gobierno Abierto (2012-2014).",
+        "d": "II Plan de Gobierno Abierto (2014-2016)."
+      },
+      "respuesta": "b",
+      "explicacion": "I Plan: Ley de Transparencia; II Plan: Portal de la Transparencia; III Plan: Foro de Gobierno Abierto; IV Plan: Convenio de Tromsø y Sistema de Integridad de la AGE."
+    },
+    {
+      "pregunta": "Según el RD 364/1995, en los concursos de provisión de puestos de la AGE, el plazo de presentación de solicitudes y el plazo de resolución son, respectivamente:",
+      "opciones": {
+        "a": "Quince días naturales desde la publicación en el BOE y seis meses desde el fin del plazo de presentación, salvo otro previsto.",
+        "b": "Veinte días naturales desde la publicación en el BOE y tres meses desde el fin del plazo de solicitudes.",
+        "c": "Quince días hábiles desde la publicación en el BOE, y dos meses desde el fin del plazo de solicitudes, salvo otro previsto.",
+        "d": "Diez días hábiles desde la publicación en el BOE y un mes desde la finalización del plazo de presentación."
+      },
+      "respuesta": "c",
+      "explicacion": "Arts. 42 y 47 RD 364/1995: 15 días hábiles para solicitudes; resolución en 2 meses."
+    },
+    {
+      "pregunta": "Según el artículo 1 de la Ley 19/2013, su objeto es:",
+      "opciones": {
+        "a": "Garantizar la protección de los datos personales en poder de las Administraciones.",
+        "b": "Regular la reutilización de la información del sector público, los datos abiertos y las obligaciones de buen gobierno de los altos cargos.",
+        "c": "Ampliar y reforzar la transparencia pública, regular y garantizar el derecho de acceso y establecer las obligaciones de buen gobierno.",
+        "d": "Regular el procedimiento administrativo común, la publicidad de los actos administrativos y el derecho de acceso a los archivos."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 1 Ley 19/2013. La reutilización la regula la Ley 37/2007 y la protección de datos, la LOPDGDD."
+    },
+    {
+      "pregunta": "La Casa de S.M. el Rey, el Congreso, el Senado, el Tribunal Constitucional o el Banco de España quedan sujetos al Título I de la Ley 19/2013:",
+      "opciones": {
+        "a": "Solo en lo relativo a la publicidad activa.",
+        "b": "En relación con sus actividades sujetas a Derecho Administrativo.",
+        "c": "En ningún caso, por su condición de órganos constitucionales o independientes.",
+        "d": "En todas sus actividades, sin excepción."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 2.1.f Ley 19/2013."
+    },
+    {
+      "pregunta": "A los efectos del Título I de la Ley 19/2013, se entiende por Administraciones Públicas:",
+      "opciones": {
+        "a": "Los organismos y entidades incluidos en las letras a) a d) del artículo 2.1.",
+        "b": "Solo la AGE, las Comunidades Autónomas y las entidades locales.",
+        "c": "Los sujetos enumerados en los artículos 2 y 3 de la Ley 19/2013, incluidos los partidos políticos.",
+        "d": "Todos los sujetos incluidos en el artículo 2.1 de la Ley."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 2.2: letras a) a d) (Administraciones territoriales, Seguridad Social y mutuas, organismos y agencias, y entidades de Derecho Público, incluidas las Universidades públicas)."
+    },
+    {
+      "pregunta": "Las Universidades públicas, a efectos de la Ley 19/2013:",
+      "opciones": {
+        "a": "Están excluidas del ámbito de la Ley por la autonomía universitaria reconocida en el artículo 27 de la Constitución.",
+        "b": "Solo están sujetas en sus actividades sujetas a Derecho Administrativo, como los órganos constitucionales.",
+        "c": "Solo están sujetas a la publicidad activa del artículo 3, como las entidades privadas que reciben subvenciones.",
+        "d": "Están incluidas en el artículo 2.1.d) como entidades de Derecho Público vinculadas a las Administraciones."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 2.1.d menciona expresamente a las Universidades públicas, que son Administración Pública a efectos de la Ley (art. 2.2)."
+    },
+    {
+      "pregunta": "Según el artículo 5 de la Ley 19/2013, cuando la información de publicidad activa contenga datos especialmente protegidos:",
+      "opciones": {
+        "a": "Se publicará con el consentimiento expreso del Consejo de Transparencia.",
+        "b": "No podrá publicarse en ningún caso.",
+        "c": "Solo se publicará previa disociación de los mismos.",
+        "d": "Se publicará en formato no reutilizable."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 5.3: se aplican los límites del art. 14 y la protección de datos del art. 15; los datos especialmente protegidos solo se publican previa disociación."
+    },
+    {
+      "pregunta": "El artículo 6 bis de la Ley 19/2013 obliga a publicar:",
+      "opciones": {
+        "a": "Las agendas institucionales de los altos cargos y de los miembros del Gobierno y sus Gabinetes.",
+        "b": "El registro de solicitudes de acceso a la información pública recibidas y resueltas.",
+        "c": "El inventario de actividades de tratamiento de datos personales del artículo 31 de la LOPDGDD.",
+        "d": "Los contratos menores formalizados en el último trimestre."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 6 bis, añadido por la LOPDGDD (LO 3/2018): registro de actividades de tratamiento."
+    },
+    {
+      "pregunta": "Según el artículo 10 de la Ley 19/2013, el Portal de la Transparencia de la AGE:",
+      "opciones": {
+        "a": "Depende de cada Ministerio, que gestiona su propio portal con la información solicitada con más frecuencia.",
+        "b": "Depende del Ministerio de la Presidencia e incluye la información de la AGE solicitada con más frecuencia.",
+        "c": "Depende del Consejo de Transparencia y Buen Gobierno y solo incluye información económica.",
+        "d": "Depende del Ministerio de Hacienda e incluye exclusivamente información presupuestaria."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 10 Ley 19/2013 (según su texto). Dirección: transparencia.gob.es."
+    },
+    {
+      "pregunta": "Según el artículo 13 de la Ley 19/2013, se entiende por información pública:",
+      "opciones": {
+        "a": "Los datos publicados en el Portal de la Transparencia.",
+        "b": "Los contenidos o documentos, en cualquier formato o soporte, en poder de los sujetos obligados y elaborados o adquiridos en sus funciones.",
+        "c": "Los documentos que figuren en archivos públicos con más de veinticinco años de antigüedad, cualquiera que sea su formato, soporte o autor.",
+        "d": "Únicamente los documentos administrativos que pongan fin a un procedimiento y obren en poder de las Administraciones Públicas."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 13 Ley 19/2013 literal."
+    },
+    {
+      "pregunta": "Respecto a la solicitud de acceso a la información pública del artículo 17 de la Ley 19/2013, es correcto que:",
+      "opciones": {
+        "a": "Solo puede presentarse por medios electrónicos.",
+        "b": "Debe motivarse y acreditar un interés legítimo del solicitante, y la falta de motivación es causa de inadmisión.",
+        "c": "Debe dirigirse siempre al Consejo de Transparencia y Buen Gobierno, que la remite al órgano que posee la información.",
+        "d": "No es obligatorio motivarla, aunque puede exponerse el motivo, y la falta de motivación no es por sí sola causa de rechazo."
+      },
+      "respuesta": "d",
+      "explicacion": "La solicitud debe contener identidad, información pedida, dirección de contacto y, en su caso, modalidad preferida; se dirige al titular del órgano que posea la información."
+    },
+    {
+      "pregunta": "Si la información solicitada puede afectar a derechos o intereses de terceros debidamente identificados, el artículo 19.3 de la Ley 19/2013 prevé:",
+      "opciones": {
+        "a": "Concederles un plazo de quince días para alegaciones, quedando suspendido el plazo para resolver.",
+        "b": "Solicitar informe preceptivo y vinculante al Consejo de Transparencia y Buen Gobierno.",
+        "c": "Denegar el acceso en todo caso para proteger los derechos de esos terceros.",
+        "d": "Concederles un plazo de diez días para presentar alegaciones, sin suspender el plazo para dictar la resolución."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 19.3: 15 días de alegaciones con suspensión del plazo. Los 10 días son para que el solicitante concrete una solicitud mal identificada (art. 19.2)."
+    },
+    {
+      "pregunta": "Según el artículo 22 de la Ley 19/2013, el acceso a la información:",
+      "opciones": {
+        "a": "Se realizará siempre en papel y previo pago de una tasa por cada documento expedido, salvo que el solicitante pida la vía electrónica.",
+        "b": "Se realizará en el plazo máximo de un mes desde la resolución.",
+        "c": "Será gratuito en todo caso, incluida la expedición de copias y la trasposición a otros formatos.",
+        "d": "Será preferentemente electrónico y gratuito, aunque las copias o el cambio de formato pueden generar tasas."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 22: acceso preferentemente electrónico; si no se da con la notificación, en un plazo no superior a 10 días; gratuito, salvo tasas por copias o cambios de formato."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes NO es una función de las unidades de información de la AGE según el artículo 21 de la Ley 19/2013?",
+      "opciones": {
+        "a": "Mantener actualizado un mapa de contenidos con la información disponible.",
+        "b": "Resolver las reclamaciones contra las resoluciones denegatorias de acceso.",
+        "c": "Recabar y difundir la información de publicidad activa.",
+        "d": "Llevar un registro de las solicitudes de acceso a la información."
+      },
+      "respuesta": "b",
+      "explicacion": "Las reclamaciones las resuelve el CTBG (art. 24). Las unidades de información recaban la publicidad activa, tramitan las solicitudes, llevan el registro y el mapa de contenidos, entre otras."
+    },
+    {
+      "pregunta": "¿Quién NO propone a ninguno de los vocales de la Comisión de Transparencia y Buen Gobierno según el artículo 17 del Estatuto del CTBG?",
+      "opciones": {
+        "a": "El Consejo General del Poder Judicial.",
+        "b": "La Autoridad Independiente de Responsabilidad Fiscal.",
+        "c": "El Tribunal de Cuentas.",
+        "d": "La Agencia Española de Protección de Datos."
+      },
+      "respuesta": "a",
+      "explicacion": "Proponen vocales: Congreso, Senado, Tribunal de Cuentas, Defensor del Pueblo, AEPD, Secretaría de Estado de Función Pública y AIReF."
+    },
+    {
+      "pregunta": "El Presidente del Consejo de Transparencia y Buen Gobierno, según el artículo 37 de la Ley 19/2013:",
+      "opciones": {
+        "a": "Es elegido por la Comisión de Transparencia entre sus vocales por un período de tres años.",
+        "b": "Es elegido por el Pleno del Congreso por mayoría de tres quintos para un período de cinco años renovable, tras comparecer ante la Comisión correspondiente.",
+        "c": "Se nombra por Real Decreto por cinco años no renovables, tras comparecer ante la Comisión del Congreso, que refrenda el nombramiento por mayoría absoluta.",
+        "d": "Es nombrado por el Ministro competente por un período de cuatro años renovable una vez, previa comparecencia ante las Comisiones de ambas Cámaras."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 37 Ley 19/2013: mandato de 5 años no renovable; refrendo de la Comisión del Congreso por mayoría absoluta en el plazo de un mes."
+    },
+    {
+      "pregunta": "Según el artículo 25 de la Ley 19/2013, las normas de buen gobierno se aplican, en el ámbito local:",
+      "opciones": {
+        "a": "A todos los concejales y diputados provinciales por su condición de cargo electo, pero no a los miembros no electos de las Juntas de Gobierno.",
+        "b": "Solo a los alcaldes de municipios de más de 50.000 habitantes y a los presidentes de las Diputaciones Provinciales, por su condición de cargo electo.",
+        "c": "A los funcionarios de habilitación nacional.",
+        "d": "A los altos cargos o asimilados según la normativa local, incluidos los miembros de las Juntas de Gobierno, sin afectar a su condición de cargo electo."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 25.2 y 25.3 Ley 19/2013."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO figura entre los fundamentos de actuación del artículo 1.3 del TREBEP?",
+      "opciones": {
+        "a": "Igualdad de trato entre mujeres y hombres.",
+        "b": "La antigüedad como criterio preferente de promoción.",
+        "c": "Evaluación y responsabilidad en la gestión.",
+        "d": "Igualdad, mérito y capacidad en el acceso y en la promoción profesional."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 1.3 TREBEP: servicio a los ciudadanos, igualdad, mérito y capacidad, sometimiento a la ley, igualdad de género, objetividad e imparcialidad, eficacia, desarrollo profesional, transparencia, evaluación y responsabilidad, jerarquía, negociación colectiva y cooperación."
+    },
+    {
+      "pregunta": "Según el artículo 2 del TREBEP, este Estatuto:",
+      "opciones": {
+        "a": "Se aplica, entre otros, a las Universidades Públicas y es supletorio para todo el personal de las Administraciones no incluido en su ámbito.",
+        "b": "Solo se aplica al personal funcionario, nunca al laboral.",
+        "c": "Se aplica íntegramente al personal docente y al estatutario de los Servicios de Salud, sin que tenga carácter supletorio para ningún otro.",
+        "d": "No se aplica a las Universidades Públicas, que tienen su propia legislación, pero sí es supletorio para el personal docente no universitario."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 2.1.e y 2.5 TREBEP. El personal docente y el estatutario se rigen por su legislación específica y por el Estatuto, con excepciones."
+    },
+    {
+      "pregunta": "Según el artículo 9.2 del TREBEP, el ejercicio de las funciones que impliquen la participación directa o indirecta en el ejercicio de las potestades públicas o en la salvaguardia de los intereses generales:",
+      "opciones": {
+        "a": "Corresponde exclusivamente a los funcionarios públicos.",
+        "b": "Corresponde a cualquier empleado público, según la RPT.",
+        "c": "Corresponde al personal eventual y directivo.",
+        "d": "Puede corresponder al personal laboral fijo."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 9.2 TREBEP."
+    },
+    {
+      "pregunta": "Según el artículo 10 del TREBEP, el nombramiento de funcionarios interinos por exceso o acumulación de tareas tiene una duración máxima de:",
+      "opciones": {
+        "a": "Seis meses dentro de un período de doce meses.",
+        "b": "Tres años, ampliables doce meses.",
+        "c": "Doce meses dentro de un período de veinticuatro meses.",
+        "d": "Nueve meses dentro de un período de dieciocho meses."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 10.1.d TREBEP."
+    },
+    {
+      "pregunta": "Respecto al personal directivo profesional, el artículo 13 del TREBEP establece que:",
+      "opciones": {
+        "a": "Sus condiciones de empleo se fijan obligatoriamente mediante negociación colectiva en la Mesa General de Negociación.",
+        "b": "Constituye una quinta clase de empleado público, junto a las del artículo 8, y se designa por libre designación.",
+        "c": "Es nombrado y cesado libremente y cesa con la autoridad que lo nombró.",
+        "d": "Se designa por mérito, capacidad e idoneidad, y sus condiciones de empleo no son materia de negociación colectiva."
+      },
+      "respuesta": "d",
+      "explicacion": "Si el directivo tiene condición de personal laboral, queda sometido a la relación especial de alta dirección. Está sujeto a evaluación por eficacia, eficiencia y resultados."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes es un derecho individual de los empleados públicos recogido en el artículo 14 del TREBEP?",
+      "opciones": {
+        "a": "La intimidad en el uso de dispositivos digitales y la desconexión digital.",
+        "b": "La negociación colectiva y la participación en la determinación de las condiciones.",
+        "c": "La libertad sindical y la afiliación a la organización de su elección.",
+        "d": "El ejercicio de la huelga."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 14.j bis. Libertad sindical, negociación colectiva y huelga son derechos individuales ejercidos colectivamente (art. 15)."
+    },
+    {
+      "pregunta": "Según el artículo 20 del TREBEP, los sistemas de evaluación del desempeño se adecuarán a criterios de:",
+      "opciones": {
+        "a": "Eficacia, eficiencia, economía y calidad en la prestación de los servicios.",
+        "b": "Publicidad, igualdad, mérito y capacidad de los empleados evaluados.",
+        "c": "Transparencia, objetividad, imparcialidad y no discriminación.",
+        "d": "Jerarquía, responsabilidad, rendimiento y antigüedad."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 20.2 TREBEP. La evaluación tiene efectos en la carrera horizontal, la formación, la provisión de puestos y las retribuciones complementarias."
+    },
+    {
+      "pregunta": "En la AGE, el factor del artículo 24 del TREBEP relativo a la progresión alcanzada en la carrera administrativa se retribuye mediante el:",
+      "opciones": {
+        "a": "Complemento de destino.",
+        "b": "Complemento de productividad.",
+        "c": "Sueldo base.",
+        "d": "Complemento específico."
+      },
+      "respuesta": "a",
+      "explicacion": "El complemento de destino corresponde al nivel del puesto o grado consolidado. El específico retribuye las características del puesto y la productividad el rendimiento."
+    },
+    {
+      "pregunta": "Según el artículo 22.4 del TREBEP, cada una de las dos pagas extraordinarias anuales incluye:",
+      "opciones": {
+        "a": "Una mensualidad del sueldo y del complemento específico.",
+        "b": "Una mensualidad de retribuciones básicas exclusivamente, sin incluir ningún complemento ni los trienios devengados en el año.",
+        "c": "Una mensualidad de las básicas y de todas las complementarias, salvo las que remuneran el rendimiento y los servicios extraordinarios.",
+        "d": "Una mensualidad de todas las retribuciones básicas y complementarias, incluidas la productividad y las gratificaciones extraordinarias."
+      },
+      "respuesta": "c",
+      "explicacion": "La productividad y las gratificaciones extraordinarias no se incluyen en las pagas extraordinarias."
+    },
+    {
+      "pregunta": "La excedencia voluntaria por interés particular, según el artículo 89 del TREBEP:",
+      "opciones": {
+        "a": "Exige cinco años de servicios efectivos inmediatamente anteriores, y no computa para ascensos, trienios ni Seguridad Social.",
+        "b": "Exige cinco años de servicios efectivos previos y computa a efectos de Seguridad Social, pero no de ascensos ni trienios.",
+        "c": "No exige un tiempo mínimo de servicios previos y conlleva la reserva del puesto de trabajo durante los dos primeros años.",
+        "d": "Exige tres años de servicios efectivos inmediatamente anteriores y computa a efectos de trienios, aunque no de ascensos."
+      },
+      "respuesta": "a",
+      "explicacion": "Interés particular: 5 años previos (las leyes pueden reducirlo); subordinada a las necesidades del servicio; sin retribuciones ni cómputo."
+    },
+    {
+      "pregunta": "Según el artículo 96 del TREBEP, la sanción de separación del servicio de los funcionarios de carrera:",
+      "opciones": {
+        "a": "Solo puede imponerse por sentencia penal firme.",
+        "b": "Solo puede sancionar la comisión de faltas muy graves.",
+        "c": "Puede sancionar faltas graves y muy graves.",
+        "d": "Puede imponerse por la reiteración de tres faltas leves."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 96.1.a. Lo mismo ocurre con el despido disciplinario del personal laboral (96.1.b)."
+    }
+  ]
+}

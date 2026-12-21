@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 8 BI - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "La Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, regula principalmente las relaciones:",
+      "opciones": {
+        "a": "Ad extra, entre la Administración y los ciudadanos y empresas.",
+        "b": "Ad intra, de funcionamiento interno de las Administraciones y entre ellas.",
+        "c": "Entre el Gobierno y las Cortes Generales.",
+        "d": "Entre las Administraciones y sus empleados públicos."
+      },
+      "respuesta": "a",
+      "explicacion": "La Ley 40/2015 (régimen jurídico del sector público) regula las relaciones ad intra."
+    },
+    {
+      "pregunta": "Según la disposición final séptima de la Ley 39/2015, las previsiones relativas al registro electrónico de apoderamientos, registro electrónico, registro de funcionarios habilitados, punto de acceso general electrónico y archivo único electrónico produjeron efectos desde el:",
+      "opciones": {
+        "a": "1 de enero de 2020.",
+        "b": "2 de abril de 2021.",
+        "c": "2 de octubre de 2018.",
+        "d": "2 de octubre de 2016."
+      },
+      "respuesta": "b",
+      "explicacion": "La Ley entró en vigor el 2-10-2016; esas previsiones se aplazaron sucesivamente hasta el 2-4-2021."
+    },
+    {
+      "pregunta": "Según el artículo 2 de la Ley 39/2015, tienen la consideración de Administraciones Públicas:",
+      "opciones": {
+        "a": "Todos los sujetos del sector público, incluidas las entidades de derecho privado vinculadas o dependientes y las Universidades públicas.",
+        "b": "Solo la AGE y las Administraciones de las CC. AA.",
+        "c": "La AGE, las CC. AA., las Entidades Locales, las Universidades privadas y las corporaciones de derecho público como los colegios profesionales.",
+        "d": "La AGE, las CC. AA., las Entidades Locales y los organismos públicos y entidades de derecho público vinculados o dependientes de ellas."
+      },
+      "respuesta": "d",
+      "explicacion": "Las entidades de derecho privado vinculadas forman parte del sector público institucional, pero no son Administraciones Públicas."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es uno de los principios generales de la actuación electrónica del artículo 2 del RD 203/2021?",
+      "opciones": {
+        "a": "Personalización y proactividad en la prestación de los servicios.",
+        "b": "Neutralidad tecnológica y adaptabilidad al progreso de las tecnologías.",
+        "c": "Principio de gratuidad universal de los servicios electrónicos.",
+        "d": "Proporcionalidad."
+      },
+      "respuesta": "c",
+      "explicacion": "Principios «NAFIPP»: neutralidad tecnológica, accesibilidad, facilidad de uso, interoperabilidad, proporcionalidad y personalización y proactividad."
+    },
+    {
+      "pregunta": "Según el artículo 14.2 de la Ley 39/2015, ¿cuál de los siguientes sujetos NO está obligado en todo caso a relacionarse electrónicamente con las Administraciones Públicas?",
+      "opciones": {
+        "a": "Un empleado público, para los trámites y actuaciones que realice por su condición de empleado.",
+        "b": "Una comunidad de bienes sin personalidad jurídica.",
+        "c": "Una sociedad limitada, aunque solo tenga un socio y carezca de trabajadores.",
+        "d": "Una persona física que actúa en nombre propio y no ejerce profesión de colegiación obligatoria."
+      },
+      "respuesta": "d",
+      "explicacion": "Obligados: personas jurídicas, entidades sin personalidad, profesionales de colegiación obligatoria en el ejercicio de su actividad, sus representantes y los empleados públicos. Las personas físicas pueden elegir."
+    },
+    {
+      "pregunta": "Según el artículo 3 del RD 203/2021, cuando una persona física no obligada comunica que cambia el medio de relación con la Administración, esa decisión surte efectos:",
+      "opciones": {
+        "a": "A partir del décimo día natural siguiente a la presentación de la comunicación en el registro.",
+        "b": "A partir del quinto día hábil desde que el órgano competente tenga constancia de ella.",
+        "c": "Al mes siguiente de su comunicación.",
+        "d": "De forma inmediata, desde el mismo momento en que se presenta la comunicación."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 3 RD 203/2021."
+    },
+    {
+      "pregunta": "Según el artículo 12 de la Ley 39/2015, si el interesado no obligado no dispone de los medios electrónicos necesarios, su identificación o firma electrónica podrá ser válidamente realizada por:",
+      "opciones": {
+        "a": "Un funcionario habilitado con su propio sistema de firma, previa identificación del interesado y con su consentimiento expreso.",
+        "b": "La oficina de Correos más cercana.",
+        "c": "Un familiar del interesado con su propio certificado electrónico, previa autorización escrita y con su consentimiento expreso.",
+        "d": "Cualquier empleado público de la oficina, sin necesidad de habilitación, siempre que el interesado se identifique previamente."
+      },
+      "respuesta": "a",
+      "explicacion": "Cada Administración mantiene un registro de funcionarios habilitados interoperable."
+    },
+    {
+      "pregunta": "Según el artículo 32.3 del RD 203/2021, la representación podrá acreditarse, entre otros medios, mediante:",
+      "opciones": {
+        "a": "Un correo electrónico del representado.",
+        "b": "Una declaración responsable del representante.",
+        "c": "La simple indicación en la solicitud del nombre del representado.",
+        "d": "Un certificado electrónico cualificado de representante."
+      },
+      "respuesta": "d",
+      "explicacion": "También mediante apoderamiento apud acta, inscripción en el registro electrónico de apoderamientos o documento público notarial o inscripción en el registro mercantil."
+    },
+    {
+      "pregunta": "Según el artículo 6 de la Ley 39/2015 y el 33 del RD 203/2021, un poder general para que el apoderado pueda actuar en nombre del poderdante en cualquier actuación administrativa y ante cualquier Administración se inscribe en:",
+      "opciones": {
+        "a": "El registro de funcionarios habilitados.",
+        "b": "El registro particular de apoderamientos del organismo ante el que se vaya a actuar.",
+        "c": "El Registro Electrónico de Apoderamientos de la Administración General del Estado.",
+        "d": "El Registro Mercantil exclusivamente."
+      },
+      "respuesta": "c",
+      "explicacion": "Los poderes particulares y específicos se inscriben en el registro particular del organismo, o en el de la AGE si este no lo tiene."
+    },
+    {
+      "pregunta": "Según el artículo 16.4 de la Ley 39/2015, los documentos que los interesados dirijan a los órganos de las Administraciones Públicas podrán presentarse, entre otros lugares, en:",
+      "opciones": {
+        "a": "Las sedes de los partidos políticos y sindicatos con representación.",
+        "b": "Cualquier oficina bancaria colaboradora en la recaudación de tributos.",
+        "c": "Las oficinas de Correos, en la forma que se establezca reglamentariamente.",
+        "d": "Los juzgados de paz."
+      },
+      "respuesta": "c",
+      "explicacion": "Lugares: registro electrónico de la Administración destinataria o de cualquier sujeto del art. 2.1, Correos, representaciones diplomáticas u oficinas consulares, oficinas de asistencia en materia de registros y otros que se establezcan."
+    },
+    {
+      "pregunta": "Según el artículo 60 del RD 203/2021, las interconexiones entre los registros de las distintas Administraciones Públicas se realizan a través de:",
+      "opciones": {
+        "a": "La Dirección Electrónica Habilitada única (DEHú).",
+        "b": "El Sistema de Interconexión de Registros (SIR).",
+        "c": "El Directorio Común de Unidades Orgánicas y Oficinas (DIR3).",
+        "d": "La Plataforma de Intermediación de Datos."
+      },
+      "respuesta": "b",
+      "explicacion": "SIR conforme al ENI y a la NTI SICRES. DEHú: notificaciones; DIR3: códigos de órganos; PID: consulta de datos."
+    },
+    {
+      "pregunta": "Según el artículo 30 de la Ley 39/2015, cuando los plazos se señalen por días:",
+      "opciones": {
+        "a": "Son hábiles, excluyéndose del cómputo solo los domingos y los días declarados festivos.",
+        "b": "Se entiende que son naturales, salvo que una ley disponga expresamente otra cosa.",
+        "c": "Son hábiles en la AGE y naturales en las Entidades Locales.",
+        "d": "Son hábiles, y se excluyen del cómputo los sábados, los domingos y los festivos."
+      },
+      "respuesta": "d",
+      "explicacion": "Los sábados son inhábiles desde la Ley 39/2015."
+    },
+    {
+      "pregunta": "Según el artículo 43 de la Ley 39/2015, la notificación por medios electrónicos se entenderá rechazada cuando hayan transcurrido sin que se acceda a su contenido:",
+      "opciones": {
+        "a": "Diez días naturales desde la puesta a disposición de la notificación.",
+        "b": "Cinco días hábiles desde el envío del aviso.",
+        "c": "Diez días hábiles desde la puesta a disposición de la notificación.",
+        "d": "Quince días naturales desde la puesta a disposición en la sede electrónica."
+      },
+      "respuesta": "a",
+      "explicacion": "Se entiende practicada en el momento del acceso a su contenido."
+    },
+    {
+      "pregunta": "Según el artículo 41.6 de la Ley 39/2015, el aviso de puesta a disposición de una notificación enviado al dispositivo o correo electrónico del interesado:",
+      "opciones": {
+        "a": "Sustituye a la comparecencia en la sede electrónica.",
+        "b": "Es una mera comunicación, y su falta no impide considerar plenamente válida la notificación.",
+        "c": "Es imprescindible para la validez de la notificación, que será nula si el aviso no se envía.",
+        "d": "Constituye la notificación misma, de modo que el plazo se computa desde la fecha de su envío."
+      },
+      "respuesta": "b",
+      "explicacion": "El correo electrónico del interesado sirve para avisos, no para notificar."
+    },
+    {
+      "pregunta": "Cuando los interesados en un procedimiento sean desconocidos, se ignore el lugar de la notificación o, intentada esta, no se hubiese podido practicar, según el artículo 44 de la Ley 39/2015, la notificación se hará:",
+      "opciones": {
+        "a": "Por medio de un anuncio en un diario de difusión nacional.",
+        "b": "Por medio de un anuncio en el tablón del Ayuntamiento exclusivamente.",
+        "c": "Mediante su publicación en la sede electrónica durante un mes.",
+        "d": "Por medio de un anuncio publicado en el Boletín Oficial del Estado."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 44 Ley 39/2015 (Tablón Edictal Único del BOE)."
+    },
+    {
+      "pregunta": "Según el artículo 26 de la Ley 39/2015, para ser válido un documento administrativo electrónico debe, entre otros requisitos:",
+      "opciones": {
+        "a": "Estar almacenado en un formato propietario y llevar la firma manuscrita escaneada.",
+        "b": "Incorporar una referencia temporal de su emisión y los metadatos mínimos exigidos.",
+        "c": "Llevar siempre sello de órgano, aunque sea un documento meramente informativo.",
+        "d": "Estar impreso y firmado manuscritamente."
+      },
+      "respuesta": "b",
+      "explicacion": "También debe contener información en un formato determinado, datos de identificación y las firmas que correspondan. Los documentos informativos no requieren firma."
+    },
+    {
+      "pregunta": "Según el artículo 27 de la Ley 39/2015, las copias en papel de documentos electrónicos auténticos requieren que en ellas figure la condición de copia y que contengan:",
+      "opciones": {
+        "a": "La firma manuscrita del funcionario que las expide y el sello de la oficina, junto con la fecha y hora de la expedición.",
+        "b": "Un código seguro u otro sistema de verificación que permita contrastar su autenticidad en los archivos del órgano emisor.",
+        "c": "Un sello cualificado de tiempo y la firma electrónica del órgano emisor estampada en cada una de las páginas de la copia.",
+        "d": "La huella dactilar del interesado."
+      },
+      "respuesta": "b",
+      "explicacion": "Normalmente, el CSV (código seguro de verificación). Las AAPP publican en su sede los CSV utilizados."
+    },
+    {
+      "pregunta": "Según el artículo 28 de la Ley 39/2015, los interesados no estarán obligados a aportar documentos:",
+      "opciones": {
+        "a": "Elaborados por cualquier Administración, que los consultará o recabará salvo oposición del interesado.",
+        "b": "Si el interesado declara que ya los presentó anteriormente, aunque fuera ante una entidad privada.",
+        "c": "De ningún tipo cuando el procedimiento se inicie de oficio, aunque sean documentos de carácter privado.",
+        "d": "Si son posteriores a 2016."
+      },
+      "respuesta": "a",
+      "explicacion": "No cabe oposición en el ejercicio de potestades sancionadoras o de inspección. Se recaban por redes corporativas o plataformas de intermediación."
+    },
+    {
+      "pregunta": "Según el artículo 70 de la Ley 39/2015, el foliado de los expedientes electrónicos se lleva a cabo mediante:",
+      "opciones": {
+        "a": "Un sello cualificado de tiempo en cada documento, incorporado por el registro electrónico.",
+        "b": "Un índice electrónico autenticado, firmado por el titular del órgano o sellado si el expediente es automático.",
+        "c": "Un certificado de la Secretaría General Técnica.",
+        "d": "La numeración manual y correlativa de cada página del expediente, certificada por el secretario del órgano."
+      },
+      "respuesta": "b",
+      "explicacion": "El índice garantiza la integridad del expediente y permite su recuperación."
+    },
+    {
+      "pregunta": "Según el artículo 17 de la Ley 39/2015, cada Administración deberá mantener un archivo electrónico único de:",
+      "opciones": {
+        "a": "Los documentos de los procedimientos que se encuentren en tramitación.",
+        "b": "Las notificaciones electrónicas rechazadas.",
+        "c": "Todos los documentos en papel y electrónicos de la Administración.",
+        "d": "Los documentos electrónicos que correspondan a procedimientos finalizados."
+      },
+      "respuesta": "d",
+      "explicacion": "La solución técnica de la AGE es ARCHIVE. La eliminación de documentos debe autorizarse conforme a la normativa."
+    },
+    {
+      "pregunta": "Según el artículo 44 de la Ley 40/2015, los documentos electrónicos transmitidos en entornos cerrados de comunicaciones establecidos entre Administraciones Públicas:",
+      "opciones": {
+        "a": "Requieren ratificación posterior en papel, firmada por el titular del órgano receptor.",
+        "b": "Carecen de validez si no llevan firma electrónica cualificada de los emisores.",
+        "c": "Se consideran válidos a efectos de autenticación e identificación de emisores y receptores.",
+        "d": "Solo son válidos si se transmiten por correo electrónico."
+      },
+      "respuesta": "c",
+      "explicacion": "Debe garantizarse la seguridad del entorno cerrado y la protección de los datos que se transmitan."
+    },
+    {
+      "pregunta": "Según los artículos 157 y 158 de la Ley 40/2015, antes de adquirir, desarrollar o mantener a lo largo de todo su ciclo de vida una aplicación, las Administraciones deben:",
+      "opciones": {
+        "a": "Consultar en el directorio general de aplicaciones de la AGE si hay soluciones reutilizables.",
+        "b": "Solicitar autorización al Centro Criptológico Nacional y al Consejo de Transparencia.",
+        "c": "Obtener informe favorable del Consejo de Estado.",
+        "d": "Publicar una consulta preliminar al mercado en el BOE y en la Plataforma de Contratación."
+      },
+      "respuesta": "a",
+      "explicacion": "Si existe una solución reutilizable, están obligadas a usarla, salvo justificación en términos de eficiencia."
+    },
+    {
+      "pregunta": "El Esquema Nacional de Seguridad vigente está regulado por:",
+      "opciones": {
+        "a": "El Real Decreto 311/2022, de 3 de mayo.",
+        "b": "El Real Decreto 4/2010, de 8 de enero.",
+        "c": "El Real Decreto 203/2021, de 30 de marzo.",
+        "d": "El Real Decreto 3/2010, de 8 de enero."
+      },
+      "respuesta": "a",
+      "explicacion": "El RD 311/2022 sustituyó al RD 3/2010. El RD 4/2010 es el ENI y el RD 203/2021 el Reglamento de actuación por medios electrónicos."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es uno de los siete principios básicos del ENS (art. 5 RD 311/2022)?",
+      "opciones": {
+        "a": "Gestión de la seguridad basada en los riesgos.",
+        "b": "Existencia de líneas de defensa.",
+        "c": "Diferenciación de responsabilidades.",
+        "d": "Interoperabilidad como cualidad integral."
+      },
+      "respuesta": "d",
+      "explicacion": "«Interoperabilidad como cualidad integral» es un principio del ENI. Los del ENS: seguridad integral, gestión de riesgos, prevención-detección-respuesta-conservación, líneas de defensa, vigilancia continua, reevaluación periódica y diferenciación de responsabilidades."
+    },
+    {
+      "pregunta": "Según el artículo 13 del ENS, el rol que decide sobre la satisfacción de los requisitos de seguridad de la información y de los servicios, supervisa su implantación e informa sobre estas cuestiones es el:",
+      "opciones": {
+        "a": "Responsable de la seguridad.",
+        "b": "Responsable del servicio.",
+        "c": "Responsable de la información.",
+        "d": "Responsable del sistema."
+      },
+      "respuesta": "a",
+      "explicacion": "El responsable de la seguridad debe ser distinto del responsable del sistema, sin dependencia jerárquica entre ambos (salvo excepción)."
+    },
+    {
+      "pregunta": "Según el artículo 31 del ENS, los sistemas deben someterse a una auditoría regular ordinaria:",
+      "opciones": {
+        "a": "Cada tres años.",
+        "b": "Al menos cada dos años.",
+        "c": "Cada año.",
+        "d": "Solo cuando se produzcan modificaciones sustanciales."
+      },
+      "respuesta": "b",
+      "explicacion": "Las modificaciones sustanciales obligan a una auditoría extraordinaria, que reinicia el cómputo de los dos años."
+    },
+    {
+      "pregunta": "Según el artículo 38 del ENS, para los sistemas de categoría BÁSICA, la conformidad con el ENS:",
+      "opciones": {
+        "a": "Requiere obligatoriamente una auditoría de certificación realizada por una entidad acreditada por ENAC.",
+        "b": "Solo puede acreditarla el CCN tras una inspección presencial del sistema de información.",
+        "c": "Puede acreditarse mediante autoevaluación (declaración de conformidad), aunque cabe la certificación.",
+        "d": "No es necesaria."
+      },
+      "respuesta": "c",
+      "explicacion": "Las categorías MEDIA y ALTA requieren auditoría de certificación."
+    },
+    {
+      "pregunta": "Las cinco dimensiones de seguridad del ENS son:",
+      "opciones": {
+        "a": "Autenticidad, confidencialidad, integridad, disponibilidad y conservación.",
+        "b": "Autenticación, autorización, auditoría, cifrado y copias de seguridad.",
+        "c": "Autenticidad, confidencialidad, integridad, disponibilidad y trazabilidad.",
+        "d": "Confidencialidad, integridad, disponibilidad, legalidad y trazabilidad."
+      },
+      "respuesta": "c",
+      "explicacion": "ACIDT. Su nivel (bajo, medio o alto) determina la categoría del sistema (básica, media o alta)."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es uno de los tres principios básicos del Esquema Nacional de Interoperabilidad?",
+      "opciones": {
+        "a": "La interoperabilidad como cualidad integral.",
+        "b": "Carácter multidimensional de la interoperabilidad.",
+        "c": "Vigilancia continua.",
+        "d": "Enfoque de soluciones multilaterales."
+      },
+      "respuesta": "c",
+      "explicacion": "La vigilancia continua es un principio del ENS."
+    },
+    {
+      "pregunta": "La Norma Técnica de Interoperabilidad que regula el intercambio de asientos de entrada y salida entre oficinas de registro mediante el modelo SICRES es la de:",
+      "opciones": {
+        "a": "Modelo de datos para el intercambio de asientos entre las entidades registrales.",
+        "b": "Inventario y codificación de objetos administrativos, unidades orgánicas y oficinas.",
+        "c": "Protocolos de intermediación de datos entre Administraciones Públicas.",
+        "d": "Expediente electrónico."
+      },
+      "respuesta": "a",
+      "explicacion": "La NTI de intercambio de asientos registrales se ha actualizado a SICRES 4."
+    }
+  ]
+}

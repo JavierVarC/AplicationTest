@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 3 BII - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Un Tipo Abstracto de Datos (TAD) se define como:",
+      "opciones": {
+        "a": "Una zona contigua de memoria de tamaño fijo cuyos elementos se acceden mediante un índice.",
+        "b": "Un modelo que define unos valores y sus operaciones, ocultando su representación interna.",
+        "c": "Un tipo de dato primitivo del lenguaje, como el entero o el carácter, con sus operaciones.",
+        "d": "Un fichero de texto con datos estructurados."
+      },
+      "respuesta": "b",
+      "explicacion": "Es abstracto porque quien lo usa no necesita conocer su implementación (desacoplamiento)."
+    },
+    {
+      "pregunta": "Las estructuras de datos estáticas se caracterizan por:",
+      "opciones": {
+        "a": "No tener límite de tamaño salvo la memoria disponible, porque se enlazan mediante punteros.",
+        "b": "Crecer y decrecer durante la ejecución según las necesidades del programa en cada momento.",
+        "c": "Tener un tamaño fijado antes de la ejecución que no cambia, y representarse de forma contigua.",
+        "d": "Estar siempre implementadas con punteros."
+      },
+      "respuesta": "c",
+      "explicacion": "Las dinámicas crecen o decrecen durante la ejecución."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes estructuras es dinámica y no lineal?",
+      "opciones": {
+        "a": "La cola.",
+        "b": "El grafo.",
+        "c": "El array.",
+        "d": "La pila."
+      },
+      "respuesta": "b",
+      "explicacion": "Dinámicas lineales: lista, pila y cola. No lineales: árboles, grafos y mapas. El array es estático."
+    },
+    {
+      "pregunta": "La diferencia entre un array y un registro es que:",
+      "opciones": {
+        "a": "El array se implementa siempre con punteros entre sus elementos, y el registro ocupa posiciones contiguas de memoria.",
+        "b": "El array es una estructura dinámica que crece durante la ejecución, y el registro es estática y de tamaño fijo.",
+        "c": "El array agrupa elementos del mismo tipo accesibles por índice; el registro, campos de distinto tipo accesibles por nombre.",
+        "d": "El registro solo puede contener números."
+      },
+      "respuesta": "c",
+      "explicacion": "Array: homogéneo; registro: heterogéneo."
+    },
+    {
+      "pregunta": "En una matriz de 5 columnas almacenada por filas con índices desde 1, el elemento (3, 2) ocupa la posición:",
+      "opciones": {
+        "a": "17.",
+        "b": "12.",
+        "c": "13.",
+        "d": "11."
+      },
+      "respuesta": "b",
+      "explicacion": "Posición = C·(i − 1) + j = 5·2 + 2 = 12."
+    },
+    {
+      "pregunta": "Un puntero es:",
+      "opciones": {
+        "a": "Un algoritmo de búsqueda.",
+        "b": "Un tipo de registro con campos heterogéneos accesibles por su nombre.",
+        "c": "Un tipo de dato que indica la posición de memoria de otro dato.",
+        "d": "Un índice de un array estático que indica la posición de un elemento."
+      },
+      "respuesta": "c",
+      "explicacion": "Es la base de las estructuras dinámicas; los nodos contienen información y punteros."
+    },
+    {
+      "pregunta": "La pila es una estructura que sigue la política:",
+      "opciones": {
+        "a": "FIFO: el primero en entrar es el primero en salir.",
+        "b": "Aleatoria: sale cualquier elemento según su posición en memoria.",
+        "c": "De prioridad: sale el elemento más prioritario.",
+        "d": "LIFO: el último elemento en entrar es el primero en salir."
+      },
+      "respuesta": "d",
+      "explicacion": "Las operaciones se hacen por la cima: push y pop."
+    },
+    {
+      "pregunta": "Sobre una pila vacía se realizan: push(A), push(B), push(C), pop(), push(D), pop(), pop(). ¿Qué elementos han salido, en orden?",
+      "opciones": {
+        "a": "C, D y B.",
+        "b": "A, B y C.",
+        "c": "D, C y B.",
+        "d": "C, B y A."
+      },
+      "respuesta": "a",
+      "explicacion": "Tras push(C) se extrae C; tras push(D) se extraen D y luego B. Queda A."
+    },
+    {
+      "pregunta": "Una bicola (DEQUE) es una cola en la que:",
+      "opciones": {
+        "a": "Se pueden añadir y quitar elementos por ambos extremos.",
+        "b": "Los elementos se atienden según su prioridad.",
+        "c": "Solo se puede insertar y quitar por la cima, como en una pila.",
+        "d": "El último elemento está unido al primero formando un anillo."
+      },
+      "respuesta": "a",
+      "explicacion": "La cola circular une el último con el primero; la de prioridad atiende por prioridad."
+    },
+    {
+      "pregunta": "En un árbol, el número de hijos de un nodo se denomina:",
+      "opciones": {
+        "a": "Altura.",
+        "b": "Grado.",
+        "c": "Profundidad global.",
+        "d": "Nivel."
+      },
+      "respuesta": "b",
+      "explicacion": "Nivel: arcos desde la raíz; altura: nivel máximo del árbol."
+    },
+    {
+      "pregunta": "El recorrido en preorden de un árbol binario visita los nodos en el orden:",
+      "opciones": {
+        "a": "Subárbol izquierdo, subárbol derecho, raíz.",
+        "b": "Raíz, subárbol izquierdo, subárbol derecho.",
+        "c": "Subárbol izquierdo, raíz, subárbol derecho.",
+        "d": "Nivel a nivel de izquierda a derecha."
+      },
+      "respuesta": "b",
+      "explicacion": "PRE = R I D; IN = I R D; POST = I D R; el recorrido por niveles es en anchura."
+    },
+    {
+      "pregunta": "Dado el árbol binario de búsqueda con raíz 50, cuyo hijo izquierdo es 30 (con hijos 20 y 40) y cuyo hijo derecho es 70 (con hijos 60 y 80), su recorrido en preorden es:",
+      "opciones": {
+        "a": "50, 30, 20, 40, 70, 60, 80.",
+        "b": "20, 40, 30, 60, 80, 70, 50.",
+        "c": "50, 30, 70, 20, 40, 60, 80.",
+        "d": "20, 30, 40, 50, 60, 70, 80."
+      },
+      "respuesta": "a",
+      "explicacion": "Raíz, izquierdo completo y derecho completo. Los demás son inorden, postorden y anchura."
+    },
+    {
+      "pregunta": "En un árbol binario de búsqueda, el recorrido que obtiene los elementos ordenados de menor a mayor es el:",
+      "opciones": {
+        "a": "Inorden.",
+        "b": "Recorrido en anchura.",
+        "c": "Postorden.",
+        "d": "Preorden."
+      },
+      "respuesta": "a",
+      "explicacion": "Los menores están a la izquierda y los mayores a la derecha."
+    },
+    {
+      "pregunta": "En un árbol de expresión, el recorrido en postorden corresponde a la notación:",
+      "opciones": {
+        "a": "Funcional anidada con paréntesis.",
+        "b": "Postfija (polaca inversa).",
+        "c": "Infija.",
+        "d": "Prefija (polaca o de Łukasiewicz)."
+      },
+      "respuesta": "b",
+      "explicacion": "Preorden = prefija; inorden = infija; postorden = postfija."
+    },
+    {
+      "pregunta": "Un grafo en el que existe un camino entre cualquier par de vértices es:",
+      "opciones": {
+        "a": "Conexo.",
+        "b": "Completo.",
+        "c": "Regular.",
+        "d": "Bipartito."
+      },
+      "respuesta": "a",
+      "explicacion": "Completo: arista entre todo par; bipartito: dos grupos; regular: todos los vértices con el mismo grado."
+    },
+    {
+      "pregunta": "Un árbol, visto como grafo, con 10 vértices tiene exactamente:",
+      "opciones": {
+        "a": "11 aristas.",
+        "b": "10 aristas.",
+        "c": "45 aristas.",
+        "d": "9 aristas."
+      },
+      "respuesta": "d",
+      "explicacion": "Un árbol es un grafo conexo sin ciclos con n − 1 aristas."
+    },
+    {
+      "pregunta": "La representación de un grafo mediante matriz de adyacencia:",
+      "opciones": {
+        "a": "Solo puede representar árboles.",
+        "b": "Almacena la secuencia de grados de los vértices, ordenada de mayor a menor.",
+        "c": "Es la más eficiente en memoria para grafos dispersos, porque solo guarda las aristas existentes.",
+        "d": "Da acceso rápido pero ocupa mucha memoria (n²), por lo que conviene en grafos densos."
+      },
+      "respuesta": "d",
+      "explicacion": "La lista de adyacencia es eficiente en memoria para grafos dispersos."
+    },
+    {
+      "pregunta": "Las características obligatorias de un algoritmo son:",
+      "opciones": {
+        "a": "Precisión, determinismo y finitud.",
+        "b": "Rapidez, brevedad y elegancia.",
+        "c": "Generalidad y eficiencia.",
+        "d": "Recursividad, paralelismo y portabilidad."
+      },
+      "respuesta": "a",
+      "explicacion": "La generalidad y la eficiencia son características deseables."
+    },
+    {
+      "pregunta": "¿Cuál es el orden correcto de crecimiento de las complejidades, de menor a mayor?",
+      "opciones": {
+        "a": "O(1) < O(log n) < O(n log n) < O(n) < O(n²) < O(2ⁿ).",
+        "b": "O(1) < O(n) < O(log n) < O(n²) < O(n log n) < O(2ⁿ).",
+        "c": "O(log n) < O(1) < O(n) < O(n log n) < O(2ⁿ) < O(n²).",
+        "d": "O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2ⁿ)."
+      },
+      "respuesta": "d",
+      "explicacion": "La exponencial es la que más crece."
+    },
+    {
+      "pregunta": "Un bucle en el que la variable de control se duplica en cada iteración hasta alcanzar n tiene una complejidad:",
+      "opciones": {
+        "a": "O(1), porque el bucle es simple.",
+        "b": "O(n), porque se recorren todos los valores.",
+        "c": "O(n²), porque hay dos variables implicadas.",
+        "d": "O(log n)."
+      },
+      "respuesta": "d",
+      "explicacion": "Tras k iteraciones, 2ᵏ ≥ n, luego k = log₂ n."
+    },
+    {
+      "pregunta": "La búsqueda binaria exige que los datos:",
+      "opciones": {
+        "a": "Estén desordenados y almacenados en un vector.",
+        "b": "Se almacenen en una pila.",
+        "c": "Estén ordenados y admitan acceso directo.",
+        "d": "Estén en una lista enlazada simple o doble."
+      },
+      "respuesta": "c",
+      "explicacion": "Su coste es O(log₂ n)."
+    },
+    {
+      "pregunta": "La búsqueda secuencial con centinela mejora a la búsqueda secuencial simple porque:",
+      "opciones": {
+        "a": "Al poner el dato buscado al final, siempre se encuentra y se ahorra comprobar el límite en cada vuelta.",
+        "b": "Exige que los datos estén ordenados, lo que permite detener la búsqueda en cuanto se supera el valor buscado.",
+        "c": "Reduce la complejidad del algoritmo a O(log n), al descartar la mitad de los elementos en cada iteración.",
+        "d": "Divide el array en mitades."
+      },
+      "respuesta": "a",
+      "explicacion": "Sigue siendo O(n), pero más eficiente en la práctica."
+    },
+    {
+      "pregunta": "El algoritmo de ordenación que en cada iteración busca el menor del subvector no ordenado y lo intercambia con su primer elemento es el de:",
+      "opciones": {
+        "a": "Burbuja.",
+        "b": "Selección.",
+        "c": "Inserción.",
+        "d": "Shellsort."
+      },
+      "respuesta": "b",
+      "explicacion": "Hace unas n²/2 comparaciones siempre, pero solo n intercambios."
+    },
+    {
+      "pregunta": "El algoritmo de ordenación quicksort tiene una complejidad en el peor caso de:",
+      "opciones": {
+        "a": "O(n²).",
+        "b": "O(n).",
+        "c": "O(n log n).",
+        "d": "O(log n)."
+      },
+      "respuesta": "a",
+      "explicacion": "Su caso medio es O(n log n); el peor se da con una mala elección del pivote (por ejemplo, datos ya ordenados y pivote el primero)."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes algoritmos de ordenación es O(n log n) en todos los casos y no necesita memoria extra?",
+      "opciones": {
+        "a": "Mergesort.",
+        "b": "Inserción.",
+        "c": "Heapsort.",
+        "d": "Quicksort."
+      },
+      "respuesta": "c",
+      "explicacion": "Mergesort es O(n log n) siempre pero necesita O(n) de memoria extra."
+    },
+    {
+      "pregunta": "En un fichero disperso (hashing):",
+      "opciones": {
+        "a": "Los registros se colocan en el orden de inserción y se buscan siempre de forma lineal.",
+        "b": "La lectura ordenada por el campo de dispersión es muy eficiente, pero la búsqueda por igualdad es cara.",
+        "c": "Se buscan los registros siempre de forma lineal.",
+        "d": "La búsqueda por igualdad sobre el campo de dispersión es muy eficiente, pero leer en orden es caro."
+      },
+      "respuesta": "d",
+      "explicacion": "La función hash no mantiene el orden."
+    },
+    {
+      "pregunta": "Con la función hash h(K) = K mod 7, las claves 981 y 22 producen:",
+      "opciones": {
+        "a": "Las direcciones 1 y 2, sin colisión entre ellas.",
+        "b": "Las direcciones 4 y 1, sin colisión entre ellas.",
+        "c": "Las direcciones 0 y 1, sin colisión.",
+        "d": "Una colisión, porque ambas dan 1."
+      },
+      "respuesta": "d",
+      "explicacion": "981 = 140·7 + 1; 22 = 3·7 + 1. Se resuelve por encadenamiento o direccionamiento abierto."
+    },
+    {
+      "pregunta": "Según el temario, ¿cuál de los siguientes formatos de imagen comprime sin pérdida y admite canal alfa (multitransparencia)?",
+      "opciones": {
+        "a": "GIF.",
+        "b": "BMP.",
+        "c": "PNG.",
+        "d": "JPEG."
+      },
+      "respuesta": "c",
+      "explicacion": "JPEG comprime con pérdida; GIF tiene solo 256 colores; BMP suele ir sin comprimir."
+    },
+    {
+      "pregunta": "El formato TAR:",
+      "opciones": {
+        "a": "Comprime con pérdida.",
+        "b": "Solo empaqueta ficheros, pero no los comprime.",
+        "c": "Es el formato comprimido propietario de WinRAR.",
+        "d": "Es un formato de audio sin comprimir."
+      },
+      "respuesta": "b",
+      "explicacion": "Se combina con gzip (TAR.GZ) o bzip2 (TAR.BZ2) para comprimir."
+    },
+    {
+      "pregunta": "El sistema de ficheros FAT32 tiene un tamaño máximo de archivo de:",
+      "opciones": {
+        "a": "16 TB.",
+        "b": "2 GB.",
+        "c": "4 GB.",
+        "d": "16 EiB."
+      },
+      "respuesta": "c",
+      "explicacion": "exFAT, pensado para memorias flash, elimina ese límite."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 2 BIV - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "La sentencia TRUNCATE pertenece al lenguaje:",
+      "opciones": {
+        "a": "DDL (definición de datos).",
+        "b": "DML (manipulación de datos).",
+        "c": "DCL (control de datos).",
+        "d": "TCL (control de transacciones)."
+      },
+      "respuesta": "a",
+      "explicacion": "DDL: CREATE, ALTER, DROP y TRUNCATE."
+    },
+    {
+      "pregunta": "La propiedad ACID según la cual los resultados de una transacción son invisibles para otros procesos hasta que se completa es el:",
+      "opciones": {
+        "a": "Atomicidad.",
+        "b": "Aislamiento.",
+        "c": "Durabilidad.",
+        "d": "Consistencia."
+      },
+      "respuesta": "b",
+      "explicacion": "La durabilidad hace permanentes los cambios confirmados."
+    },
+    {
+      "pregunta": "En Oracle, las sentencias DDL:",
+      "opciones": {
+        "a": "No afectan a la transacción en curso, que sigue abierta hasta un COMMIT.",
+        "b": "Provocan un ROLLBACK automático de los cambios pendientes de la transacción.",
+        "c": "Terminan la transacción en curso de forma implícita (COMMIT implícito).",
+        "d": "Solo pueden ejecutarse dentro de un bloque PL/SQL."
+      },
+      "respuesta": "c",
+      "explicacion": "Lo recoge la clave del tema."
+    },
+    {
+      "pregunta": "El puerto por defecto de Oracle es:",
+      "opciones": {
+        "a": "3306.",
+        "b": "1433.",
+        "c": "5432.",
+        "d": "1521."
+      },
+      "respuesta": "d",
+      "explicacion": "1433: SQL Server; 3306: MySQL; 5432: PostgreSQL."
+    },
+    {
+      "pregunta": "El puerto por defecto de DB2 de IBM es:",
+      "opciones": {
+        "a": "50000.",
+        "b": "50001.",
+        "c": "1521.",
+        "d": "9001."
+      },
+      "respuesta": "a",
+      "explicacion": "1526: Informix; 7210: MaxDB; 9001: HSQLDB."
+    },
+    {
+      "pregunta": "El puerto por defecto de MongoDB es:",
+      "opciones": {
+        "a": "6379.",
+        "b": "27017.",
+        "c": "27018.",
+        "d": "5984."
+      },
+      "respuesta": "b",
+      "explicacion": "6379: Redis; 9160: Cassandra; 5984: CouchDB."
+    },
+    {
+      "pregunta": "HeidiSQL es:",
+      "opciones": {
+        "a": "Un cliente para conectarse a SGBD relacionales, no un SGBD.",
+        "b": "Un SGBD orientado a objetos de código abierto, derivado de MySQL.",
+        "c": "El motor de almacenamiento por defecto de MariaDB.",
+        "d": "Una base de datos NoSQL."
+      },
+      "respuesta": "a",
+      "explicacion": "Es una pregunta trampa habitual."
+    },
+    {
+      "pregunta": "En la estructura lógica de Oracle, el orden de menor a mayor es:",
+      "opciones": {
+        "a": "Segmento < bloque < tablespace < extensión.",
+        "b": "Tablespace < segmento < extensión < bloque.",
+        "c": "Extensión < bloque < segmento < tablespace.",
+        "d": "Bloque < extensión < segmento < tablespace."
+      },
+      "respuesta": "d",
+      "explicacion": "Un tablespace se apoya físicamente en uno o más datafiles."
+    },
+    {
+      "pregunta": "Los componentes físicos de una base de datos Oracle son:",
+      "opciones": {
+        "a": "Datafiles, ficheros redo log y ficheros de control.",
+        "b": "La SGA, la PGA y los procesos en segundo plano.",
+        "c": "Tablespaces, segmentos, extensiones y bloques de datos.",
+        "d": "Tablas, vistas e índices."
+      },
+      "respuesta": "a",
+      "explicacion": "Lo primero es la estructura lógica; lo último, la instancia."
+    },
+    {
+      "pregunta": "El fichero de control (control file) de Oracle contiene:",
+      "opciones": {
+        "a": "Los parámetros de inicialización de la instancia, leídos al arrancar (NOMOUNT).",
+        "b": "El historial de cambios de los datos para recuperar la base de datos tras un fallo.",
+        "c": "La ubicación de los datafiles y redo log; se lee al montar la base de datos.",
+        "d": "Los datos de las tablas."
+      },
+      "respuesta": "c",
+      "explicacion": "El historial de cambios está en los redo log."
+    },
+    {
+      "pregunta": "El proceso de Oracle que escribe el buffer de log en los ficheros redo log es:",
+      "opciones": {
+        "a": "SMON (System Monitor).",
+        "b": "DBWR (Database Writer).",
+        "c": "LGWR (Log Writer).",
+        "d": "ARCH (Archiver)."
+      },
+      "respuesta": "c",
+      "explicacion": "DBWR escribe los bloques modificados en disco."
+    },
+    {
+      "pregunta": "El proceso de Oracle que recupera la instancia tras un fallo y limpia los segmentos temporales es:",
+      "opciones": {
+        "a": "LGWR.",
+        "b": "PMON.",
+        "c": "CKPT.",
+        "d": "SMON."
+      },
+      "respuesta": "d",
+      "explicacion": "PMON vigila y limpia los procesos de servidor que caen."
+    },
+    {
+      "pregunta": "La herramienta de Oracle para copias de seguridad y recuperación es:",
+      "opciones": {
+        "a": "SQL*Plus con el comando SPOOL.",
+        "b": "RMAN (Recovery Manager).",
+        "c": "DBCA (Database Configuration Assistant).",
+        "d": "RAC (Real Application Clusters)."
+      },
+      "respuesta": "b",
+      "explicacion": "RAC: alta disponibilidad; DBCA: crear la BD."
+    },
+    {
+      "pregunta": "En el arranque de Oracle, el orden de los estados es:",
+      "opciones": {
+        "a": "OPEN → MOUNT → NOMOUNT.",
+        "b": "NOMOUNT → OPEN → MOUNT.",
+        "c": "MOUNT → NOMOUNT → OPEN.",
+        "d": "NOMOUNT → MOUNT → OPEN."
+      },
+      "respuesta": "d",
+      "explicacion": "MOUNT abre el control file; OPEN abre datafiles y redo log."
+    },
+    {
+      "pregunta": "El usuario de Oracle propietario del diccionario de datos, que arranca y para la base de datos con CONNECT / AS SYSDBA, es:",
+      "opciones": {
+        "a": "DBA.",
+        "b": "SYS.",
+        "c": "SYSTEM.",
+        "d": "SCOTT."
+      },
+      "respuesta": "b",
+      "explicacion": "SYSTEM es el DBA habitual."
+    },
+    {
+      "pregunta": "La herramienta de copia de seguridad lógica de MySQL es:",
+      "opciones": {
+        "a": "mysqldump.",
+        "b": "RMAN.",
+        "c": "mysqlimport.",
+        "d": "pg_dumpall."
+      },
+      "respuesta": "a",
+      "explicacion": "pg_dump es de PostgreSQL; RMAN, de Oracle."
+    },
+    {
+      "pregunta": "El lenguaje de SQL Server es:",
+      "opciones": {
+        "a": "PL/SQL (Procedural SQL).",
+        "b": "Transact-SQL (T-SQL).",
+        "c": "PL/pgSQL (de PostgreSQL).",
+        "d": "SQL/PSM (estándar ANSI)."
+      },
+      "respuesta": "b",
+      "explicacion": "PL/SQL es de Oracle."
+    },
+    {
+      "pregunta": "La base de datos de sistema de SQL Server que sirve de molde para las nuevas bases de datos es:",
+      "opciones": {
+        "a": "master.",
+        "b": "msdb.",
+        "c": "tempdb.",
+        "d": "model."
+      },
+      "respuesta": "d",
+      "explicacion": "master: seguridad del servidor; msdb: agente; tempdb: temporal."
+    },
+    {
+      "pregunta": "En SQL Server, el fichero que contiene el registro de transacciones es el:",
+      "opciones": {
+        "a": ".ndf.",
+        "b": ".mdf.",
+        "c": ".ldf.",
+        "d": ".bak."
+      },
+      "respuesta": "c",
+      "explicacion": ".mdf: datos principal; .ndf: datos secundarios."
+    },
+    {
+      "pregunta": "La solución de alta disponibilidad en clúster de SQL Server es:",
+      "opciones": {
+        "a": "Always On.",
+        "b": "Galera Cluster.",
+        "c": "RAC.",
+        "d": "Data Guard."
+      },
+      "respuesta": "a",
+      "explicacion": "RAC y Data Guard son de Oracle."
+    },
+    {
+      "pregunta": "SSIS, SSAS y SSRS son servicios de SQL Server para, respectivamente:",
+      "opciones": {
+        "a": "Seguridad, almacenamiento y réplica.",
+        "b": "Informes, ETL y OLAP.",
+        "c": "ETL, análisis OLAP e informes.",
+        "d": "Integración web, autenticación y respaldo."
+      },
+      "respuesta": "c",
+      "explicacion": "SSIS = Integration; SSAS = Analysis; SSRS = Reporting."
+    },
+    {
+      "pregunta": "Un hipervisor de tipo 1 (bare-metal):",
+      "opciones": {
+        "a": "Es un motor de contenedores que comparte el kernel con el sistema anfitrión.",
+        "b": "Se ejecuta directamente sobre el hardware, sin sistema operativo anfitrión.",
+        "c": "Solo existe para escritorios.",
+        "d": "Se ejecuta como una aplicación más sobre un sistema operativo anfitrión."
+      },
+      "respuesta": "b",
+      "explicacion": "Ejemplos: ESXi, Hyper-V, Xen, KVM."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes es un hipervisor de tipo 2?",
+      "opciones": {
+        "a": "Proxmox VE.",
+        "b": "Oracle VirtualBox.",
+        "c": "Microsoft Hyper-V.",
+        "d": "VMware ESXi."
+      },
+      "respuesta": "b",
+      "explicacion": "Otros de tipo 2: VMware Workstation, Parallels Desktop, QEMU."
+    },
+    {
+      "pregunta": "Un contenedor se diferencia de una máquina virtual en que:",
+      "opciones": {
+        "a": "Comparte el kernel del anfitrión y es más ligero; la VM tiene su propio SO invitado.",
+        "b": "Tiene su propio kernel y su propio SO invitado, y la VM comparte el kernel del anfitrión.",
+        "c": "Requiere siempre un hipervisor de tipo 1 y es más pesado que una máquina virtual completa.",
+        "d": "Es más pesado que una VM."
+      },
+      "respuesta": "a",
+      "explicacion": "El motor de contenedores típico es Docker."
+    },
+    {
+      "pregunta": "En VDI, un escritorio no persistente:",
+      "opciones": {
+        "a": "Conserva los cambios y datos de cada usuario entre sesiones.",
+        "b": "Se restablece a su estado original al cerrar la sesión.",
+        "c": "Se ejecuta en el dispositivo local del usuario, sin red.",
+        "d": "No requiere servidor central."
+      },
+      "respuesta": "b",
+      "explicacion": "El persistente conserva el escritorio propio de cada usuario."
+    },
+    {
+      "pregunta": "El formato de disco virtual creado por Connectix para Virtual PC, y adquirido por Microsoft en 2003, es:",
+      "opciones": {
+        "a": "VHD.",
+        "b": "OVF.",
+        "c": "QCOW2.",
+        "d": "VMDK."
+      },
+      "respuesta": "a",
+      "explicacion": "VMDK es el de VMware; OVF, el de empaquetado."
+    },
+    {
+      "pregunta": "OVF (Open Virtualization Format) es:",
+      "opciones": {
+        "a": "Un hipervisor de código abierto.",
+        "b": "Un protocolo de escritorio remoto para acceder a máquinas virtuales en la nube.",
+        "c": "Un estándar abierto para empaquetar y distribuir sistemas virtuales (ISO 17203).",
+        "d": "El formato de disco virtual propietario de VMware, equivalente al VHD de Microsoft."
+      },
+      "respuesta": "c",
+      "explicacion": "Es independiente del procesador."
+    },
+    {
+      "pregunta": "El producto de referencia de VDI citado en el temario es:",
+      "opciones": {
+        "a": "Oracle VirtualBox y VM VirtualBox Extension.",
+        "b": "Docker Desktop.",
+        "c": "VMware Workstation Pro.",
+        "d": "Citrix XenApp y XenDesktop."
+      },
+      "respuesta": "d",
+      "explicacion": "Otros: Amazon WorkSpaces, VMware Horizon."
+    },
+    {
+      "pregunta": "Microsoft RDS (Remote Desktop Services) usa el protocolo:",
+      "opciones": {
+        "a": "ICA.",
+        "b": "VNC.",
+        "c": "SSH.",
+        "d": "RDP."
+      },
+      "respuesta": "d",
+      "explicacion": "ICA/HDX es el de Citrix."
+    },
+    {
+      "pregunta": "Un snapshot de una máquina virtual es:",
+      "opciones": {
+        "a": "Una copia completa del hipervisor y de su configuración.",
+        "b": "Un contenedor Docker.",
+        "c": "El estado de la VM en un instante, para poder volver atrás.",
+        "d": "Un formato de disco virtual comprimido, como el VMDK o el VDI."
+      },
+      "respuesta": "c",
+      "explicacion": "No sustituye a una copia de seguridad completa."
+    }
+  ]
+}

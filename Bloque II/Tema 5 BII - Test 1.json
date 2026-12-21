@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 5 BII - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "El objetivo fundamental de una base de datos frente a los sistemas de ficheros tradicionales es:",
+      "opciones": {
+        "a": "Almacenar la descripción de los datos dentro de los propios programas.",
+        "b": "La independencia física y lógica entre los datos y los tratamientos.",
+        "c": "Que cada fichero sirva a una única aplicación, con su propia descripción.",
+        "d": "Eliminar cualquier tipo de redundancia, incluida la física."
+      },
+      "respuesta": "b",
+      "explicacion": "La BD admite redundancia física controlada por eficiencia, pero no redundancia lógica."
+    },
+    {
+      "pregunta": "En una base de datos, la redundancia:",
+      "opciones": {
+        "a": "Lógica no se admite, pero la física sí, gestionada por el SGBD por eficiencia.",
+        "b": "Solo se admite en los sistemas de ficheros y nunca en las bases de datos.",
+        "c": "Está prohibida en todas sus formas.",
+        "d": "Se admite tanto la lógica como la física, sin control por parte del sistema gestor."
+      },
+      "respuesta": "a",
+      "explicacion": "Así se evitan incoherencias."
+    },
+    {
+      "pregunta": "En Oracle, un usuario con el rol RESOURCE:",
+      "opciones": {
+        "a": "Tiene todos los privilegios de administración del sistema y de la base de datos.",
+        "b": "No puede conectarse a la base de datos.",
+        "c": "Solo puede acceder a los objetos para los que se le ha concedido permiso.",
+        "d": "Puede crear sus propios objetos y acceder a aquellos para los que tiene permiso."
+      },
+      "respuesta": "d",
+      "explicacion": "CONNECT solo accede; DBA administra."
+    },
+    {
+      "pregunta": "Las sentencias GRANT y REVOKE pertenecen al lenguaje de:",
+      "opciones": {
+        "a": "Control de datos (LCD/DCL).",
+        "b": "Definición de datos (LDD/DDL).",
+        "c": "Control de transacciones (TCL).",
+        "d": "Manipulación de datos (LMD/DML)."
+      },
+      "respuesta": "a",
+      "explicacion": "DDL: CREATE, ALTER, DROP; DML: SELECT, INSERT, UPDATE, DELETE; TCL: COMMIT, ROLLBACK."
+    },
+    {
+      "pregunta": "El componente principal de un SGBD, que transforma las consultas en instrucciones de bajo nivel para el gestor de la base de datos, es:",
+      "opciones": {
+        "a": "El gestor de buffers.",
+        "b": "El procesador de consultas.",
+        "c": "El compilador del lenguaje de definición.",
+        "d": "El gestor de ficheros del sistema."
+      },
+      "respuesta": "b",
+      "explicacion": "El compilador del LDD genera metadatos; el gestor de buffers transfiere datos entre memoria y disco."
+    },
+    {
+      "pregunta": "El diccionario de datos de un SGBD almacena:",
+      "opciones": {
+        "a": "Los datos de los usuarios finales y las copias de seguridad diarias.",
+        "b": "Los metadatos: la descripción de las estructuras de la base de datos.",
+        "c": "Las copias de seguridad.",
+        "d": "Los ficheros de log del sistema operativo y del servidor de aplicaciones."
+      },
+      "respuesta": "b",
+      "explicacion": "También se le llama catálogo."
+    },
+    {
+      "pregunta": "La propiedad ACID que garantiza que una transacción se realiza completa o no se realiza en absoluto es la:",
+      "opciones": {
+        "a": "Consistencia.",
+        "b": "Aislamiento.",
+        "c": "Atomicidad.",
+        "d": "Durabilidad."
+      },
+      "respuesta": "c",
+      "explicacion": "Consistencia: estado válido; aislamiento: otras transacciones no ven cambios intermedios; durabilidad: lo confirmado sobrevive a caídas."
+    },
+    {
+      "pregunta": "El nivel de aislamiento del estándar SQL que permite lecturas sucias es:",
+      "opciones": {
+        "a": "READ UNCOMMITTED.",
+        "b": "REPEATABLE READ.",
+        "c": "SERIALIZABLE (máximo aislamiento).",
+        "d": "READ COMMITTED."
+      },
+      "respuesta": "a",
+      "explicacion": "Es el nivel más bajo; SERIALIZABLE es el más estricto."
+    },
+    {
+      "pregunta": "El motor de almacenamiento de MySQL que es transaccional ACID, bloquea por fila, usa MVCC y admite claves ajenas es:",
+      "opciones": {
+        "a": "InnoDB.",
+        "b": "Archive.",
+        "c": "BlackHole.",
+        "d": "MyISAM."
+      },
+      "respuesta": "a",
+      "explicacion": "MyISAM no es transaccional y bloquea por tabla; Archive comprime y solo admite inserción; BlackHole descarta los datos."
+    },
+    {
+      "pregunta": "En el diseño de una base de datos, el esquema que es independiente del SGBD es el:",
+      "opciones": {
+        "a": "Conceptual, como el modelo E/R.",
+        "b": "Físico, con índices y ficheros.",
+        "c": "Lógico, como el modelo relacional.",
+        "d": "Interno, con estructuras de almacenamiento."
+      },
+      "respuesta": "a",
+      "explicacion": "El lógico depende del tipo de SGBD; el físico, del SGBD concreto."
+    },
+    {
+      "pregunta": "El modelo Entidad/Relación fue propuesto por:",
+      "opciones": {
+        "a": "Edgar F. Codd, en 1970.",
+        "b": "Jim Gray, en 1981.",
+        "c": "Charles Bachman, en 1969.",
+        "d": "Peter Chen, en 1976."
+      },
+      "respuesta": "d",
+      "explicacion": "Codd propuso el modelo relacional en 1970; Gray, el término ACID."
+    },
+    {
+      "pregunta": "El modelo de datos en red está asociado al estándar:",
+      "opciones": {
+        "a": "ODMG 3.0.",
+        "b": "CODASYL.",
+        "c": "IMS de IBM.",
+        "d": "SQL-92."
+      },
+      "respuesta": "b",
+      "explicacion": "IMS de IBM es el referente del modelo jerárquico; ODMG, de los objetos."
+    },
+    {
+      "pregunta": "En el modelo relacional, el grado de una relación es:",
+      "opciones": {
+        "a": "El número de tuplas (filas), también llamado cardinalidad.",
+        "b": "El número de claves candidatas de la relación.",
+        "c": "El número de atributos (columnas).",
+        "d": "El número de dominios distintos."
+      },
+      "respuesta": "c",
+      "explicacion": "La cardinalidad es el número de tuplas."
+    },
+    {
+      "pregunta": "En el modelo relacional, una clave alternativa es:",
+      "opciones": {
+        "a": "Un conjunto de atributos que referencia la clave primaria de otra relación.",
+        "b": "Una clave que admite valores nulos.",
+        "c": "Una clave formada por varios atributos.",
+        "d": "Una clave candidata que no ha sido elegida como clave primaria."
+      },
+      "respuesta": "d",
+      "explicacion": "Compuesta: varios atributos; ajena: referencia otra relación."
+    },
+    {
+      "pregunta": "La regla de integridad de entidad establece que:",
+      "opciones": {
+        "a": "No puede haber dos relaciones con el mismo nombre.",
+        "b": "Toda clave ajena debe coincidir con una clave primaria existente o ser nula.",
+        "c": "Ningún atributo de la clave primaria puede tomar valor nulo.",
+        "d": "Los atributos deben tomar valores atómicos."
+      },
+      "respuesta": "c",
+      "explicacion": "Lo de la clave ajena es la integridad referencial."
+    },
+    {
+      "pregunta": "En SQL, la opción ON DELETE CASCADE de una clave ajena hace que:",
+      "opciones": {
+        "a": "Al borrar la tupla referenciada se borren también las que la referencian.",
+        "b": "Se impida el borrado de la tupla referenciada mientras existan referencias a ella.",
+        "c": "La clave ajena de las tuplas que la referencian pase a tomar el valor nulo.",
+        "d": "Se cree una copia de seguridad antes del borrado."
+      },
+      "respuesta": "a",
+      "explicacion": "RESTRICT impide el borrado; SET NULL anula la clave ajena."
+    },
+    {
+      "pregunta": "La diferencia entre una vista y una instantánea es que:",
+      "opciones": {
+        "a": "Ambas son relaciones base.",
+        "b": "La vista es virtual y no guarda datos; la instantánea los almacena y se refresca.",
+        "c": "La instantánea es una relación temporal sin nombre y la vista es una relación base con nombre.",
+        "d": "La vista almacena físicamente sus datos y se refresca, mientras que la instantánea es virtual."
+      },
+      "respuesta": "b",
+      "explicacion": "Ambas son relaciones derivadas y nominadas."
+    },
+    {
+      "pregunta": "En la orientación a objetos, la relación «es-un» corresponde a:",
+      "opciones": {
+        "a": "La agregación («parte-de»).",
+        "b": "El encapsulamiento de los datos.",
+        "c": "La generalización (herencia).",
+        "d": "El polimorfismo de los métodos."
+      },
+      "respuesta": "c",
+      "explicacion": "La agregación es la relación «parte-de»."
+    },
+    {
+      "pregunta": "El lenguaje de consulta estándar de las bases de datos orientadas a objetos definido por ODMG es:",
+      "opciones": {
+        "a": "CQL.",
+        "b": "HiveQL.",
+        "c": "OQL.",
+        "d": "T-SQL."
+      },
+      "respuesta": "c",
+      "explicacion": "HiveQL es de Hive; CQL, de Cassandra; T-SQL, de SQL Server."
+    },
+    {
+      "pregunta": "Hibernate es:",
+      "opciones": {
+        "a": "Un SGBD orientado a objetos puro para Python, con licencia GPL.",
+        "b": "Un framework de mapeo objeto-relacional (ORM) para Java, con licencia LGPL.",
+        "c": "Un motor de almacenamiento de MySQL.",
+        "d": "Una base de datos NoSQL documental para Java, con licencia Apache."
+      },
+      "respuesta": "b",
+      "explicacion": "NHibernate es su versión para .NET."
+    },
+    {
+      "pregunta": "El lenguaje procedimental propio de Microsoft SQL Server es:",
+      "opciones": {
+        "a": "Transact-SQL (T-SQL).",
+        "b": "SQL*Net con extensiones.",
+        "c": "PL/pgSQL de PostgreSQL.",
+        "d": "PL/SQL de Oracle."
+      },
+      "respuesta": "a",
+      "explicacion": "PL/SQL es de Oracle; SQL*Net, el protocolo de red de Oracle."
+    },
+    {
+      "pregunta": "PostgreSQL es un SGBD:",
+      "opciones": {
+        "a": "Orientado a objetos puro para Java, con licencia LGPL y sin SQL.",
+        "b": "NoSQL documental.",
+        "c": "Propietario de Oracle, con licencia dual GPL y comercial, como MySQL.",
+        "d": "Objeto-relacional, libre con licencia BSD, dirigido por la comunidad PGDG."
+      },
+      "respuesta": "d",
+      "explicacion": "MySQL tiene licencia dual GPL/comercial."
+    },
+    {
+      "pregunta": "MongoDB es una base de datos NoSQL de tipo:",
+      "opciones": {
+        "a": "Clave-valor en memoria, de uso típico como caché.",
+        "b": "Orientada a columnas, con arquitectura en anillo.",
+        "c": "Documental: guarda documentos BSON en colecciones.",
+        "d": "En grafo."
+      },
+      "respuesta": "c",
+      "explicacion": "En MongoDB, la tabla equivale a la colección y la fila al documento."
+    },
+    {
+      "pregunta": "Neo4j es una base de datos NoSQL:",
+      "opciones": {
+        "a": "Documental con documentos BSON.",
+        "b": "Columnar sobre HDFS.",
+        "c": "En grafo, basada en nodos y aristas.",
+        "d": "Clave-valor en memoria."
+      },
+      "respuesta": "c",
+      "explicacion": "Es ideal para modelos con muchas relaciones, como las redes sociales."
+    },
+    {
+      "pregunta": "Según el teorema CAP (conjetura de Brewer), un sistema distribuido no puede garantizar simultáneamente:",
+      "opciones": {
+        "a": "Consistencia, disponibilidad y tolerancia a particiones: solo dos de ellas.",
+        "b": "Atomicidad, consistencia y durabilidad de las transacciones distribuidas.",
+        "c": "Escalabilidad horizontal y vertical a la vez sin perder consistencia.",
+        "d": "Volumen, variedad y velocidad."
+      },
+      "respuesta": "a",
+      "explicacion": "Las relacionales priman la consistencia; muchas NoSQL eligen AP o CP."
+    },
+    {
+      "pregunta": "Las tres V clásicas del Big Data son:",
+      "opciones": {
+        "a": "Veracidad, valor y visibilidad.",
+        "b": "Volumen, variedad y velocidad.",
+        "c": "Velocidad, verificación y vigencia.",
+        "d": "Volumen, validez y virtualización."
+      },
+      "respuesta": "b",
+      "explicacion": "Por consenso se añaden veracidad y valor."
+    },
+    {
+      "pregunta": "En Hadoop HDFS, el nodo que guarda los metadatos del sistema de ficheros es el:",
+      "opciones": {
+        "a": "NodeManager.",
+        "b": "DataNode.",
+        "c": "TaskTracker.",
+        "d": "NameNode."
+      },
+      "respuesta": "d",
+      "explicacion": "Los DataNodes almacenan los bloques replicados."
+    },
+    {
+      "pregunta": "La herramienta del ecosistema Hadoop que ofrece un data warehouse con un lenguaje tipo SQL (HiveQL) es:",
+      "opciones": {
+        "a": "HBase.",
+        "b": "Pig.",
+        "c": "Flume.",
+        "d": "Hive."
+      },
+      "respuesta": "d",
+      "explicacion": "Pig usa Pig Latin; HBase es NoSQL columnar; Flume recoge logs."
+    },
+    {
+      "pregunta": "La herramienta del ecosistema Hadoop que mueve datos entre Hadoop y las bases de datos relacionales mediante JDBC es:",
+      "opciones": {
+        "a": "ZooKeeper.",
+        "b": "Oozie.",
+        "c": "Avro.",
+        "d": "Sqoop."
+      },
+      "respuesta": "d",
+      "explicacion": "Oozie planifica flujos; Avro serializa; ZooKeeper coordina."
+    },
+    {
+      "pregunta": "En una cadena de bloques (blockchain), cada bloque contiene, entre otros datos:",
+      "opciones": {
+        "a": "La clave privada de cada usuario que firma las transacciones incluidas en el bloque.",
+        "b": "Un sello de tiempo y el hash del bloque anterior, lo que impide modificarlo una vez publicado.",
+        "c": "Un índice B+ de las transacciones.",
+        "d": "Una copia completa de toda la cadena anterior, para poder verificarla sin otros nodos."
+      },
+      "respuesta": "b",
+      "explicacion": "Se aplicó por primera vez en 2008 como base de Bitcoin."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 8 BIV - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Los nodos de conmutación de ARPANET se llamaban:",
+      "opciones": {
+        "a": "POP (Points of Presence).",
+        "b": "IXP (Internet eXchange Points) de la NSF.",
+        "c": "NAP (Network Access Points).",
+        "d": "IMP (Interface Message Processors)."
+      },
+      "respuesta": "d",
+      "explicacion": "Eran minicomputadoras Honeywell DDP-316 sin disco."
+    },
+    {
+      "pregunta": "La comercialización de Internet comenzó cuando la NSF contrató:",
+      "opciones": {
+        "a": "El CERN y el MIT para crear el W3C y gestionar la red troncal de Internet.",
+        "b": "Un único ISP nacional que gestionara en exclusiva toda la red troncal y el acceso.",
+        "c": "Cuatro NAP (Network Access Points) para que compitieran los operadores troncales.",
+        "d": "La ITU."
+      },
+      "respuesta": "c",
+      "explicacion": "Los NAP fueron de PacBell, Ameritech, MFS y Sprint."
+    },
+    {
+      "pregunta": "Según la definición clásica, una máquina está en Internet si:",
+      "opciones": {
+        "a": "Ejecuta TCP/IP, tiene una IP pública y puede enviar paquetes a otras máquinas de Internet.",
+        "b": "Está en una intranet.",
+        "c": "Tiene una IP privada asignada por DHCP y puede enviar paquetes a su red local corporativa.",
+        "d": "Tiene un navegador web instalado y puede acceder a cualquier página pública de Internet."
+      },
+      "respuesta": "a",
+      "explicacion": "Hoy el NAT y los cortafuegos rompen esa definición."
+    },
+    {
+      "pregunta": "El organismo de EE. UU., dependiente del Departamento de Comercio, que fija estándares para las compras del gobierno federal es:",
+      "opciones": {
+        "a": "El IEEE.",
+        "b": "La ANSI.",
+        "c": "El NIST.",
+        "d": "La IANA."
+      },
+      "respuesta": "c",
+      "explicacion": "Antes se llamaba Oficina Nacional de Estándares."
+    },
+    {
+      "pregunta": "El comité 802 del IEEE estandariza:",
+      "opciones": {
+        "a": "Las redes de área local, como Ethernet (802.3) y Wi-Fi (802.11).",
+        "b": "Los RFC.",
+        "c": "La telefonía móvil GSM y UMTS, junto con el ETSI y el 3GPP.",
+        "d": "Los protocolos de la web, como HTTP (802.3) y HTML (802.11), con el W3C."
+      },
+      "respuesta": "a",
+      "explicacion": "Es la mayor organización profesional del mundo."
+    },
+    {
+      "pregunta": "La IANA supervisa la asignación de:",
+      "opciones": {
+        "a": "Las normas ISO.",
+        "b": "Direcciones IP, números de AS, la zona raíz del DNS y los puertos.",
+        "c": "Las frecuencias de radio, los satélites y los cables submarinos.",
+        "d": "Los nombres de los navegadores, las normas ISO y los RFC."
+      },
+      "respuesta": "b",
+      "explicacion": "Sus funciones las asume la ICANN."
+    },
+    {
+      "pregunta": "La relación entre IAB, IETF e IRTF es que:",
+      "opciones": {
+        "a": "El IAB depende del IETF y del IRTF.",
+        "b": "El IRTF supervisa al IAB y al IETF.",
+        "c": "Son independientes entre sí y de la ISOC.",
+        "d": "El IETF y el IRTF dependen del IAB."
+      },
+      "respuesta": "d",
+      "explicacion": "La ISOC designa a los miembros del IAB."
+    },
+    {
+      "pregunta": "La alianza que estandariza las comunicaciones móviles es:",
+      "opciones": {
+        "a": "La ISOC.",
+        "b": "El 3GPP.",
+        "c": "La Wi-Fi Alliance.",
+        "d": "El W3C."
+      },
+      "respuesta": "b",
+      "explicacion": "Es un ejemplo de alianza ad hoc."
+    },
+    {
+      "pregunta": "Una URI es:",
+      "opciones": {
+        "a": "Solo el nombre persistente de un recurso, aunque cambie de ubicación en la red.",
+        "b": "Solo la ubicación de un recurso, con el protocolo, el servidor y la ruta de acceso.",
+        "c": "Un tipo de dirección IP.",
+        "d": "El término general para cualquier cadena que identifica un recurso de forma única."
+      },
+      "respuesta": "d",
+      "explicacion": "Puede ser una URL, una URN o ambas."
+    },
+    {
+      "pregunta": "XML se diferencia de HTML en que:",
+      "opciones": {
+        "a": "Es un metalenguaje que define solo la estructura, no la presentación.",
+        "b": "Tiene etiquetas de significado fijo definidas por el W3C para cada uso.",
+        "c": "Es un lenguaje de programación que define la lógica de las páginas web.",
+        "d": "No admite anidación."
+      },
+      "respuesta": "a",
+      "explicacion": "HTML mezcla estructura y presentación."
+    },
+    {
+      "pregunta": "Un metabuscador es:",
+      "opciones": {
+        "a": "Un robot que recorre la web siguiendo enlaces para indexar las páginas que encuentra.",
+        "b": "Un buscador que lanza la consulta en varios buscadores y combina los resultados.",
+        "c": "Un servidor DNS.",
+        "d": "Un directorio temático hecho a mano por editores que clasifican las páginas web."
+      },
+      "respuesta": "b",
+      "explicacion": "Los directorios los mantienen expertos a mano."
+    },
+    {
+      "pregunta": "El servidor web libre y muy eficiente, alternativa a Apache, es:",
+      "opciones": {
+        "a": "Nginx.",
+        "b": "IIS.",
+        "c": "Lynx.",
+        "d": "Galeon."
+      },
+      "respuesta": "a",
+      "explicacion": "IIS es propietario de Microsoft."
+    },
+    {
+      "pregunta": "El ROA es el laboratorio depositario del patrón nacional de tiempo según el:",
+      "opciones": {
+        "a": "RD 4/2010.",
+        "b": "RD 1308/1992.",
+        "c": "RD 1112/2018.",
+        "d": "RD 311/2022."
+      },
+      "respuesta": "b",
+      "explicacion": "Difunde la hora legal UTC."
+    },
+    {
+      "pregunta": "El comando FTP para elegir el modo de transferencia binario es:",
+      "opciones": {
+        "a": "PASV.",
+        "b": "TYPE A.",
+        "c": "MGET.",
+        "d": "BINARY."
+      },
+      "respuesta": "d",
+      "explicacion": "PASV activa el modo pasivo; LCD cambia el directorio local."
+    },
+    {
+      "pregunta": "En FTP, el comando LCD:",
+      "opciones": {
+        "a": "Borra un directorio.",
+        "b": "Lista el contenido.",
+        "c": "Cambia el directorio remoto.",
+        "d": "Cambia el directorio local."
+      },
+      "respuesta": "d",
+      "explicacion": "CD cambia el directorio remoto."
+    },
+    {
+      "pregunta": "El cliente SSH y Telnet más conocido de Windows es:",
+      "opciones": {
+        "a": "Remmina.",
+        "b": "OpenSSH.",
+        "c": "PuTTY.",
+        "d": "SSHFS."
+      },
+      "respuesta": "c",
+      "explicacion": "OpenSSH es la implementación más usada."
+    },
+    {
+      "pregunta": "El registro DNS CNAME:",
+      "opciones": {
+        "a": "Define un alias de otro nombre canónico.",
+        "b": "Asocia un nombre con una dirección IPv4.",
+        "c": "Indica el servidor de correo del dominio.",
+        "d": "Firma los registros."
+      },
+      "respuesta": "a",
+      "explicacion": "Un dominio completo se redirige con DNAME."
+    },
+    {
+      "pregunta": "El registro DNS CAA sirve para:",
+      "opciones": {
+        "a": "Indicar la ubicación geográfica de los servidores del dominio con coordenadas.",
+        "b": "Limitar qué autoridades de certificación pueden emitir certificados del dominio.",
+        "c": "Firmar la zona.",
+        "d": "Localizar los servicios del dominio por protocolo y puerto, con su prioridad."
+      },
+      "respuesta": "b",
+      "explicacion": "SRV localiza servicios; LOC indica la ubicación."
+    },
+    {
+      "pregunta": "NSEC3 se diferencia de NSEC en que:",
+      "opciones": {
+        "a": "Usa hash para evitar la enumeración de la zona.",
+        "b": "Cifra las respuestas DNS para que no se puedan leer.",
+        "c": "Es un registro de correo.",
+        "d": "No sirve para probar la inexistencia de un nombre."
+      },
+      "respuesta": "a",
+      "explicacion": "Ambos prueban que un nombre no existe."
+    },
+    {
+      "pregunta": "El comando nslookup sirve para:",
+      "opciones": {
+        "a": "Ver la tabla de rutas y las interfaces del equipo.",
+        "b": "Ver la caché ARP.",
+        "c": "Comprobar la resolución DNS de nombres a IP y viceversa.",
+        "d": "Medir el ancho de banda y la latencia hasta un servidor."
+      },
+      "respuesta": "c",
+      "explicacion": "Su alternativa es dig."
+    },
+    {
+      "pregunta": "mDNS usa:",
+      "opciones": {
+        "a": "UDP 53, para consultar al servidor DNS del proveedor.",
+        "b": "UDP 5353, para resolver nombres en la red local sin servidor.",
+        "c": "TCP 443, para resolver nombres sobre HTTPS (DoH).",
+        "d": "TCP 853, para resolver nombres de forma cifrada con TLS (DoT)."
+      },
+      "respuesta": "b",
+      "explicacion": "Se define en la RFC 6762."
+    },
+    {
+      "pregunta": "El método HTTP CONNECT se usa para:",
+      "opciones": {
+        "a": "Consultar los métodos HTTP que admite el servidor de destino.",
+        "b": "Devolver al cliente la petición recibida (eco).",
+        "c": "Establecer un túnel, como HTTPS a través de un proxy.",
+        "d": "Borrar un recurso."
+      },
+      "respuesta": "c",
+      "explicacion": "TRACE devuelve la petición; OPTIONS consulta los métodos."
+    },
+    {
+      "pregunta": "Los códigos HTTP 307 y 308 se diferencian de 302 y 301 en que:",
+      "opciones": {
+        "a": "Conservan el método de la petición original.",
+        "b": "Indican éxito.",
+        "c": "Son errores del cliente y no redirecciones.",
+        "d": "Solo existen en HTTP/1.0 y no en HTTP/1.1."
+      },
+      "respuesta": "a",
+      "explicacion": "307 es temporal y 308, permanente."
+    },
+    {
+      "pregunta": "El código HTTP 201 significa:",
+      "opciones": {
+        "a": "Accepted: se ha aceptado, sin procesar.",
+        "b": "No Content: no hay cuerpo en la respuesta.",
+        "c": "Created: se ha creado el recurso.",
+        "d": "OK: petición correcta."
+      },
+      "respuesta": "c",
+      "explicacion": "202 es Accepted; 204, No Content."
+    },
+    {
+      "pregunta": "La cabecera HTTP Location se usa en:",
+      "opciones": {
+        "a": "Las redirecciones (3xx), para indicar el destino.",
+        "b": "La autenticación (401), para pedir credenciales.",
+        "c": "La identificación del navegador del cliente.",
+        "d": "La caché."
+      },
+      "respuesta": "a",
+      "explicacion": "Authorization lleva las credenciales; User-Agent identifica el navegador."
+    },
+    {
+      "pregunta": "HTTP/1.0 se caracterizaba por:",
+      "opciones": {
+        "a": "La multiplexación de peticiones en una conexión.",
+        "b": "La cabecera Host obligatoria y los hosts virtuales.",
+        "c": "El formato binario.",
+        "d": "Abrir una conexión por petición, sin persistencia."
+      },
+      "respuesta": "d",
+      "explicacion": "HTTP/1.1 añadió las conexiones persistentes."
+    },
+    {
+      "pregunta": "La compresión de cabeceras de HTTP/3 es:",
+      "opciones": {
+        "a": "gzip.",
+        "b": "QPACK.",
+        "c": "HPACK.",
+        "d": "Brotli."
+      },
+      "respuesta": "b",
+      "explicacion": "HPACK es la de HTTP/2."
+    },
+    {
+      "pregunta": "La técnica 0-RTT de HTTP/3:",
+      "opciones": {
+        "a": "Obliga a usar TCP Fast Open para reducir el tiempo de conexión.",
+        "b": "Comprime las imágenes.",
+        "c": "Elimina el cifrado de la primera petición para reducir la latencia inicial.",
+        "d": "Reutiliza sesiones anteriores para casi eliminar la latencia de arranque."
+      },
+      "respuesta": "d",
+      "explicacion": "QUIC integra TLS 1.3."
+    },
+    {
+      "pregunta": "La organización oneM2M se lanzó en 2012 con:",
+      "opciones": {
+        "a": "El W3C y la ISOC, para especificaciones web de objetos conectados.",
+        "b": "Los cinco RIR.",
+        "c": "14 organizaciones, entre ellas ETSI, para especificaciones M2M e IoT.",
+        "d": "Solo el IEEE y el IETF, para especificaciones de redes de sensores."
+      },
+      "respuesta": "c",
+      "explicacion": "FIWARE es la plataforma IoT abierta europea."
+    },
+    {
+      "pregunta": "Son tecnologías LPWAN:",
+      "opciones": {
+        "a": "Wi-Fi 6, Wi-Fi 7 y Wi-Fi 6E.",
+        "b": "LoRaWAN, Sigfox y NB-IoT.",
+        "c": "Bluetooth, NFC, RFID y Zigbee.",
+        "d": "HTTP/2, HTTP/3 y CoAP."
+      },
+      "respuesta": "b",
+      "explicacion": "Ofrecen gran alcance con poco ancho de banda y bajo consumo."
+    }
+  ]
+}

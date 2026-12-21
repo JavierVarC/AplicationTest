@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 1 BIV - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "El comando su de Unix/Linux permite:",
+      "opciones": {
+        "a": "Ejecutar comandos con los privilegios de otra cuenta (substitute user).",
+        "b": "Cambiar los permisos y el propietario de un fichero o directorio.",
+        "c": "Cambiar la contraseña de un usuario y su fecha de caducidad (shadow).",
+        "d": "Ver los usuarios conectados."
+      },
+      "respuesta": "a",
+      "explicacion": "chmod cambia permisos; who muestra usuarios; passwd cambia contraseñas."
+    },
+    {
+      "pregunta": "Windows Update está disponible desde:",
+      "opciones": {
+        "a": "Windows 10.",
+        "b": "Windows XP.",
+        "c": "Windows 3.1.",
+        "d": "Windows 98."
+      },
+      "respuesta": "d",
+      "explicacion": "WSUS es su versión corporativa (antes SUS)."
+    },
+    {
+      "pregunta": "AppLocker, disponible desde Windows 7, sirve para:",
+      "opciones": {
+        "a": "Distribuir las actualizaciones de Windows a los equipos del dominio.",
+        "b": "Controlar qué aplicaciones y archivos pueden ejecutar los usuarios.",
+        "c": "Cifrar discos.",
+        "d": "Mapear unidades de red y recursos compartidos al iniciar sesión."
+      },
+      "respuesta": "b",
+      "explicacion": "BitLocker cifra discos."
+    },
+    {
+      "pregunta": "EMET (Enhanced Mitigation Experience Toolkit) tiene como función:",
+      "opciones": {
+        "a": "Activar licencias.",
+        "b": "Impedir que se exploten las vulnerabilidades del software.",
+        "c": "Distribuir aplicaciones a los equipos del dominio.",
+        "d": "Gestionar las identidades y el inicio de sesión único."
+      },
+      "respuesta": "b",
+      "explicacion": "MIIS gestiona identidades."
+    },
+    {
+      "pregunta": "Forefront TMG fue el sucesor de:",
+      "opciones": {
+        "a": "ISA Server, como proxy, caché y gateway de seguridad web.",
+        "b": "Exchange Server, como pasarela de correo y filtro antispam.",
+        "c": "SQL Server.",
+        "d": "IIS, como servidor web y de aplicaciones de Microsoft."
+      },
+      "respuesta": "a",
+      "explicacion": "Está sin soporte desde 2020."
+    },
+    {
+      "pregunta": "IIS (Internet Information Services) es:",
+      "opciones": {
+        "a": "El hipervisor de Microsoft.",
+        "b": "La herramienta de Microsoft para desplegar imágenes de Windows por red (PXE).",
+        "c": "El servicio de directorio de Microsoft, accesible por LDAP y Kerberos.",
+        "d": "El servidor web y de aplicaciones de Microsoft (HTTP, HTTPS, FTP, SMTP…)."
+      },
+      "respuesta": "d",
+      "explicacion": "Hyper-V es el hipervisor; Active Directory, el directorio."
+    },
+    {
+      "pregunta": "Host Integration Server (antes SNA Server) de Microsoft permite:",
+      "opciones": {
+        "a": "Integrar procesos de negocio.",
+        "b": "Gestionar proyectos.",
+        "c": "Alojar sitios de colaboración.",
+        "d": "Conectar con sistemas mainframe."
+      },
+      "respuesta": "d",
+      "explicacion": "BizTalk integra procesos; Project Server gestiona proyectos; SharePoint aloja sitios."
+    },
+    {
+      "pregunta": "El comando net share sirve para:",
+      "opciones": {
+        "a": "Compartir recursos del servidor.",
+        "b": "Conectar a un recurso remoto.",
+        "c": "Ver las estadísticas del servidor.",
+        "d": "Detener un servicio."
+      },
+      "respuesta": "a",
+      "explicacion": "net use conecta; net statistics muestra estadísticas; net stop detiene."
+    },
+    {
+      "pregunta": "El cmdlet de PowerShell que obtiene información de administración mediante WMI es:",
+      "opciones": {
+        "a": "Get-Command.",
+        "b": "Copy-Item.",
+        "c": "Get-WMIObject.",
+        "d": "Get-CimInstance."
+      },
+      "respuesta": "c",
+      "explicacion": "Get-Content lee ficheros; Copy-Item copia; Get-Command lista cmdlets."
+    },
+    {
+      "pregunta": "En Active Directory, el dominio es:",
+      "opciones": {
+        "a": "Un subconjunto administrativo de objetos que es un límite de seguridad.",
+        "b": "El mayor contenedor lógico, que agrupa árboles con espacios de nombres distintos.",
+        "c": "Un servidor físico.",
+        "d": "Un contenedor dentro de una OU que organiza usuarios y equipos."
+      },
+      "respuesta": "a",
+      "explicacion": "Los DC almacenan su información."
+    },
+    {
+      "pregunta": "El comando de Active Directory que extiende el esquema y prepara el bosque o dominio para un nuevo controlador es:",
+      "opciones": {
+        "a": "Ldp.",
+        "b": "Dsadd.",
+        "c": "Redircmp.",
+        "d": "Adprep."
+      },
+      "respuesta": "d",
+      "explicacion": "Dsadd agrega objetos; Redircmp redirige el contenedor de equipos; Ldp opera sobre directorios LDAP."
+    },
+    {
+      "pregunta": "Los comandos Redircmp y Redirusr de Active Directory sirven para:",
+      "opciones": {
+        "a": "Redirigir el contenedor por defecto de nuevos equipos y usuarios a una OU.",
+        "b": "Gestionar los SPN.",
+        "c": "Renombrar el dominio y redirigir sus registros DNS a otro controlador.",
+        "d": "Diagnosticar la replicación y redirigir el tráfico entre controladores de dominio."
+      },
+      "respuesta": "a",
+      "explicacion": "Rendom renombra; Setspn gestiona SPN; Repadmin diagnostica replicación."
+    },
+    {
+      "pregunta": "El comando Netdom de Active Directory se usa para:",
+      "opciones": {
+        "a": "Mantener la base de datos de AD.",
+        "b": "Analizar el estado de los DC y sus servicios.",
+        "c": "Importar datos en CSV.",
+        "d": "Administrar dominios y relaciones de confianza."
+      },
+      "respuesta": "d",
+      "explicacion": "Ntdsutil mantiene la base de datos."
+    },
+    {
+      "pregunta": "El comando gpresult muestra:",
+      "opciones": {
+        "a": "Los recursos compartidos y las unidades de red mapeadas del usuario.",
+        "b": "La lista de controladores de dominio y el estado de su replicación.",
+        "c": "El conjunto resultante de directivas (RSoP) de un usuario o equipo.",
+        "d": "El tráfico de red."
+      },
+      "respuesta": "c",
+      "explicacion": "gpupdate fuerza la aplicación de las directivas."
+    },
+    {
+      "pregunta": "El gestor de paquetes de Arch Linux y Manjaro es:",
+      "opciones": {
+        "a": "Pacman.",
+        "b": "YUM.",
+        "c": "APT.",
+        "d": "Zypper."
+      },
+      "respuesta": "a",
+      "explicacion": "Usa paquetes .pkg.tar.xz."
+    },
+    {
+      "pregunta": "En la familia Red Hat, el gestor de bajo nivel sobre el que funciona YUM es:",
+      "opciones": {
+        "a": "RPM.",
+        "b": "Pacman.",
+        "c": "dpkg.",
+        "d": "Entropy."
+      },
+      "respuesta": "a",
+      "explicacion": "En Debian, el de bajo nivel es dpkg y el de alto nivel, APT."
+    },
+    {
+      "pregunta": "El comando de Linux que muestra el nombre del sistema, la versión del kernel y la arquitectura es:",
+      "opciones": {
+        "a": "dmidecode -q.",
+        "b": "uname -a.",
+        "c": "lspci.",
+        "d": "hostname."
+      },
+      "respuesta": "b",
+      "explicacion": "dmidecode muestra información del hardware; lspci, los dispositivos PCI."
+    },
+    {
+      "pregunta": "El comando de Linux que cancela un apagado programado es:",
+      "opciones": {
+        "a": "shutdown -r now.",
+        "b": "shutdown -h now.",
+        "c": "shutdown -c.",
+        "d": "init 0."
+      },
+      "respuesta": "c",
+      "explicacion": "-h apaga; -r reinicia; init 0 apaga."
+    },
+    {
+      "pregunta": "El comando ln -s en Linux crea:",
+      "opciones": {
+        "a": "Un directorio.",
+        "b": "Una copia del fichero.",
+        "c": "Un enlace simbólico.",
+        "d": "Un enlace duro."
+      },
+      "respuesta": "c",
+      "explicacion": "Sin -s, ln crea un enlace duro."
+    },
+    {
+      "pregunta": "Con el comando find, la opción -mtime -10 busca ficheros:",
+      "opciones": {
+        "a": "Propiedad del usuario con UID 10.",
+        "b": "Creados hace exactamente 10 días.",
+        "c": "Con más de 10 MB.",
+        "d": "Modificados en los últimos 10 días."
+      },
+      "respuesta": "d",
+      "explicacion": "-user busca por propietario; -size, por tamaño."
+    },
+    {
+      "pregunta": "El comando de Linux que ejecuta un proceso inmune a la desconexión de la sesión es:",
+      "opciones": {
+        "a": "killall.",
+        "b": "jobs.",
+        "c": "nice.",
+        "d": "nohup."
+      },
+      "respuesta": "d",
+      "explicacion": "nice fija la prioridad; jobs lista los trabajos; killall mata por nombre."
+    },
+    {
+      "pregunta": "En el comando tar, la opción -j indica compresión con:",
+      "opciones": {
+        "a": "gzip -9.",
+        "b": "bzip2.",
+        "c": "xz.",
+        "d": "lzma."
+      },
+      "respuesta": "b",
+      "explicacion": "-z indica gzip; -c crea; -x extrae."
+    },
+    {
+      "pregunta": "El comando de Linux que copia y convierte datos a bajo nivel, usado por ejemplo para clonar discos, es:",
+      "opciones": {
+        "a": "mv.",
+        "b": "cp.",
+        "c": "dd.",
+        "d": "shred."
+      },
+      "respuesta": "c",
+      "explicacion": "shred borra de forma segura."
+    },
+    {
+      "pregunta": "Las herramientas de gestión de la configuración Puppet, Chef, Ansible y Salt se diferencian, entre otras cosas, en que:",
+      "opciones": {
+        "a": "Todas necesitan agentes y un servidor maestro central.",
+        "b": "Todas usan el puerto 22.",
+        "c": "Ansible es la única de las cuatro que no necesita agentes.",
+        "d": "Ninguna de las cuatro usa Ruby ni Python internamente."
+      },
+      "respuesta": "c",
+      "explicacion": "Puppet y Chef usan Ruby y agentes; Salt usa minions."
+    },
+    {
+      "pregunta": "Microsoft Endpoint Manager es:",
+      "opciones": {
+        "a": "Un sistema operativo móvil de Microsoft para empresas.",
+        "b": "Una capa sobre Intune y Configuration Manager.",
+        "c": "Un gestor de paquetes de Windows similar a apt.",
+        "d": "Un hipervisor."
+      },
+      "respuesta": "b",
+      "explicacion": "Unifica la gestión de endpoints de Microsoft."
+    },
+    {
+      "pregunta": "Entre las funciones habituales de una solución MDM figura:",
+      "opciones": {
+        "a": "La gestión de las bases de datos corporativas y de sus copias de seguridad remotas.",
+        "b": "El diseño de redes WAN.",
+        "c": "La instalación masiva de aplicaciones en remoto y el borrado o bloqueo remoto.",
+        "d": "La compilación y actualización del kernel de los dispositivos móviles gestionados."
+      },
+      "respuesta": "c",
+      "explicacion": "También el rastreo satelital y las políticas de aplicaciones permitidas."
+    },
+    {
+      "pregunta": "En el modelo COPE:",
+      "opciones": {
+        "a": "El dispositivo es de la organización y solo puede usarse para trabajar.",
+        "b": "El dispositivo es de la organización, pero admite cierto uso personal.",
+        "c": "El dispositivo funciona en modo quiosco.",
+        "d": "El dispositivo es del empleado, pero la empresa gestiona una parte."
+      },
+      "respuesta": "b",
+      "explicacion": "Normalmente es una variante de CYOD."
+    },
+    {
+      "pregunta": "En el modelo COBO:",
+      "opciones": {
+        "a": "El dispositivo es del empleado y de uso mixto, con un perfil de trabajo gestionado.",
+        "b": "El dispositivo es de la organización y solo puede usarse para fines empresariales.",
+        "c": "El empleado elige de una lista preaprobada el dispositivo que la empresa le entrega.",
+        "d": "El dispositivo tiene una única aplicación en modo quiosco."
+      },
+      "respuesta": "b",
+      "explicacion": "Ofrece un control muy alto."
+    },
+    {
+      "pregunta": "El equivalente en Linux de ipconfig de Windows es:",
+      "opciones": {
+        "a": "ip o ifconfig.",
+        "b": "route print.",
+        "c": "ping.",
+        "d": "netsh interface."
+      },
+      "respuesta": "a",
+      "explicacion": "netsh también configura red en Windows."
+    },
+    {
+      "pregunta": "En Linux, para gestionar servicios en los sistemas con systemd se usa:",
+      "opciones": {
+        "a": "services.msc.",
+        "b": "systemctl.",
+        "c": "net start.",
+        "d": "sc."
+      },
+      "respuesta": "b",
+      "explicacion": "sc, net start y services.msc son de Windows."
+    }
+  ]
+}

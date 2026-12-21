@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 9 BIII - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "El tipo de repositorio que reúne material académico diverso organizado por institución, como el de una universidad, es el:",
+      "opciones": {
+        "a": "Institucional.",
+        "b": "De recursos.",
+        "c": "De objetos de aprendizaje.",
+        "d": "Temático."
+      },
+      "respuesta": "a",
+      "explicacion": "Junto con los académicos, son los más conocidos."
+    },
+    {
+      "pregunta": "Los lenguajes de quinta generación (5GL) están orientados a:",
+      "opciones": {
+        "a": "La generación de informes.",
+        "b": "Los sistemas expertos y la inteligencia artificial, como Prolog.",
+        "c": "La programación en ensamblador y el acceso directo al hardware.",
+        "d": "Las hojas de cálculo y los generadores de informes de gestión."
+      },
+      "respuesta": "b",
+      "explicacion": "Los 4GL son no procedurales."
+    },
+    {
+      "pregunta": "Un generador de aplicaciones de cuarta generación:",
+      "opciones": {
+        "a": "Crea programas de interfaz entre el usuario y la base de datos con una librería de funciones: el usuario dice qué hacer.",
+        "b": "Compila código ensamblador a partir de especificaciones del usuario y genera programas de bajo nivel.",
+        "c": "Solo muestra gráficos.",
+        "d": "Solo crea formularios de pantalla para introducir datos, sin acceso a la base de datos ni ningún tipo de lógica de negocio."
+      },
+      "respuesta": "a",
+      "explicacion": "Los generadores de formularios crean pantallas de entrada de datos."
+    },
+    {
+      "pregunta": "Según el temario, la generación de documentación a partir del código se hace habitualmente:",
+      "opciones": {
+        "a": "Con el control de versiones.",
+        "b": "Desde comentarios estructurados en el propio código, con herramientas como Javadoc o Doxygen.",
+        "c": "Escribiéndola a mano después de cada versión, a partir de las actas de las reuniones del equipo.",
+        "d": "Mediante el ciclo de vida de ITIL, como una fase más de la gestión de entregas y despliegues."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo explica el complemento del tema."
+    },
+    {
+      "pregunta": "La opción de despliegue gradual a distintas áreas usuarias se denomina:",
+      "opciones": {
+        "a": "Faseado o incremental.",
+        "b": "Push desde el servidor.",
+        "c": "Big bang (todo a la vez).",
+        "d": "Pull desde los clientes."
+      },
+      "respuesta": "a",
+      "explicacion": "El big bang despliega a todos a la vez."
+    },
+    {
+      "pregunta": "Las cuatro fases del proceso de gestión de entregas y despliegues de ITIL son:",
+      "opciones": {
+        "a": "Exploración, planificación, iteraciones y producción, como en XP.",
+        "b": "Inicio, elaboración, construcción y transición, como en el proceso RUP.",
+        "c": "Análisis, diseño, codificación y pruebas.",
+        "d": "Planificación, construcción y pruebas, despliegue, y revisión y cierre."
+      },
+      "respuesta": "d",
+      "explicacion": "Las fases de RUP son inicio, elaboración, construcción y transición."
+    },
+    {
+      "pregunta": "En control de versiones, el tronco (trunk) es:",
+      "opciones": {
+        "a": "La diferencia entre dos versiones.",
+        "b": "La copia local del programador.",
+        "c": "Una rama que nunca se fusiona.",
+        "d": "La rama principal del desarrollo."
+      },
+      "respuesta": "d",
+      "explicacion": "En Git suele llamarse master o main."
+    },
+    {
+      "pregunta": "La operación merge consiste en:",
+      "opciones": {
+        "a": "Fusionar una rama con otra, normalmente con la principal.",
+        "b": "Descargar una copia del código del repositorio remoto.",
+        "c": "Eliminar una rama que ya no se va a utilizar.",
+        "d": "Crear un fork."
+      },
+      "respuesta": "a",
+      "explicacion": "Es una tarea compleja."
+    },
+    {
+      "pregunta": "En Git, la operación pull equivale a:",
+      "opciones": {
+        "a": "push seguido de commit de los cambios locales pendientes.",
+        "b": "clone seguido de add de todos los ficheros.",
+        "c": "fetch seguido de merge (o rebase) de los cambios remotos.",
+        "d": "Solo fetch."
+      },
+      "respuesta": "c",
+      "explicacion": "Así lo precisa la nota del profesor."
+    },
+    {
+      "pregunta": "El sistema de control de versiones local que formó parte de Unix, basado en diferencias entrelazadas, es:",
+      "opciones": {
+        "a": "SCCS.",
+        "b": "CVS.",
+        "c": "Darcs.",
+        "d": "RCS."
+      },
+      "respuesta": "a",
+      "explicacion": "RCS guarda la última versión y las diferencias con la anterior."
+    },
+    {
+      "pregunta": "GNU Bazaar se caracteriza por:",
+      "opciones": {
+        "a": "Estar escrito en Python, patrocinado por Canonical y funcionar en modo distribuido y cliente-servidor.",
+        "b": "Ser propiedad de Microsoft, estar escrito en C# y funcionar solo en modo cliente-servidor con un servidor central.",
+        "c": "Estar escrito en Haskell.",
+        "d": "Ser un sistema local de Unix escrito en C, patrocinado por la FSF y sin modo distribuido."
+      },
+      "respuesta": "a",
+      "explicacion": "Sustituyó a GNU arch."
+    },
+    {
+      "pregunta": "Darcs es un sistema de control de versiones distribuido que:",
+      "opciones": {
+        "a": "Lo usó el kernel de Linux hasta 2005 y está escrito en C por BitMover.",
+        "b": "Es un clon de CVS con licencia BSD.",
+        "c": "Está escrito en Haskell y sigue las dependencias entre parches con la «teoría de parches».",
+        "d": "Incluye una wiki y un gestor de incidencias integrados y fue creado por el autor de la base de datos SQLite."
+      },
+      "respuesta": "c",
+      "explicacion": "Lo creó David Roundy. BitKeeper fue el que usó el kernel."
+    },
+    {
+      "pregunta": "Según el temario, el control de versiones es:",
+      "opciones": {
+        "a": "La planificación de los sprints y de las entregas de cada versión del producto.",
+        "b": "La auditoría de seguridad.",
+        "c": "La gestión de las incidencias de los usuarios y de las peticiones de cambio sobre el producto.",
+        "d": "La gestión de los cambios que se hacen sobre los elementos de un producto o su configuración."
+      },
+      "respuesta": "d",
+      "explicacion": "Una versión es el estado de un producto en un momento dado."
+    },
+    {
+      "pregunta": "En el entorno de integración continua de la SGAD, la herramienta de automatización de la compilación es:",
+      "opciones": {
+        "a": "Selenium.",
+        "b": "SonarQube.",
+        "c": "Mantis.",
+        "d": "Maven."
+      },
+      "respuesta": "d",
+      "explicacion": "Mantis gestiona incidencias; SonarQube, calidad; Selenium, pruebas web."
+    },
+    {
+      "pregunta": "SonarQube es:",
+      "opciones": {
+        "a": "Un sistema de control de versiones.",
+        "b": "Un repositorio de artefactos binarios y de dependencias Maven.",
+        "c": "Una plataforma abierta de gestión de la calidad del código con siete ejes.",
+        "d": "Un gestor de incidencias y de peticiones de cambio de código abierto."
+      },
+      "respuesta": "c",
+      "explicacion": "Entre sus ejes: arquitectura y diseño, comentarios, reglas de codificación y pruebas unitarias."
+    },
+    {
+      "pregunta": "JUnit se utiliza para:",
+      "opciones": {
+        "a": "Pruebas de aplicaciones web en navegadores.",
+        "b": "Análisis de rendimiento de red.",
+        "c": "Pruebas unitarias de clases Java.",
+        "d": "Gestión de requisitos."
+      },
+      "respuesta": "c",
+      "explicacion": "Selenium prueba aplicaciones web."
+    },
+    {
+      "pregunta": "La forja de Microsoft para proyectos open source, centrada en .NET, era:",
+      "opciones": {
+        "a": "Launchpad.",
+        "b": "Assembla.",
+        "c": "CodePlex.",
+        "d": "Tigris.org."
+      },
+      "respuesta": "c",
+      "explicacion": "Assembla ofrece herramientas de colaboración en la nube."
+    },
+    {
+      "pregunta": "Una forja es:",
+      "opciones": {
+        "a": "Un sistema de control de versiones local que guarda el historial de los ficheros en el propio equipo.",
+        "b": "Un lenguaje 4GL.",
+        "c": "Una plataforma de desarrollo colaborativo con repositorio, wiki, seguimiento de incidencias y foros.",
+        "d": "Una metodología de desarrollo colaborativo basada en sprints, foros y seguimiento de incidencias."
+      },
+      "respuesta": "c",
+      "explicacion": "Ejemplos: GitHub, GitLab, SourceForge."
+    },
+    {
+      "pregunta": "El desarrollo convencional de los años 50 tenía como inconvenientes:",
+      "opciones": {
+        "a": "Iteraciones demasiado cortas y entregas frecuentes que impedían la planificación.",
+        "b": "Resultados impredecibles, difícil mantenimiento y dependencia del programador artesano.",
+        "c": "Exceso de documentación y burocracia, y uso obligatorio de diagramas de flujo de datos.",
+        "d": "Uso obligatorio de UML."
+      },
+      "respuesta": "b",
+      "explicacion": "Se centraba en la programación."
+    },
+    {
+      "pregunta": "MÉTRICA versión 3 es:",
+      "opciones": {
+        "a": "Un sistema de control de versiones de la AGE publicado en el CTT en 2001.",
+        "b": "Una metodología ágil de Kent Beck adoptada por la Administración española en el año 2001.",
+        "c": "Una forja.",
+        "d": "La metodología de referencia de las Administraciones Públicas españolas, de 2001."
+      },
+      "respuesta": "d",
+      "explicacion": "Admite tanto el enfoque estructurado como el orientado a objetos."
+    },
+    {
+      "pregunta": "Según Fowler, una de las suposiciones de las metodologías ágiles es que:",
+      "opciones": {
+        "a": "El análisis es totalmente predecible.",
+        "b": "Los requisitos se pueden fijar por completo al inicio y no cambian durante el proyecto.",
+        "c": "Es difícil predecir qué requisitos persistirán y cómo cambiarán las prioridades.",
+        "d": "El diseño debe estar terminado antes de empezar a construir el software."
+      },
+      "respuesta": "c",
+      "explicacion": "Diseño y construcción se intercalan."
+    },
+    {
+      "pregunta": "Scrum se basa en el enfoque holístico descrito en 1986 por:",
+      "opciones": {
+        "a": "Craig Larman y Bas Vodde.",
+        "b": "Hirotaka Takeuchi e Ikujiro Nonaka.",
+        "c": "Kent Beck, Ward Cunningham y Ron Jeffries.",
+        "d": "Jeff De Luca y Peter Coad."
+      },
+      "respuesta": "b",
+      "explicacion": "Sutherland y Schwaber lo formalizaron después."
+    },
+    {
+      "pregunta": "El equipo de desarrollo de Scrum suele estar formado por:",
+      "opciones": {
+        "a": "1 o 2 personas especializadas.",
+        "b": "5 a 9 personas con habilidades transversales.",
+        "c": "Exactamente 12 personas con un rol fijo.",
+        "d": "Más de 50 personas organizadas en equipos."
+      },
+      "respuesta": "b",
+      "explicacion": "Es autoorganizado."
+    },
+    {
+      "pregunta": "El burndown chart de Scrum:",
+      "opciones": {
+        "a": "Registra las horas trabajadas por cada miembro del equipo en el sprint.",
+        "b": "Lista los errores de producción.",
+        "c": "Muestra el coste acumulado del proyecto frente al presupuesto previsto.",
+        "d": "Es una gráfica pública del trabajo pendiente que suele descender hasta cero."
+      },
+      "respuesta": "d",
+      "explicacion": "Sube si se añaden requisitos."
+    },
+    {
+      "pregunta": "La práctica de XP que consiste en reestructurar el código sin cambiar su comportamiento externo es la:",
+      "opciones": {
+        "a": "Metáfora.",
+        "b": "Refactorización.",
+        "c": "Propiedad colectiva del código.",
+        "d": "Integración continua."
+      },
+      "respuesta": "b",
+      "explicacion": "Se apoya en las pruebas automáticas."
+    },
+    {
+      "pregunta": "En el ciclo de vida de XP, las iteraciones antes de una entrega no duran más de:",
+      "opciones": {
+        "a": "Un año natural.",
+        "b": "Tres semanas.",
+        "c": "Seis meses.",
+        "d": "Un día."
+      },
+      "respuesta": "b",
+      "explicacion": "Las 6 fases son exploración, planificación, iteraciones, producción, mantenimiento y muerte del proyecto."
+    },
+    {
+      "pregunta": "La familia de metodologías ágiles que varía según el tamaño del equipo (Clear, Yellow, Orange…) es:",
+      "opciones": {
+        "a": "FDD.",
+        "b": "Crystal.",
+        "c": "Scrumban.",
+        "d": "DSDM."
+      },
+      "respuesta": "b",
+      "explicacion": "Es una de las más sencillas y adaptables."
+    },
+    {
+      "pregunta": "DSDM nació en los años 90 para:",
+      "opciones": {
+        "a": "Controlar las versiones del kernel de Linux y sus parches de forma distribuida.",
+        "b": "Gestionar los repositorios académicos de las universidades británicas y europeas.",
+        "c": "Definir los niveles de accesibilidad.",
+        "d": "Dar un marco común al desarrollo rápido de aplicaciones (RAD), con entregas frecuentes."
+      },
+      "respuesta": "d",
+      "explicacion": "Aplica el principio de Pareto (80/20)."
+    },
+    {
+      "pregunta": "La técnica Lean «poka-yoke» consiste en:",
+      "opciones": {
+        "a": "Diseñar el proceso a prueba de errores, para evitar o detectar las equivocaciones.",
+        "b": "Detener la máquina o la línea de producción en cuanto se detecta una anomalía.",
+        "c": "Organizar el lugar de trabajo en cinco pasos para que todo esté ordenado y limpio.",
+        "d": "Reducir el tiempo de cambio entre tareas."
+      },
+      "respuesta": "a",
+      "explicacion": "Jidoka detiene la máquina; 5S organiza; quick changeover reduce el cambio entre tareas."
+    },
+    {
+      "pregunta": "Según el temario, en el proyecto SOROLLA2 de la IGAE se aplica:",
+      "opciones": {
+        "a": "Scrum, con sprints de dos semanas y más de cien pruebas de regresión automatizadas por despliegue.",
+        "b": "XP con sprints de seis meses.",
+        "c": "Kanban sin pruebas automatizadas y con despliegues mensuales aprobados por el comité de cambios.",
+        "d": "Desarrollo en cascada con una única entrega anual y pruebas de regresión manuales en cada versión."
+      },
+      "respuesta": "a",
+      "explicacion": "Coordina varios equipos ágiles."
+    }
+  ]
+}

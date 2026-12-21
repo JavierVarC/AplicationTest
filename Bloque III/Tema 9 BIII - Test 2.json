@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 9 BIII - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "Los repositorios suelen contar con backup y mantenimiento preventivo y correctivo, lo que garantiza su:",
+      "opciones": {
+        "a": "Fiabilidad, porque la información puede recuperarse si hay problemas.",
+        "b": "Gratuidad, porque los costes de mantenimiento los asume el proveedor.",
+        "c": "Ausencia de licencias.",
+        "d": "Acceso exclusivamente público, porque cualquiera puede recuperar la información."
+      },
+      "respuesta": "a",
+      "explicacion": "Su acceso puede ser público o protegido."
+    },
+    {
+      "pregunta": "El tipo de repositorio que contiene unidades de aprendizaje reutilizables técnicamente en otras aplicaciones es el de:",
+      "opciones": {
+        "a": "Recursos.",
+        "b": "Eprints.",
+        "c": "Materiales académicos.",
+        "d": "Objetos de aprendizaje."
+      },
+      "respuesta": "d",
+      "explicacion": "Los de recursos contienen los objetos con su contenido y sus metadatos."
+    },
+    {
+      "pregunta": "Las herramientas CASE, en relación con los 4GL:",
+      "opciones": {
+        "a": "Sustituyen totalmente a las bases de datos y a los lenguajes 4GL en el desarrollo.",
+        "b": "Solo sirven para documentación y no pueden generar ningún tipo de código fuente.",
+        "c": "Cubren el espacio entre el usuario y el 4GL y pueden generar código 4GL.",
+        "d": "Son lenguajes de bajo nivel."
+      },
+      "respuesta": "c",
+      "explicacion": "Ambas buscan la cercanía al usuario."
+    },
+    {
+      "pregunta": "El asistente de programación por IA desarrollado por GitHub con OpenAI es:",
+      "opciones": {
+        "a": "Tabnine (Codota).",
+        "b": "GitHub Copilot.",
+        "c": "Replit Ghostwriter.",
+        "d": "Cursor (Anysphere)."
+      },
+      "respuesta": "b",
+      "explicacion": "Cursor es un editor basado en VS Code; Replit, una plataforma en la nube."
+    },
+    {
+      "pregunta": "Un objetivo del proceso de gestión de entregas y despliegues de ITIL es:",
+      "opciones": {
+        "a": "Gestionar las nóminas del personal TI.",
+        "b": "Definir la estrategia de negocio y la cartera de servicios de la organización.",
+        "c": "Asegurar la integridad del paquete en el despliegue y su trazabilidad.",
+        "d": "Diseñar la arquitectura de la base de datos y de los servidores de producción."
+      },
+      "respuesta": "c",
+      "explicacion": "Otros: crear y probar paquetes y transferir el conocimiento."
+    },
+    {
+      "pregunta": "La opción de despliegue en la que los usuarios descargan la nueva versión cuando la van a usar se denomina:",
+      "opciones": {
+        "a": "Big bang.",
+        "b": "Faseado.",
+        "c": "Push.",
+        "d": "Pull."
+      },
+      "respuesta": "d",
+      "explicacion": "En push, los cambios se propagan desde el servidor."
+    },
+    {
+      "pregunta": "En ITIL 4 (2019), la gestión de entregas y despliegues:",
+      "opciones": {
+        "a": "Se mantiene como un único proceso, igual que en la versión ITIL v3.",
+        "b": "Se divide en dos prácticas: gestión de entregas y del despliegue.",
+        "c": "Desaparece y se integra en la gestión del cambio de ITIL 4.",
+        "d": "Se integra en la gestión de incidencias."
+      },
+      "respuesta": "b",
+      "explicacion": "En ITIL 4 los procesos pasan a ser prácticas."
+    },
+    {
+      "pregunta": "La operación commit (check-in) consiste en:",
+      "opciones": {
+        "a": "Ver las diferencias entre dos versiones de un fichero del repositorio.",
+        "b": "Fusionar dos ramas.",
+        "c": "Hacer definitivos los cambios temporales, consolidándolos en el repositorio.",
+        "d": "Descargar una copia del código del repositorio a la copia local de trabajo."
+      },
+      "respuesta": "c",
+      "explicacion": "Si hay varias modificaciones en una misma línea, se produce un conflicto."
+    },
+    {
+      "pregunta": "La técnica delta compression consiste en:",
+      "opciones": {
+        "a": "Comprimir el código fuente de cada versión con ZIP antes de guardarlo en el repositorio.",
+        "b": "Guardar solo las diferencias entre versiones, no copias completas, para ahorrar espacio.",
+        "c": "Eliminar automáticamente las versiones antiguas del repositorio para ahorrar espacio.",
+        "d": "Cifrar el repositorio."
+      },
+      "respuesta": "b",
+      "explicacion": "El diff muestra las diferencias entre dos versiones."
+    },
+    {
+      "pregunta": "En un sistema de control de versiones centralizado:",
+      "opciones": {
+        "a": "El código está en un servidor central y, si cae, no pueden consolidarse cambios.",
+        "b": "Se trabaja siempre sin conexión y se sincroniza con otros equipos de forma periódica.",
+        "c": "Cada equipo clona el repositorio completo con todo el historial de versiones.",
+        "d": "No existe servidor."
+      },
+      "respuesta": "a",
+      "explicacion": "En los distribuidos cada equipo tiene el repositorio completo."
+    },
+    {
+      "pregunta": "OpenCVS es:",
+      "opciones": {
+        "a": "Una forja de Microsoft.",
+        "b": "Un servidor de integración continua derivado de CVS y escrito en Java.",
+        "c": "Un clon de CVS con licencia BSD centrado en la seguridad.",
+        "d": "Un sistema distribuido escrito en Haskell basado en la teoría de parches."
+      },
+      "respuesta": "c",
+      "explicacion": "Es un sistema cliente-servidor."
+    },
+    {
+      "pregunta": "Visual SourceSafe era un sistema de control de versiones:",
+      "opciones": {
+        "a": "Local de Unix.",
+        "b": "Centralizado de Microsoft para equipos pequeños, hoy caducado.",
+        "c": "Libre de la FSF para el proyecto GNU, sustituido por Subversion.",
+        "d": "Distribuido de Linus Torvalds para el núcleo de Linux, hoy abandonado."
+      },
+      "respuesta": "b",
+      "explicacion": "Le sucedió Team Foundation Server."
+    },
+    {
+      "pregunta": "Mercurial es un sistema de control de versiones distribuido escrito en:",
+      "opciones": {
+        "a": "Haskell, con la teoría de parches de Darcs.",
+        "b": "Ruby, como la forja GitHub.",
+        "c": "Java, como el servidor Jenkins.",
+        "d": "Python (y C), como recambio libre de BitKeeper."
+      },
+      "respuesta": "d",
+      "explicacion": "Es rápido, ligero y portable."
+    },
+    {
+      "pregunta": "En Git, el área de preparación previa al commit se denomina:",
+      "opciones": {
+        "a": "Staging.",
+        "b": "Fork.",
+        "c": "Trunk (tronco).",
+        "d": "Delta."
+      },
+      "respuesta": "a",
+      "explicacion": "En Git, commit guarda en el repositorio local y push envía al remoto."
+    },
+    {
+      "pregunta": "El comando svn revert sirve para:",
+      "opciones": {
+        "a": "Publicar los cambios con un mensaje.",
+        "b": "Deshacer los cambios de la copia local.",
+        "c": "Añadir nuevos ficheros al control del repositorio.",
+        "d": "Crear una copia local del repositorio remoto."
+      },
+      "respuesta": "b",
+      "explicacion": "svn commit -m publica; svn checkout crea la copia; svn add añade."
+    },
+    {
+      "pregunta": "El servidor de CI/CD nativo de GitHub, con workflows en YAML, es:",
+      "opciones": {
+        "a": "TeamCity de JetBrains.",
+        "b": "GitLab CI/CD.",
+        "c": "Bamboo de Atlassian.",
+        "d": "GitHub Actions."
+      },
+      "respuesta": "d",
+      "explicacion": "TeamCity es de JetBrains; Bamboo, de Atlassian."
+    },
+    {
+      "pregunta": "Terraform es:",
+      "opciones": {
+        "a": "Un framework de pruebas unitarias y de integración para aplicaciones en la nube.",
+        "b": "Un gestor de incidencias.",
+        "c": "Un sistema de control de versiones distribuido de HashiCorp escrito en Go.",
+        "d": "Una herramienta de infraestructura como código de HashiCorp con el lenguaje HCL."
+      },
+      "respuesta": "d",
+      "explicacion": "Aprovisiona en múltiples nubes."
+    },
+    {
+      "pregunta": "GitHub está desarrollada en:",
+      "opciones": {
+        "a": "Python, y pertenece a Canonical desde 2010.",
+        "b": "PHP, y pertenece a la FSF.",
+        "c": "Ruby on Rails, y es de Microsoft desde 2018.",
+        "d": "Java, y pertenece a Google desde 2014."
+      },
+      "respuesta": "c",
+      "explicacion": "Ofrece repositorios privados gratuitos desde 2019."
+    },
+    {
+      "pregunta": "SourceForge aloja proyectos de software libre como:",
+      "opciones": {
+        "a": "FileZilla y 7-Zip.",
+        "b": "Windows y Office.",
+        "c": "Ubuntu y Bazaar.",
+        "d": "Oracle Database."
+      },
+      "respuesta": "a",
+      "explicacion": "Es una de las forjas más antiguas."
+    },
+    {
+      "pregunta": "En las metodologías estructuradas orientadas a datos jerárquicos, como Warnier-Orr o JSP:",
+      "opciones": {
+        "a": "La estructura de control del programa se deriva de la de los datos.",
+        "b": "Se usa exclusivamente el diagrama de flujo de datos para modelar los procesos.",
+        "c": "Los datos y los procesos se integran en objetos con atributos y métodos.",
+        "d": "No se definen datos."
+      },
+      "respuesta": "a",
+      "explicacion": "Las orientadas a procesos usan DFD."
+    },
+    {
+      "pregunta": "Las metodologías orientadas a objetos de enfoque revolucionario o puro incluyen:",
+      "opciones": {
+        "a": "OMT de Rumbaugh y UML con el proceso RUP.",
+        "b": "OOD de Booch y CRC/RDD de Wirfs-Brock.",
+        "c": "Scrum, Kanban y XP.",
+        "d": "SSADM, MERISE y Métrica."
+      },
+      "respuesta": "b",
+      "explicacion": "OMT y RUP son de enfoque sintetista o evolutivo."
+    },
+    {
+      "pregunta": "Uno de los 12 principios del Manifiesto Ágil establece que:",
+      "opciones": {
+        "a": "Los requisitos no deben cambiar una vez fijados.",
+        "b": "Las entregas deben ser anuales.",
+        "c": "La documentación exhaustiva es la principal medida del progreso.",
+        "d": "El software que funciona es la principal medida del progreso."
+      },
+      "respuesta": "d",
+      "explicacion": "Las entregas van de un par de semanas a un par de meses."
+    },
+    {
+      "pregunta": "Frente a las metodologías clásicas, las ágiles son:",
+      "opciones": {
+        "a": "Con una única entrega al final.",
+        "b": "Adaptables, orientadas a las personas y con documentación mínima.",
+        "c": "Predictivas, orientadas a los procesos y con planificación detallada.",
+        "d": "Con abundante documentación y una única entrega al final del proyecto."
+      },
+      "respuesta": "b",
+      "explicacion": "Las clásicas planifican al inicio y se resisten al cambio."
+    },
+    {
+      "pregunta": "En Scrum, los roles «cerdo» (comprometidos) son:",
+      "opciones": {
+        "a": "Cliente, proveedor e inversor.",
+        "b": "Usuarios, stakeholders y managers.",
+        "c": "Product Owner, Scrum Master y equipo.",
+        "d": "Arquitecto jefe, programador jefe y dueño de clase."
+      },
+      "respuesta": "c",
+      "explicacion": "Los «gallina» (involucrados) son usuarios, stakeholders y managers."
+    },
+    {
+      "pregunta": "En Scrum, la reunión en la que se presenta lo completado a los interesados (demo) es la:",
+      "opciones": {
+        "a": "Sprint Retrospective.",
+        "b": "Sprint Planning.",
+        "c": "Sprint Review.",
+        "d": "Daily Scrum."
+      },
+      "respuesta": "c",
+      "explicacion": "La retrospectiva se centra en la mejora continua del proceso."
+    },
+    {
+      "pregunta": "Entre las 12 prácticas de XP figura:",
+      "opciones": {
+        "a": "El Daily Scrum de 15 minutos.",
+        "b": "La programación en parejas.",
+        "c": "El Nexus Daily Scrum.",
+        "d": "Los límites WIP por columna."
+      },
+      "respuesta": "b",
+      "explicacion": "Otras: pruebas antes del código, refactorización, integración continua y 40 horas por semana."
+    },
+    {
+      "pregunta": "Los 5 valores de XP son:",
+      "opciones": {
+        "a": "Comunicación, simplicidad, retroalimentación, coraje y respeto.",
+        "b": "Cultura, automatización, medición, compartir y seguridad.",
+        "c": "Visualizar, limitar, medir, mejorar y evolucionar.",
+        "d": "Individuos, software, colaboración, cambio y documentación."
+      },
+      "respuesta": "a",
+      "explicacion": "El respeto se añadió en la segunda edición."
+    },
+    {
+      "pregunta": "FDD (Feature Driven Development) se caracteriza por:",
+      "opciones": {
+        "a": "Orientarse a funcionalidades, con roles como el programador jefe y los dueños de clases.",
+        "b": "Basarse en sprints de 30 días con un Scrum Master y un Product Owner como roles principales.",
+        "c": "No tener roles definidos.",
+        "d": "Escribir siempre la prueba antes del código y refactorizar en cada iteración del proyecto."
+      },
+      "respuesta": "a",
+      "explicacion": "Lo crearon De Luca y Coad."
+    },
+    {
+      "pregunta": "El principio de Lean «decidir lo más tarde posible» significa:",
+      "opciones": {
+        "a": "Posponer las decisiones hasta tener la información necesaria, sin causar problemas.",
+        "b": "Decidir todo al inicio del proyecto para evitar cambios durante el desarrollo.",
+        "c": "Delegar todas las decisiones en el cliente para que asuma la responsabilidad.",
+        "d": "No decidir nunca."
+      },
+      "respuesta": "a",
+      "explicacion": "Por ejemplo, detallar los requisitos justo antes de construirlos."
+    },
+    {
+      "pregunta": "El framework de escalado ágil creado por Ken Schwaber y Scrum.org que añade el Nexus Daily Scrum es:",
+      "opciones": {
+        "a": "Disciplined Agile.",
+        "b": "LeSS.",
+        "c": "SAFe.",
+        "d": "Nexus."
+      },
+      "respuesta": "d",
+      "explicacion": "LeSS es de Larman y Vodde; SAFe, de Leffingwell."
+    }
+  ]
+}

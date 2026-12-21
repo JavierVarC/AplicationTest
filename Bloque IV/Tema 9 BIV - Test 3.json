@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 9 BIV - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Según la guía del tema, el puesto de usuario se considera:",
+      "opciones": {
+        "a": "El último eslabón de la cadena de seguridad.",
+        "b": "Un elemento sin riesgo si tiene antivirus actualizado.",
+        "c": "Parte de la DMZ.",
+        "d": "El primer elemento del perímetro de la red corporativa."
+      },
+      "respuesta": "a",
+      "explicacion": "Requiere medidas propias de protección."
+    },
+    {
+      "pregunta": "La monitorización de un SOC se presta:",
+      "opciones": {
+        "a": "Solo en horario laboral.",
+        "b": "De forma continua, 24/7.",
+        "c": "Solo tras un incidente.",
+        "d": "Una vez al mes."
+      },
+      "respuesta": "b",
+      "explicacion": "Recoge eventos, logs y telemetría."
+    },
+    {
+      "pregunta": "La plataforma GRC sirve para:",
+      "opciones": {
+        "a": "Gestionar políticas, riesgos y cumplimiento normativo de forma centralizada.",
+        "b": "Filtrar el tráfico web.",
+        "c": "Analizar los paquetes de red en tiempo real con inspección profunda (DPI) y alertas.",
+        "d": "Detectar malware en los endpoints y responder de forma automática."
+      },
+      "respuesta": "a",
+      "explicacion": "GRC = Governance, Risk and Compliance."
+    },
+    {
+      "pregunta": "IAM (Identity and Access Management) gestiona:",
+      "opciones": {
+        "a": "Las identidades y quién accede a qué recurso y cómo.",
+        "b": "Los logs de los firewalls y su correlación.",
+        "c": "El tráfico cifrado.",
+        "d": "Las vulnerabilidades del software y la instalación de sus parches."
+      },
+      "respuesta": "a",
+      "explicacion": "Ejemplos: Okta o Keycloak."
+    },
+    {
+      "pregunta": "Nessus y Qualys son herramientas de:",
+      "opciones": {
+        "a": "Análisis forense de discos.",
+        "b": "Gestión de vulnerabilidades.",
+        "c": "SIEM y correlación de logs.",
+        "d": "Comunicación segura cifrada."
+      },
+      "respuesta": "b",
+      "explicacion": "Autopsy y Volatility son de análisis forense."
+    },
+    {
+      "pregunta": "Un NGFW se diferencia de un cortafuegos tradicional en que:",
+      "opciones": {
+        "a": "Solo filtra por dirección IP y puerto, sin guardar estado.",
+        "b": "No guarda logs del tráfico para mejorar el rendimiento.",
+        "c": "Inspecciona además aplicaciones, usuarios y contenido.",
+        "d": "No admite VPN."
+      },
+      "respuesta": "c",
+      "explicacion": "Integra DPI, IDS/IPS y control de aplicaciones."
+    },
+    {
+      "pregunta": "El COCS lo desarrolla:",
+      "opciones": {
+        "a": "La SGAD con la colaboración del CCN.",
+        "b": "Red.es.",
+        "c": "El INCIBE en solitario.",
+        "d": "La Agencia Española de Protección de Datos."
+      },
+      "respuesta": "a",
+      "explicacion": "Su alcance son las entidades conectadas a la Red SARA."
+    },
+    {
+      "pregunta": "En el catálogo del COCS, el servicio RES.1 corresponde a:",
+      "opciones": {
+        "a": "La navegación limpia con filtrado de contenidos web.",
+        "b": "El análisis y la respuesta a incidentes, documentados en LUCIA.",
+        "c": "El asesoramiento legal.",
+        "d": "El escaneo automatizado de vulnerabilidades de los sistemas."
+      },
+      "respuesta": "b",
+      "explicacion": "RES.3 es el análisis forense."
+    },
+    {
+      "pregunta": "En el catálogo del COCS, el servicio PRE.1 consiste en:",
+      "opciones": {
+        "a": "La provisión de un EDR en los puestos de los organismos adheridos.",
+        "b": "El análisis automatizado de vulnerabilidades, con resultados en ANA.",
+        "c": "El servicio de correo limpio con filtrado antispam y antimalware.",
+        "d": "La gestión de la crisis."
+      },
+      "respuesta": "b",
+      "explicacion": "La familia PRE agrupa los servicios de prevención."
+    },
+    {
+      "pregunta": "El sistema de alerta temprana que vigila las redes de control industrial es:",
+      "opciones": {
+        "a": "SAT-SARA.",
+        "b": "SAT-INET.",
+        "c": "SAT-ICS.",
+        "d": "SAT-NUBE."
+      },
+      "respuesta": "c",
+      "explicacion": "Permanece en el ámbito del CCN."
+    },
+    {
+      "pregunta": "Las herramientas del CCN-CERT se conocen como «las chicas» porque:",
+      "opciones": {
+        "a": "Solo funcionan en Windows.",
+        "b": "Las desarrolló un equipo solo de mujeres.",
+        "c": "Son de pago.",
+        "d": "Todas tienen nombre femenino."
+      },
+      "respuesta": "d",
+      "explicacion": "Lo importante es saber qué hace cada una."
+    },
+    {
+      "pregunta": "ELSA es la herramienta del CCN para:",
+      "opciones": {
+        "a": "Almacenar ficheros en la nube de forma cifrada para los organismos.",
+        "b": "Simular incidentes para la formación de los equipos de respuesta.",
+        "c": "Analizar la exposición y la superficie de ataque de un sistema o red.",
+        "d": "Gestionar logs."
+      },
+      "respuesta": "c",
+      "explicacion": "ELENA es el simulador de incidentes."
+    },
+    {
+      "pregunta": "ROCIO es la herramienta del CCN para:",
+      "opciones": {
+        "a": "Detectar ransomware en los equipos de usuario.",
+        "b": "Auditar la configuración de dispositivos de red.",
+        "c": "Intercambiar IoC.",
+        "d": "Gestionar los riesgos con la metodología MAGERIT."
+      },
+      "respuesta": "b",
+      "explicacion": "Forma parte del grupo de monitorización, detección y respuesta."
+    },
+    {
+      "pregunta": "IRIS es la herramienta del CCN que permite:",
+      "opciones": {
+        "a": "Generar el Informe Nacional del Estado de Seguridad.",
+        "b": "Gestionar los tickets de los incidentes notificados al CCN.",
+        "c": "Auditar automáticamente el cumplimiento del ENS en sistemas Linux y Windows.",
+        "d": "Conocer en tiempo real el estado de la ciberseguridad del sector público."
+      },
+      "respuesta": "d",
+      "explicacion": "El informe nacional lo genera INÉS."
+    },
+    {
+      "pregunta": "AMPARO es la plataforma del CCN para:",
+      "opciones": {
+        "a": "El borrado seguro de los soportes y discos de los organismos.",
+        "b": "El análisis estático de ficheros sospechosos en un sandbox.",
+        "c": "Los retos de seguridad.",
+        "d": "La gobernanza de la ciberseguridad y el cumplimiento del ENS."
+      },
+      "respuesta": "d",
+      "explicacion": "ATENEA es la plataforma de retos."
+    },
+    {
+      "pregunta": "Un filtro de contenidos web en el perímetro sirve para:",
+      "opciones": {
+        "a": "Bloquear el acceso a sitios web peligrosos o inapropiados.",
+        "b": "Gestionar la impresión.",
+        "c": "Asignar direcciones IP a los equipos que navegan por la web.",
+        "d": "Cifrar el disco de los equipos que navegan por Internet."
+      },
+      "respuesta": "a",
+      "explicacion": "El SEG protege el correo."
+    },
+    {
+      "pregunta": "El NAC (control de acceso a red):",
+      "opciones": {
+        "a": "Distribuye el tráfico entrante entre los servidores internos.",
+        "b": "Analiza logs.",
+        "c": "Impide que se conecten a la red dispositivos no autorizados.",
+        "d": "Filtra el correo electrónico entrante y saliente de la red."
+      },
+      "respuesta": "c",
+      "explicacion": "Se complementa con IEEE 802.1X."
+    },
+    {
+      "pregunta": "Un reverse proxy (proxy inverso):",
+      "opciones": {
+        "a": "Detecta APT.",
+        "b": "Controla el acceso saliente de los usuarios hacia Internet.",
+        "c": "Cifra los discos.",
+        "d": "Distribuye el tráfico entrante hacia los servidores internos."
+      },
+      "respuesta": "d",
+      "explicacion": "El proxy directo controla el acceso saliente."
+    },
+    {
+      "pregunta": "Un PIDS analiza:",
+      "opciones": {
+        "a": "Protocolos concretos, como HTTP o FTP, en busca de anomalías.",
+        "b": "Todo el tráfico de la red desde un puerto espejo del switch.",
+        "c": "Solo ataques DDoS.",
+        "d": "Un único equipo: sus ficheros, procesos, logs e integridad."
+      },
+      "respuesta": "a",
+      "explicacion": "ModSecurity puede actuar como PIDS para HTTP."
+    },
+    {
+      "pregunta": "Un IDS basado en reglas o políticas:",
+      "opciones": {
+        "a": "Solo usa las firmas de ataques conocidos que publica el fabricante.",
+        "b": "Aprende el tráfico normal de la red y alerta de cualquier desviación.",
+        "c": "Usa reglas propias, como «no se permite SSH desde IP externas».",
+        "d": "No genera alertas."
+      },
+      "respuesta": "c",
+      "explicacion": "Es otro método de detección junto a firmas y anomalías."
+    },
+    {
+      "pregunta": "En la arquitectura Screened Subnet:",
+      "opciones": {
+        "a": "Hay dos firewalls y una DMZ intermedia con los servidores expuestos.",
+        "b": "Hay un único bastion host detrás de un router de filtrado, sin DMZ.",
+        "c": "Hay un host con dos tarjetas de red que no enruta entre ellas.",
+        "d": "Hay un router doméstico todo en uno."
+      },
+      "respuesta": "a",
+      "explicacion": "Ofrece un aislamiento fuerte entre zonas."
+    },
+    {
+      "pregunta": "Un cortafuegos con DPI:",
+      "opciones": {
+        "a": "No guarda logs.",
+        "b": "Solo analiza las cabeceras IP y TCP, sin mirar el contenido.",
+        "c": "Solo trabaja en la capa 2, filtrando por direcciones MAC.",
+        "d": "Analiza el contenido completo del paquete, hasta la capa 7."
+      },
+      "respuesta": "d",
+      "explicacion": "Detecta amenazas y patrones en el payload."
+    },
+    {
+      "pregunta": "En iptables, la cadena INPUT procesa:",
+      "opciones": {
+        "a": "Solo el tráfico NAT.",
+        "b": "Los paquetes generados por los procesos del propio equipo.",
+        "c": "Los paquetes destinados al propio equipo.",
+        "d": "Los paquetes que el equipo reenvía entre interfaces."
+      },
+      "respuesta": "c",
+      "explicacion": "OUTPUT procesa los generados por el equipo."
+    },
+    {
+      "pregunta": "El WAF de código abierto de referencia es:",
+      "opciones": {
+        "a": "ModSecurity.",
+        "b": "F5 BIG-IP ASM.",
+        "c": "Akamai Kona.",
+        "d": "Imperva."
+      },
+      "respuesta": "a",
+      "explicacion": "Los otros son comerciales."
+    },
+    {
+      "pregunta": "PPTP es un protocolo VPN:",
+      "opciones": {
+        "a": "De capa 3, recomendado por el CCN para el nivel Alto del ENS.",
+        "b": "Moderno, sobre UDP, con ChaCha20 y Curve25519.",
+        "c": "Basado en TLS desde el navegador, sin cliente.",
+        "d": "Antiguo, de Microsoft, de capa 2 y considerado inseguro."
+      },
+      "respuesta": "d",
+      "explicacion": "El ENS no lo recomienda."
+    },
+    {
+      "pregunta": "DTLS es:",
+      "opciones": {
+        "a": "Un cifrado de disco.",
+        "b": "Una variante de TLS sobre UDP que usan OpenVPN y AnyConnect para mejorar el rendimiento.",
+        "c": "Un protocolo de capa 2 que cifra los enlaces Ethernet punto a punto entre dos switches.",
+        "d": "Una variante de IPsec sobre TCP que usan Cisco y Juniper para atravesar los cortafuegos."
+      },
+      "respuesta": "b",
+      "explicacion": "TLS funciona sobre TCP."
+    },
+    {
+      "pregunta": "Las VPN MPLS:",
+      "opciones": {
+        "a": "Son VPN de acceso remoto de usuario con un cliente instalado en el equipo.",
+        "b": "No siempre cifran el tráfico: dependen de la confianza en el proveedor.",
+        "c": "Solo funcionan con WireGuard.",
+        "d": "Cifran siempre todo el tráfico con AES-256 en los routers del proveedor."
+      },
+      "respuesta": "b",
+      "explicacion": "Ofrecen aislamiento lógico entre clientes."
+    },
+    {
+      "pregunta": "La VPN de equipo a equipo (host-to-host) se usa típicamente para:",
+      "opciones": {
+        "a": "El teletrabajo de todos los empleados desde casa con un cliente en cada portátil.",
+        "b": "Unir dos sedes completas de la organización a través de sus gateways perimetrales.",
+        "c": "La administración remota de servidores concretos, protegida de extremo a extremo.",
+        "d": "La navegación anónima."
+      },
+      "respuesta": "c",
+      "explicacion": "Necesita cliente y servidor VPN en los equipos."
+    },
+    {
+      "pregunta": "Según el ENS, los requisitos de cifrado para las VPN incluyen:",
+      "opciones": {
+        "a": "RC4, MD5 y SHA-1 con WEP o WPA.",
+        "b": "3DES, SSL v3 o TLS 1.0, e IPsec con IKEv1 en modo agresivo.",
+        "c": "AES-128, TLS 1.1, y PPTP con MS-CHAPv2.",
+        "d": "AES-256, TLS 1.2 o mejor 1.3, e IPsec con IKEv2."
+      },
+      "respuesta": "d",
+      "explicacion": "Se recomienda además autenticación multifactor."
+    },
+    {
+      "pregunta": "Para las actualizaciones centralizadas en Windows se usan:",
+      "opciones": {
+        "a": "LUKS y FileVault.",
+        "b": "WSUS y SCCM.",
+        "c": "MDM y DLP.",
+        "d": "SIEM y SOAR."
+      },
+      "respuesta": "b",
+      "explicacion": "Forman parte de las medidas de seguridad del puesto de usuario."
+    }
+  ]
+}

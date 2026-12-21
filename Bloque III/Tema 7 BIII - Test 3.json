@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 7 BIII - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Un mensaje HTTP está formado por:",
+      "opciones": {
+        "a": "Únicamente el cuerpo.",
+        "b": "Una línea inicial, cero o más cabeceras, una línea en blanco y, opcionalmente, un cuerpo.",
+        "c": "Un envelope, un header y un body obligatorios, como los mensajes SOAP sobre HTTP.",
+        "d": "Un número de secuencia, un checksum y un cuerpo cifrado con la clave de la sesión."
+      },
+      "respuesta": "b",
+      "explicacion": "Envelope, header y body son las partes de SOAP."
+    },
+    {
+      "pregunta": "HTTPS es:",
+      "opciones": {
+        "a": "HTTP sobre un canal cifrado con SSL/TLS.",
+        "b": "Una versión de HTTP sin estado y sin cookies.",
+        "c": "Un formato de compresión de las cabeceras HTTP.",
+        "d": "Un protocolo de correo."
+      },
+      "respuesta": "a",
+      "explicacion": "Es imprescindible para datos bancarios, fiscales o administrativos."
+    },
+    {
+      "pregunta": "Desde 2019, por acuerdo entre el W3C y el WHATWG, HTML se mantiene como:",
+      "opciones": {
+        "a": "HTML6, con versiones anuales.",
+        "b": "XHTML 2.0, basado en XML estricto.",
+        "c": "«HTML Living Standard», sin números de versión.",
+        "d": "HTML5.3, como versión final y cerrada del estándar."
+      },
+      "respuesta": "c",
+      "explicacion": "Lo mantiene el WHATWG."
+    },
+    {
+      "pregunta": "En un formulario HTML, el atributo action indica:",
+      "opciones": {
+        "a": "El método de envío de los datos del formulario (GET o POST).",
+        "b": "El número de campos.",
+        "c": "El documento o programa que procesará los datos enviados.",
+        "d": "El estilo visual del formulario y de sus campos de entrada."
+      },
+      "respuesta": "c",
+      "explicacion": "method indica GET o POST."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes etiquetas es nueva en HTML5?",
+      "opciones": {
+        "a": "<center>.",
+        "b": "<applet>.",
+        "c": "<frameset>.",
+        "d": "<nav>."
+      },
+      "respuesta": "d",
+      "explicacion": "center, frameset y applet se eliminaron en HTML5."
+    },
+    {
+      "pregunta": "La API Local Storage de HTML5 permite:",
+      "opciones": {
+        "a": "Guardar datos de usuario en el navegador, sustituyendo a las cookies con problemas de seguridad y rendimiento.",
+        "b": "Arrastrar elementos.",
+        "c": "Ejecutar scripts en segundo plano sin bloquear la interfaz, sustituyendo a los temporizadores de JavaScript.",
+        "d": "Obtener la posición geográfica del usuario y guardarla en el navegador para futuras visitas."
+      },
+      "respuesta": "a",
+      "explicacion": "Forma parte de la Web Storage API, con localStorage y sessionStorage."
+    },
+    {
+      "pregunta": "En la cascada de CSS, ante un conflicto de estilos, tiene más prioridad:",
+      "opciones": {
+        "a": "El estilo por defecto del navegador.",
+        "b": "El estilo inline de la propia etiqueta.",
+        "c": "El estilo de la hoja de estilos externa (.css).",
+        "d": "El estilo del bloque <style> de la cabecera."
+      },
+      "respuesta": "b",
+      "explicacion": "La prioridad es la inversa del grado de separación."
+    },
+    {
+      "pregunta": "El preprocesador CSS escrito en JavaScript, con variables @, que popularizó Bootstrap es:",
+      "opciones": {
+        "a": "Sass.",
+        "b": "Stylus.",
+        "c": "PostCSS.",
+        "d": "LESS."
+      },
+      "respuesta": "d",
+      "explicacion": "PostCSS funciona con plugins como Autoprefixer."
+    },
+    {
+      "pregunta": "En JavaScript, el evento onBlur se produce cuando:",
+      "opciones": {
+        "a": "Se mueve el ratón sobre un elemento.",
+        "b": "Se termina de cargar la página y todos sus recursos.",
+        "c": "Un elemento pierde el foco, por ejemplo al salir de un campo.",
+        "d": "Se pulsa un botón del formulario o se envían sus datos al servidor."
+      },
+      "respuesta": "c",
+      "explicacion": "Se usa para validar campos de formulario en el cliente."
+    },
+    {
+      "pregunta": "JavaScript y Java se diferencian en que:",
+      "opciones": {
+        "a": "Son el mismo lenguaje con distinto nombre, aunque JavaScript se ejecuta en el navegador y Java en el servidor.",
+        "b": "JavaScript se compila a bytecode con tipado estático y Java se interpreta en el navegador con tipado dinámico.",
+        "c": "JavaScript es interpretado, de tipado dinámico y va en el navegador; Java se compila a bytecode, con tipado estático.",
+        "d": "Java solo se ejecuta en el navegador."
+      },
+      "respuesta": "c",
+      "explicacion": "Solo comparten parte del nombre y de la sintaxis."
+    },
+    {
+      "pregunta": "En JavaScript, parseInt(\"12abc\") devuelve:",
+      "opciones": {
+        "a": "12.",
+        "b": "NaN.",
+        "c": "\"12abc\".",
+        "d": "0."
+      },
+      "respuesta": "a",
+      "explicacion": "Lee hasta el primer carácter no válido."
+    },
+    {
+      "pregunta": "En JavaScript, la expresión 3 + 4 + \"5\" devuelve:",
+      "opciones": {
+        "a": "\"345\".",
+        "b": "\"12\".",
+        "c": "12.",
+        "d": "\"75\"."
+      },
+      "respuesta": "d",
+      "explicacion": "Se evalúa de izquierda a derecha: 3 + 4 = 7; 7 + \"5\" = \"75\"."
+    },
+    {
+      "pregunta": "En JavaScript, una variable global:",
+      "opciones": {
+        "a": "Solo existe dentro del bloque en el que se declara con let o const.",
+        "b": "Se define fuera de toda función y se destruye al descargar la página.",
+        "c": "Se define dentro de una función y se destruye al terminar su ejecución.",
+        "d": "No puede modificarse."
+      },
+      "respuesta": "b",
+      "explicacion": "La local se crea al llamar a la función y se destruye al terminar."
+    },
+    {
+      "pregunta": "JSON se ha impuesto a XML en AJAX porque:",
+      "opciones": {
+        "a": "Es más ligero y menos verboso.",
+        "b": "Es binario.",
+        "c": "Permite validar con XSD de forma nativa.",
+        "d": "Admite DTD."
+      },
+      "respuesta": "a",
+      "explicacion": "Entre las desventajas de XML están la sobrecarga, el coste de procesado y la complejidad."
+    },
+    {
+      "pregunta": "La tecnología de servidor de Microsoft que ejecuta scripts en VBScript, JScript o PerlScript sobre IIS es:",
+      "opciones": {
+        "a": "JSP.",
+        "b": "PHP.",
+        "c": "CGI.",
+        "d": "ASP."
+      },
+      "respuesta": "d",
+      "explicacion": "ASP.NET es su sucesor sobre el CLR."
+    },
+    {
+      "pregunta": "Adobe Flash Player dejó de tener soporte:",
+      "opciones": {
+        "a": "Sigue con soporte de Adobe.",
+        "b": "El 31 de diciembre de 2020.",
+        "c": "En 2012, con Windows 8.",
+        "d": "En 2016, con HTML5."
+      },
+      "respuesta": "b",
+      "explicacion": "Silverlight y ActiveX también están retirados."
+    },
+    {
+      "pregunta": "XML es un estándar del W3C que deriva de:",
+      "opciones": {
+        "a": "HTML.",
+        "b": "JSON.",
+        "c": "SGML.",
+        "d": "PostScript."
+      },
+      "respuesta": "c",
+      "explicacion": "Es un metalenguaje para definir otros lenguajes de marcas."
+    },
+    {
+      "pregunta": "Una DTD:",
+      "opciones": {
+        "a": "Tiene sintaxis propia (no XML), casi no tiene tipos de datos y no admite espacios de nombres.",
+        "b": "Admite herencia entre tipos y define la cardinalidad con los atributos minOccurs y maxOccurs.",
+        "c": "Usa sintaxis XML con tipos de datos predefinidos y admite espacios de nombres y herencia.",
+        "d": "Define la cardinalidad con minOccurs."
+      },
+      "respuesta": "a",
+      "explicacion": "Es más sencilla que XML Schema, pero está casi en desuso."
+    },
+    {
+      "pregunta": "Para procesar un documento XML de varios GB, lo más adecuado es:",
+      "opciones": {
+        "a": "Un parser DOM, porque carga todo el árbol en memoria.",
+        "b": "XSL-FO.",
+        "c": "Un parser SAX, que procesa por eventos con poca memoria.",
+        "d": "Una DTD interna que valide el documento por partes."
+      },
+      "respuesta": "c",
+      "explicacion": "DOM consume mucha memoria con documentos grandes."
+    },
+    {
+      "pregunta": "XSL-FO se utiliza para:",
+      "opciones": {
+        "a": "Consultar colecciones de documentos XML con expresiones FLWOR.",
+        "b": "Seleccionar nodos del documento mediante expresiones de ruta, ejes y predicados de filtrado.",
+        "c": "Validar el documento.",
+        "d": "La presentación del documento (paginación, márgenes, fuentes), normalmente para generar PDF."
+      },
+      "respuesta": "d",
+      "explicacion": "XPath selecciona; XQuery consulta; DTD/XSD validan."
+    },
+    {
+      "pregunta": "En una hoja XSLT, el elemento xsl:value-of:",
+      "opciones": {
+        "a": "Define la raíz de la hoja de estilo y su versión de XSLT.",
+        "b": "Importa otra hoja de estilo.",
+        "c": "Aplica las reglas de las plantillas a todos los nodos hijos del nodo actual.",
+        "d": "Extrae un valor del documento con una expresión XPath en su atributo select."
+      },
+      "respuesta": "d",
+      "explicacion": "La raíz es xsl:stylesheet; xsl:apply-templates aplica las reglas a los hijos."
+    },
+    {
+      "pregunta": "El parser XSLT de Apache citado en el temario es:",
+      "opciones": {
+        "a": "Tomcat.",
+        "b": "Xalan.",
+        "c": "Ant.",
+        "d": "Xerces."
+      },
+      "respuesta": "b",
+      "explicacion": "En general, los parsers XML son también XSLT."
+    },
+    {
+      "pregunta": "XBRL es un formato basado en XML para:",
+      "opciones": {
+        "a": "Los datos geográficos y cartográficos.",
+        "b": "La sindicación de noticias.",
+        "c": "La descripción de servicios web y sus mensajes.",
+        "d": "El intercambio de información financiera."
+      },
+      "respuesta": "d",
+      "explicacion": "Es abierto y libre de licencias."
+    },
+    {
+      "pregunta": "El primer formato RSS lo creó en 1999:",
+      "opciones": {
+        "a": "Netscape, para «My Netscape».",
+        "b": "Microsoft, para Internet Explorer.",
+        "c": "El W3C.",
+        "d": "Google, para Google Reader."
+      },
+      "respuesta": "a",
+      "explicacion": "La versión 2.0 es de UserLand (2002)."
+    },
+    {
+      "pregunta": "Según el temario, el Centro de Interoperabilidad Semántica (CISE) exige en la AGE para los modelos de datos:",
+      "opciones": {
+        "a": "XML Schema.",
+        "b": "JSON Schema.",
+        "c": "RELAX NG.",
+        "d": "DTD interna."
+      },
+      "respuesta": "a",
+      "explicacion": "Lo regula el art. 10.3 del RD 4/2010 (ENI)."
+    },
+    {
+      "pregunta": "El motor de renderizado de Firefox, escrito en C++ y creado por Netscape, es:",
+      "opciones": {
+        "a": "Gecko.",
+        "b": "Trident.",
+        "c": "KHTML.",
+        "d": "Presto."
+      },
+      "respuesta": "a",
+      "explicacion": "Presto era el motor de Opera y Trident el de Internet Explorer."
+    },
+    {
+      "pregunta": "El motor JavaScript de Safari es:",
+      "opciones": {
+        "a": "SpiderMonkey de Mozilla.",
+        "b": "JavaScriptCore (Nitro).",
+        "c": "V8 de Google.",
+        "d": "Chakra de Edge."
+      },
+      "respuesta": "b",
+      "explicacion": "V8 es de Chrome; SpiderMonkey, de Firefox."
+    },
+    {
+      "pregunta": "El test Acid3, lanzado en marzo de 2008, evalúa sobre todo:",
+      "opciones": {
+        "a": "HTML, CSS2 y PNG, con una cara sonriente si se cumple.",
+        "b": "El soporte básico de CSS1 con una única página de prueba.",
+        "c": "DOM nivel 2 y ECMAScript, con 100 subtests en 6 grupos.",
+        "d": "Las características de HTML5 sobre 555 puntos."
+      },
+      "respuesta": "c",
+      "explicacion": "Acid1 evalúa CSS1; Acid2 muestra la cara sonriente."
+    },
+    {
+      "pregunta": "La navegación anónima se basa en:",
+      "opciones": {
+        "a": "Desactivar JavaScript y las cookies de terceros en el navegador.",
+        "b": "Ocultar la IP mediante uno o varios proxies, como en TOR.",
+        "c": "Usar HTTPS.",
+        "d": "Borrar el historial y las cookies al cerrar el navegador."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo de borrar el historial es la navegación privada; HTTPS es la navegación segura."
+    },
+    {
+      "pregunta": "Ante una incompatibilidad entre navegadores, el primer paso según el temario es:",
+      "opciones": {
+        "a": "Eliminar el soporte a ese navegador y avisar a los usuarios.",
+        "b": "Averiguar quién incumple el estándar: la aplicación o el navegador.",
+        "c": "Reescribir la aplicación completa con otro framework compatible.",
+        "d": "Usar un plugin."
+      },
+      "respuesta": "b",
+      "explicacion": "Después se analiza si conviene dar soporte a ese navegador."
+    }
+  ]
+}

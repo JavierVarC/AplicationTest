@@ -1,0 +1,335 @@
+{
+  "titulo": "WSDL - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "WSDL (Web Services Description Language) es:",
+      "opciones": {
+        "a": "Un lenguaje basado en XML para describir la interfaz de un servicio web y cómo invocarlo.",
+        "b": "Un lenguaje de consultas sobre documentos XML que devuelve los servicios disponibles.",
+        "c": "Un registro de servicios web en el que las empresas publican sus servicios por categorías.",
+        "d": "Un protocolo de transporte binario para intercambiar mensajes entre servicios web remotos."
+      },
+      "respuesta": "a",
+      "explicacion": "El registro de servicios era UDDI; WSDL es el contrato que describe operaciones, mensajes y ubicación."
+    },
+    {
+      "pregunta": "Los elementos principales de un documento WSDL 1.1 son:",
+      "opciones": {
+        "a": "types, message, portType, binding y service (con port).",
+        "b": "interface, endpoint, operation, policy y registry (con node).",
+        "c": "schema, element, complexType, sequence y attribute (con group).",
+        "d": "header, body, fault, envelope y attachment (con part)."
+      },
+      "respuesta": "a",
+      "explicacion": "header, body, fault y envelope son partes de un mensaje SOAP, no de WSDL."
+    },
+    {
+      "pregunta": "En WSDL 2.0, los elementos portType y port de WSDL 1.1 pasan a llamarse:",
+      "opciones": {
+        "a": "contract y locationURI.",
+        "b": "interface y endpoint.",
+        "c": "operation y address.",
+        "d": "service y binding."
+      },
+      "respuesta": "b",
+      "explicacion": "WSDL 2.0 también elimina el elemento message y su raíz pasa a ser description en lugar de definitions."
+    },
+    {
+      "pregunta": "En un WSDL, el elemento types contiene normalmente:",
+      "opciones": {
+        "a": "Las definiciones de los tipos de datos de los mensajes, expresadas en XML Schema.",
+        "b": "La lista de protocolos de transporte admitidos por el servicio, como HTTP y SMTP.",
+        "c": "Los códigos de error HTTP que el servicio puede devolver en sus respuestas.",
+        "d": "Las direcciones URL de los puntos de acceso en los que está desplegado el servicio."
+      },
+      "respuesta": "a",
+      "explicacion": "El esquema puede ir en línea o importarse de un fichero XSD externo."
+    },
+    {
+      "pregunta": "El elemento binding de un WSDL define:",
+      "opciones": {
+        "a": "Las operaciones abstractas del servicio, con sus mensajes de entrada, de salida y de error.",
+        "b": "El protocolo y el formato concretos de los mensajes de un portType, por ejemplo SOAP sobre HTTP.",
+        "c": "La dirección URL física en la que está desplegado el servicio web y el puerto TCP en el que escucha.",
+        "d": "Los tipos de datos XML que forman los mensajes que se intercambian con el servicio web."
+      },
+      "respuesta": "b",
+      "explicacion": "Las operaciones abstractas están en portType; la dirección, en el port del elemento service."
+    },
+    {
+      "pregunta": "En un WSDL 1.1, la dirección física del servicio se indica en:",
+      "opciones": {
+        "a": "El atributo targetNamespace del elemento raíz definitions.",
+        "b": "El elemento soap:operation dentro de cada operación del binding.",
+        "c": "El elemento soap:address dentro de un port del elemento service.",
+        "d": "El atributo location del elemento portType de cada operación."
+      },
+      "respuesta": "c",
+      "explicacion": "Por ejemplo: <soap:address location=\"https://servidor/servicio\"/>."
+    },
+    {
+      "pregunta": "Las partes abstractas de un WSDL 1.1, independientes del protocolo, son:",
+      "opciones": {
+        "a": "binding, service y port.",
+        "b": "service, types y binding.",
+        "c": "port, message y el binding.",
+        "d": "types, message y portType."
+      },
+      "respuesta": "d",
+      "explicacion": "binding y service (con sus port) forman la parte concreta, ligada a un protocolo y una dirección."
+    },
+    {
+      "pregunta": "En WSDL 1.1, una operación request-response se define en el portType con:",
+      "opciones": {
+        "a": "Un elemento output seguido de un elemento input (y opcionalmente fault).",
+        "b": "Un único elemento output sin ningún elemento input ni elemento fault.",
+        "c": "Un elemento input seguido de un elemento output (y opcionalmente fault).",
+        "d": "Un único elemento input sin ningún elemento output ni elemento fault."
+      },
+      "respuesta": "c",
+      "explicacion": "Solo input es one-way; output e input es solicit-response; solo output es notification."
+    },
+    {
+      "pregunta": "El perfil básico WS-I Basic Profile recomienda para la interoperabilidad el estilo:",
+      "opciones": {
+        "a": "rpc/encoded.",
+        "b": "document/encoded.",
+        "c": "rpc/binary.",
+        "d": "document/literal."
+      },
+      "respuesta": "d",
+      "explicacion": "El uso encoded (codificación SOAP) está prohibido por el perfil; también se admite rpc/literal."
+    },
+    {
+      "pregunta": "Un mensaje SOAP está formado por:",
+      "opciones": {
+        "a": "Un elemento definitions con un portType, un binding y un service distintos para cada mensaje enviado.",
+        "b": "Un Envelope que contiene un Header opcional y un Body obligatorio, que puede llevar un Fault.",
+        "c": "Un objeto JSON con las claves request y response, y un código de estado HTTP.",
+        "d": "Un Header obligatorio y un Body opcional, sin elemento Envelope que los contenga."
+      },
+      "respuesta": "b",
+      "explicacion": "El elemento Fault dentro del Body transmite los errores del servicio."
+    },
+    {
+      "pregunta": "UDDI era:",
+      "opciones": {
+        "a": "Un registro para publicar y descubrir servicios web, que podía enlazar a sus WSDL.",
+        "b": "La herramienta que genera el código cliente a partir de un fichero WSDL.",
+        "c": "El protocolo de mensajería que transporta los mensajes descritos en los ficheros WSDL.",
+        "d": "El lenguaje que sustituyó a WSDL para describir servicios web REST."
+      },
+      "respuesta": "a",
+      "explicacion": "UDDI tuvo poca adopción pública y los registros públicos se cerraron en 2006."
+    },
+    {
+      "pregunta": "El enfoque contract-first (primero el contrato) en servicios SOAP consiste en:",
+      "opciones": {
+        "a": "Escribir primero el código del servicio y generar el WSDL automáticamente.",
+        "b": "Publicar el servicio en UDDI antes de escribir el WSDL que lo describe.",
+        "c": "Diseñar primero el WSDL y el XSD y generar después el código a partir de ellos.",
+        "d": "Firmar primero un contrato legal con el cliente antes de publicar el servicio web."
+      },
+      "respuesta": "c",
+      "explicacion": "Favorece la interoperabilidad y la estabilidad del contrato frente al enfoque code-first."
+    },
+    {
+      "pregunta": "En Java (JAX-WS), la herramienta que genera las clases cliente a partir de un WSDL es:",
+      "opciones": {
+        "a": "jarsigner.",
+        "b": "wsimport.",
+        "c": "keytool.",
+        "d": "javadoc."
+      },
+      "respuesta": "b",
+      "explicacion": "Apache CXF ofrece wsdl2java y, en .NET, se usaba svcutil."
+    },
+    {
+      "pregunta": "Por convención, el WSDL de un servicio SOAP desplegado suele obtenerse en:",
+      "opciones": {
+        "a": "La raíz del servidor terminada en /robots.txt.",
+        "b": "La URL del servicio terminada en ?wsdl.",
+        "c": "La cabecera HTTP WSDL-Location de cada respuesta.",
+        "d": "Un fichero llamado index.wsdl en el cliente."
+      },
+      "respuesta": "b",
+      "explicacion": "Por ejemplo, https://servidor/servicio?wsdl devuelve el contrato generado por el servidor."
+    },
+    {
+      "pregunta": "Una diferencia entre SOAP 1.1 y SOAP 1.2 sobre HTTP es que:",
+      "opciones": {
+        "a": "SOAP 1.1 usa el tipo application/soap+xml y SOAP 1.2, text/xml con la cabecera SOAPAction.",
+        "b": "SOAP 1.1 usa JSON en lugar de XML y SOAP 1.2 recuperó el formato XML original.",
+        "c": "SOAP 1.2 solo funciona sobre SMTP y SOAP 1.1 solo sobre HTTP con el método GET.",
+        "d": "SOAP 1.2 usa el tipo application/soap+xml y SOAP 1.1, text/xml con la cabecera SOAPAction."
+      },
+      "respuesta": "d",
+      "explicacion": "Cada versión tiene además su propio espacio de nombres para el Envelope."
+    },
+    {
+      "pregunta": "Para proteger un mensaje SOAP extremo a extremo (firma y cifrado de partes del mensaje) se usa:",
+      "opciones": {
+        "a": "WSDL 2.0 Core.",
+        "b": "WS-Addressing.",
+        "c": "WS-I Basic Profile.",
+        "d": "WS-Security."
+      },
+      "respuesta": "d",
+      "explicacion": "A diferencia de TLS, que protege el canal, WS-Security protege el propio mensaje aunque pase por intermediarios."
+    },
+    {
+      "pregunta": "En WSDL 2.0, el elemento raíz del documento es:",
+      "opciones": {
+        "a": "description.",
+        "b": "definitions.",
+        "c": "wsdl:service.",
+        "d": "soap:Envelope."
+      },
+      "respuesta": "a",
+      "explicacion": "En WSDL 1.1 el elemento raíz era definitions."
+    },
+    {
+      "pregunta": "En el estilo document/literal wrapped:",
+      "opciones": {
+        "a": "El Body contiene un único elemento con el nombre de la operación que envuelve los parámetros.",
+        "b": "Los parámetros se codifican con las reglas de codificación de SOAP sección 5, con tipos xsi:type.",
+        "c": "El Body contiene varios elementos hermanos sin envoltorio, uno por cada parámetro de la operación.",
+        "d": "Los parámetros viajan en la URL de la petición y el Body se deja vacío en todos los casos."
+      },
+      "respuesta": "a",
+      "explicacion": "Combina las ventajas de document/literal (validable con XSD) con la claridad de rpc sobre la operación invocada."
+    },
+    {
+      "pregunta": "En WSDL 1.1, el elemento message:",
+      "opciones": {
+        "a": "Define la dirección URL a la que el cliente debe enviar sus mensajes al servicio web.",
+        "b": "Indica el protocolo de transporte que usa cada operación, como HTTP, SMTP o JMS.",
+        "c": "Define los datos de un mensaje como una o varias part que hacen referencia a tipos o elementos.",
+        "d": "Contiene el texto de los mensajes de error que el servicio muestra a los usuarios finales en pantalla."
+      },
+      "respuesta": "c",
+      "explicacion": "WSDL 2.0 suprimió message: las operaciones referencian directamente elementos del esquema."
+    },
+    {
+      "pregunta": "Para describir servicios REST, el papel que WSDL cumple en SOAP lo cumple hoy principalmente:",
+      "opciones": {
+        "a": "El perfil WS-I Basic Profile 2.0.",
+        "b": "La norma XML Schema Definition 1.1 del W3C.",
+        "c": "El registro UDDI en su versión 3.",
+        "d": "La especificación OpenAPI (antes Swagger)."
+      },
+      "respuesta": "d",
+      "explicacion": "WSDL 2.0 puede describir servicios HTTP, pero en la práctica se usa OpenAPI; WADL tuvo poca adopción."
+    },
+    {
+      "pregunta": "El atributo targetNamespace del elemento raíz de un WSDL:",
+      "opciones": {
+        "a": "Define el espacio de nombres de SOAP que se usa en el Envelope de todos los mensajes.",
+        "b": "Define el espacio de nombres al que pertenecen los componentes que declara el documento.",
+        "c": "Indica la URL física en la que está desplegado el servicio web descrito en el documento.",
+        "d": "Indica el nombre del fichero XSD externo que contiene todos los tipos de los mensajes."
+      },
+      "respuesta": "b",
+      "explicacion": "Los mensajes, portType y binding se referencian después con nombres calificados de ese espacio."
+    },
+    {
+      "pregunta": "El elemento fault de una operación del portType sirve para:",
+      "opciones": {
+        "a": "Registrar en el servidor las peticiones que han fallado.",
+        "b": "Definir la operación que se invoca si el servicio no está disponible.",
+        "c": "Describir los mensajes de error que la operación puede devolver.",
+        "d": "Indicar el tiempo máximo de espera de la operación del servicio."
+      },
+      "respuesta": "c",
+      "explicacion": "En SOAP, esos errores se transmiten en un elemento Fault dentro del Body de la respuesta."
+    },
+    {
+      "pregunta": "Respecto al estado de normalización de WSDL:",
+      "opciones": {
+        "a": "WSDL nunca ha sido publicado por el W3C y lo mantiene solo la organización WS-I.",
+        "b": "WSDL 1.1 es Recomendación del W3C desde 2007 y WSDL 2.0, una nota del W3C publicada en 2001.",
+        "c": "WSDL 1.1 es una nota del W3C de 2001 y WSDL 2.0 es Recomendación del W3C desde 2007.",
+        "d": "WSDL 1.1 y 2.0 son normas ISO publicadas por OASIS en 2001 y 2007, respectivamente."
+      },
+      "respuesta": "c",
+      "explicacion": "A pesar de ello, WSDL 1.1 sigue siendo la versión más usada en la práctica."
+    },
+    {
+      "pregunta": "Los patrones de intercambio de mensajes (MEP) in-only e in-out pertenecen a:",
+      "opciones": {
+        "a": "SOAP 1.1.",
+        "b": "UDDI 2.0.",
+        "c": "WSDL 2.0.",
+        "d": "WSDL 1.1."
+      },
+      "respuesta": "c",
+      "explicacion": "Sustituyen a los tipos de operación de WSDL 1.1 (one-way, request-response, etc.)."
+    },
+    {
+      "pregunta": "En JAX-WS, la anotación que convierte una clase Java en un servicio web SOAP es:",
+      "opciones": {
+        "a": "@Entity",
+        "b": "@WebService",
+        "c": "@Path",
+        "d": "@RestController"
+      },
+      "respuesta": "b",
+      "explicacion": "@Path es de JAX-RS (servicios REST) y @Entity, de JPA."
+    },
+    {
+      "pregunta": "En un binding SOAP de WSDL 1.1, el atributo soapAction del elemento soap:operation:",
+      "opciones": {
+        "a": "Indica si la operación es síncrona o asíncrona según el valor true o false.",
+        "b": "Indica el valor de la cabecera SOAPAction que identifica la operación en SOAP 1.1 sobre HTTP.",
+        "c": "Define el nombre del método Java que implementa la operación en el servidor de aplicaciones elegido.",
+        "d": "Indica la URL física a la que se envía la petición SOAP de esa operación concreta."
+      },
+      "respuesta": "b",
+      "explicacion": "La URL de destino está en soap:address; SOAP 1.2 traslada la acción al parámetro action del tipo de contenido."
+    },
+    {
+      "pregunta": "Para enviar datos binarios grandes (como un PDF) de forma eficiente en un mensaje SOAP se usa:",
+      "opciones": {
+        "a": "El estilo rpc/encoded, que codifica el binario en hexadecimal.",
+        "b": "WS-Addressing, que indica una dirección para descargar el binario.",
+        "c": "Un elemento fault con el binario codificado en Base64.",
+        "d": "MTOM, que transmite el binario como parte MIME fuera del XML."
+      },
+      "respuesta": "d",
+      "explicacion": "Sin MTOM el binario se incrusta en Base64, lo que aumenta su tamaño en torno a un tercio."
+    },
+    {
+      "pregunta": "WS-Addressing es la especificación que:",
+      "opciones": {
+        "a": "Incluye en las cabeceras SOAP la información de direccionamiento, como destino y dirección de respuesta.",
+        "b": "Cifra la dirección del servicio para que solo los clientes autorizados puedan encontrarlo.",
+        "c": "Describe las direcciones físicas de los servicios en lugar del elemento service del documento WSDL 1.1.",
+        "d": "Asigna direcciones IP fijas a los servidores que publican servicios web en una red corporativa."
+      },
+      "respuesta": "a",
+      "explicacion": "Permite independizar el mensaje del transporte, por ejemplo para respuestas asíncronas a otra dirección."
+    },
+    {
+      "pregunta": "En una arquitectura orientada a servicios (SOA) basada en SOAP, el WSDL actúa como:",
+      "opciones": {
+        "a": "El contrato formal entre el proveedor del servicio y sus consumidores.",
+        "b": "El bus de servicios que enruta los mensajes entre aplicaciones.",
+        "c": "El registro centralizado de todos los servicios web de la organización.",
+        "d": "El motor que orquesta los servicios según un proceso de negocio."
+      },
+      "respuesta": "a",
+      "explicacion": "El registro sería UDDI, el bus un ESB y la orquestación se describía con lenguajes como BPEL."
+    },
+    {
+      "pregunta": "Si en un binding SOAP de WSDL 1.1 aparece transport=\"http://schemas.xmlsoap.org/soap/http\", significa que:",
+      "opciones": {
+        "a": "El servicio usa la versión 1.2 de SOAP.",
+        "b": "El servicio solo admite peticiones GET.",
+        "c": "Los mensajes SOAP se envían cifrados con TLS.",
+        "d": "Los mensajes SOAP se transportan sobre HTTP."
+      },
+      "respuesta": "d",
+      "explicacion": "Es el transporte HTTP del binding SOAP 1.1; otros transportes posibles son SMTP o JMS."
+    }
+  ]
+}

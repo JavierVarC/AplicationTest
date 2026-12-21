@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 3 BIV - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, el correo electrónico es:",
+      "opciones": {
+        "a": "Una evolución del fax.",
+        "b": "Posterior a la World Wide Web: nació en el CERN en 1991 junto con el protocolo HTTP.",
+        "c": "Anterior a Internet: en 1965 ya existía en sistemas de tiempo compartido del MIT.",
+        "d": "Un invento de Microsoft de 1993, lanzado con Exchange y el cliente Outlook."
+      },
+      "respuesta": "c",
+      "explicacion": "En 1962 el MIT ya intercambiaba mensajes de forma informal."
+    },
+    {
+      "pregunta": "SMTP es un protocolo:",
+      "opciones": {
+        "a": "De la capa de red, binario y sin conexión, que funciona sobre UDP.",
+        "b": "De la capa de transporte, de texto y orientado a conexión sobre IP.",
+        "c": "Binario y sin conexión.",
+        "d": "De la capa de aplicación, de texto y orientado a conexión sobre TCP."
+      },
+      "respuesta": "d",
+      "explicacion": "Se define en la RFC 5321."
+    },
+    {
+      "pregunta": "El comando SMTP RSET:",
+      "opciones": {
+        "a": "Cierra la conexión y confirma la transacción.",
+        "b": "Envía el mensaje.",
+        "c": "Aborta la transacción en curso y borra sus registros.",
+        "d": "Reinicia el servidor de correo y cierra todas las sesiones."
+      },
+      "respuesta": "c",
+      "explicacion": "QUIT cierra la sesión."
+    },
+    {
+      "pregunta": "El comando SMTP NOOP:",
+      "opciones": {
+        "a": "Expande una lista de correo y muestra sus miembros.",
+        "b": "Verifica que un usuario o buzón existe en el servidor.",
+        "c": "No hace nada y sirve para mantener la sesión abierta.",
+        "d": "Borra el mensaje."
+      },
+      "respuesta": "c",
+      "explicacion": "VRFY verifica; EXPN expande."
+    },
+    {
+      "pregunta": "El código SMTP 220 significa:",
+      "opciones": {
+        "a": "Service ready.",
+        "b": "Service closing transmission channel.",
+        "c": "Requested mail action okay.",
+        "d": "Help message."
+      },
+      "respuesta": "a",
+      "explicacion": "221: cierre del canal; 214: ayuda; 250: OK."
+    },
+    {
+      "pregunta": "El código SMTP 421 indica:",
+      "opciones": {
+        "a": "Comando no implementado: el servidor no reconoce la orden enviada.",
+        "b": "Servicio no disponible: se cierra el canal (negativa transitoria).",
+        "c": "Transacción fallida.",
+        "d": "Buzón no disponible de forma permanente: el destinatario no existe."
+      },
+      "respuesta": "b",
+      "explicacion": "Los 4xx son transitorios."
+    },
+    {
+      "pregunta": "En ESMTP, la extensión que permite enviar datos de 8 bits es:",
+      "opciones": {
+        "a": "AUTH.",
+        "b": "PIPELINING.",
+        "c": "8BITMIME.",
+        "d": "SIZE."
+      },
+      "respuesta": "c",
+      "explicacion": "Otras extensiones: STARTTLS, ATRN, DSN."
+    },
+    {
+      "pregunta": "En la arquitectura del correo en Internet, el MSA:",
+      "opciones": {
+        "a": "Entrega el mensaje en el buzón local del destinatario, por el puerto 25.",
+        "b": "Es el cliente de correo.",
+        "c": "Encamina el correo entre dominios consultando los registros MX del DNS.",
+        "d": "Recibe el correo del MUA y coopera con el MTA, por el puerto oficial 587."
+      },
+      "respuesta": "d",
+      "explicacion": "Usa ESMTP (RFC 4409)."
+    },
+    {
+      "pregunta": "En la arquitectura del correo, el MAA:",
+      "opciones": {
+        "a": "Da acceso remoto a los buzones, sobre todo por POP3, en algunas implementaciones.",
+        "b": "Firma los mensajes.",
+        "c": "Envía el correo entre servidores de distintos dominios, por el puerto 25 sin cifrar.",
+        "d": "Filtra el spam y los virus de los mensajes antes de entregarlos en el buzón local."
+      },
+      "respuesta": "a",
+      "explicacion": "Es como la oficina de correos."
+    },
+    {
+      "pregunta": "En X.400, el MS (repositorio de mensajes):",
+      "opciones": {
+        "a": "Es una pasarela a otros sistemas de correo, como SMTP de Internet.",
+        "b": "Un almacén unido al UA que completa el carácter asíncrono del correo.",
+        "c": "Es el protocolo entre MTA.",
+        "d": "Es el núcleo de la red formado por los MTA que encaminan los mensajes."
+      },
+      "respuesta": "b",
+      "explicacion": "El MTS es el núcleo; la GW es la pasarela."
+    },
+    {
+      "pregunta": "En X.400, el protocolo P1 se utiliza entre:",
+      "opciones": {
+        "a": "El UA y el MS.",
+        "b": "El UA y el MTA.",
+        "c": "Dos MTA.",
+        "d": "El MS y el MTA."
+      },
+      "respuesta": "c",
+      "explicacion": "P3: UA-MTA; P7: UA-MS."
+    },
+    {
+      "pregunta": "En POP3, el comando TOP:",
+      "opciones": {
+        "a": "Recupera la cabecera y un número de líneas del mensaje.",
+        "b": "Marca un mensaje para borrarlo al cerrar la sesión.",
+        "c": "Recupera el mensaje completo con todas sus líneas y adjuntos.",
+        "d": "Cierra la sesión."
+      },
+      "respuesta": "a",
+      "explicacion": "RETR recupera el mensaje completo."
+    },
+    {
+      "pregunta": "El comando IDLE de IMAP permite:",
+      "opciones": {
+        "a": "Que el cliente se desconecte y vuelva a conectar cada pocos minutos.",
+        "b": "Descargar y borrar todos los mensajes del servidor, como hace POP3.",
+        "c": "Cifrar la sesión.",
+        "d": "Que el servidor notifique en tiempo real la llegada de mensajes nuevos."
+      },
+      "respuesta": "d",
+      "explicacion": "IMAP4 se define hoy en la RFC 9051."
+    },
+    {
+      "pregunta": "El tipo MIME message se usa para:",
+      "opciones": {
+        "a": "Enviar imágenes incrustadas en el cuerpo HTML del mensaje de correo.",
+        "b": "Enviar los datos de formularios web codificados como pares clave-valor.",
+        "c": "Enviar audio.",
+        "d": "Encapsular un mensaje existente, por ejemplo al reenviarlo con el original."
+      },
+      "respuesta": "d",
+      "explicacion": "Subtipos: rfc822, partial."
+    },
+    {
+      "pregunta": "SMTP-AUTH es una extensión que:",
+      "opciones": {
+        "a": "Que solo los usuarios legítimos retransmitan correo, denegándolo a los demás.",
+        "b": "Publica en el DNS los servidores autorizados a enviar correo con el dominio.",
+        "c": "Firma los mensajes.",
+        "d": "Cifra los mensajes de extremo a extremo con la clave pública del destinatario."
+      },
+      "respuesta": "a",
+      "explicacion": "Evita que el servidor actúe como relay abierto para spammers."
+    },
+    {
+      "pregunta": "MTA-STS (RFC 8461) permite:",
+      "opciones": {
+        "a": "Que el servidor firme cada mensaje con una clave publicada en el DNS para verificar su origen.",
+        "b": "Que el remitente consulte listas negras por DNS antes de enviar el correo a otro servidor.",
+        "c": "Que el servidor declare que usa canales seguros, para que el remitente no use canales inseguros.",
+        "d": "Comprimir los mensajes."
+      },
+      "respuesta": "c",
+      "explicacion": "SMTP TLS Reporting (RFC 8460) informa de los fallos de TLS."
+    },
+    {
+      "pregunta": "En PGP, la clave de sesión:",
+      "opciones": {
+        "a": "Una clave asimétrica publicada en un registro DNS, que sirve para todos los mensajes del dominio.",
+        "b": "Una clave simétrica aleatoria que cifra el mensaje y se cifra con la clave pública del destinatario.",
+        "c": "No existe.",
+        "d": "La clave privada del remitente, que cifra el mensaje y se envía cifrada con la clave del receptor."
+      },
+      "respuesta": "b",
+      "explicacion": "Antes de cifrar, PGP comprime el texto."
+    },
+    {
+      "pregunta": "Las listas Robinson son:",
+      "opciones": {
+        "a": "Listas de distribución de correo.",
+        "b": "Directorios en los que un particular pide no recibir publicidad.",
+        "c": "Listas negras de servidores que envían spam masivo.",
+        "d": "Listas de servidores autorizados a enviar correo de un dominio."
+      },
+      "respuesta": "b",
+      "explicacion": "Abarcan llamadas, SMS, correo electrónico, correo postal y fax."
+    },
+    {
+      "pregunta": "Según la arquitectura en 4 capas de los contenedores, la capa que gestiona los recursos y da el entorno al motor de contenedores es:",
+      "opciones": {
+        "a": "La aplicación.",
+        "b": "La infraestructura física.",
+        "c": "El sistema operativo host.",
+        "d": "El registro de imágenes."
+      },
+      "respuesta": "c",
+      "explicacion": "Capas: infraestructura, SO host, motor de contenedores y aplicaciones."
+    },
+    {
+      "pregunta": "El runtime de contenedores estandarizado que usa Kubernetes a través de la interfaz CRI es, por ejemplo:",
+      "opciones": {
+        "a": "Hyper-V o WSL.",
+        "b": "containerd o cri-o.",
+        "c": "Postfix o Exim.",
+        "d": "VirtualBox o QEMU."
+      },
+      "respuesta": "b",
+      "explicacion": "CRI = Container Runtime Interface."
+    },
+    {
+      "pregunta": "El Dockerfile es:",
+      "opciones": {
+        "a": "Un registro de imágenes.",
+        "b": "Un fichero de texto que describe cómo construir una imagen.",
+        "c": "Un contenedor en ejecución con sus capas de escritura.",
+        "d": "Un fichero de orquestación de pods y servicios de Kubernetes."
+      },
+      "respuesta": "b",
+      "explicacion": "La imagen se construye con docker build."
+    },
+    {
+      "pregunta": "La diferencia entre una imagen y un contenedor de Docker es que:",
+      "opciones": {
+        "a": "La imagen es una plantilla de solo lectura y el contenedor, una instancia en ejecución.",
+        "b": "La imagen es una instancia en ejecución y el contenedor, la plantilla de solo lectura.",
+        "c": "Son lo mismo.",
+        "d": "La imagen solo existe en Kubernetes y el contenedor solo existe en Docker Engine."
+      },
+      "respuesta": "a",
+      "explicacion": "Las imágenes se almacenan en registros como Docker Hub."
+    },
+    {
+      "pregunta": "Por defecto, docker kill envía al proceso principal del contenedor la señal:",
+      "opciones": {
+        "a": "SIGTERM.",
+        "b": "SIGSTOP.",
+        "c": "SIGHUP.",
+        "d": "SIGKILL."
+      },
+      "respuesta": "d",
+      "explicacion": "docker stop envía SIGTERM."
+    },
+    {
+      "pregunta": "El comando docker commit:",
+      "opciones": {
+        "a": "Construye una imagen desde un Dockerfile y le asigna una etiqueta.",
+        "b": "Sube una imagen al registro (Docker Hub o privado).",
+        "c": "Confirma una transacción.",
+        "d": "Crea una imagen a partir de los cambios realizados en un contenedor."
+      },
+      "respuesta": "d",
+      "explicacion": "docker push sube; docker build construye."
+    },
+    {
+      "pregunta": "El registro de imágenes por defecto de Docker es:",
+      "opciones": {
+        "a": "Quay.io.",
+        "b": "Amazon ECR.",
+        "c": "GitHub Packages.",
+        "d": "Docker Hub."
+      },
+      "respuesta": "d",
+      "explicacion": "docker login inicia sesión en él."
+    },
+    {
+      "pregunta": "En Kubernetes, kubelet es:",
+      "opciones": {
+        "a": "El planificador.",
+        "b": "El agente de cada nodo que comprueba que los contenedores de los PodSpecs funcionan.",
+        "c": "El servidor de la API, frontend del plano de control, que recibe todas las peticiones.",
+        "d": "El almacén de configuración clave-valor distribuido con todo el estado del clúster."
+      },
+      "respuesta": "b",
+      "explicacion": "Componentes del nodo: kubelet, kube-proxy y runtime."
+    },
+    {
+      "pregunta": "El kube-apiserver de Kubernetes:",
+      "opciones": {
+        "a": "Expone la API y es el frontend del plano de control: recibe peticiones y actualiza etcd.",
+        "b": "Elige el nodo en el que se ejecuta cada pod nuevo según los recursos y las restricciones.",
+        "c": "Ejecuta los contenedores de cada nodo y comprueba que los descritos en los PodSpecs funcionan.",
+        "d": "Mantiene las reglas de red."
+      },
+      "respuesta": "a",
+      "explicacion": "Puede escalar horizontalmente."
+    },
+    {
+      "pregunta": "Los complementos de red de Kubernetes que asignan direcciones a los pods siguen la especificación:",
+      "opciones": {
+        "a": "CNI (Container Network Interface).",
+        "b": "CSI (Container Storage Interface).",
+        "c": "CRI (Container Runtime Interface).",
+        "d": "OCI (Open Container Initiative)."
+      },
+      "respuesta": "a",
+      "explicacion": "CSI es la interfaz de almacenamiento."
+    },
+    {
+      "pregunta": "Apache Mesos es:",
+      "opciones": {
+        "a": "Un servidor de correo.",
+        "b": "Un gestor de clústeres de código abierto basado en los principios del kernel de Linux.",
+        "c": "Un hipervisor de tipo 1 de código abierto de la Apache Foundation para centros de datos.",
+        "d": "Un motor de contenedores de Microsoft para ejecutar aplicaciones Windows en clústeres."
+      },
+      "respuesta": "b",
+      "explicacion": "Se cita entre otros orquestadores."
+    },
+    {
+      "pregunta": "Según el temario, los microservicios se comunican habitualmente mediante:",
+      "opciones": {
+        "a": "Servicios web REST/HTTP o RPC, no con llamadas en memoria.",
+        "b": "Llamadas en memoria dentro del mismo proceso, como las bibliotecas.",
+        "c": "Ficheros compartidos en un disco de red común a todos los servicios.",
+        "d": "Correo electrónico."
+      },
+      "respuesta": "a",
+      "explicacion": "Son débilmente acoplados."
+    }
+  ]
+}

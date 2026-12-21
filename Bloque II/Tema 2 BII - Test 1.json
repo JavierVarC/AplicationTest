@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 2 BII - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, una webcam es un periférico de:",
+      "opciones": {
+        "a": "Entrada/salida (mixto).",
+        "b": "Salida.",
+        "c": "Entrada.",
+        "d": "Almacenamiento."
+      },
+      "respuesta": "c",
+      "explicacion": "El temario subraya que la webcam no es de salida: capta imagen y la envía al ordenador."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes es un periférico mixto (de entrada/salida)?",
+      "opciones": {
+        "a": "La pantalla táctil.",
+        "b": "El escáner de sobremesa.",
+        "c": "El lápiz óptico de entrada.",
+        "d": "El plotter."
+      },
+      "respuesta": "a",
+      "explicacion": "Otros mixtos: impresora multifunción, módem, router, terminal y casco de realidad virtual."
+    },
+    {
+      "pregunta": "El controlador del teclado que genera el scan-code al pulsar una tecla es el chip:",
+      "opciones": {
+        "a": "8742.",
+        "b": "8086.",
+        "c": "8259.",
+        "d": "16550."
+      },
+      "respuesta": "a",
+      "explicacion": "El 16550 es un UART (puerto serie); el 8086, un procesador."
+    },
+    {
+      "pregunta": "En la conexión PS/2, el conector del teclado es de color:",
+      "opciones": {
+        "a": "Negro, mientras que el del ratón es blanco.",
+        "b": "Morado, mientras que el del ratón es verde.",
+        "c": "Verde, mientras que el del ratón es morado.",
+        "d": "Azul, igual que el del ratón."
+      },
+      "respuesta": "b",
+      "explicacion": "PS/2 usa un conector mini-DIN de 6 pines."
+    },
+    {
+      "pregunta": "A diferencia del ratón óptico, el ratón láser:",
+      "opciones": {
+        "a": "Sustituye la luz por un láser y alcanza resoluciones desde 2.000 ppp.",
+        "b": "Se maneja moviendo una bola con el pulgar sin desplazar el dispositivo.",
+        "c": "Carece de sensor.",
+        "d": "Utiliza una bola de goma que mueve dos ruedas."
+      },
+      "respuesta": "a",
+      "explicacion": "La bola de goma es propia del ratón mecánico; mover la bola con el pulgar, del trackball."
+    },
+    {
+      "pregunta": "La resolución interpolada de un escáner:",
+      "opciones": {
+        "a": "Mide la profundidad de color en bits.",
+        "b": "Es siempre inferior a la resolución óptica y la calcula el propio sensor.",
+        "c": "Es la resolución real que fija el sensor CCD o CIS del escáner en cada pasada.",
+        "d": "Es una estimación por software de puntos intermedios sin información real."
+      },
+      "respuesta": "d",
+      "explicacion": "El dato importante es la resolución óptica (real), en ppp."
+    },
+    {
+      "pregunta": "Con una profundidad de color de 24 bits (8 por canal RGB), un escáner puede representar:",
+      "opciones": {
+        "a": "Más de mil millones de colores.",
+        "b": "256 colores.",
+        "c": "Unos 16,7 millones de colores.",
+        "d": "65.536 colores."
+      },
+      "respuesta": "c",
+      "explicacion": "2²⁴ = 16.777.216. 8 bits = 256 grises; 30 bits = más de mil millones."
+    },
+    {
+      "pregunta": "El escáner que fotografía desde arriba libros antiguos o valiosos sin necesidad de abrirlos del todo es el:",
+      "opciones": {
+        "a": "De mano.",
+        "b": "De transparencias.",
+        "c": "De tambor.",
+        "d": "Cenital o aéreo."
+      },
+      "respuesta": "d",
+      "explicacion": "El de tambor ofrece la máxima fidelidad con fotomultiplicador; el de transparencias, diapositivas y negativos."
+    },
+    {
+      "pregunta": "La tecnología que reconoce las marcas en casillas y se utiliza para corregir exámenes tipo test es:",
+      "opciones": {
+        "a": "ICR.",
+        "b": "OBR.",
+        "c": "OCR.",
+        "d": "OMR."
+      },
+      "respuesta": "d",
+      "explicacion": "OCR: texto impreso; ICR: texto manuscrito; OBR: códigos de barras."
+    },
+    {
+      "pregunta": "La impresión por xerografía, propia de las impresoras láser, consiste en:",
+      "opciones": {
+        "a": "Adherir el tóner a un tambor fotosensible por electricidad estática y fijarlo con calor y presión.",
+        "b": "Calentar papel termosensible con agujas.",
+        "c": "Rociar gotas de tinta líquida de pocos picolitros sobre el papel mediante cabezales piezoeléctricos.",
+        "d": "Golpear una cinta entintada contra el papel mediante una matriz de agujas o una rueda de tipos."
+      },
+      "respuesta": "a",
+      "explicacion": "La inyección rocía gotas; las de impacto golpean una cinta; las térmicas calientan papel termosensible."
+    },
+    {
+      "pregunta": "En la impresión por inyección de tinta térmica:",
+      "opciones": {
+        "a": "Se funden barras sólidas de cera CMYK.",
+        "b": "Un impulso calienta la tinta y crea una burbuja que la expulsa, por lo que los inyectores se gastan y suelen ir en el cartucho.",
+        "c": "Se transfiere por calor la tinta de una cinta con paneles de color, por lo que los cabezales se desgastan y van en el cartucho.",
+        "d": "Un cristal piezoeléctrico cambia de forma al recibir corriente y expulsa la tinta, por lo que los inyectores van fijos en la impresora."
+      },
+      "respuesta": "b",
+      "explicacion": "La variante piezoeléctrica usa un cristal que se deforma; la tinta sólida, barras de cera."
+    },
+    {
+      "pregunta": "La impresora más adecuada para imprimir en papel autocopiativo (recibos con varias copias) es la:",
+      "opciones": {
+        "a": "De sublimación de tinta.",
+        "b": "Láser.",
+        "c": "Matricial.",
+        "d": "De inyección de tinta."
+      },
+      "respuesta": "c",
+      "explicacion": "Al ser de impacto, las agujas marcan todas las copias."
+    },
+    {
+      "pregunta": "El dot pitch (tamaño de punto) de un monitor es:",
+      "opciones": {
+        "a": "El tiempo que tarda un píxel en pasar de activo a inactivo y volver.",
+        "b": "La luminosidad medida en candelas.",
+        "c": "El ángulo máximo de visión sin que se degrade la imagen en el panel.",
+        "d": "La distancia entre dos puntos del mismo color, que indica la nitidez."
+      },
+      "respuesta": "d",
+      "explicacion": "Cuanto menor es el dot pitch, más uniforme es la imagen."
+    },
+    {
+      "pregunta": "La resolución XGA corresponde a:",
+      "opciones": {
+        "a": "1920 × 1080.",
+        "b": "1024 × 768.",
+        "c": "1280 × 1024.",
+        "d": "800 × 600."
+      },
+      "respuesta": "b",
+      "explicacion": "SVGA: 800 × 600; SXGA: 1280 × 1024; Full HD: 1920 × 1080."
+    },
+    {
+      "pregunta": "La diferencia fundamental entre una pantalla LCD y una OLED es que:",
+      "opciones": {
+        "a": "La OLED necesita retroiluminación LED y la LCD emite luz propia.",
+        "b": "La OLED usa un haz de electrones sobre fósforo y la LCD, cristal líquido.",
+        "c": "La LCD usa gases nobles ionizados.",
+        "d": "La LCD necesita retroiluminación; la OLED emite luz propia."
+      },
+      "respuesta": "d",
+      "explicacion": "Los gases nobles son propios del plasma; el haz de electrones, del CRT."
+    },
+    {
+      "pregunta": "Un panel IPS se caracteriza por:",
+      "opciones": {
+        "a": "Emitir luz propia sin retroiluminación.",
+        "b": "Ser el panel más rápido y barato, con malos ángulos de visión y colores menos fieles.",
+        "c": "Tener los cristales líquidos alineados en horizontal, con mejores colores y ángulos de visión.",
+        "d": "Tener los cristales líquidos alineados en vertical y ofrecer el mayor contraste de todos."
+      },
+      "respuesta": "c",
+      "explicacion": "TN: rápido y barato; VA: cristales en vertical y alto contraste."
+    },
+    {
+      "pregunta": "La pantalla táctil capacitiva:",
+      "opciones": {
+        "a": "Es la más barata y resistente al agua salada, pero solo detecta un punto de contacto a la vez.",
+        "b": "Funciona por la presión de dos capas que entran en contacto y admite cualquier puntero o guante.",
+        "c": "Usa ondas ultrasónicas sobre el panel.",
+        "d": "Usa un conductor transparente (ITO) cuyo campo electrostático altera el dedo, y es multitáctil."
+      },
+      "respuesta": "d",
+      "explicacion": "La resistiva funciona por presión; la de onda acústica de superficie, con ultrasonidos."
+    },
+    {
+      "pregunta": "El RAMDAC de la tarjeta gráfica es:",
+      "opciones": {
+        "a": "El procesador gráfico que calcula los vértices y los shaders de la escena.",
+        "b": "La memoria de profundidad z-buffer que almacena la distancia de cada píxel en 3D.",
+        "c": "Un conversor digital-analógico para monitores VGA, hoy obsoleto por las salidas digitales.",
+        "d": "Un conector de vídeo digital."
+      },
+      "respuesta": "c",
+      "explicacion": "El z-buffer forma parte de la GRAM; la GPU es el procesador."
+    },
+    {
+      "pregunta": "La salida de vídeo DisplayPort fue creada por:",
+      "opciones": {
+        "a": "Un consorcio de fabricantes de televisores con licencia propietaria.",
+        "b": "Apple e Intel como bus de datos.",
+        "c": "VESA, y está libre de patentes y regalías.",
+        "d": "IBM para sus PS/2."
+      },
+      "respuesta": "c",
+      "explicacion": "HDMI es propietaria; Thunderbolt es de Intel y Apple."
+    },
+    {
+      "pregunta": "En un disco duro, la unidad mínima direccionable es:",
+      "opciones": {
+        "a": "El cilindro, formado por todas las pistas alineadas.",
+        "b": "El sector, normalmente de 512 bytes.",
+        "c": "La pista, de 4.096 bytes en los discos modernos.",
+        "d": "El plato."
+      },
+      "respuesta": "b",
+      "explicacion": "Cilindro: pistas alineadas verticalmente; clúster: grupo de sectores."
+    },
+    {
+      "pregunta": "En un disco duro, la latencia rotacional es:",
+      "opciones": {
+        "a": "El tiempo que tardan las cabezas en desplazarse hasta la pista buscada.",
+        "b": "La espera, ya en la pista, hasta que el sector pasa bajo la cabeza.",
+        "c": "La velocidad de giro en RPM.",
+        "d": "El tiempo que tarda la controladora en procesar cada petición recibida."
+      },
+      "respuesta": "b",
+      "explicacion": "Llegar a la pista es el tiempo de búsqueda (seek); procesar la petición, command overhead."
+    },
+    {
+      "pregunta": "La interfaz SATA III ofrece una velocidad de transferencia máxima de:",
+      "opciones": {
+        "a": "600 MB/s (6 Gbit/s).",
+        "b": "300 MB/s (3 Gbit/s).",
+        "c": "1.200 MB/s (12 Gbit/s).",
+        "d": "150 MB/s (1,5 Gbit/s)."
+      },
+      "respuesta": "a",
+      "explicacion": "SATA I: 150 MB/s; SATA II: 300 MB/s; SATA III: 600 MB/s."
+    },
+    {
+      "pregunta": "Respecto a la compatibilidad entre SAS y SATA:",
+      "opciones": {
+        "a": "Una controladora SATA admite discos SAS, pero una controladora SAS no admite SATA.",
+        "b": "Una controladora SAS admite discos SATA, pero una SATA no admite discos SAS.",
+        "c": "Son totalmente incompatibles.",
+        "d": "Son compatibles en ambos sentidos, porque usan el mismo conector y protocolo."
+      },
+      "respuesta": "b",
+      "explicacion": "SAS mantiene los comandos SCSI y usa el mismo conector que SATA."
+    },
+    {
+      "pregunta": "¿Qué tipo de celda flash NAND ofrece mayor durabilidad (más ciclos de escritura)?",
+      "opciones": {
+        "a": "QLC, que almacena 4 bits por celda.",
+        "b": "SLC, que almacena 1 bit por celda.",
+        "c": "MLC, que almacena 2 bits por celda.",
+        "d": "TLC, que almacena 3 bits por celda."
+      },
+      "respuesta": "b",
+      "explicacion": "Orden de duración: SLC > MLC > TLC > QLC; la capacidad va al revés."
+    },
+    {
+      "pregunta": "La técnica que reparte las escrituras entre todas las celdas de un SSD para alargar su vida útil se llama:",
+      "opciones": {
+        "a": "Striping.",
+        "b": "Auto-tiering entre celdas SLC y TLC.",
+        "c": "Nivelación del desgaste (wear leveling).",
+        "d": "Deduplicación de bloques repetidos."
+      },
+      "respuesta": "c",
+      "explicacion": "La deduplicación elimina bloques repetidos; el auto-tiering mueve datos entre capas."
+    },
+    {
+      "pregunta": "El láser que utiliza el Blu-ray es:",
+      "opciones": {
+        "a": "Infrarrojo de 780 nm.",
+        "b": "Azul de 405 nm.",
+        "c": "Verde de 532 nm.",
+        "d": "Rojo de 650 nm."
+      },
+      "respuesta": "b",
+      "explicacion": "CD: 780 nm (infrarrojo); DVD: 650 nm (rojo)."
+    },
+    {
+      "pregunta": "La capacidad de un DVD-9 (una cara, doble capa) es de:",
+      "opciones": {
+        "a": "4,7 GB.",
+        "b": "9,4 GB.",
+        "c": "17,1 GB.",
+        "d": "8,5 GB."
+      },
+      "respuesta": "d",
+      "explicacion": "DVD-5: 4,7; DVD-10: 9,4 (dos caras); DVD-18: 17,1 GB."
+    },
+    {
+      "pregunta": "El estándar abierto de cinta magnética presentado por HP, IBM y Seagate es:",
+      "opciones": {
+        "a": "LTO.",
+        "b": "DLT.",
+        "c": "DAT.",
+        "d": "Travan."
+      },
+      "respuesta": "a",
+      "explicacion": "DLT es de DEC; DAT, de Sony y HP; Travan, evolución de QIC."
+    },
+    {
+      "pregunta": "Un RAID 5 con 4 discos de 2 TB ofrece una capacidad útil de:",
+      "opciones": {
+        "a": "6 TB.",
+        "b": "2 TB.",
+        "c": "4 TB.",
+        "d": "8 TB."
+      },
+      "respuesta": "a",
+      "explicacion": "RAID 5 = (N − 1) · C = 3 · 2 TB."
+    },
+    {
+      "pregunta": "En una copia de seguridad diferencial:",
+      "opciones": {
+        "a": "Se copia lo modificado desde la última copia completa y no se borra el bit de archivo.",
+        "b": "Se copian todos los archivos y se borra el bit de archivo.",
+        "c": "Se copia lo modificado desde la última copia de cualquier tipo y se borra el bit de archivo.",
+        "d": "Se copia solo lo modificado en el día sin mirar el bit."
+      },
+      "respuesta": "a",
+      "explicacion": "Para restaurar basta la completa y la última diferencial."
+    }
+  ]
+}

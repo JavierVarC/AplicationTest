@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 2 BIV - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Las sentencias COMMIT y ROLLBACK pertenecen al lenguaje:",
+      "opciones": {
+        "a": "TCL (control de transacciones).",
+        "b": "DCL (control de datos y permisos).",
+        "c": "DDL (definición de datos).",
+        "d": "DML (manipulación de datos)."
+      },
+      "respuesta": "a",
+      "explicacion": "Agrupan varias DML como una unidad lógica."
+    },
+    {
+      "pregunta": "SQL Forms, SQL Reports y PL/SQL de Oracle son, según el temario:",
+      "opciones": {
+        "a": "Herramientas 4GL de desarrollo rápido de aplicaciones.",
+        "b": "Ficheros físicos.",
+        "c": "Lenguajes DDL para la definición de los esquemas de datos.",
+        "d": "Procesos en segundo plano de la instancia Oracle."
+      },
+      "respuesta": "a",
+      "explicacion": "Sirven para formularios, informes y procedimientos."
+    },
+    {
+      "pregunta": "Una transacción es:",
+      "opciones": {
+        "a": "Un fichero de datos.",
+        "b": "Una unidad lógica de trabajo que lleva la BD de un estado consistente a otro.",
+        "c": "Un tipo de índice que agrupa varias operaciones de lectura sobre la misma tabla.",
+        "d": "Un proceso del sistema operativo que ejecuta las consultas de cada sesión abierta."
+      },
+      "respuesta": "b",
+      "explicacion": "Termina con COMMIT o ROLLBACK."
+    },
+    {
+      "pregunta": "La propiedad ACID de durabilidad garantiza que:",
+      "opciones": {
+        "a": "La transacción se completa entera o no se hace, sin estados intermedios.",
+        "b": "Los datos no se duplican.",
+        "c": "Los cambios de una transacción confirmada son permanentes, aun ante fallos.",
+        "d": "Las transacciones se ejecutan en paralelo sin interferir unas con otras."
+      },
+      "respuesta": "c",
+      "explicacion": "La última es la atomicidad."
+    },
+    {
+      "pregunta": "Según el temario, el primer SGBD en usar SQL fue:",
+      "opciones": {
+        "a": "DB2 de IBM.",
+        "b": "PostgreSQL.",
+        "c": "Oracle.",
+        "d": "SQL Server."
+      },
+      "respuesta": "a",
+      "explicacion": "Lo dice el temario, aunque históricamente Oracle V2 (1979) fue el primero comercial."
+    },
+    {
+      "pregunta": "El puerto por defecto de Cassandra es:",
+      "opciones": {
+        "a": "9000.",
+        "b": "5984.",
+        "c": "9160.",
+        "d": "8000."
+      },
+      "respuesta": "c",
+      "explicacion": "9000: HBase; 8000: DynamoDB local; 5984: CouchDB."
+    },
+    {
+      "pregunta": "El puerto por defecto de CouchDB es:",
+      "opciones": {
+        "a": "27017.",
+        "b": "1521.",
+        "c": "5984.",
+        "d": "6379."
+      },
+      "respuesta": "c",
+      "explicacion": "Es una base de datos NoSQL documental."
+    },
+    {
+      "pregunta": "Un ORM (mapeo objeto-relacional):",
+      "opciones": {
+        "a": "Convierte datos entre los objetos de un lenguaje y una BD relacional.",
+        "b": "Es un SGBD orientado a objetos puro que sustituye a la BD relacional.",
+        "c": "Es un protocolo de red para acceder a bases de datos relacionales remotas.",
+        "d": "Es un hipervisor."
+      },
+      "respuesta": "a",
+      "explicacion": "Ejemplos: Hibernate, Doctrine."
+    },
+    {
+      "pregunta": "El SGBD orientado a objetos para Smalltalk y Java citado en el temario es:",
+      "opciones": {
+        "a": "ZODB.",
+        "b": "GemStone/S.",
+        "c": "ObjectDB.",
+        "d": "Objectivity/DB."
+      },
+      "respuesta": "b",
+      "explicacion": "Objectivity/DB es para C++, C#, Java y Python."
+    },
+    {
+      "pregunta": "En Oracle, un esquema es:",
+      "opciones": {
+        "a": "Un proceso en segundo plano que gestiona los objetos de un usuario.",
+        "b": "Un fichero físico de datos que pertenece a un solo tablespace.",
+        "c": "Una zona de la SGA.",
+        "d": "El conjunto de objetos (tablas, vistas, índices…) de un usuario."
+      },
+      "respuesta": "d",
+      "explicacion": "Forma parte de la estructura lógica."
+    },
+    {
+      "pregunta": "En Oracle, una vista:",
+      "opciones": {
+        "a": "Selecciona columnas de una o varias tablas sin almacenar datos, mostrándolos dinámicamente.",
+        "b": "Almacena físicamente una copia de los datos de una o varias tablas y la refresca cada noche.",
+        "c": "Se dispara automáticamente ante un INSERT, UPDATE o DELETE sobre una o varias tablas.",
+        "d": "Genera números únicos."
+      },
+      "respuesta": "a",
+      "explicacion": "El trigger se dispara ante INSERT, UPDATE o DELETE."
+    },
+    {
+      "pregunta": "El proceso de Oracle que escribe en disco los bloques modificados de los buffers es:",
+      "opciones": {
+        "a": "LGWR.",
+        "b": "ARCH.",
+        "c": "SMON.",
+        "d": "DBWR."
+      },
+      "respuesta": "d",
+      "explicacion": "LGWR escribe los redo log."
+    },
+    {
+      "pregunta": "El proceso de Oracle que vigila los procesos de servidor y limpia los recursos de los que caen es:",
+      "opciones": {
+        "a": "SMON.",
+        "b": "CKPT.",
+        "c": "DBWR.",
+        "d": "PMON."
+      },
+      "respuesta": "d",
+      "explicacion": "SMON recupera la instancia."
+    },
+    {
+      "pregunta": "En el estado MOUNT del arranque de Oracle:",
+      "opciones": {
+        "a": "Se crea la SGA y se arrancan los procesos.",
+        "b": "Se abre el fichero de control.",
+        "c": "Se para la base de datos.",
+        "d": "Se abren los datafiles y los redo log."
+      },
+      "respuesta": "b",
+      "explicacion": "NOMOUNT crea la SGA; OPEN abre los datafiles."
+    },
+    {
+      "pregunta": "El usuario SYSTEM de Oracle:",
+      "opciones": {
+        "a": "No se crea por defecto.",
+        "b": "Es el DBA habitual para las tareas de administración.",
+        "c": "Es el propietario del diccionario de datos (tablas base).",
+        "d": "Solo puede consultar el diccionario y no modificarlo."
+      },
+      "respuesta": "b",
+      "explicacion": "SYS es el propietario del diccionario."
+    },
+    {
+      "pregunta": "La herramienta de Oracle para administrar de forma centralizada varias bases de datos es:",
+      "opciones": {
+        "a": "Oracle Enterprise Manager Database Express.",
+        "b": "DBCA.",
+        "c": "Enterprise Manager Cloud Control.",
+        "d": "SQL*Plus y SQL Developer."
+      },
+      "respuesta": "c",
+      "explicacion": "EM Database Express administra una sola BD."
+    },
+    {
+      "pregunta": "El fichero de configuración de MySQL suele estar en:",
+      "opciones": {
+        "a": "/etc/oratab.",
+        "b": "/etc/postgresql.conf.",
+        "c": "/etc/my.cnf o /etc/mysql/my.cnf.",
+        "d": "C:\\Program Files\\SQL\\master.mdf."
+      },
+      "respuesta": "c",
+      "explicacion": "El cliente se invoca con mysql -u usuario -p."
+    },
+    {
+      "pregunta": "El cliente de consola de PostgreSQL es:",
+      "opciones": {
+        "a": "psql.",
+        "b": "mysql.",
+        "c": "sqlplus.",
+        "d": "sqlcmd."
+      },
+      "respuesta": "a",
+      "explicacion": "sqlplus es de Oracle; sqlcmd, de SQL Server."
+    },
+    {
+      "pregunta": "SQL Server está disponible para Linux desde:",
+      "opciones": {
+        "a": "2005 (SQL Server 2005).",
+        "b": "2012 (SQL Server 2012).",
+        "c": "2016 (SQL Server 2017).",
+        "d": "2022 (SQL Server 2022)."
+      },
+      "respuesta": "c",
+      "explicacion": "Lo indica la clave del tema."
+    },
+    {
+      "pregunta": "La base de datos de sistema de SQL Server que contiene la seguridad a nivel de servidor es:",
+      "opciones": {
+        "a": "master.",
+        "b": "model.",
+        "c": "msdb.",
+        "d": "tempdb."
+      },
+      "respuesta": "a",
+      "explicacion": "También procedimientos, funciones y tablas del sistema."
+    },
+    {
+      "pregunta": "En SQL Server, el fichero .ndf es:",
+      "opciones": {
+        "a": "El fichero del registro de transacciones de la base de datos.",
+        "b": "Un fichero de datos secundario, para repartir la carga.",
+        "c": "El fichero de datos principal (primario) de la base de datos.",
+        "d": "Una copia de seguridad."
+      },
+      "respuesta": "b",
+      "explicacion": ".mdf es el principal; .ldf, el registro."
+    },
+    {
+      "pregunta": "La herramienta de SQL Server que detecta problemas de compatibilidad al migrar a una versión nueva es:",
+      "opciones": {
+        "a": "Always On Availability Groups.",
+        "b": "SQL Server Data Tools.",
+        "c": "SQL Server Management Studio.",
+        "d": "Data Migration Assistant."
+      },
+      "respuesta": "d",
+      "explicacion": "SSDT sirve para el desarrollo de BD."
+    },
+    {
+      "pregunta": "Según el temario, la virtualización es:",
+      "opciones": {
+        "a": "La emulación de un único equipo físico compartido por varios usuarios de forma secuencial, en serie.",
+        "b": "Un tipo de copia de seguridad.",
+        "c": "Un sistema de ficheros distribuido que reparte los datos entre varios servidores físicos de la red.",
+        "d": "Hardware y software que permiten que unos recursos físicos funcionen como múltiples recursos lógicos."
+      },
+      "respuesta": "d",
+      "explicacion": "Añade una capa de abstracción."
+    },
+    {
+      "pregunta": "Los contenedores encapsulan:",
+      "opciones": {
+        "a": "La aplicación con sus dependencias (bibliotecas y configuración) en un entorno aislado.",
+        "b": "Un sistema operativo invitado completo, con su propio kernel y su hardware virtual.",
+        "c": "El hardware virtual completo.",
+        "d": "Solo el código fuente de la aplicación, que se compila al arrancar el contenedor."
+      },
+      "respuesta": "a",
+      "explicacion": "No incluyen un SO invitado propio."
+    },
+    {
+      "pregunta": "La VDI se compone principalmente de:",
+      "opciones": {
+        "a": "Un hipervisor de tipo 2 instalado en cada PC y un servidor central de copias de seguridad.",
+        "b": "Discos locales en cada dispositivo y un servidor de licencias que reparte las sesiones.",
+        "c": "Contenedores sin servidor.",
+        "d": "Máquinas virtuales en un servidor central y un agente de conexiones (connection broker)."
+      },
+      "respuesta": "d",
+      "explicacion": "Se accede desde cualquier dispositivo."
+    },
+    {
+      "pregunta": "VMware vSphere/ESXi es, según el temario:",
+      "opciones": {
+        "a": "Un motor de contenedores.",
+        "b": "El hipervisor de tipo 1 líder de la industria.",
+        "c": "Un servicio de VDI en la nube, sin hipervisor propio.",
+        "d": "Un hipervisor de tipo 2 de escritorio, como Workstation."
+      },
+      "respuesta": "b",
+      "explicacion": "VMware Workstation es su producto de tipo 2."
+    },
+    {
+      "pregunta": "Docker Desktop en Windows utiliza:",
+      "opciones": {
+        "a": "Citrix XenServer.",
+        "b": "Hyper-V (o WSL 2) para ejecutar los contenedores Linux.",
+        "c": "Ningún componente de virtualización, solo el kernel NT.",
+        "d": "VirtualBox obligatoriamente para cualquier contenedor."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo indica el temario."
+    },
+    {
+      "pregunta": "Según la nota del profesor, el temario clasifica los productos de contenedores como «de tipo 2» porque:",
+      "opciones": {
+        "a": "Son hipervisores bare-metal que se instalan directamente sobre el hardware del servidor.",
+        "b": "Se ejecutan sobre un sistema operativo, aunque no sean hipervisores en sentido estricto.",
+        "c": "Emulan un hardware completo con su propio kernel invitado, como las máquinas virtuales.",
+        "d": "No necesitan sistema operativo."
+      },
+      "respuesta": "b",
+      "explicacion": "Los contenedores no son hipervisores."
+    },
+    {
+      "pregunta": "La diferencia entre VDI y DaaS es que:",
+      "opciones": {
+        "a": "La VDI se ofrece como servicio en la nube y el DaaS se aloja siempre en un servidor central de la organización.",
+        "b": "La VDI ejecuta los escritorios en cada dispositivo local y el DaaS no usa máquinas virtuales para los escritorios.",
+        "c": "La VDI se aloja en un servidor de la organización y el DaaS ofrece los escritorios como servicio en la nube.",
+        "d": "Son conceptos sin relación."
+      },
+      "respuesta": "c",
+      "explicacion": "Ejemplo de DaaS: Amazon WorkSpaces."
+    },
+    {
+      "pregunta": "Parallels Desktop es un hipervisor de tipo 2 para:",
+      "opciones": {
+        "a": "Dispositivos móviles.",
+        "b": "Servidores Linux sin SO.",
+        "c": "Mainframes.",
+        "d": "macOS."
+      },
+      "respuesta": "d",
+      "explicacion": "Permite ejecutar Windows en un Mac."
+    }
+  ]
+}

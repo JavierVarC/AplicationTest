@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 6 BIII - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Un inconveniente del modelo centralizado es:",
+      "opciones": {
+        "a": "La necesidad de muchos servidores.",
+        "b": "El exceso de tráfico entre nodos iguales y la falta de un nodo de control.",
+        "c": "Su poca escalabilidad, alto coste, aislamiento y falta de tolerancia a fallos.",
+        "d": "Su gran complejidad de desarrollo distribuido y de sincronización de datos."
+      },
+      "respuesta": "c",
+      "explicacion": "Su ventaja es la sencillez."
+    },
+    {
+      "pregunta": "Las dos «leyes» de la indirección del diseño por capas recuerdan que:",
+      "opciones": {
+        "a": "Un nivel de indirección resuelve problemas, pero demasiados crean otros; hay que buscar el equilibrio.",
+        "b": "Nunca deben usarse capas intermedias.",
+        "c": "Las capas deben ejecutarse siempre en el mismo servidor físico para evitar los problemas de rendimiento de la red.",
+        "d": "Cuantas más capas tenga una arquitectura, siempre será mejor, porque aumenta la modularidad."
+      },
+      "respuesta": "a",
+      "explicacion": "Es la clave del diseño arquitectónico por capas."
+    },
+    {
+      "pregunta": "Un sistema con middleware puede verse conceptualmente como:",
+      "opciones": {
+        "a": "Una red P2P.",
+        "b": "Una arquitectura de 1 capa en la que el middleware ejecuta toda la lógica de negocio.",
+        "c": "Un modelo centralizado en el que el middleware actúa como host.",
+        "d": "Una arquitectura de 3 capas, con los sistemas subyacentes como cajas negras."
+      },
+      "respuesta": "d",
+      "explicacion": "El middleware localiza los recursos, accede a ellos y recoge los resultados."
+    },
+    {
+      "pregunta": "Una ventaja de la arquitectura de 3 capas frente a la de 2 es:",
+      "opciones": {
+        "a": "Menor complejidad en todos los casos, al reducir el número de componentes del sistema.",
+        "b": "No necesita servidor de aplicaciones, porque la lógica se ejecuta en la base de datos.",
+        "c": "Menos tráfico de red, más escalabilidad y portabilidad, y menos licencias de base de datos.",
+        "d": "Elimina la capa de datos."
+      },
+      "respuesta": "c",
+      "explicacion": "Su inconveniente puede ser la mayor complejidad."
+    },
+    {
+      "pregunta": "En la arquitectura cliente/servidor, la transparencia de localización significa que:",
+      "opciones": {
+        "a": "No hay servidor.",
+        "b": "El cliente no necesita saber dónde está el recurso.",
+        "c": "El servidor no necesita saber quién es el cliente que le llama.",
+        "d": "Los datos no están cifrados."
+      },
+      "respuesta": "b",
+      "explicacion": "Otra característica es la independencia de plataforma."
+    },
+    {
+      "pregunta": "Un servidor de una arquitectura cliente/servidor:",
+      "opciones": {
+        "a": "Puede actuar a su vez como cliente de otro servidor.",
+        "b": "Debe estar en el mismo equipo físico que el cliente.",
+        "c": "Siempre inicia la comunicación.",
+        "d": "Nunca puede pedir servicios a otro servidor de la red."
+      },
+      "respuesta": "a",
+      "explicacion": "«Servidor» designa también el hardware potente que aloja servicios."
+    },
+    {
+      "pregunta": "Según el temario, las tres lógicas de cualquier sistema de información son:",
+      "opciones": {
+        "a": "Entrada, proceso y salida.",
+        "b": "Hardware, software y red.",
+        "c": "Cliente, servidor y middleware de comunicaciones.",
+        "d": "Acceso a datos, presentación y lógica de negocio."
+      },
+      "respuesta": "d",
+      "explicacion": "Su reparto entre cliente y servidor da lugar a los tipos de Gartner."
+    },
+    {
+      "pregunta": "Según Gartner, el tipo de cliente/servidor en el que el cliente asume solo parte de la presentación, como en los emuladores de terminal o VNC, es la:",
+      "opciones": {
+        "a": "Lógica distribuida.",
+        "b": "Presentación distribuida.",
+        "c": "Base de datos distribuida.",
+        "d": "Presentación remota."
+      },
+      "respuesta": "b",
+      "explicacion": "Es el cliente más ligero."
+    },
+    {
+      "pregunta": "La solución de middleware de mensajería que domina el mercado según el temario es:",
+      "opciones": {
+        "a": "Microsoft Exchange Server.",
+        "b": "IBM WebSphere MQ (antes MQSeries).",
+        "c": "MySQL.",
+        "d": "Apache HTTP Server con mod_proxy."
+      },
+      "respuesta": "b",
+      "explicacion": "Otras: BEA Tuxedo, EntireX y Oracle Fusion Middleware."
+    },
+    {
+      "pregunta": "gRPC es un mecanismo de comunicación:",
+      "opciones": {
+        "a": "De intercambio de archivos P2P.",
+        "b": "Basado en SOAP y WSDL sobre HTTP/1.1 y XML.",
+        "c": "RPC moderno sobre HTTP/2 que usa Protobuf.",
+        "d": "Para colas AMQP."
+      },
+      "respuesta": "c",
+      "explicacion": "Es una alternativa a REST entre microservicios."
+    },
+    {
+      "pregunta": "Según el OMG, SOA es un estilo arquitectural para:",
+      "opciones": {
+        "a": "Diseñar bases de datos relacionales compartidas entre consumidores y proveedores de servicios.",
+        "b": "Consumidores y proveedores que buscan valor mutuo con mínima codependencia tecnológica, mediante contratos.",
+        "c": "Conectar terminales tontos.",
+        "d": "Un único proveedor centralizado que ofrece todos sus servicios a los consumidores de la organización mediante contratos."
+      },
+      "respuesta": "b",
+      "explicacion": "OASIS habla de organizar capacidades distribuidas."
+    },
+    {
+      "pregunta": "En la identificación de servicios SOA, la técnica top-down parte de:",
+      "opciones": {
+        "a": "Los casos de uso de negocio.",
+        "b": "Lo que falta por cubrir.",
+        "c": "Las tablas de la base de datos.",
+        "d": "Los sistemas existentes."
+      },
+      "respuesta": "a",
+      "explicacion": "Bottom-up: sistemas existentes; middle-out: lo que falta."
+    },
+    {
+      "pregunta": "Según el temario, la migración a SOA es preferible hacerla:",
+      "opciones": {
+        "a": "Eliminando primero todos los sistemas heredados de la organización.",
+        "b": "Sin arquitectura de referencia.",
+        "c": "De una sola vez para toda la organización, para evitar convivencias.",
+        "d": "De forma paulatina, empezando por una parte de las funcionalidades."
+      },
+      "respuesta": "d",
+      "explicacion": "SOA no es el «santo grial»."
+    },
+    {
+      "pregunta": "El servicio web, según el W3C, es:",
+      "opciones": {
+        "a": "Un servidor físico.",
+        "b": "Un sistema software para la interacción máquina a máquina interoperable sobre una red.",
+        "c": "Un lenguaje de programación para describir la interacción entre máquinas conectadas en red.",
+        "d": "Una página HTML estática publicada en un servidor web accesible desde Internet."
+      },
+      "respuesta": "b",
+      "explicacion": "Se describe con WSDL y se comunica con mensajes SOAP."
+    },
+    {
+      "pregunta": "En un mensaje SOAP, los elementos obligatorios son:",
+      "opciones": {
+        "a": "Header y body; el envelope es opcional.",
+        "b": "Solo el header.",
+        "c": "Envelope, header y body, todos obligatorios.",
+        "d": "Envelope y body; el header es opcional."
+      },
+      "respuesta": "d",
+      "explicacion": "Puede incluir además un elemento fault para los errores."
+    },
+    {
+      "pregunta": "En WSDL, el elemento que asocia las operaciones a un protocolo concreto, como SOAP sobre HTTP, es:",
+      "opciones": {
+        "a": "Types.",
+        "b": "PortType.",
+        "c": "Binding.",
+        "d": "Message."
+      },
+      "respuesta": "c",
+      "explicacion": "Port indica la URL (endpoint) y service agrupa los ports."
+    },
+    {
+      "pregunta": "En WSDL, el tipo de operación en la que el servicio envía un mensaje y espera una respuesta del cliente es:",
+      "opciones": {
+        "a": "One-way.",
+        "b": "Notification.",
+        "c": "Solicit-response.",
+        "d": "Request-response."
+      },
+      "respuesta": "c",
+      "explicacion": "En request-response es el cliente el que envía y espera respuesta."
+    },
+    {
+      "pregunta": "En UDDI, las páginas blancas contienen:",
+      "opciones": {
+        "a": "Los datos de la empresa proveedora: nombre, dirección y contacto.",
+        "b": "Los certificados de seguridad.",
+        "c": "La clasificación por categorías.",
+        "d": "La información técnica necesaria para invocar los servicios publicados."
+      },
+      "respuesta": "a",
+      "explicacion": "Amarillas: categorías; verdes: información técnica."
+    },
+    {
+      "pregunta": "En REST, un recurso se identifica mediante:",
+      "opciones": {
+        "a": "Una URL.",
+        "b": "Un envelope XML.",
+        "c": "Un registro UDDI.",
+        "d": "Un portType."
+      },
+      "respuesta": "a",
+      "explicacion": "Se manipula con métodos HTTP como GET, POST, PUT o DELETE."
+    },
+    {
+      "pregunta": "La documentación estándar de las APIs REST se realiza habitualmente con:",
+      "opciones": {
+        "a": "XSD y DTD.",
+        "b": "OpenAPI (Swagger).",
+        "c": "UDDI v3.",
+        "d": "WSDL 2.0 con esquemas XSD."
+      },
+      "respuesta": "b",
+      "explicacion": "Los servicios SOAP se documentan con WSDL."
+    },
+    {
+      "pregunta": "El ESB, según el temario, ofrece lo mismo que un EAI, pero:",
+      "opciones": {
+        "a": "Sin enrutamiento.",
+        "b": "Solo para una LAN y sin estándares abiertos, con conectores propietarios de cada fabricante.",
+        "c": "Sin capacidad de transformación de mensajes ni de enrutamiento inteligente entre aplicaciones.",
+        "d": "Con servicios desplegados en el bus en vez de una solución monolítica, basado en estándares."
+      },
+      "respuesta": "d",
+      "explicacion": "No es solo un producto ni solo una tecnología."
+    },
+    {
+      "pregunta": "En los microservicios, el patrón de timeout consiste en:",
+      "opciones": {
+        "a": "Dejar de esperar una respuesta pasado un tiempo, para reintentar o encolar.",
+        "b": "Abrir el circuito tras varios fallos seguidos para no saturar el servicio.",
+        "c": "Balancear la carga entre servidores.",
+        "d": "Aislar los daños de un fallo en compartimentos estancos independientes."
+      },
+      "respuesta": "a",
+      "explicacion": "El aislamiento es bulkhead y la apertura del circuito, circuit breaker."
+    },
+    {
+      "pregunta": "Un problema de la orquestación en microservicios es que:",
+      "opciones": {
+        "a": "El servicio que dirige el proceso concentra demasiada lógica y acopla los servicios.",
+        "b": "No permite saber si el proceso de negocio ha terminado correctamente o no.",
+        "c": "Impide las llamadas síncronas de petición/respuesta y obliga a usar siempre eventos asíncronos.",
+        "d": "Solo funciona con eventos asíncronos."
+      },
+      "respuesta": "a",
+      "explicacion": "La coreografía es más débilmente acoplada."
+    },
+    {
+      "pregunta": "Según el temario, la arquitectura cliente/servidor y la arquitectura en capas se diferencian en que:",
+      "opciones": {
+        "a": "Son sinónimos exactos.",
+        "b": "Ambas se refieren solo a la arquitectura física y al número de servidores empleados.",
+        "c": "Las capas se refieren a la red física y cliente/servidor, a la arquitectura lógica.",
+        "d": "Cliente/servidor se refiere a la topología física y las capas, a la arquitectura lógica."
+      },
+      "respuesta": "d",
+      "explicacion": "Tres capas lógicas pueden estar en el mismo servidor."
+    },
+    {
+      "pregunta": "La arquitectura web P / L / D nace de la P / L+D al:",
+      "opciones": {
+        "a": "Separar la lógica de la persistencia, porque cambiar de SGBD afectaba a la lógica.",
+        "b": "Llevar la lógica al cliente para reducir la carga del servidor de aplicaciones.",
+        "c": "Fusionar todas las capas.",
+        "d": "Eliminar la capa de presentación y generar la interfaz desde la base de datos."
+      },
+      "respuesta": "a",
+      "explicacion": "La lógica ocupa una capa intermedia."
+    },
+    {
+      "pregunta": "En una red P2P, el nodo nuevo que no conoce a ningún otro suele encontrar nodos conectados:",
+      "opciones": {
+        "a": "Consultando un registro UDDI.",
+        "b": "Accediendo al servidor de base de datos central que registra todos los ficheros compartidos.",
+        "c": "Conectándose a un servidor inicial de dirección conocida que mantiene la lista de nodos.",
+        "d": "Enviando un mensaje de difusión a toda Internet y esperando la respuesta de los nodos."
+      },
+      "respuesta": "c",
+      "explicacion": "Después se interconecta con los demás nodos."
+    },
+    {
+      "pregunta": "JavaScript es un lenguaje:",
+      "opciones": {
+        "a": "De marcado como HTML.",
+        "b": "De scripting basado en objetos, ligero, interpretado y orientado a eventos.",
+        "c": "Compilado a bytecode para la JVM y fuertemente tipado, igual que el lenguaje Java.",
+        "d": "Exclusivo del servidor y orientado al acceso a bases de datos."
+      },
+      "respuesta": "b",
+      "explicacion": "Su sintaxis se parece a la de Java, pero son lenguajes distintos."
+    },
+    {
+      "pregunta": "XML es:",
+      "opciones": {
+        "a": "Un lenguaje de programación del servidor para generar páginas web dinámicas a partir de datos.",
+        "b": "Un metalenguaje para definir lenguajes y un estándar de intercambio de datos estructurados.",
+        "c": "Un protocolo de transporte.",
+        "d": "Un lenguaje de estilos para dar formato a los documentos HTML y a los datos estructurados."
+      },
+      "respuesta": "b",
+      "explicacion": "A partir de XML se definen SVG, MathML o XHTML."
+    },
+    {
+      "pregunta": "Según el temario, ASP.NET:",
+      "opciones": {
+        "a": "Solo admite VBScript y JScript, y se interpreta en el servidor en cada petición sin compilarse.",
+        "b": "Se interpreta línea a línea en el navegador del cliente, como JavaScript, sin pasar por el CLR.",
+        "c": "Corre sobre el CLR, se programa con cualquier lenguaje .NET y se compila JIT en la primera ejecución.",
+        "d": "Es un motor de plantillas de Python."
+      },
+      "respuesta": "c",
+      "explicacion": "Es el sucesor de ASP, que funcionaba sobre IIS."
+    },
+    {
+      "pregunta": "Ruby es un lenguaje:",
+      "opciones": {
+        "a": "De marcado.",
+        "b": "Compilado a código nativo, sin objetos, con tipado estático y gestión manual de memoria.",
+        "c": "Exclusivo de Microsoft y de la plataforma .NET Framework.",
+        "d": "Interpretado, reflexivo y orientado a objetos, en el que todo es un objeto."
+      },
+      "respuesta": "d",
+      "explicacion": "Su sintaxis se inspira en Python y Perl y su OO, en Smalltalk."
+    }
+  ]
+}

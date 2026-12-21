@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 4 BIV - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, una cuenta local de Windows:",
+      "opciones": {
+        "a": "Se valida contra el controlador de dominio con un inicio de sesión único.",
+        "b": "No puede tener contraseña.",
+        "c": "Es válida en todo el bosque y en las relaciones de confianza.",
+        "d": "Se define en una máquina y se valida contra su base de datos local."
+      },
+      "respuesta": "d",
+      "explicacion": "Las cuentas de dominio se validan en el controlador de dominio."
+    },
+    {
+      "pregunta": "En Active Directory, el SID es:",
+      "opciones": {
+        "a": "El fichero de directivas.",
+        "b": "El identificador de seguridad único de cada cuenta.",
+        "c": "La dirección IP del controlador de dominio.",
+        "d": "El nombre NetBIOS del dominio al que pertenece la cuenta."
+      },
+      "respuesta": "b",
+      "explicacion": "Se usa en las listas de control de acceso."
+    },
+    {
+      "pregunta": "Una VLAN es:",
+      "opciones": {
+        "a": "Una red lógica independiente dentro de una red física (IEEE 802.1Q).",
+        "b": "Una red física separada con su propio cableado y conmutadores.",
+        "c": "Un protocolo de enrutamiento dinámico entre redes locales (IEEE 802.1D).",
+        "d": "Un tipo de cable."
+      },
+      "respuesta": "a",
+      "explicacion": "Permite segmentar la red."
+    },
+    {
+      "pregunta": "En /etc/passwd, el cuarto campo es:",
+      "opciones": {
+        "a": "El shell de inicio de sesión.",
+        "b": "El GID del grupo principal.",
+        "c": "El directorio home del usuario.",
+        "d": "El UID numérico del usuario."
+      },
+      "respuesta": "b",
+      "explicacion": "El tercero es el UID."
+    },
+    {
+      "pregunta": "En /etc/shadow, el tercer campo indica:",
+      "opciones": {
+        "a": "Los días desde el 1 de enero de 1970 hasta el último cambio de contraseña.",
+        "b": "El número de intentos fallidos de inicio de sesión desde el último cambio.",
+        "c": "El shell.",
+        "d": "Los días que faltan para que caduque la contraseña desde el último cambio."
+      },
+      "respuesta": "a",
+      "explicacion": "El cuarto son los días mínimos antes de poder cambiarla."
+    },
+    {
+      "pregunta": "En Linux, los tres tipos de usuario son:",
+      "opciones": {
+        "a": "Locales, de dominio y globales, según dónde se valida la cuenta.",
+        "b": "Root (superusuario), usuarios especiales del sistema y usuarios normales.",
+        "c": "Administrador, invitado y KRBTGT, como en los dominios de Windows Server.",
+        "d": "Lectura, escritura y ejecución."
+      },
+      "respuesta": "b",
+      "explicacion": "Los usuarios especiales del sistema suelen no tener shell de inicio de sesión."
+    },
+    {
+      "pregunta": "El comando gpasswd de Linux gestiona:",
+      "opciones": {
+        "a": "Las sesiones remotas.",
+        "b": "Las contraseñas de los usuarios (ficheros passwd y shadow).",
+        "c": "Los permisos de los ficheros y los grupos propietarios.",
+        "d": "Las contraseñas de los grupos (ficheros group y gshadow)."
+      },
+      "respuesta": "d",
+      "explicacion": "passwd gestiona las de los usuarios."
+    },
+    {
+      "pregunta": "El comando newgrp de Linux:",
+      "opciones": {
+        "a": "Cambia temporalmente el grupo predeterminado del usuario.",
+        "b": "Comprueba la integridad de /etc/group y /etc/gshadow.",
+        "c": "Elimina un grupo.",
+        "d": "Crea un grupo nuevo y añade a él al usuario que lo ejecuta."
+      },
+      "respuesta": "a",
+      "explicacion": "groupadd crea; groupdel elimina; grpck comprueba."
+    },
+    {
+      "pregunta": "Los ficheros .bash_profile y .bashrc:",
+      "opciones": {
+        "a": "Se ejecutan al iniciar sesión.",
+        "b": "Se ejecutan al cerrar sesión.",
+        "c": "Contienen las contraseñas.",
+        "d": "Definen los montajes."
+      },
+      "respuesta": "a",
+      "explicacion": ".bash_logout se ejecuta al cerrar sesión."
+    },
+    {
+      "pregunta": "En Linux, ttyS0 corresponde a:",
+      "opciones": {
+        "a": "La primera terminal remota.",
+        "b": "El primer puerto serie.",
+        "c": "La primera interfaz Ethernet.",
+        "d": "El primer puerto paralelo."
+      },
+      "respuesta": "b",
+      "explicacion": "lp: puerto paralelo; pty: terminal remota; eth: Ethernet."
+    },
+    {
+      "pregunta": "DFS en Windows ofrece:",
+      "opciones": {
+        "a": "Un protocolo de gestión de red.",
+        "b": "Un árbol lógico único de recursos compartidos distribuidos.",
+        "c": "Un sistema de impresión distribuida en varios servidores.",
+        "d": "Un sistema de ficheros local con cifrado y compresión."
+      },
+      "respuesta": "b",
+      "explicacion": "AFS y Coda son sistemas de archivos distribuidos de UNIX."
+    },
+    {
+      "pregunta": "CIFS es:",
+      "opciones": {
+        "a": "Una versión de SNMP.",
+        "b": "Un protocolo de UNIX de Sun, base de NFS.",
+        "c": "Una extensión de SMB de los años 90.",
+        "d": "Un sistema de impresión de Windows en red."
+      },
+      "respuesta": "c",
+      "explicacion": "SMB lo creó IBM en 1983."
+    },
+    {
+      "pregunta": "La norma ISO que define el modelo FCAPS es la:",
+      "opciones": {
+        "a": "ISO 7498-4.",
+        "b": "ISO 9001:2015.",
+        "c": "ISO 27001.",
+        "d": "ISO 20000-1."
+      },
+      "respuesta": "a",
+      "explicacion": "ISO 27001 trata la seguridad de la información."
+    },
+    {
+      "pregunta": "El área de gestión de FCAPS que se ocupa del uso de los recursos para poder facturarlos o repartir costes es:",
+      "opciones": {
+        "a": "Las prestaciones (Performance).",
+        "b": "La seguridad (Security).",
+        "c": "La contabilidad (Accounting).",
+        "d": "La configuración (Configuration)."
+      },
+      "respuesta": "c",
+      "explicacion": "Performance se ocupa del rendimiento."
+    },
+    {
+      "pregunta": "En la gestión de red, RMON actúa como:",
+      "opciones": {
+        "a": "Agente instalado en cada dispositivo gestionado de la red.",
+        "b": "Lenguaje de definición de la MIB, derivado de ASN.1.",
+        "c": "Protocolo de transporte.",
+        "d": "Proxy o intermediario entre los dispositivos y el gestor."
+      },
+      "respuesta": "d",
+      "explicacion": "Usa sondas RMON en cada segmento."
+    },
+    {
+      "pregunta": "El puerto UDP de SNMP para las peticiones del gestor al agente es el:",
+      "opciones": {
+        "a": "514.",
+        "b": "161.",
+        "c": "53.",
+        "d": "162."
+      },
+      "respuesta": "b",
+      "explicacion": "El 162 recibe los traps; el 514 es syslog."
+    },
+    {
+      "pregunta": "La PDU GetNextRequest permite al gestor:",
+      "opciones": {
+        "a": "Recibir del agente las notificaciones pendientes en el orden del árbol de la MIB.",
+        "b": "Cifrar la comunicación.",
+        "c": "Descubrir las variables disponibles y sus valores, pidiendo la siguiente del árbol.",
+        "d": "Modificar el valor de la siguiente variable del árbol sin conocer su OID."
+      },
+      "respuesta": "c",
+      "explicacion": "snmpgetnext usa esta PDU."
+    },
+    {
+      "pregunta": "Las RFC de SNMPv3 son principalmente las de la serie:",
+      "opciones": {
+        "a": "1901-1908.",
+        "b": "1909-1910.",
+        "c": "1155-1157.",
+        "d": "3411-3418."
+      },
+      "respuesta": "d",
+      "explicacion": "SNMPv3 sobre TLS/DTLS se define en la RFC 6353."
+    },
+    {
+      "pregunta": "SNMPv1 podía funcionar sobre:",
+      "opciones": {
+        "a": "Solo TCP, con conexión fiable y puerto 161.",
+        "b": "UDP, CLNS (OSI), DDP (AppleTalk) e IPX (Novell).",
+        "c": "Solo SCTP (multihoming).",
+        "d": "Solo HTTP y HTTPS, sobre los puertos 80 y 443."
+      },
+      "respuesta": "b",
+      "explicacion": "Se criticaba por su baja seguridad."
+    },
+    {
+      "pregunta": "El problema principal del sondeo (polling) en SNMP es que:",
+      "opciones": {
+        "a": "No funciona sobre UDP.",
+        "b": "Impide cualquier consulta al agente mientras se procesa un trap, lo que retrasa la gestión.",
+        "c": "Genera tráfico continuo y puede retrasar la detección de eventos; los traps lo complementan.",
+        "d": "Requiere cifrado obligatorio en todas las versiones, lo que aumenta el consumo de recursos."
+      },
+      "respuesta": "c",
+      "explicacion": "Los traps avisan de forma asíncrona."
+    },
+    {
+      "pregunta": "El comando snmpget necesita como parámetros:",
+      "opciones": {
+        "a": "Solo el nombre del host y su dirección IP.",
+        "b": "El usuario, la contraseña y el puerto TCP.",
+        "c": "El dominio o host, la comunidad y el OID.",
+        "d": "La dirección MAC."
+      },
+      "respuesta": "c",
+      "explicacion": "Ejemplo: snmpget 147.156.1.1 public iso.org.dod.internet…"
+    },
+    {
+      "pregunta": "Los productos comerciales de monitorización citados en el temario incluyen:",
+      "opciones": {
+        "a": "Samba y NFS.",
+        "b": "tcpdump y Wireshark (analizadores).",
+        "c": "Nagios y Cacti (de código abierto).",
+        "d": "SolarWinds y Cisco Prime NCS."
+      },
+      "respuesta": "d",
+      "explicacion": "Nagios es una herramienta libre."
+    },
+    {
+      "pregunta": "Según el temario, un error frecuente en el análisis de tráfico es:",
+      "opciones": {
+        "a": "No usar SNMP.",
+        "b": "Analizar solo el tráfico cifrado de las aplicaciones.",
+        "c": "No analizar IPv6 con la misma profundidad que IPv4.",
+        "d": "Usar demasiadas sondas RMON en la red local."
+      },
+      "respuesta": "c",
+      "explicacion": "Los analizadores muestran el tipo de tráfico."
+    },
+    {
+      "pregunta": "Wireshark es:",
+      "opciones": {
+        "a": "Un sistema de monitorización con plugins que avisa por correo de las caídas de red.",
+        "b": "Un cortafuegos de aplicación que captura los paquetes y bloquea los sospechosos.",
+        "c": "Un sistema de impresión.",
+        "d": "Un analizador de protocolos (sniffer) que captura y analiza paquetes sin alterarlos."
+      },
+      "respuesta": "d",
+      "explicacion": "tcpdump es su equivalente en línea de comandos."
+    },
+    {
+      "pregunta": "El comando vmstat de Linux:",
+      "opciones": {
+        "a": "Muestra los archivos abiertos por cada proceso y la memoria que ocupan (paquete lsof).",
+        "b": "Captura paquetes.",
+        "c": "Muestra la tabla de rutas y las estadísticas de cada interfaz de red (paquete net-tools).",
+        "d": "Muestra la memoria virtual, los hilos del kernel, la E/S y la CPU (paquete sysstat)."
+      },
+      "respuesta": "d",
+      "explicacion": "lsof muestra archivos abiertos; route, la tabla de rutas."
+    },
+    {
+      "pregunta": "El comando pmap de Linux:",
+      "opciones": {
+        "a": "Muestra la memoria total del sistema y la libre.",
+        "b": "Muestra el mapa de memoria de un proceso a partir de su PID.",
+        "c": "Muestra el uso de la swap.",
+        "d": "Lista los procesos en árbol con su PID y el de su proceso padre."
+      },
+      "respuesta": "b",
+      "explicacion": "free muestra la memoria física y la swap."
+    },
+    {
+      "pregunta": "El comando monit de Linux permite:",
+      "opciones": {
+        "a": "Supervisar vía web procesos, archivos, permisos y servicios como Apache o SSH.",
+        "b": "Montar discos de red.",
+        "c": "Cambiar la shell y los permisos de los usuarios de los servicios desde una web.",
+        "d": "Capturar el tráfico de red de los servicios Apache, MySQL o SSH para analizarlo."
+      },
+      "respuesta": "a",
+      "explicacion": "Puede reiniciar servicios caídos."
+    },
+    {
+      "pregunta": "psacct (o acct) en Linux:",
+      "opciones": {
+        "a": "Registra la actividad de cada usuario: comandos, recursos y tiempo.",
+        "b": "Muestra los archivos abiertos por cada usuario y sus procesos.",
+        "c": "Monitoriza la red y el ancho de banda consumido por cada usuario.",
+        "d": "Gestiona la impresión."
+      },
+      "respuesta": "a",
+      "explicacion": "Sirve para la contabilidad de procesos."
+    },
+    {
+      "pregunta": "El comando iostat de Linux muestra:",
+      "opciones": {
+        "a": "Las estadísticas de E/S de los dispositivos de almacenamiento, incluidos los NFS.",
+        "b": "La E/S de disco por proceso en tiempo real, como iotop, con el PID de cada uno.",
+        "c": "La temperatura de la CPU.",
+        "d": "El ancho de banda consumido por cada host de la red, incluidos los servidores NFS."
+      },
+      "respuesta": "a",
+      "explicacion": "iotop muestra la E/S por proceso."
+    },
+    {
+      "pregunta": "Según el temario, el administrador de red sigue buenas prácticas como la ISO 27001, que establece:",
+      "opciones": {
+        "a": "El modelo FCAPS de gestión de red y sus cinco áreas funcionales (ISO).",
+        "b": "El protocolo SNMP.",
+        "c": "Los requisitos de un sistema de gestión de seguridad de la información.",
+        "d": "Los estándares de cableado estructurado de los edificios y CPD."
+      },
+      "respuesta": "c",
+      "explicacion": "Junto con políticas de cifrado, autenticación, firewall y VPN."
+    }
+  ]
+}

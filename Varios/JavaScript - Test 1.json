@@ -1,0 +1,335 @@
+{
+  "titulo": "JavaScript - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "¿Qué devuelve la expresión typeof null en JavaScript?",
+      "opciones": {
+        "a": "\"object\".",
+        "b": "\"undefined\".",
+        "c": "\"symbol\".",
+        "d": "\"null\"."
+      },
+      "respuesta": "a",
+      "explicacion": "Es un error histórico del lenguaje que se mantiene por compatibilidad: null es un valor primitivo, pero typeof devuelve \"object\"."
+    },
+    {
+      "pregunta": "¿Cuál es el resultado de evaluar 0.1 + 0.2 === 0.3?",
+      "opciones": {
+        "a": "false, por la representación binaria de coma flotante IEEE 754.",
+        "b": "undefined, porque la comparación estricta no admite decimales.",
+        "c": "true, porque JavaScript usa aritmética decimal exacta.",
+        "d": "Lanza un TypeError al comparar números con decimales."
+      },
+      "respuesta": "a",
+      "explicacion": "Los números de JavaScript son de doble precisión IEEE 754 y 0.1 + 0.2 da 0.30000000000000004."
+    },
+    {
+      "pregunta": "¿Qué valor tiene la expresión \"5\" + 2 - 1?",
+      "opciones": {
+        "a": "NaN.",
+        "b": "\"521\".",
+        "c": "6.",
+        "d": "51."
+      },
+      "respuesta": "d",
+      "explicacion": "\"5\" + 2 concatena y da \"52\"; el operador - convierte la cadena a número y resta 1, dando 51."
+    },
+    {
+      "pregunta": "Respecto a las declaraciones let y var:",
+      "opciones": {
+        "a": "let crea siempre una propiedad del objeto global window cuando se usa en el nivel superior.",
+        "b": "let tiene ámbito de bloque y no puede usarse antes de su declaración (zona muerta temporal).",
+        "c": "var tiene ámbito de bloque y let tiene ámbito de función, por lo que let no sale de la función.",
+        "d": "Ambas tienen ámbito de bloque, pero var no permite volver a declarar la misma variable."
+      },
+      "respuesta": "b",
+      "explicacion": "var tiene ámbito de función y se eleva inicializada a undefined; let y const tienen ámbito de bloque y zona muerta temporal."
+    },
+    {
+      "pregunta": "Dado el código: console.log(1); setTimeout(() => console.log(2), 0); Promise.resolve().then(() => console.log(3)); console.log(4); ¿qué se muestra?",
+      "opciones": {
+        "a": "1, 3, 4, 2.",
+        "b": "1, 4, 3, 2.",
+        "c": "1, 4, 2, 3.",
+        "d": "1, 2, 3, 4."
+      },
+      "respuesta": "b",
+      "explicacion": "Primero se ejecuta el código síncrono; después la cola de microtareas (promesas) y, por último, las macrotareas como setTimeout."
+    },
+    {
+      "pregunta": "Una función flecha (arrow function) se diferencia de una función normal en que:",
+      "opciones": {
+        "a": "Solo puede recibir un parámetro y debe devolver siempre un valor con la palabra return.",
+        "b": "Tiene su propio this, que siempre apunta al objeto global aunque se use en modo estricto.",
+        "c": "Se eleva (hoisting) completa al principio del ámbito, igual que una declaración de función.",
+        "d": "No tiene this ni arguments propios y no puede usarse como constructor con new."
+      },
+      "respuesta": "d",
+      "explicacion": "Las funciones flecha capturan el this léxico del ámbito que las rodea y carecen de prototype, por lo que new lanza un error."
+    },
+    {
+      "pregunta": "Con const obj = { a: 1 }; ¿cuál de estas operaciones lanza un error?",
+      "opciones": {
+        "a": "obj.a = 2;",
+        "b": "delete obj.a;",
+        "c": "obj = { a: 2 };",
+        "d": "obj.b = { c: 3 };"
+      },
+      "respuesta": "c",
+      "explicacion": "const impide reasignar el enlace, pero el objeto sigue siendo mutable salvo que se congele con Object.freeze."
+    },
+    {
+      "pregunta": "Sobre el hoisting en JavaScript es cierto que:",
+      "opciones": {
+        "a": "Las expresiones de función asignadas a var se elevan completas y pueden llamarse antes de definirse.",
+        "b": "Las declaraciones de función se elevan completas y las variables var se elevan con valor undefined.",
+        "c": "Solo se elevan las variables declaradas con let y const, que quedan inicializadas a null.",
+        "d": "Ninguna declaración se eleva en modo estricto, por lo que todo debe declararse antes de usarse."
+      },
+      "respuesta": "b",
+      "explicacion": "Por eso una función declarada puede llamarse antes de su definición, mientras que una var leída antes vale undefined."
+    },
+    {
+      "pregunta": "¿Cuál es la forma fiable de comprobar si un valor x es NaN?",
+      "opciones": {
+        "a": "typeof x === \"NaN\", que identifica el tipo.",
+        "b": "x === NaN, que compara el valor de forma estricta.",
+        "c": "x == NaN, que aplica la conversión de tipos.",
+        "d": "Number.isNaN(x), porque NaN === NaN es false."
+      },
+      "respuesta": "d",
+      "explicacion": "NaN es el único valor que no es igual a sí mismo; Number.isNaN no convierte el argumento, a diferencia de isNaN global."
+    },
+    {
+      "pregunta": "La diferencia entre Array.prototype.map y Array.prototype.forEach es que:",
+      "opciones": {
+        "a": "forEach devuelve un array nuevo y map modifica siempre el array original.",
+        "b": "forEach permite cortar el recorrido con break y map solo con un return.",
+        "c": "map recorre el array en orden inverso y forEach lo recorre en orden normal.",
+        "d": "map devuelve un array nuevo con los resultados y forEach devuelve undefined."
+      },
+      "respuesta": "d",
+      "explicacion": "map transforma cada elemento y construye un nuevo array de la misma longitud; forEach solo ejecuta la función por sus efectos."
+    },
+    {
+      "pregunta": "Tras ejecutar const { a, ...resto } = { a: 1, b: 2, c: 3 }; el valor de resto es:",
+      "opciones": {
+        "a": "[2, 3].",
+        "b": "undefined, porque no existe la propiedad resto.",
+        "c": "{ b: 2, c: 3 }.",
+        "d": "{ a: 1, b: 2, c: 3 }."
+      },
+      "respuesta": "c",
+      "explicacion": "El parámetro rest en la desestructuración de objetos recoge las propiedades propias que no se han extraído."
+    },
+    {
+      "pregunta": "La herencia en JavaScript se basa en:",
+      "opciones": {
+        "a": "La cadena de prototipos; la sintaxis class es azúcar sintáctico sobre ella.",
+        "b": "La herencia múltiple de clases mediante la palabra reservada implements.",
+        "c": "Copias completas de las propiedades del padre en cada objeto hijo creado.",
+        "d": "Clases reales compiladas, como en Java, desde la primera versión del lenguaje."
+      },
+      "respuesta": "a",
+      "explicacion": "Cada objeto tiene un [[Prototype]] interno; class y extends, introducidos en ES2015, se apoyan en ese mecanismo."
+    },
+    {
+      "pregunta": "Una función declarada con async:",
+      "opciones": {
+        "a": "Bloquea el hilo principal hasta que terminan todas sus operaciones await pendientes.",
+        "b": "Se ejecuta en un hilo separado del hilo principal, como un Web Worker.",
+        "c": "Devuelve directamente el valor y solo usa promesas si contiene un await.",
+        "d": "Devuelve siempre una promesa, aunque dentro se haga return de un valor simple."
+      },
+      "respuesta": "d",
+      "explicacion": "El valor devuelto se envuelve en una promesa resuelta y una excepción se convierte en una promesa rechazada."
+    },
+    {
+      "pregunta": "Si una de las promesas pasadas a Promise.all se rechaza:",
+      "opciones": {
+        "a": "Se reintenta la promesa rechazada hasta que se cumple o se agota el tiempo.",
+        "b": "La promesa resultante se rechaza en cuanto ocurre, con ese motivo.",
+        "c": "Se espera a que todas terminen y se devuelve un array de resultados y errores.",
+        "d": "Se ignora el rechazo y se devuelven solo los valores de las que se cumplieron."
+      },
+      "respuesta": "b",
+      "explicacion": "Promise.all falla rápido; para esperar a todas sin importar el resultado se usa Promise.allSettled."
+    },
+    {
+      "pregunta": "¿Qué produce JSON.stringify({ a: 1, b: undefined, c: () => 1 })?",
+      "opciones": {
+        "a": "'{\"a\":1}'.",
+        "b": "'{\"a\":1,\"b\":null,\"c\":null}'.",
+        "c": "'{\"a\":1,\"b\":undefined}'.",
+        "d": "Un TypeError por contener una función."
+      },
+      "respuesta": "a",
+      "explicacion": "Las propiedades con valor undefined, funciones o símbolos se omiten al serializar un objeto; en un array se sustituirían por null."
+    },
+    {
+      "pregunta": "En modo estricto (\"use strict\"), asignar un valor a una variable no declarada:",
+      "opciones": {
+        "a": "Crea una variable local con ámbito de bloque y valor inicial undefined.",
+        "b": "Lanza un ReferenceError en lugar de crear una variable global.",
+        "c": "Se ignora en silencio y la variable sigue sin existir tras la asignación.",
+        "d": "Crea automáticamente una variable global, igual que en modo no estricto."
+      },
+      "respuesta": "b",
+      "explicacion": "El modo estricto elimina las variables globales implícitas, una fuente habitual de errores."
+    },
+    {
+      "pregunta": "En el modelo de eventos del DOM, event.stopPropagation():",
+      "opciones": {
+        "a": "Elimina todos los manejadores registrados en el elemento con addEventListener.",
+        "b": "Cancela la acción por defecto del navegador, como seguir un enlace o enviar un formulario.",
+        "c": "Impide que el evento siga propagándose a otros elementos en la fase de captura o burbuja.",
+        "d": "Detiene la ejecución de los demás manejadores del mismo elemento y del documento."
+      },
+      "respuesta": "c",
+      "explicacion": "Para cancelar la acción por defecto se usa preventDefault(); stopImmediatePropagation() además impide los demás manejadores del mismo elemento."
+    },
+    {
+      "pregunta": "La diferencia entre querySelectorAll y getElementsByClassName es que:",
+      "opciones": {
+        "a": "getElementsByClassName acepta cualquier selector CSS y querySelectorAll solo nombres de clase.",
+        "b": "querySelectorAll devuelve una NodeList estática y getElementsByClassName, una HTMLCollection viva.",
+        "c": "Ambas devuelven colecciones vivas que se actualizan al cambiar el DOM de la página.",
+        "d": "querySelectorAll devuelve solo el primer elemento y getElementsByClassName devuelve todos ellos."
+      },
+      "respuesta": "b",
+      "explicacion": "La colección viva refleja los cambios posteriores del DOM; la NodeList de querySelectorAll es una instantánea."
+    },
+    {
+      "pregunta": "Un script cargado con <script type=\"module\">:",
+      "opciones": {
+        "a": "Se ejecuta en modo estricto y diferido, y puede usar import y export.",
+        "b": "Se ejecuta de forma síncrona y bloquea el análisis del HTML hasta terminar.",
+        "c": "Comparte sus variables de nivel superior con el objeto global window.",
+        "d": "Solo funciona si el servidor lo entrega con el tipo MIME application/json."
+      },
+      "respuesta": "a",
+      "explicacion": "Los módulos ES tienen su propio ámbito, son estrictos por defecto y se comportan como scripts con defer."
+    },
+    {
+      "pregunta": "El estándar en el que se basa JavaScript es:",
+      "opciones": {
+        "a": "El estándar W3C DOM Level 3, mantenido por el grupo de trabajo WebApps.",
+        "b": "ECMAScript (ECMA-262), mantenido por el comité TC39 de Ecma International.",
+        "c": "El estándar ISO/IEC 9899, mantenido por el comité WG14 de la ISO.",
+        "d": "La especificación HTML Living Standard, mantenida por el WHATWG."
+      },
+      "respuesta": "b",
+      "explicacion": "Desde 2015 se publica una edición anual de ECMAScript (ES2015, ES2016…)."
+    },
+    {
+      "pregunta": "Respecto a localStorage y sessionStorage:",
+      "opciones": {
+        "a": "Ambos se envían al servidor en cada petición HTTP, igual que las cookies de sesión.",
+        "b": "localStorage persiste al cerrar el navegador y sessionStorage se borra al cerrar la pestaña.",
+        "c": "sessionStorage persiste al cerrar el navegador y localStorage se borra al cerrar la pestaña.",
+        "d": "Ambos guardan cualquier objeto JavaScript sin necesidad de serializarlo a texto."
+      },
+      "respuesta": "b",
+      "explicacion": "Los dos almacenan pares clave-valor de texto por origen; nunca viajan al servidor de forma automática."
+    },
+    {
+      "pregunta": "¿Cuál es el resultado de { } === { } (dos literales de objeto distintos)?",
+      "opciones": {
+        "a": "true, porque ambos están vacíos.",
+        "b": "Un SyntaxError en cualquier contexto.",
+        "c": "true, porque tienen las mismas propiedades.",
+        "d": "false, porque se comparan referencias."
+      },
+      "respuesta": "d",
+      "explicacion": "Los objetos se comparan por identidad: dos literales crean dos objetos distintos en memoria."
+    },
+    {
+      "pregunta": "¿Qué valores tienen 0 ?? 5 y 0 || 5, respectivamente?",
+      "opciones": {
+        "a": "0 y 5.",
+        "b": "5 y 0.",
+        "c": "5 y 5.",
+        "d": "0 y 0."
+      },
+      "respuesta": "a",
+      "explicacion": "?? solo usa el valor de la derecha si el de la izquierda es null o undefined; || lo usa con cualquier valor falsy, como 0."
+    },
+    {
+      "pregunta": "En modo estricto, dentro de una función normal invocada sin objeto (f()), this vale:",
+      "opciones": {
+        "a": "La propia función f.",
+        "b": "El objeto global.",
+        "c": "undefined.",
+        "d": "null."
+      },
+      "respuesta": "c",
+      "explicacion": "En modo no estricto valdría el objeto global; el modo estricto evita ese enlace implícito."
+    },
+    {
+      "pregunta": "¿Qué devuelve [10, 9, 1].sort()?",
+      "opciones": {
+        "a": "[10, 9, 1].",
+        "b": "[9, 10, 1].",
+        "c": "[1, 10, 9].",
+        "d": "[1, 9, 10]."
+      },
+      "respuesta": "c",
+      "explicacion": "Sin función de comparación, sort convierte los elementos a cadena y los ordena por sus unidades de código UTF-16."
+    },
+    {
+      "pregunta": "Frente a un objeto literal usado como diccionario, un Map:",
+      "opciones": {
+        "a": "Admite claves de cualquier tipo, conserva el orden de inserción y tiene la propiedad size.",
+        "b": "Se serializa de forma directa con JSON.stringify, conservando todas sus entradas.",
+        "c": "Es más lento en todas las operaciones y está desaconsejado desde ECMAScript 2015.",
+        "d": "Solo admite cadenas y símbolos como claves y no garantiza ningún orden al recorrer sus entradas."
+      },
+      "respuesta": "a",
+      "explicacion": "Un Map acepta objetos o funciones como claves; JSON.stringify de un Map produce \"{}\"."
+    },
+    {
+      "pregunta": "Una llamada fetch(url) a un recurso que responde con un 404:",
+      "opciones": {
+        "a": "Devuelve undefined y escribe el error en la consola del navegador.",
+        "b": "Rechaza la promesa con un error HTTP 404 que se captura en el bloque catch del código.",
+        "c": "Resuelve la promesa con response.ok a false; solo se rechaza ante errores de red.",
+        "d": "Lanza una excepción síncrona que detiene la ejecución del script."
+      },
+      "respuesta": "c",
+      "explicacion": "Hay que comprobar response.ok o response.status para tratar los códigos de error HTTP."
+    },
+    {
+      "pregunta": "Un cierre (closure) en JavaScript es:",
+      "opciones": {
+        "a": "Un objeto congelado con Object.freeze cuyas propiedades no cambian.",
+        "b": "Una función que ya no puede volver a llamarse tras su primera ejecución completa.",
+        "c": "Una función que conserva el acceso a las variables del ámbito en que se creó.",
+        "d": "Un bloque try/finally que libera los recursos al terminar la función."
+      },
+      "respuesta": "c",
+      "explicacion": "Las closures permiten, por ejemplo, crear variables privadas o funciones que recuerdan su configuración."
+    },
+    {
+      "pregunta": "El tipo primitivo Symbol se caracteriza por:",
+      "opciones": {
+        "a": "Crear valores únicos, útiles como claves de propiedades que no colisionan.",
+        "b": "Almacenar cadenas de texto inmutables con codificación UTF-8 fija.",
+        "c": "Representar fechas y horas con precisión de nanosegundos.",
+        "d": "Representar enteros de precisión arbitraria mayores que Number.MAX_SAFE_INTEGER."
+      },
+      "respuesta": "a",
+      "explicacion": "Symbol() devuelve siempre un valor distinto; los enteros grandes se representan con BigInt."
+    },
+    {
+      "pregunta": "¿Qué devuelve parseInt(\"12px\") y Number(\"12px\"), respectivamente?",
+      "opciones": {
+        "a": "NaN y NaN.",
+        "b": "NaN y 12.",
+        "c": "12 y 12.",
+        "d": "12 y NaN."
+      },
+      "respuesta": "d",
+      "explicacion": "parseInt analiza los dígitos iniciales y se detiene en el primer carácter no válido; Number exige que toda la cadena sea numérica."
+    }
+  ]
+}

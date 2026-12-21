@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 8 BIII - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, el daltonismo es una limitación de tipo:",
+      "opciones": {
+        "a": "Auditiva, que se resuelve con subtítulos y transcripciones de los contenidos sonoros.",
+        "b": "Visual, que se resuelve, entre otras cosas, sin transmitir información solo con el color.",
+        "c": "Cognitiva, que se resuelve con un lenguaje claro y una navegación predecible.",
+        "d": "Motriz."
+      },
+      "respuesta": "b",
+      "explicacion": "También ayudan el contraste y el texto alternativo."
+    },
+    {
+      "pregunta": "Para las limitaciones auditivas, la web debe ofrecer:",
+      "opciones": {
+        "a": "Contraste de colores suficiente.",
+        "b": "Subtítulos, transcripciones y lengua de signos.",
+        "c": "Accesibilidad completa por teclado.",
+        "d": "Lenguaje claro, navegación predecible y ayuda contextual."
+      },
+      "respuesta": "b",
+      "explicacion": "El teclado ayuda en las limitaciones motrices; el lenguaje claro, en las cognitivas."
+    },
+    {
+      "pregunta": "Las WCAG 2.0 se publicaron en:",
+      "opciones": {
+        "a": "Mayo de 1999.",
+        "b": "Diciembre de 2008.",
+        "c": "Junio de 2018.",
+        "d": "Octubre de 2023 (versión 2.0)."
+      },
+      "respuesta": "b",
+      "explicacion": "Introdujeron los niveles A, AA y AAA, independientes de la tecnología."
+    },
+    {
+      "pregunta": "La ISO/IEC 40500:2012:",
+      "opciones": {
+        "a": "Regula la firma electrónica XML.",
+        "b": "Define el modelo de calidad del software y sus características.",
+        "c": "Regula la usabilidad de los productos y de los servicios.",
+        "d": "Es un estándar internacional que recoge las WCAG 2.0."
+      },
+      "respuesta": "d",
+      "explicacion": "Favorece la armonización internacional."
+    },
+    {
+      "pregunta": "Según la Resolución de 3 de septiembre de 2012, la UNE 139803:2012:",
+      "opciones": {
+        "a": "Deroga las WCAG.",
+        "b": "Se suma a la de 2004 sin sustituirla.",
+        "c": "Regula la seguridad de los servicios web.",
+        "d": "Sustituye a la UNE 139803:2004."
+      },
+      "respuesta": "d",
+      "explicacion": "La publicó la Dirección General de Industria y de la PYME."
+    },
+    {
+      "pregunta": "Las WCAG 2.x están redactadas de forma neutral, lo que significa que:",
+      "opciones": {
+        "a": "Son independientes de la tecnología y valen para cualquier tecnología actual o futura.",
+        "b": "No tienen niveles de conformidad, porque se aplican igual a cualquier tecnología.",
+        "c": "Solo son válidas en Europa.",
+        "d": "Solo se aplican a HTML y CSS, aunque pueden adaptarse a otras tecnologías futuras."
+      },
+      "respuesta": "a",
+      "explicacion": "Es una diferencia importante respecto a las WCAG 1.0."
+    },
+    {
+      "pregunta": "La pauta 2.3 de las WCAG pretende evitar:",
+      "opciones": {
+        "a": "Contenidos que puedan provocar convulsiones o reacciones físicas, como los destellos.",
+        "b": "Los cambios de idioma.",
+        "c": "Los formularios sin etiquetas y los campos obligatorios sin indicación visible.",
+        "d": "Los textos sin alternativa y las imágenes sin descripción para los lectores de pantalla."
+      },
+      "respuesta": "a",
+      "explicacion": "Pertenece al principio operable."
+    },
+    {
+      "pregunta": "El criterio 1.4.11 Contraste no textual (AA), novedad de las WCAG 2.1, exige un contraste mínimo de:",
+      "opciones": {
+        "a": "10:1 en los fondos y en los bordes.",
+        "b": "1:1.",
+        "c": "7:1 en todo el texto normal.",
+        "d": "3:1 en controles, iconos y gráficos."
+      },
+      "respuesta": "d",
+      "explicacion": "Es una novedad pensada para baja visión."
+    },
+    {
+      "pregunta": "El criterio 2.5.3 Etiqueta en el nombre (A), de las WCAG 2.1, exige que:",
+      "opciones": {
+        "a": "Todo campo tenga un nombre en inglés para los lectores de pantalla internacionales.",
+        "b": "La etiqueta sea siempre una imagen.",
+        "c": "La etiqueta visible coincida con el nombre accesible, lo que facilita el control por voz.",
+        "d": "El nombre del sitio aparezca en cada página dentro del título y de la cabecera."
+      },
+      "respuesta": "c",
+      "explicacion": "Está pensado especialmente para la discapacidad cognitiva y el control por voz."
+    },
+    {
+      "pregunta": "El criterio 3.3.7 Entrada redundante (A), de las WCAG 2.2, exige:",
+      "opciones": {
+        "a": "Duplicar todos los formularios.",
+        "b": "Repetir siempre la contraseña al registrarse para evitar errores.",
+        "c": "No pedir varias veces la misma información salvo que sea necesario.",
+        "d": "Ofrecer la información en dos idiomas oficiales como mínimo."
+      },
+      "respuesta": "c",
+      "explicacion": "Reduce la carga cognitiva."
+    },
+    {
+      "pregunta": "El criterio 3.2.6 Ayuda consistente (A), de las WCAG 2.2, exige que:",
+      "opciones": {
+        "a": "Exista siempre un chat en directo con una persona en todas las páginas del sitio web.",
+        "b": "La ayuda esté en formato PDF.",
+        "c": "La ayuda solo aparezca al final del proceso, para no distraer al usuario mientras lo completa.",
+        "d": "Las opciones de ayuda repetidas (chat, FAQ, contacto) estén en la misma ubicación relativa."
+      },
+      "respuesta": "d",
+      "explicacion": "Es otra novedad de la versión 2.2."
+    },
+    {
+      "pregunta": "En la gestión de la accesibilidad, el Observatorio de Accesibilidad Web de la AGE:",
+      "opciones": {
+        "a": "Revisa periódicamente los portales con una herramienta propia.",
+        "b": "Concede las certificaciones ISO de accesibilidad a los portales.",
+        "c": "Sanciona a las empresas privadas que incumplen el RD 1112/2018.",
+        "d": "Redacta las WCAG."
+      },
+      "respuesta": "a",
+      "explicacion": "Las guías de validación se publican en el Portal de Administración Electrónica."
+    },
+    {
+      "pregunta": "La herramienta de accesibilidad open source de línea de comandos pensada para pipelines CI/CD es:",
+      "opciones": {
+        "a": "WAVE.",
+        "b": "Siteimprove.",
+        "c": "Pa11y.",
+        "d": "Lighthouse."
+      },
+      "respuesta": "c",
+      "explicacion": "Genera informes HTML, CSV o JSON."
+    },
+    {
+      "pregunta": "La usabilidad es una medida relativa porque:",
+      "opciones": {
+        "a": "Cambia según el idioma de la interfaz y la cultura de los usuarios evaluados.",
+        "b": "No se puede medir.",
+        "c": "Su resultado depende de las metas planteadas: no es bueno ni malo en sí.",
+        "d": "Depende del navegador y del dispositivo que use cada usuario en la prueba."
+      },
+      "respuesta": "c",
+      "explicacion": "Ejemplo: «el 80 % de los usuarios instala el producto en N minutos»."
+    },
+    {
+      "pregunta": "En usabilidad, la eficacia se refiere a:",
+      "opciones": {
+        "a": "El tiempo de respuesta del servidor.",
+        "b": "El agrado del usuario.",
+        "c": "Los recursos empleados.",
+        "d": "Conseguir o no el objetivo."
+      },
+      "respuesta": "d",
+      "explicacion": "La eficiencia mide los recursos; la satisfacción, el agrado."
+    },
+    {
+      "pregunta": "La ISO/IEC 9126-1:2001 define un modelo de calidad del producto con:",
+      "opciones": {
+        "a": "6 características: funcionalidad, fiabilidad, usabilidad, eficiencia, mantenibilidad y portabilidad.",
+        "b": "4 principios: perceptible, operable, comprensible y robusto, con 13 pautas y sus criterios.",
+        "c": "5 criterios de Nielsen: aprendizaje, eficiencia, memorización, errores y satisfacción.",
+        "d": "10 heurísticos."
+      },
+      "respuesta": "a",
+      "explicacion": "La ISO/IEC 25010 (SQuaRE) la actualiza."
+    },
+    {
+      "pregunta": "El diseño centrado en el usuario (DCU) surge de:",
+      "opciones": {
+        "a": "La normativa de protección de datos y es la base de la privacidad desde el diseño.",
+        "b": "La administración de sistemas.",
+        "c": "La Interacción Persona-Ordenador (HCI) y es la base de la ingeniería de la usabilidad.",
+        "d": "La ingeniería de redes y es la base del diseño de interfaces de los routers."
+      },
+      "respuesta": "c",
+      "explicacion": "Implica al usuario en todas las etapas del proceso."
+    },
+    {
+      "pregunta": "La evaluación de la usabilidad sumativa:",
+      "opciones": {
+        "a": "Es una valoración absoluta o comparativa, al final, de si se han logrado los objetivos.",
+        "b": "Se realiza durante el desarrollo para obtener información con la que mejorar el diseño.",
+        "c": "Solo se aplica a las WCAG.",
+        "d": "Es una herramienta automática que valida la usabilidad con los criterios de las WCAG."
+      },
+      "respuesta": "a",
+      "explicacion": "La formativa se hace durante el desarrollo."
+    },
+    {
+      "pregunta": "El heurístico de Nielsen «Visibilidad del estado del sistema» significa:",
+      "opciones": {
+        "a": "Informar siempre de lo que sucede con un feedback apropiado y a tiempo.",
+        "b": "Ofrecer documentación extensa y detallada de cada pantalla del sistema.",
+        "c": "Usar un diseño minimalista.",
+        "d": "Ocultar los procesos internos para no confundir al usuario con detalles."
+      },
+      "respuesta": "a",
+      "explicacion": "Ejemplo: una barra de progreso."
+    },
+    {
+      "pregunta": "El heurístico de Nielsen «Relación entre el sistema y el mundo real» recomienda:",
+      "opciones": {
+        "a": "Usar siempre términos técnicos precisos para evitar ambigüedades en la interfaz del sistema.",
+        "b": "Ofrecer atajos de teclado.",
+        "c": "Mostrar menos información en cada pantalla y ofrecer atajos de teclado para los expertos.",
+        "d": "Hablar el lenguaje del usuario, sin jerga informática, y seguir las convenciones del mundo real."
+      },
+      "respuesta": "d",
+      "explicacion": "Es el segundo de los 10 heurísticos."
+    },
+    {
+      "pregunta": "En la arquitectura de referencia del W3C para servicios web, el elemento que describe la interfaz, los tipos de datos y el protocolo de transporte del servicio es:",
+      "opciones": {
+        "a": "XML.",
+        "b": "WSDL.",
+        "c": "UDDI.",
+        "d": "SOAP."
+      },
+      "respuesta": "b",
+      "explicacion": "UDDI es el registro y SOAP, el protocolo de intercambio."
+    },
+    {
+      "pregunta": "En WS-Security, la confidencialidad se consigue con:",
+      "opciones": {
+        "a": "XML Signature, que firma las partes del mensaje con la clave del emisor.",
+        "b": "Los tokens de usuario y contraseña incluidos en la cabecera de seguridad.",
+        "c": "XML Encryption, para que solo los destinatarios entiendan las partes cifradas.",
+        "d": "WS-Policy."
+      },
+      "respuesta": "c",
+      "explicacion": "La integridad, con XML Signature."
+    },
+    {
+      "pregunta": "En WS-Security, la autenticación del llamador se realiza mediante:",
+      "opciones": {
+        "a": "Tokens de seguridad, como username, certificados X.509 o aserciones SAML, en la cabecera.",
+        "b": "Cookies de sesión del navegador enviadas en la cabecera HTTP de cada petición al servicio.",
+        "c": "La dirección IP del cliente, comprobada contra una lista blanca configurada en el servidor.",
+        "d": "El código fuente del cliente."
+      },
+      "respuesta": "a",
+      "explicacion": "Las credenciales viajan en el propio mensaje."
+    },
+    {
+      "pregunta": "La especificación WS-* que gestiona la identificación, el registro, la autenticación y la autorización entre dominios de seguridad federados es:",
+      "opciones": {
+        "a": "WS-Privacy.",
+        "b": "WS-Federation.",
+        "c": "WS-Addressing.",
+        "d": "WS-Policy."
+      },
+      "respuesta": "b",
+      "explicacion": "WS-Addressing direcciona los mensajes y es clave para el no repudio."
+    },
+    {
+      "pregunta": "SAML codifica en XML:",
+      "opciones": {
+        "a": "Firmas electrónicas avanzadas con sello de tiempo y certificados X.509.",
+        "b": "Claves públicas.",
+        "c": "Políticas de privacidad y consentimientos de los usuarios de un servicio web federado.",
+        "d": "Información de autenticación y autorización en forma de afirmaciones (assertions)."
+      },
+      "respuesta": "d",
+      "explicacion": "Se usa para SSO y federación de identidades."
+    },
+    {
+      "pregunta": "Según el temario, el puesto de trabajo (endpoint) es:",
+      "opciones": {
+        "a": "El servidor central de la organización y sus copias de seguridad.",
+        "b": "La red de área local.",
+        "c": "El conjunto de dispositivos con los que interactuamos con los sistemas informáticos.",
+        "d": "El centro de proceso de datos con sus servidores, su red de almacenamiento y sus copias."
+      },
+      "respuesta": "c",
+      "explicacion": "Hasta los años 80 eran terminales de texto sin capacidad de proceso."
+    },
+    {
+      "pregunta": "La subcategoría de gestión de acceso que controla el acceso de usuarios, dispositivos y otras redes a la red corporativa es:",
+      "opciones": {
+        "a": "ILM (ciclo de vida de la información).",
+        "b": "NAC (Network Access Control).",
+        "c": "SSO (inicio de sesión único).",
+        "d": "DLP (prevención de fugas)."
+      },
+      "respuesta": "b",
+      "explicacion": "Aplica prevención e imposición de políticas por identidad."
+    },
+    {
+      "pregunta": "La seguridad en movilidad incluye, entre otras funciones:",
+      "opciones": {
+        "a": "El borrado remoto de los dispositivos perdidos o robados.",
+        "b": "El filtrado de spam y de correo malicioso.",
+        "c": "La generación de certificados electrónicos para la firma.",
+        "d": "La gestión del ciclo de vida de la información."
+      },
+      "respuesta": "a",
+      "explicacion": "También la autenticación en móviles y la transmisión segura desde redes públicas."
+    },
+    {
+      "pregunta": "La vulnerabilidad XSS (Cross-Site Scripting) se produce cuando:",
+      "opciones": {
+        "a": "Se incluye en el servidor código remoto indicado por el usuario, permitiendo ejecutar scripts en el servidor de la aplicación.",
+        "b": "La aplicación envía al navegador datos del usuario sin validar ni codificar, permitiendo ejecutar scripts en el de la víctima.",
+        "c": "No se cifra el tráfico.",
+        "d": "Se protege una URL solo ocultando el enlace, permitiendo que cualquier usuario acceda escribiendo directamente la dirección."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo segundo es RFI; lo tercero, comunicaciones inseguras; lo cuarto, fallo al restringir el acceso a URLs."
+    },
+    {
+      "pregunta": "La lista del Top 10 de OWASP que recoge el texto corresponde a la edición de:",
+      "opciones": {
+        "a": "2021, la más reciente y la única vigente hoy.",
+        "b": "2007; la más citada hoy como referencia es la de 2021.",
+        "c": "2013, la única edición que se ha publicado hasta la fecha.",
+        "d": "1999."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo advierte la nota del profesor."
+    }
+  ]
+}

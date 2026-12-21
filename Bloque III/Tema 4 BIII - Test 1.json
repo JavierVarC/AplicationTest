@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 4 BIII - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Los lenguajes pioneros de la orientación a objetos fueron:",
+      "opciones": {
+        "a": "Simula (1967) y Smalltalk (1972).",
+        "b": "Eiffel (1986) y Ada (1983), ambos con herencia.",
+        "c": "C++ (1985) y Java (1995), ambos con clases.",
+        "d": "Fortran (1957) y Cobol (1959)."
+      },
+      "respuesta": "a",
+      "explicacion": "C++ fue el principal referente de los lenguajes híbridos de los 80."
+    },
+    {
+      "pregunta": "La diferencia entre clase y objeto es que:",
+      "opciones": {
+        "a": "La clase solo contiene métodos y el objeto solo atributos, y ambos ocupan memoria durante la ejecución.",
+        "b": "La clase es un concepto estático del código fuente y el objeto, una instancia dinámica que ocupa memoria al ejecutarse.",
+        "c": "Ambos ocupan memoria solo en tiempo de compilación.",
+        "d": "El objeto es la plantilla estática definida en el código fuente y la clase es su instancia dinámica en memoria."
+      },
+      "respuesta": "b",
+      "explicacion": "Los atributos definen el estado y los métodos el comportamiento."
+    },
+    {
+      "pregunta": "Una variable de clase (static):",
+      "opciones": {
+        "a": "Tiene una copia por cada objeto creado y desaparece cuando se destruye el objeto.",
+        "b": "Desaparece cuando se destruye el objeto.",
+        "c": "Solo se puede acceder a ella a través de un objeto ya creado y de su identificador.",
+        "d": "Tiene una sola copia compartida por todos los objetos y existe aunque no se cree ninguno."
+      },
+      "respuesta": "d",
+      "explicacion": "Las variables de instancia tienen una copia por objeto."
+    },
+    {
+      "pregunta": "En UML, el símbolo # delante de un atributo indica visibilidad:",
+      "opciones": {
+        "a": "Protegida: accesible desde la clase y sus subclases.",
+        "b": "Pública: accesible desde cualquier clase.",
+        "c": "Privada: accesible solo desde la propia clase y sus instancias.",
+        "d": "De paquete: accesible desde su mismo paquete."
+      },
+      "respuesta": "a",
+      "explicacion": "+ público, − privado, # protegido, ~ paquete."
+    },
+    {
+      "pregunta": "Siguiendo los principios de encapsulamiento y abstracción, se recomienda que:",
+      "opciones": {
+        "a": "Los atributos sean privados y los métodos de la interfaz, públicos.",
+        "b": "Los atributos sean públicos para facilitar su uso desde otras clases.",
+        "c": "Todos los métodos sean privados.",
+        "d": "Los atributos sean protegidos y los métodos de la interfaz, privados."
+      },
+      "respuesta": "a",
+      "explicacion": "La asignación directa de valores a atributos no es buena práctica."
+    },
+    {
+      "pregunta": "Una clase abstracta:",
+      "opciones": {
+        "a": "Tiene todos sus métodos implementados.",
+        "b": "No puede tener subclases y todos sus métodos están implementados en ella misma.",
+        "c": "Es la que tiene una única instancia compartida por todo el programa.",
+        "d": "No tiene instancias y declara propiedades que no se pueden concretar en ese nivel."
+      },
+      "respuesta": "d",
+      "explicacion": "La de una única instancia es el patrón Singleton."
+    },
+    {
+      "pregunta": "Java no permite la herencia múltiple de clases, pero la suple mediante:",
+      "opciones": {
+        "a": "Las variables estáticas.",
+        "b": "Las clases abstractas anidadas dentro de otras.",
+        "c": "La sobrecarga de constructores en la clase hija.",
+        "d": "La implementación de múltiples interfaces."
+      },
+      "respuesta": "d",
+      "explicacion": "C++ sí permite la herencia múltiple."
+    },
+    {
+      "pregunta": "Según el análisis léxico para identificar clases, en un enunciado del problema:",
+      "opciones": {
+        "a": "Los artículos indican la herencia.",
+        "b": "Los verbos son posibles clases y los sustantivos, posibles atributos u operaciones.",
+        "c": "Los adjetivos son siempre clases y los verbos, posibles atributos de esas clases.",
+        "d": "Los sustantivos son posibles clases y los verbos, operaciones o relaciones."
+      },
+      "respuesta": "d",
+      "explicacion": "Otra técnica son las tarjetas CRC (Clase-Responsabilidad-Colaboración)."
+    },
+    {
+      "pregunta": "En UML, la composición se representa con:",
+      "opciones": {
+        "a": "Un rombo hueco.",
+        "b": "Una línea discontinua con flecha abierta.",
+        "c": "Un triángulo hueco con línea continua.",
+        "d": "Un rombo relleno."
+      },
+      "respuesta": "d",
+      "explicacion": "Rombo hueco: agregación; triángulo hueco: herencia; línea discontinua con flecha abierta: dependencia."
+    },
+    {
+      "pregunta": "En la composición, a diferencia de la agregación:",
+      "opciones": {
+        "a": "No existe relación entre las clases.",
+        "b": "La relación entre las clases es de tipo «es-un» y no de tipo «parte-de».",
+        "c": "Las partes no tienen sentido sin el todo que las compone.",
+        "d": "Las partes existen de forma independiente del todo que las agrupa."
+      },
+      "respuesta": "c",
+      "explicacion": "Ejemplo: coche → motor (composición); zoológico → león (agregación)."
+    },
+    {
+      "pregunta": "Un mensaje en orientación a objetos contiene:",
+      "opciones": {
+        "a": "El objeto destinatario, el nombre de la operación y, en su caso, los parámetros.",
+        "b": "La dirección física del objeto en memoria y el código fuente del método invocado.",
+        "c": "El código fuente del método.",
+        "d": "Solo el valor de retorno de la operación y el nombre de la clase que lo envía."
+      },
+      "respuesta": "a",
+      "explicacion": "El protocolo es el conjunto de mensajes a los que responde un objeto."
+    },
+    {
+      "pregunta": "El método que crea una instancia de una clase y tiene el mismo nombre que la clase es el:",
+      "opciones": {
+        "a": "Selector (get).",
+        "b": "Constructor.",
+        "c": "Destructor.",
+        "d": "Modificador (set)."
+      },
+      "respuesta": "b",
+      "explicacion": "Puede haber varios constructores, que varían en sus parámetros."
+    },
+    {
+      "pregunta": "Según el temario, las propiedades más importantes de la orientación a objetos para la mayoría de autores son:",
+      "opciones": {
+        "a": "Persistencia, concurrencia, tipificado y modularidad.",
+        "b": "Compilación, interpretación, ligadura y sobrecarga.",
+        "c": "Identidad, clasificación, herencia y polimorfismo.",
+        "d": "Acoplamiento, cohesión, suficiencia y completitud."
+      },
+      "respuesta": "c",
+      "explicacion": "Lo segundo son elementos secundarios de Booch; lo tercero, criterios de calidad."
+    },
+    {
+      "pregunta": "La herencia de interfaz consiste en que la clase hija hereda:",
+      "opciones": {
+        "a": "Solo los atributos estáticos.",
+        "b": "La implementación de los métodos, pero no la interfaz.",
+        "c": "La interfaz de la clase padre, pero no su implementación.",
+        "d": "Tanto la interfaz como la implementación."
+      },
+      "respuesta": "c",
+      "explicacion": "De implementación: la implementación; de clase: ambas."
+    },
+    {
+      "pregunta": "La ligadura dinámica:",
+      "opciones": {
+        "a": "Solo se aplica a los métodos static y a los constructores.",
+        "b": "Se realiza en tiempo de ejecución, según la clase real del objeto.",
+        "c": "Impide el polimorfismo.",
+        "d": "Se realiza en tiempo de compilación según el tipo declarado."
+      },
+      "respuesta": "b",
+      "explicacion": "En Java, la ligadura estática se usa en los métodos static, private o final."
+    },
+    {
+      "pregunta": "La sobrecarga de métodos consiste en:",
+      "opciones": {
+        "a": "Crear varias instancias de una clase.",
+        "b": "Redefinir en una subclase un método heredado manteniendo exactamente la misma firma.",
+        "c": "Tener en una clase dos o más métodos con el mismo nombre y distintos parámetros.",
+        "d": "Llamar a un método de otra clase con distintos parámetros mediante un mensaje."
+      },
+      "respuesta": "c",
+      "explicacion": "Lo segundo es la sobrescritura, base del polimorfismo."
+    },
+    {
+      "pregunta": "Frente al polimorfismo, la sobrecarga:",
+      "opciones": {
+        "a": "Se resuelve en ejecución, es menos eficiente y afecta a varias clases.",
+        "b": "Se resuelve en compilación, es más eficiente y afecta a una sola clase.",
+        "c": "Requiere herencia obligatoriamente y se resuelve mediante ligadura dinámica.",
+        "d": "Es menos eficiente."
+      },
+      "respuesta": "b",
+      "explicacion": "El polimorfismo se resuelve en ejecución y afecta a varias clases."
+    },
+    {
+      "pregunta": "La encapsulación es la cualidad por la que:",
+      "opciones": {
+        "a": "Los datos de un objeto solo se manipulan mediante sus mensajes y métodos predefinidos.",
+        "b": "Una clase adquiere los atributos y métodos de otra clase de la que deriva.",
+        "c": "Los objetos sobreviven al programa que los creó.",
+        "d": "Un mismo mensaje produce conductas diferentes en objetos de clases diferentes."
+      },
+      "respuesta": "a",
+      "explicacion": "Lo demás describe el polimorfismo, la herencia y la persistencia."
+    },
+    {
+      "pregunta": "La recuperación automática de la memoria que ya no se usa, implementada en lenguajes como Java, se denomina:",
+      "opciones": {
+        "a": "Recolección de basura (garbage collection).",
+        "b": "Ligadura dinámica de objetos.",
+        "c": "Serialización de objetos inactivos en disco.",
+        "d": "Memory leak (fuga de memoria)."
+      },
+      "respuesta": "a",
+      "explicacion": "Un memory leak es la pérdida paulatina de memoria."
+    },
+    {
+      "pregunta": "Un buen diseño orientado a objetos busca:",
+      "opciones": {
+        "a": "Alto acoplamiento y alta cohesión.",
+        "b": "Bajo acoplamiento y baja cohesión.",
+        "c": "Bajo acoplamiento y alta cohesión.",
+        "d": "Alto acoplamiento y baja cohesión."
+      },
+      "respuesta": "c",
+      "explicacion": "El tema lo repite en el diagrama de paquetes."
+    },
+    {
+      "pregunta": "El libro Design Patterns del GoF (Gang of Four), publicado en 1994, recoge:",
+      "opciones": {
+        "a": "11 patrones, todos de comportamiento.",
+        "b": "23 patrones: 7 creacionales, 5 estructurales y 11 de comportamiento.",
+        "c": "20 patrones: 5 creacionales, 5 estructurales y 10 de comportamiento.",
+        "d": "23 patrones: 5 creacionales, 7 estructurales y 11 de comportamiento."
+      },
+      "respuesta": "d",
+      "explicacion": "Creacionales: cómo se crea; estructurales: cómo se compone; comportamiento: cómo se comunican."
+    },
+    {
+      "pregunta": "El patrón que garantiza una única instancia de una clase y un acceso global a ella es:",
+      "opciones": {
+        "a": "Factory Method.",
+        "b": "Singleton.",
+        "c": "Prototype.",
+        "d": "Flyweight."
+      },
+      "respuesta": "b",
+      "explicacion": "Ejemplos: conexión a base de datos o logger."
+    },
+    {
+      "pregunta": "El patrón estructural que proporciona una interfaz unificada y simple para acceder a un subsistema es:",
+      "opciones": {
+        "a": "Bridge.",
+        "b": "Facade.",
+        "c": "Proxy.",
+        "d": "Adapter."
+      },
+      "respuesta": "b",
+      "explicacion": "Adapter adapta una interfaz; Bridge desacopla abstracción e implementación; Proxy es un representante."
+    },
+    {
+      "pregunta": "El patrón que añade funcionalidad a una clase de forma dinámica es:",
+      "opciones": {
+        "a": "Composite.",
+        "b": "Template Method.",
+        "c": "Builder.",
+        "d": "Decorator."
+      },
+      "respuesta": "d",
+      "explicacion": "Ejemplo: aplicar negrita o cursiva a un texto."
+    },
+    {
+      "pregunta": "El patrón Observer establece:",
+      "opciones": {
+        "a": "Un esqueleto de algoritmo en una superclase cuyos pasos redefinen las subclases.",
+        "b": "Una dependencia uno-a-muchos: si un objeto cambia, se notifica y actualizan sus dependientes.",
+        "c": "Una única instancia global de una clase, accesible desde cualquier punto del programa.",
+        "d": "Un representante de otro objeto."
+      },
+      "respuesta": "b",
+      "explicacion": "Es un patrón de comportamiento muy usado en sistemas de eventos y MVC."
+    },
+    {
+      "pregunta": "Un antipatrón de diseño es:",
+      "opciones": {
+        "a": "Un patrón de arquitectura.",
+        "b": "Un patrón no recogido por el GoF, pero recomendable en problemas habituales.",
+        "c": "Un patrón que invariablemente lleva a una mala solución para un problema.",
+        "d": "La implementación concreta de un patrón de diseño en un lenguaje de programación."
+      },
+      "respuesta": "c",
+      "explicacion": "Ejemplos: objeto todopoderoso, martillo de oro, código espagueti."
+    },
+    {
+      "pregunta": "Respecto a UML, es correcto afirmar que:",
+      "opciones": {
+        "a": "Es un lenguaje gráfico de modelado estándar del OMG, no una metodología.",
+        "b": "Es una metodología de desarrollo creada por el OMG con un proceso propio.",
+        "c": "Define un proceso de desarrollo obligatorio basado en casos de uso e iteraciones.",
+        "d": "Fue creado por el GoF."
+      },
+      "respuesta": "a",
+      "explicacion": "Lo crearon Booch, Rumbaugh y Jacobson; es independiente de la metodología (RUP, Métrica 3)."
+    },
+    {
+      "pregunta": "UML 2.5 define:",
+      "opciones": {
+        "a": "5 diagramas de estructura y 9 de comportamiento, 3 de ellos de interacción.",
+        "b": "7 diagramas de estructura y 7 de comportamiento, 4 de ellos de interacción.",
+        "c": "9 diagramas de estructura y 5 de comportamiento, 2 de ellos de interacción.",
+        "d": "14 diagramas de estructura."
+      },
+      "respuesta": "b",
+      "explicacion": "En total, 14 diagramas."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes es un diagrama UML de estructura?",
+      "opciones": {
+        "a": "El diagrama de casos de uso.",
+        "b": "El diagrama de secuencia.",
+        "c": "El diagrama de despliegue.",
+        "d": "El diagrama de actividades."
+      },
+      "respuesta": "c",
+      "explicacion": "Estructura: clases, objetos, componentes, estructura compuesta, despliegue, paquetes y perfiles."
+    },
+    {
+      "pregunta": "El diagrama de comunicación de UML 2 se llamaba anteriormente diagrama de:",
+      "opciones": {
+        "a": "Colaboración.",
+        "b": "Estados y transiciones.",
+        "c": "Componentes.",
+        "d": "Secuencia."
+      },
+      "respuesta": "a",
+      "explicacion": "Muestra los mismos mensajes que el de secuencia, con foco en la estructura y números de secuencia."
+    }
+  ]
+}

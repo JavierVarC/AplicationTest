@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 4 BII - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, el sistema operativo puede verse como una máquina virtual o extendida (visión del usuario) y como:",
+      "opciones": {
+        "a": "Un compilador.",
+        "b": "Un sistema gestor de bases de datos y de ficheros.",
+        "c": "Un administrador de recursos (visión de la máquina).",
+        "d": "Un servidor web y de aplicaciones distribuidas."
+      },
+      "respuesta": "c",
+      "explicacion": "Como administrador, resuelve los conflictos por el uso concurrente de los recursos."
+    },
+    {
+      "pregunta": "La evolución de las interfaces de usuario ha sido:",
+      "opciones": {
+        "a": "CLI (comandos) → NUI (tacto, voz y gestos) → GUI (gráfica).",
+        "b": "CLI (comandos) → GUI (gráfica) → NUI (tacto, voz y gestos).",
+        "c": "NUI (tacto, voz y gestos) → GUI (gráfica) → CLI (comandos).",
+        "d": "GUI (gráfica) → CLI (comandos) → NUI (tacto, voz y gestos)."
+      },
+      "respuesta": "b",
+      "explicacion": "La NUI usa interacciones naturales."
+    },
+    {
+      "pregunta": "En Unix, la llamada al sistema que crea un proceso hijo idéntico al padre es:",
+      "opciones": {
+        "a": "exec.",
+        "b": "exit.",
+        "c": "fork.",
+        "d": "wait."
+      },
+      "respuesta": "c",
+      "explicacion": "exec sustituye la imagen del proceso; exit lo termina; wait espera a un hijo."
+    },
+    {
+      "pregunta": "Los procesos que se ejecutan en segundo plano y no interactúan con el usuario, como el que vigila la temperatura del disco, se denominan:",
+      "opciones": {
+        "a": "Hilos ligeros.",
+        "b": "Procesos huérfanos.",
+        "c": "Demonios.",
+        "d": "Zombies."
+      },
+      "respuesta": "c",
+      "explicacion": "En Unix, a menudo los ejecutan root o usuarios de servicio."
+    },
+    {
+      "pregunta": "El objetivo de la planificación que consiste en maximizar el número de procesos terminados por unidad de tiempo se denomina:",
+      "opciones": {
+        "a": "Justicia (equidad).",
+        "b": "Predecibilidad del sistema.",
+        "c": "Producción (throughput).",
+        "d": "Tiempo de respuesta medio."
+      },
+      "respuesta": "c",
+      "explicacion": "Otros objetivos: justicia, minimizar el tiempo de respuesta y evitar el aplazamiento indefinido."
+    },
+    {
+      "pregunta": "El algoritmo SRTN (Shortest Remaining Time Next):",
+      "opciones": {
+        "a": "Reparte el tiempo en quantums iguales.",
+        "b": "Es la versión apropiativa de SJF: ejecuta siempre el proceso con menos tiempo restante, incluidos los que llegan.",
+        "c": "Favorece a los procesos que llevan más tiempo ejecutándose, usando dos colas con quantums de distinta duración.",
+        "d": "Atiende los procesos estrictamente por orden de llegada, sin interrumpir nunca al proceso que está en ejecución."
+      },
+      "respuesta": "b",
+      "explicacion": "La ronda egoísta (Selfish Round Robin) usa dos colas."
+    },
+    {
+      "pregunta": "La situación en la que dos procesos acceden a un recurso compartido sin control y el resultado depende del orden de llegada se denomina:",
+      "opciones": {
+        "a": "Condición de carrera.",
+        "b": "Inanición o aplazamiento indefinido.",
+        "c": "Espera circular de recursos.",
+        "d": "Espera ocupada."
+      },
+      "respuesta": "a",
+      "explicacion": "Se evita con la exclusión mutua en la sección crítica."
+    },
+    {
+      "pregunta": "La estrategia de prevención del interbloqueo que consiste en que solo se puedan pedir recursos con una etiqueta mayor que la de los ya obtenidos rompe la condición de:",
+      "opciones": {
+        "a": "Espera circular.",
+        "b": "No apropiación.",
+        "c": "Ocupar y esperar.",
+        "d": "Exclusión mutua."
+      },
+      "respuesta": "a",
+      "explicacion": "La estrategia «todo o nada» rompe la condición de ocupar y esperar."
+    },
+    {
+      "pregunta": "Los overlays (superposiciones) se caracterizan por:",
+      "opciones": {
+        "a": "Que el hardware traduce las direcciones virtuales a físicas mediante una tabla de páginas y una TLB.",
+        "b": "Que se usan particiones fijas creadas al arrancar.",
+        "c": "Que el SO divide automáticamente el programa en páginas de tamaño fijo y las intercambia con el disco.",
+        "d": "Que el programador divide un programa grande en secciones que se cargan y descargan con llamadas al sistema."
+      },
+      "respuesta": "d",
+      "explicacion": "Eran eficaces pero no eficientes: exigían conocer a fondo el programa."
+    },
+    {
+      "pregunta": "La segmentación pura:",
+      "opciones": {
+        "a": "Divide el programa en partes lógicas de tamaño variable (código, datos, pila) y facilita compartirlas.",
+        "b": "Divide el programa en unidades de tamaño fijo que se intercambian entre la memoria principal y el disco.",
+        "c": "Elimina la necesidad de memoria secundaria al cargar todo el programa en la memoria principal.",
+        "d": "Solo se usa en sistemas monousuario."
+      },
+      "respuesta": "a",
+      "explicacion": "La mayoría de SO modernos combinan segmentación y paginación."
+    },
+    {
+      "pregunta": "El algoritmo de reemplazo de páginas que sustituye la página que se usó hace más tiempo es:",
+      "opciones": {
+        "a": "FIFO.",
+        "b": "LFU.",
+        "c": "LRU.",
+        "d": "NRU."
+      },
+      "respuesta": "c",
+      "explicacion": "FIFO: la que entró primero; LFU: la que menos veces se ha usado; NRU: no referenciada en el ciclo anterior."
+    },
+    {
+      "pregunta": "La técnica de spooling se utiliza para:",
+      "opciones": {
+        "a": "Encolar trabajos, como los de impresión o correo, en un área intermedia.",
+        "b": "Planificar los procesos por quantum en una cola circular de listos.",
+        "c": "Dividir la memoria en páginas.",
+        "d": "Transferir datos de un periférico a la memoria sin intervención de la CPU."
+      },
+      "respuesta": "a",
+      "explicacion": "Forma parte del software de E/S para usuarios."
+    },
+    {
+      "pregunta": "El método de acceso a ficheros directo permite:",
+      "opciones": {
+        "a": "Solo recorrer los registros uno a uno desde el principio del fichero.",
+        "b": "Ir a cualquier sector o registro de inmediato con llamadas como seek.",
+        "c": "Acceder a los registros solo en orden inverso desde el final del fichero.",
+        "d": "Acceder únicamente mediante cintas."
+      },
+      "respuesta": "b",
+      "explicacion": "El secuencial recorre los registros uno a uno; es el más lento."
+    },
+    {
+      "pregunta": "Un sistema operativo monousuario y multitarea es aquel que:",
+      "opciones": {
+        "a": "Solo gestiona un procesador y una tarea, aunque admite varias sesiones de usuario.",
+        "b": "Atiende a varios usuarios a la vez, pero solo permite ejecutar una tarea por usuario.",
+        "c": "Funciona únicamente en red.",
+        "d": "Atiende a un solo usuario a la vez, pero le permite hacer varias tareas simultáneas."
+      },
+      "respuesta": "d",
+      "explicacion": "Usuarios y tareas son criterios de clasificación independientes."
+    },
+    {
+      "pregunta": "En la estructura monolítica de un sistema operativo:",
+      "opciones": {
+        "a": "Un hipervisor ofrece a cada SO invitado una copia del hardware.",
+        "b": "El SO es un único programa de rutinas entrelazadas que se llaman entre sí, muy acopladas.",
+        "c": "El SO se divide en capas con interfaces bien definidas, de modo que cada una usa la inferior.",
+        "d": "El núcleo es mínimo y los servicios del sistema se ejecutan como procesos en espacio de usuario."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo último describe un microkernel."
+    },
+    {
+      "pregunta": "En Android, el entorno de ejecución actual, con compilación anticipada (AOT), es:",
+      "opciones": {
+        "a": "JVM de Oracle con compilación JIT.",
+        "b": "Mono, el entorno .NET multiplataforma de Xamarin.",
+        "c": "V8, el motor JavaScript de Google.",
+        "d": "ART (Android Runtime), que sustituyó a Dalvik."
+      },
+      "respuesta": "d",
+      "explicacion": "Las aplicaciones se distribuyen en APK y se publican en formato AAB."
+    },
+    {
+      "pregunta": "La licencia del espacio de usuario de Android (AOSP) es:",
+      "opciones": {
+        "a": "APSL de Apple.",
+        "b": "Apache 2.0, y las modificaciones del kernel, GPL v2.",
+        "c": "Propietaria de Google, salvo el kernel, que es GPL v2.",
+        "d": "GPL v3 en todo el sistema, incluido el kernel Linux."
+      },
+      "respuesta": "b",
+      "explicacion": "APSL es la Apple Public Source License de las partes abiertas de iOS."
+    },
+    {
+      "pregunta": "La versión 9 de Android se denominó:",
+      "opciones": {
+        "a": "Pie.",
+        "b": "Marshmallow.",
+        "c": "Oreo.",
+        "d": "Nougat."
+      },
+      "respuesta": "a",
+      "explicacion": "6 Marshmallow, 7 Nougat, 8 Oreo, 9 Pie; desde la 10 no hay nombre público."
+    },
+    {
+      "pregunta": "El equivalente en iOS al rooteo en Android se denomina:",
+      "opciones": {
+        "a": "VoiceOver.",
+        "b": "Tethering.",
+        "c": "Sideloading OTA.",
+        "d": "Jailbreak."
+      },
+      "respuesta": "d",
+      "explicacion": "Tethering es compartir la conexión; VoiceOver, la función de accesibilidad."
+    },
+    {
+      "pregunta": "Linux fue creado en 1991 por Linus Torvalds, inspirándose en:",
+      "opciones": {
+        "a": "MS-DOS, de Microsoft.",
+        "b": "OS/2, de IBM y Microsoft.",
+        "c": "VM/370, de IBM.",
+        "d": "Minix, de Andrew Tanenbaum."
+      },
+      "respuesta": "d",
+      "explicacion": "Es un clon de Unix libre bajo licencia GPL."
+    },
+    {
+      "pregunta": "En Unix, los procesos iniciales son:",
+      "opciones": {
+        "a": "init (PID 0), swapper (PID 1) y cron (PID 2).",
+        "b": "systemd (PID 0), init (PID 1) y bash (PID 2).",
+        "c": "kernel (PID 1), shell (PID 2) y login (PID 3) del primer usuario.",
+        "d": "Swapper (PID 0), init (PID 1) y page daemon (PID 2)."
+      },
+      "respuesta": "d",
+      "explicacion": "init es el padre de todos los procesos de usuario."
+    },
+    {
+      "pregunta": "El directorio /proc de Linux:",
+      "opciones": {
+        "a": "Contiene los programas opcionales de terceros instalados fuera de la distribución.",
+        "b": "Almacena los ficheros temporales.",
+        "c": "Contiene los núcleos del sistema y los ficheros del gestor de arranque GRUB.",
+        "d": "Es un pseudosistema de archivos en memoria con información del sistema y de los procesos."
+      },
+      "respuesta": "d",
+      "explicacion": "/opt: opcionales; /tmp: temporales; /boot: arranque."
+    },
+    {
+      "pregunta": "El fichero /etc/fstab contiene:",
+      "opciones": {
+        "a": "Los usuarios con privilegios de sudo.",
+        "b": "Los sistemas de archivos que se montan al arrancar.",
+        "c": "La lista dinámica de los sistemas de archivos montados en este momento.",
+        "d": "Los servidores DNS."
+      },
+      "respuesta": "b",
+      "explicacion": "La lista dinámica es /etc/mtab; los DNS, /etc/resolv.conf; sudo, /etc/sudoers."
+    },
+    {
+      "pregunta": "Un enlace duro (hard link) en Unix:",
+      "opciones": {
+        "a": "Comparte el i-nodo del original y solo puede crearse en el mismo sistema de ficheros.",
+        "b": "Tiene su propio i-nodo y guarda la ruta del fichero original, como un acceso directo.",
+        "c": "Puede apuntar a directorios y a ficheros situados en particiones o discos distintos.",
+        "d": "Queda roto si se borra el original."
+      },
+      "respuesta": "a",
+      "explicacion": "Esas características son propias del enlace simbólico (ln -s)."
+    },
+    {
+      "pregunta": "El comando chmod 4755 programa activa:",
+      "opciones": {
+        "a": "El bit setgid, para que el programa se ejecute con los permisos del grupo del fichero.",
+        "b": "El bit setuid, para que el programa se ejecute con los permisos de su propietario.",
+        "c": "El sticky bit, para que solo el propietario pueda borrar el programa.",
+        "d": "Permisos totales para todos."
+      },
+      "respuesta": "b",
+      "explicacion": "Dígito inicial: 4 = SUID, 2 = SGID, 1 = sticky."
+    },
+    {
+      "pregunta": "El comando renice permite:",
+      "opciones": {
+        "a": "Cambiar la prioridad de un proceso que ya está en ejecución.",
+        "b": "Iniciar un proceso con una prioridad determinada.",
+        "c": "Enviar la señal SIGKILL a un proceso en ejecución.",
+        "d": "Ejecutar un proceso que continúe tras cerrar la sesión."
+      },
+      "respuesta": "a",
+      "explicacion": "nice inicia con prioridad (de −20, máxima, a 19, mínima); kill −9 envía SIGKILL; nohup mantiene el proceso."
+    },
+    {
+      "pregunta": "La opción -v del comando grep:",
+      "opciones": {
+        "a": "Cuenta las líneas que coinciden.",
+        "b": "Muestra las líneas que NO coinciden con el patrón.",
+        "c": "Muestra solo los nombres de los ficheros que coinciden.",
+        "d": "Ignora la distinción entre mayúsculas y minúsculas."
+      },
+      "respuesta": "b",
+      "explicacion": "-i ignora mayúsculas; -c cuenta; -l muestra los nombres de fichero."
+    },
+    {
+      "pregunta": "El shell Korn (ksh):",
+      "opciones": {
+        "a": "Tiene una sintaxis parecida a la de C y no admite la definición de funciones.",
+        "b": "Es el shell por defecto de macOS desde la versión Catalina, sustituyendo a bash.",
+        "c": "Es un superconjunto del shell Bourne que añade historia, edición y alias.",
+        "d": "Es el shell estándar de GNU en Linux."
+      },
+      "respuesta": "c",
+      "explicacion": "C shell: sintaxis tipo C; Bash: GNU; zsh: macOS desde Catalina."
+    },
+    {
+      "pregunta": "En Windows NT, el controlador principal de dominio (PDC):",
+      "opciones": {
+        "a": "Contiene la SAM y hay exactamente uno por dominio.",
+        "b": "Solo existe desde Windows 2000.",
+        "c": "Es opcional.",
+        "d": "Puede haber varios por dominio y se sincronizan cada 5 minutos."
+      },
+      "respuesta": "a",
+      "explicacion": "Los BDC (de reserva) son opcionales y se sincronizan con el PDC. Desde 2000 todos son DC (multimaestro)."
+    },
+    {
+      "pregunta": "El servicio de directorio Active Directory, desde Windows 2000, está basado en:",
+      "opciones": {
+        "a": "SNMP.",
+        "b": "NFS.",
+        "c": "LDAP, y requiere DNS dinámico.",
+        "d": "NetBIOS y WINS exclusivamente."
+      },
+      "respuesta": "c",
+      "explicacion": "Se configuraba con DCPROMO."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 3 BIV - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "El puerto estándar de SMTP para la comunicación entre servidores de correo es:",
+      "opciones": {
+        "a": "587.",
+        "b": "25.",
+        "c": "110.",
+        "d": "465."
+      },
+      "respuesta": "b",
+      "explicacion": "587: envío desde el cliente; 465: SMTP sobre SSL/TLS; 110: POP3."
+    },
+    {
+      "pregunta": "El puerto 587 de SMTP, formalizado en la RFC 6409, se usa para:",
+      "opciones": {
+        "a": "El envío (presentación) del correo desde el cliente al servidor (MSA).",
+        "b": "La recepción con POP3.",
+        "c": "La comunicación entre servidores de correo (MTA a MTA) sin autenticar.",
+        "d": "El acceso a los buzones con IMAP sobre TLS implícito desde el cliente."
+      },
+      "respuesta": "a",
+      "explicacion": "El puerto 465 se recuperó con la RFC 8314."
+    },
+    {
+      "pregunta": "Los puertos de POP3 y POP3S son, respectivamente:",
+      "opciones": {
+        "a": "25 y 465.",
+        "b": "110 y 995.",
+        "c": "109 y 1109.",
+        "d": "143 y 993."
+      },
+      "respuesta": "b",
+      "explicacion": "IMAP: 143 y 993."
+    },
+    {
+      "pregunta": "En una sesión ESMTP, el cliente abre la sesión con el comando:",
+      "opciones": {
+        "a": "HELO.",
+        "b": "LHLO.",
+        "c": "EHLO.",
+        "d": "HELLO."
+      },
+      "respuesta": "c",
+      "explicacion": "HELO es el de SMTP básico; LHLO, el de LMTP."
+    },
+    {
+      "pregunta": "El orden correcto de los comandos de una transacción SMTP es:",
+      "opciones": {
+        "a": "HELO/EHLO → MAIL FROM → RCPT TO → DATA → «.» → QUIT.",
+        "b": "HELO → DATA → MAIL FROM → RCPT TO → QUIT.",
+        "c": "HELO/EHLO → RCPT TO → MAIL FROM → DATA → «.» → QUIT.",
+        "d": "MAIL FROM → HELO/EHLO → RCPT TO → DATA → «.» → QUIT."
+      },
+      "respuesta": "a",
+      "explicacion": "DATA termina con una línea que solo contiene un punto."
+    },
+    {
+      "pregunta": "El código de respuesta SMTP 354 significa:",
+      "opciones": {
+        "a": "Que el servicio está listo y acepta el saludo HELO del cliente.",
+        "b": "Que el servidor está listo para recibir el cuerpo del mensaje.",
+        "c": "Que el buzón no está disponible.",
+        "d": "Que la acción solicitada se ha completado de forma correcta."
+      },
+      "respuesta": "b",
+      "explicacion": "220: servicio listo; 250: OK; 550: buzón no disponible."
+    },
+    {
+      "pregunta": "En SMTP, los códigos de respuesta que empiezan por 4 indican:",
+      "opciones": {
+        "a": "Una respuesta intermedia positiva, que espera más datos del cliente.",
+        "b": "Una finalización positiva.",
+        "c": "Un error permanente, por lo que no se debe volver a intentar.",
+        "d": "Una respuesta negativa transitoria, por lo que se puede reintentar."
+      },
+      "respuesta": "d",
+      "explicacion": "Los 5xx son errores permanentes."
+    },
+    {
+      "pregunta": "El protocolo LMTP (RFC 2033) se utiliza cuando:",
+      "opciones": {
+        "a": "Se envía correo entre servidores de distintos dominios de Internet por el puerto 25.",
+        "b": "Se cifra el correo con PGP.",
+        "c": "Se descargan los mensajes del buzón con un cliente, como alternativa a POP3 e IMAP.",
+        "d": "El receptor no tiene cola de correo, por ejemplo si un MTA actúa también como MDA."
+      },
+      "respuesta": "d",
+      "explicacion": "Usa LHLO en lugar de HELO."
+    },
+    {
+      "pregunta": "En la arquitectura del correo en Internet, el MUA es:",
+      "opciones": {
+        "a": "El agente que recibe el correo desde el cliente.",
+        "b": "El cliente de correo, que envía con SMTP y recibe con POP3 o IMAP.",
+        "c": "El agente que entrega el mensaje en el buzón del usuario local.",
+        "d": "El servidor de correo que encamina los mensajes entre dominios."
+      },
+      "respuesta": "b",
+      "explicacion": "MTA: servidor; MDA: entrega local; MSA: recepción del correo saliente."
+    },
+    {
+      "pregunta": "El registro DNS que indica el servidor de correo de un dominio de destino es:",
+      "opciones": {
+        "a": "PTR.",
+        "b": "A.",
+        "c": "MX.",
+        "d": "CNAME."
+      },
+      "respuesta": "c",
+      "explicacion": "El MTA lo consulta para entregar el mensaje."
+    },
+    {
+      "pregunta": "X.400 es un estándar de correo de:",
+      "opciones": {
+        "a": "La ITU-T, dentro del modelo OSI, con direcciones X.500.",
+        "b": "Microsoft.",
+        "c": "El IETF, para la pila TCP/IP, con direcciones RFC 822.",
+        "d": "El W3C, para la web, con direcciones basadas en URI."
+      },
+      "respuesta": "a",
+      "explicacion": "No resistió la competencia de SMTP."
+    },
+    {
+      "pregunta": "En X.400, el protocolo P3 se utiliza entre:",
+      "opciones": {
+        "a": "El UA y el repositorio de mensajes (MS).",
+        "b": "Dos MTA.",
+        "c": "Dos dominios de administración.",
+        "d": "El agente de usuario (UA) y el MTA."
+      },
+      "respuesta": "d",
+      "explicacion": "P1: MTA-MTA; P7: UA-MS."
+    },
+    {
+      "pregunta": "En POP3, el comando DELE:",
+      "opciones": {
+        "a": "Descarga el mensaje y lo elimina del servidor tras confirmar que ha llegado completo.",
+        "b": "Lista los mensajes.",
+        "c": "Solo marca el mensaje, que se borra realmente al hacer QUIT (estado de actualización).",
+        "d": "Borra el mensaje del servidor inmediatamente, sin esperar a que termine la sesión."
+      },
+      "respuesta": "c",
+      "explicacion": "Estados: autenticación → transacción → actualización."
+    },
+    {
+      "pregunta": "Una diferencia entre POP3 e IMAP4 es que:",
+      "opciones": {
+        "a": "IMAP4 mantiene los mensajes en el servidor, con carpetas y varios dispositivos; POP3 los descarga.",
+        "b": "POP3 sincroniza en tiempo real.",
+        "c": "IMAP4 es más simple que POP3 y solo permite descargar los mensajes a un único dispositivo.",
+        "d": "POP3 mantiene los mensajes en el servidor, con carpetas y varios dispositivos; IMAP4 los descarga."
+      },
+      "respuesta": "a",
+      "explicacion": "IMAP4 ofrece una vista dinámica del buzón."
+    },
+    {
+      "pregunta": "El tipo MIME multipart se utiliza para:",
+      "opciones": {
+        "a": "Datos binarios de aplicación, como un fichero PDF.",
+        "b": "Texto plano exclusivamente.",
+        "c": "Mensajes con varias partes de datos independientes.",
+        "d": "Encapsular un mensaje existente dentro de otro."
+      },
+      "respuesta": "c",
+      "explicacion": "message encapsula mensajes; application, datos de aplicación."
+    },
+    {
+      "pregunta": "SPF (Sender Policy Framework) permite:",
+      "opciones": {
+        "a": "Establecer una política sobre los fallos de autenticación con informes.",
+        "b": "Cifrar el contenido del mensaje.",
+        "c": "Publicar en un registro DNS TXT qué servidores o IP pueden enviar correo de un dominio.",
+        "d": "Firmar digitalmente cada mensaje saliente con una clave privada asociada al dominio."
+      },
+      "respuesta": "c",
+      "explicacion": "DKIM firma; DMARC fija la política."
+    },
+    {
+      "pregunta": "DKIM se basa en:",
+      "opciones": {
+        "a": "Una lista de IP autorizadas a enviar correo, publicada en un registro DNS de tipo TXT.",
+        "b": "Una lista negra de servidores de spam consultada por DNS antes de aceptar cada mensaje.",
+        "c": "Un canal TLS obligatorio.",
+        "d": "Una firma digital del dominio en cada mensaje, verificada con la clave pública del DNS."
+      },
+      "respuesta": "d",
+      "explicacion": "Está definido en la RFC 6376."
+    },
+    {
+      "pregunta": "DMARC está definido en la RFC:",
+      "opciones": {
+        "a": "7489.",
+        "b": "6376.",
+        "c": "8461.",
+        "d": "5321."
+      },
+      "respuesta": "a",
+      "explicacion": "6376: DKIM; 8461: MTA-STS; 5321: SMTP."
+    },
+    {
+      "pregunta": "STARTTLS, en el correo electrónico, consiste en que:",
+      "opciones": {
+        "a": "Se usa siempre el puerto 465 con TLS implícito desde el inicio de la conexión.",
+        "b": "El servidor anuncia que admite TLS y el cliente convierte la conexión en cifrada.",
+        "c": "Se consulta una lista negra.",
+        "d": "Se firma y cifra cada mensaje con PGP antes de enviarlo por el puerto 25."
+      },
+      "respuesta": "b",
+      "explicacion": "MTA-STS obliga a usar canales seguros."
+    },
+    {
+      "pregunta": "PGP es un criptosistema:",
+      "opciones": {
+        "a": "Híbrido (simétrico y asimétrico) que protege confidencialidad y autenticidad.",
+        "b": "Sin cifrado.",
+        "c": "Exclusivamente simétrico, con una contraseña compartida entre emisor y receptor.",
+        "d": "Exclusivamente asimétrico, que cifra todo el mensaje con la clave pública."
+      },
+      "respuesta": "a",
+      "explicacion": "Cifra con una clave de sesión simétrica, que se cifra con la clave pública."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes es un servidor de correo y no un cliente?",
+      "opciones": {
+        "a": "Postfix.",
+        "b": "Mozilla Thunderbird.",
+        "c": "Microsoft Outlook.",
+        "d": "Apple Mail."
+      },
+      "respuesta": "a",
+      "explicacion": "Otros servidores: Sendmail, Exim, Exchange, Zimbra."
+    },
+    {
+      "pregunta": "El protocolo propietario de Microsoft entre Outlook y Exchange es:",
+      "opciones": {
+        "a": "X.400.",
+        "b": "LMTP.",
+        "c": "IMAP.",
+        "d": "MAPI."
+      },
+      "respuesta": "d",
+      "explicacion": "Lo recoge la clave del tema."
+    },
+    {
+      "pregunta": "Un contenedor se basa en una virtualización a nivel de:",
+      "opciones": {
+        "a": "Aplicación web.",
+        "b": "Red, con VLAN y redes definidas por software.",
+        "c": "Sistema operativo, compartiendo el kernel del anfitrión.",
+        "d": "Hardware, con un hipervisor de tipo 1 o de tipo 2 entre medias."
+      },
+      "respuesta": "c",
+      "explicacion": "Por eso es más ligero que una máquina virtual."
+    },
+    {
+      "pregunta": "La OCI (Open Container Initiative), creada en 2015 bajo la Linux Foundation, define especificaciones de:",
+      "opciones": {
+        "a": "Runtime, imagen y distribución de contenedores.",
+        "b": "Hipervisores de tipo 1 y formatos de disco virtual.",
+        "c": "Seguridad del correo.",
+        "d": "Orquestación de pods, servicios y redes en clústeres."
+      },
+      "respuesta": "a",
+      "explicacion": "Busca la interoperabilidad entre herramientas."
+    },
+    {
+      "pregunta": "Docker lo creó en 2013:",
+      "opciones": {
+        "a": "Red Hat, como parte de la plataforma OpenShift.",
+        "b": "Solomon Hykes, como proyecto interno de dotCloud.",
+        "c": "HashiCorp, como Nomad.",
+        "d": "Google, como evolución de su sistema interno Borg."
+      },
+      "respuesta": "b",
+      "explicacion": "Tiene licencia Apache 2.0."
+    },
+    {
+      "pregunta": "Docker Compose permite:",
+      "opciones": {
+        "a": "Orquestar clústeres de Kubernetes con varios nodos y un único archivo YAML.",
+        "b": "Definir y ejecutar aplicaciones multicontenedor con un archivo YAML.",
+        "c": "Construir una imagen a partir de un Dockerfile y subirla al registro.",
+        "d": "Almacenar imágenes en un registro."
+      },
+      "respuesta": "b",
+      "explicacion": "La imagen se construye con docker build."
+    },
+    {
+      "pregunta": "El comando docker exec sirve para:",
+      "opciones": {
+        "a": "Eliminar una imagen.",
+        "b": "Ejecutar un comando dentro de un contenedor en ejecución.",
+        "c": "Construir una imagen a partir del Dockerfile del directorio.",
+        "d": "Crear un contenedor a partir de una imagen sin iniciarlo."
+      },
+      "respuesta": "b",
+      "explicacion": "docker create crea; docker rmi elimina imágenes; docker build construye."
+    },
+    {
+      "pregunta": "En Kubernetes, la unidad más pequeña que se despliega es:",
+      "opciones": {
+        "a": "El clúster.",
+        "b": "El deployment: un conjunto de réplicas con su estrategia de despliegue.",
+        "c": "El pod: uno o más contenedores con red y almacenamiento compartidos.",
+        "d": "El nodo: una máquina física o virtual con su kubelet y su runtime."
+      },
+      "respuesta": "c",
+      "explicacion": "Los contenedores de un pod se programan juntos."
+    },
+    {
+      "pregunta": "En Kubernetes, etcd es:",
+      "opciones": {
+        "a": "El proxy de red.",
+        "b": "El agente de cada nodo, que comprueba que los contenedores funcionan.",
+        "c": "El planificador que decide en qué nodo se ejecuta cada pod nuevo.",
+        "d": "Un almacén clave-valor distribuido con toda la información del clúster."
+      },
+      "respuesta": "d",
+      "explicacion": "kubelet es el agente; kube-scheduler, el planificador; kube-proxy, la red."
+    },
+    {
+      "pregunta": "En la integración de microservicios, se prefiere la coreografía frente a la orquestación porque:",
+      "opciones": {
+        "a": "Obliga a compartir una única base de datos, lo que simplifica la consistencia de los datos.",
+        "b": "Requiere un director central que guíe el proceso, lo que facilita controlar cada paso.",
+        "c": "Impide el despliegue independiente.",
+        "d": "Cada servicio sabe cómo actuar sin un coordinador central, lo que reduce el acoplamiento."
+      },
+      "respuesta": "d",
+      "explicacion": "En la orquestación, un software dirige el proceso como un director de orquesta."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 7 BIV - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Las cuatro primitivas de servicio del modelo OSI son:",
+      "opciones": {
+        "a": "Open, read, write, seek y close (como ficheros).",
+        "b": "Request, indication, response y confirm.",
+        "c": "Listen, connect, send, receive y disconnect.",
+        "d": "Get, set, trap y report."
+      },
+      "respuesta": "b",
+      "explicacion": "Request solicita; indication avisa al otro extremo; response responde; confirm confirma al solicitante."
+    },
+    {
+      "pregunta": "La diferencia entre servicio y protocolo es que:",
+      "opciones": {
+        "a": "El servicio define el formato de los paquetes y el protocolo, las primitivas que una capa ofrece a la capa superior.",
+        "b": "Son sinónimos.",
+        "c": "El servicio es la interfaz entre capas adyacentes; el protocolo, la comunicación entre entidades pares de distintas máquinas.",
+        "d": "El protocolo es la interfaz entre capas adyacentes; el servicio, la comunicación entre entidades pares de distintas máquinas."
+      },
+      "respuesta": "c",
+      "explicacion": "Una capa puede cambiar de protocolo sin cambiar el servicio."
+    },
+    {
+      "pregunta": "El servicio orientado a conexión se modela sobre:",
+      "opciones": {
+        "a": "El sistema telefónico: se establece la conexión, se usa y se libera.",
+        "b": "El sistema postal: cada carta lleva la dirección completa y viaja sola.",
+        "c": "La radiodifusión: el emisor envía a todos sin establecer conexión.",
+        "d": "El telegrama."
+      },
+      "respuesta": "a",
+      "explicacion": "El servicio sin conexión se modela sobre el sistema postal."
+    },
+    {
+      "pregunta": "En el modelo OSI, la primera capa extremo a extremo es la de:",
+      "opciones": {
+        "a": "Enlace de datos.",
+        "b": "Red.",
+        "c": "Transporte.",
+        "d": "Sesión (diálogo)."
+      },
+      "respuesta": "c",
+      "explicacion": "Las capas inferiores dialogan con sus vecinos inmediatos."
+    },
+    {
+      "pregunta": "La capa OSI que se ocupa de la sintaxis y la semántica de la información, el cifrado y la compresión es la de:",
+      "opciones": {
+        "a": "Sesión.",
+        "b": "Presentación.",
+        "c": "Aplicación.",
+        "d": "Transporte (extremo a extremo)."
+      },
+      "respuesta": "b",
+      "explicacion": "La de sesión controla el diálogo, los tokens y la sincronización."
+    },
+    {
+      "pregunta": "El modelo TCP/IP tiene las capas:",
+      "opciones": {
+        "a": "Enlace, interred, transporte y aplicación.",
+        "b": "Física, red y aplicación.",
+        "c": "Red, transporte y sesión.",
+        "d": "Física, enlace, red, transporte, sesión, presentación y aplicación."
+      },
+      "respuesta": "a",
+      "explicacion": "No tiene capas de sesión ni de presentación."
+    },
+    {
+      "pregunta": "Respecto a la conexión, el modelo TCP/IP:",
+      "opciones": {
+        "a": "Solo ofrece servicio orientado a conexión en la de transporte.",
+        "b": "Solo ofrece servicio orientado a conexión en todas sus capas, igual que el modelo OSI.",
+        "c": "Solo ofrece servicio sin conexión en la capa de red y ambos en la de transporte.",
+        "d": "Ofrece ambos tipos de servicio en la capa de red y solo con conexión en la de transporte."
+      },
+      "respuesta": "c",
+      "explicacion": "En OSI ocurre al revés."
+    },
+    {
+      "pregunta": "El campo IHL de la cabecera IPv4 expresa la longitud de la cabecera en:",
+      "opciones": {
+        "a": "Bits, con valores entre 160 y 480.",
+        "b": "Bloques de 8 bytes, entre 1 y 8.",
+        "c": "Bytes, con valores entre 20 y 60.",
+        "d": "Palabras de 32 bits, entre 5 y 15."
+      },
+      "respuesta": "d",
+      "explicacion": "Por eso la cabecera mide entre 20 y 60 bytes."
+    },
+    {
+      "pregunta": "La suma de verificación de la cabecera IPv4:",
+      "opciones": {
+        "a": "Cubre solo la cabecera y no se recalcula nunca, aunque cambie el TTL en cada salto.",
+        "b": "Solo existe en IPv6.",
+        "c": "Cubre la cabecera y los datos y se calcula una sola vez en el origen del paquete.",
+        "d": "Cubre solo la cabecera y se recalcula en cada salto porque cambia el TTL."
+      },
+      "respuesta": "d",
+      "explicacion": "IPv6 eliminó este campo."
+    },
+    {
+      "pregunta": "En el campo Protocolo de la cabecera IPv4, el valor 6 corresponde a:",
+      "opciones": {
+        "a": "IGMP.",
+        "b": "TCP.",
+        "c": "ICMP.",
+        "d": "UDP."
+      },
+      "respuesta": "b",
+      "explicacion": "1 es ICMP; 2, IGMP; 17, UDP."
+    },
+    {
+      "pregunta": "El desplazamiento de un fragmento IPv4 se expresa en unidades de:",
+      "opciones": {
+        "a": "8 bytes.",
+        "b": "32 bits.",
+        "c": "1500 bytes.",
+        "d": "1 byte."
+      },
+      "respuesta": "a",
+      "explicacion": "El campo tiene 13 bits."
+    },
+    {
+      "pregunta": "La dirección 172.20.5.1 es:",
+      "opciones": {
+        "a": "Privada, de clase B.",
+        "b": "De multicast.",
+        "c": "Privada, de clase A.",
+        "d": "Pública, de clase B."
+      },
+      "respuesta": "a",
+      "explicacion": "El rango privado de clase B va de 172.16.0.0 a 172.31.255.255."
+    },
+    {
+      "pregunta": "El primer byte de una dirección de clase C está en el rango:",
+      "opciones": {
+        "a": "0 a 127.",
+        "b": "128 a 191.",
+        "c": "224 a 239.",
+        "d": "192 a 223."
+      },
+      "respuesta": "d",
+      "explicacion": "224 a 239 es la clase D, de multicast."
+    },
+    {
+      "pregunta": "Una subred /27 tiene:",
+      "opciones": {
+        "a": "14 hosts utilizables.",
+        "b": "32 hosts utilizables.",
+        "c": "30 hosts utilizables.",
+        "d": "62 hosts utilizables."
+      },
+      "respuesta": "c",
+      "explicacion": "2^5 − 2 = 30."
+    },
+    {
+      "pregunta": "La dirección de difusión de la subred 192.168.10.64/26 es:",
+      "opciones": {
+        "a": "192.168.10.95.",
+        "b": "192.168.10.127.",
+        "c": "192.168.10.128.",
+        "d": "192.168.10.255."
+      },
+      "respuesta": "b",
+      "explicacion": "Una /26 tiene bloques de 64 direcciones: de .64 a .127."
+    },
+    {
+      "pregunta": "El campo de la cabecera IPv6 que equivale al TTL de IPv4 es:",
+      "opciones": {
+        "a": "Límite de saltos.",
+        "b": "Siguiente cabecera.",
+        "c": "Clase de tráfico.",
+        "d": "Etiqueta de flujo."
+      },
+      "respuesta": "a",
+      "explicacion": "Siguiente cabecera equivale al campo Protocolo."
+    },
+    {
+      "pregunta": "La cabecera fija de IPv6 mide:",
+      "opciones": {
+        "a": "60 bytes.",
+        "b": "20 bytes.",
+        "c": "40 bytes.",
+        "d": "128 bytes."
+      },
+      "respuesta": "c",
+      "explicacion": "Las opciones van en cabeceras de extensión."
+    },
+    {
+      "pregunta": "En IPv6, la fragmentación:",
+      "opciones": {
+        "a": "La hacen todos los routers según la MTU de cada enlace.",
+        "b": "No existe.",
+        "c": "Solo la hace el destino, al reensamblar los paquetes.",
+        "d": "Solo la hace el origen, nunca los routers intermedios."
+      },
+      "respuesta": "d",
+      "explicacion": "La MTU mínima de IPv6 es de 1280 bytes."
+    },
+    {
+      "pregunta": "El prefijo de las direcciones IPv6 de enlace local es:",
+      "opciones": {
+        "a": "FEC0::/10.",
+        "b": "FE80::/10.",
+        "c": "FF00::/8.",
+        "d": "2000::/3."
+      },
+      "respuesta": "b",
+      "explicacion": "FF00::/8 es multicast; 2000::/3, global; FEC0::/10, sitio local."
+    },
+    {
+      "pregunta": "En IPv6, el broadcast:",
+      "opciones": {
+        "a": "No existe; lo sustituye el multicast.",
+        "b": "Se usa con el prefijo FF00::/8 para toda la red.",
+        "c": "Se usa para ARP.",
+        "d": "Es obligatorio para la autoconfiguración de hosts."
+      },
+      "respuesta": "a",
+      "explicacion": "FF02::1 llega a todos los nodos del enlace."
+    },
+    {
+      "pregunta": "ARP sirve para:",
+      "opciones": {
+        "a": "Gestionar los grupos multicast.",
+        "b": "Asignar direcciones IP dinámicamente a los equipos.",
+        "c": "Obtener la dirección MAC a partir de la dirección IP.",
+        "d": "Obtener la dirección IP a partir de la dirección MAC."
+      },
+      "respuesta": "c",
+      "explicacion": "RARP resuelve el problema inverso."
+    },
+    {
+      "pregunta": "El comando traceroute se basa en el mensaje ICMP:",
+      "opciones": {
+        "a": "Destination unreachable (tipo 3).",
+        "b": "Redirect (tipo 5).",
+        "c": "Echo request (tipo 8).",
+        "d": "Time exceeded (tipo 11)."
+      },
+      "respuesta": "d",
+      "explicacion": "Envía paquetes con TTL crecientes."
+    },
+    {
+      "pregunta": "DHCP utiliza los puertos:",
+      "opciones": {
+        "a": "UDP 53 en el servidor y UDP 54 en el cliente.",
+        "b": "TCP 67 en el servidor y TCP 68 en el cliente.",
+        "c": "TCP 80 en el servidor y TCP 8080 en el cliente.",
+        "d": "UDP 67 en el servidor y UDP 68 en el cliente."
+      },
+      "respuesta": "d",
+      "explicacion": "Son los mismos que BOOTP."
+    },
+    {
+      "pregunta": "RIP es un protocolo de encaminamiento:",
+      "opciones": {
+        "a": "De vector distancia, cuya métrica son los saltos.",
+        "b": "Exterior entre sistemas autónomos.",
+        "c": "Propietario de Cisco, cuya métrica es compuesta.",
+        "d": "De estado de enlace, cuya métrica es el coste."
+      },
+      "respuesta": "a",
+      "explicacion": "OSPF e IS-IS son de estado de enlace."
+    },
+    {
+      "pregunta": "OSPF se transporta:",
+      "opciones": {
+        "a": "Sobre TCP con el puerto 179, igual que hace BGP-4.",
+        "b": "Directamente sobre IP con el número de protocolo 89.",
+        "c": "Sobre UDP con el puerto 161, como SNMP.",
+        "d": "Sobre UDP con el puerto 520, igual que hace RIP v2."
+      },
+      "respuesta": "b",
+      "explicacion": "RIP usa UDP 520 y BGP, TCP 179."
+    },
+    {
+      "pregunta": "BGP es un protocolo:",
+      "opciones": {
+        "a": "Propietario de Cisco.",
+        "b": "Exterior, de vector de caminos (path vector), sobre TCP 179.",
+        "c": "Exterior, de vector distancia, sobre UDP 520 con métrica de saltos.",
+        "d": "Interior, de estado de enlace, directamente sobre IP (protocolo 89)."
+      },
+      "respuesta": "b",
+      "explicacion": "Tiene en cuenta criterios políticos y administrativos."
+    },
+    {
+      "pregunta": "El NAT más usado, en el que muchas direcciones locales salen por una sola IP global multiplexando por puertos, es:",
+      "opciones": {
+        "a": "NAPT o PAT.",
+        "b": "NAT estático.",
+        "c": "NAT64.",
+        "d": "NAT dinámico."
+      },
+      "respuesta": "a",
+      "explicacion": "El NAT estático es 1:1 y el dinámico usa un pool."
+    },
+    {
+      "pregunta": "El rango de los puertos bien conocidos es:",
+      "opciones": {
+        "a": "1024 a 49151.",
+        "b": "0 a 255.",
+        "c": "49152 a 65535.",
+        "d": "0 a 1023."
+      },
+      "respuesta": "d",
+      "explicacion": "Los registrados van de 1024 a 49151."
+    },
+    {
+      "pregunta": "La cabecera UDP mide:",
+      "opciones": {
+        "a": "4 bytes.",
+        "b": "20 bytes.",
+        "c": "8 bytes.",
+        "d": "40 bytes."
+      },
+      "respuesta": "c",
+      "explicacion": "La cabecera TCP mide 20 bytes como mínimo."
+    },
+    {
+      "pregunta": "SIP se caracteriza por:",
+      "opciones": {
+        "a": "Usar un Gatekeeper central para el control de admisión de las llamadas.",
+        "b": "Ser del IETF, con codificación ASCII y negociación de capacidades con SDP.",
+        "c": "Usar H.245.",
+        "d": "Ser de la ITU-T, con codificación binaria ASN.1 y negociación con H.245."
+      },
+      "respuesta": "b",
+      "explicacion": "H.323 es de la ITU-T, binario, con Gatekeeper y H.245."
+    }
+  ]
+}

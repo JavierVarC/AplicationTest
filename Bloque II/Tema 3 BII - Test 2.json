@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 3 BII - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "Una estructura de datos se caracteriza por:",
+      "opciones": {
+        "a": "Ser siempre de tamaño fijo y almacenarse en posiciones contiguas de memoria.",
+        "b": "Su organización (relaciones entre componentes) y las operaciones definidas.",
+        "c": "Almacenar solo datos numéricos.",
+        "d": "No admitir operaciones de inserción ni de borrado una vez creada en memoria."
+      },
+      "respuesta": "b",
+      "explicacion": "Las operaciones se pueden expresar mediante reglas formales."
+    },
+    {
+      "pregunta": "En las estructuras enlazadas:",
+      "opciones": {
+        "a": "Los datos no tienen por qué estar contiguos y se relacionan con punteros.",
+        "b": "El tamaño se fija antes de la ejecución.",
+        "c": "Un dato se localiza calculando su posición relativa al inicio de la estructura en memoria.",
+        "d": "Los datos ocupan siempre áreas adyacentes de memoria."
+      },
+      "respuesta": "a",
+      "explicacion": "En las contiguas, el dato se localiza calculando su posición."
+    },
+    {
+      "pregunta": "El TAD mapa (diccionario o array asociativo):",
+      "opciones": {
+        "a": "Solo admite claves numéricas consecutivas, como un array, y se implementa con listas enlazadas.",
+        "b": "Almacena los elementos con política LIFO y se implementa con un vector de tamaño fijo y acceso O(n).",
+        "c": "Almacena pares clave → valor y suele implementarse con tablas hash, con acceso medio O(1).",
+        "d": "Es una estructura lineal estática."
+      },
+      "respuesta": "c",
+      "explicacion": "También puede implementarse con árboles equilibrados."
+    },
+    {
+      "pregunta": "En una lista enlazada simple, cada nodo contiene:",
+      "opciones": {
+        "a": "Solo la dirección del primer nodo y un contador de elementos.",
+        "b": "Únicamente un índice numérico.",
+        "c": "Su información y un puntero al nodo siguiente.",
+        "d": "Punteros a todos los demás nodos de la lista enlazada."
+      },
+      "respuesta": "c",
+      "explicacion": "Los nodos no tienen que estar contiguos en memoria."
+    },
+    {
+      "pregunta": "La cola es una estructura en la que:",
+      "opciones": {
+        "a": "El acceso es directo por índice.",
+        "b": "Se puede insertar y eliminar por ambos extremos indistintamente.",
+        "c": "Los elementos entran y salen por el mismo extremo, la cima (LIFO).",
+        "d": "Los elementos entran por el final y salen por el frente (FIFO)."
+      },
+      "respuesta": "d",
+      "explicacion": "Ejemplos de uso: colas de impresión y planificación."
+    },
+    {
+      "pregunta": "Se encolan A, B y C en una cola vacía; después se desencola un elemento, se encola D y se desencola otro elemento. ¿Qué elemento queda en el frente?",
+      "opciones": {
+        "a": "A.",
+        "b": "C.",
+        "c": "D.",
+        "d": "B."
+      },
+      "respuesta": "b",
+      "explicacion": "Salen A y B, por orden de llegada; quedan C y D."
+    },
+    {
+      "pregunta": "Una aplicación típica de la pila es:",
+      "opciones": {
+        "a": "La gestión de las llamadas a funciones y la evaluación de expresiones.",
+        "b": "La planificación de procesos por orden de llegada.",
+        "c": "La cola de impresión de una oficina con varios usuarios.",
+        "d": "El recorrido en anchura de un grafo desde un vértice origen."
+      },
+      "respuesta": "a",
+      "explicacion": "Las colas se usan en impresión, planificación y BFS."
+    },
+    {
+      "pregunta": "En una cola de prioridad:",
+      "opciones": {
+        "a": "Solo se inserta por el final y se elimina por los dos extremos, según la prioridad.",
+        "b": "El último elemento está unido al primero.",
+        "c": "El último elemento en entrar es el primero en salir, sin tener en cuenta la prioridad.",
+        "d": "Se atiende según la prioridad y, a igual prioridad, por orden de llegada."
+      },
+      "respuesta": "d",
+      "explicacion": "Puede implementarse con un campo de prioridad o con una cola por prioridad."
+    },
+    {
+      "pregunta": "Un nodo de un árbol que no es ni raíz ni hoja se denomina:",
+      "opciones": {
+        "a": "Nodo interior.",
+        "b": "Nodo hermano.",
+        "c": "Nodo centinela.",
+        "d": "Nodo terminal."
+      },
+      "respuesta": "a",
+      "explicacion": "Hoja o terminal: sin hijos."
+    },
+    {
+      "pregunta": "Un árbol binario es aquel en el que:",
+      "opciones": {
+        "a": "Solo hay dos niveles.",
+        "b": "Los nodos se almacenan en código binario.",
+        "c": "Cada nodo tiene como máximo dos hijos.",
+        "d": "Cada nodo tiene exactamente dos hijos."
+      },
+      "respuesta": "c",
+      "explicacion": "Los hijos se distinguen como izquierdo y derecho."
+    },
+    {
+      "pregunta": "Dado el árbol binario de búsqueda con raíz 50, cuyo hijo izquierdo es 30 (con hijos 20 y 40) y cuyo hijo derecho es 70 (con hijos 60 y 80), su recorrido en postorden es:",
+      "opciones": {
+        "a": "20, 40, 30, 60, 80, 70, 50.",
+        "b": "80, 60, 70, 40, 20, 30, 50.",
+        "c": "50, 30, 20, 40, 70, 60, 80.",
+        "d": "20, 30, 40, 50, 60, 70, 80."
+      },
+      "respuesta": "a",
+      "explicacion": "En postorden la raíz es siempre el último elemento."
+    },
+    {
+      "pregunta": "En el árbol de expresión de (a + b) * c, el recorrido en preorden es:",
+      "opciones": {
+        "a": "* + a b c.",
+        "b": "+ * a b c.",
+        "c": "a + b * c.",
+        "d": "a b + c *."
+      },
+      "respuesta": "a",
+      "explicacion": "Preorden = notación prefija: la raíz (*) primero."
+    },
+    {
+      "pregunta": "El recorrido en anchura (por niveles) de un árbol utiliza como estructura auxiliar:",
+      "opciones": {
+        "a": "Una tabla hash.",
+        "b": "Una cola.",
+        "c": "Una pila.",
+        "d": "Un array estático de dos dimensiones."
+      },
+      "respuesta": "b",
+      "explicacion": "El recorrido en profundidad se apoya en la recursividad o en una pila."
+    },
+    {
+      "pregunta": "Un grafo bipartito es aquel en el que:",
+      "opciones": {
+        "a": "Todos los vértices tienen el mismo grado y se pueden dividir en dos grupos.",
+        "b": "Los vértices forman dos grupos y las aristas solo unen vértices de grupos distintos.",
+        "c": "Se puede dibujar sin cruces de aristas.",
+        "d": "Hay arista entre todos los pares de vértices, divididos en dos grupos iguales."
+      },
+      "respuesta": "b",
+      "explicacion": "Plano: sin cruces (teorema de Kuratowski)."
+    },
+    {
+      "pregunta": "Un grafo plano es el que:",
+      "opciones": {
+        "a": "Tiene todas las aristas con el mismo peso.",
+        "b": "Se puede dibujar sin que se crucen sus aristas.",
+        "c": "Carece de ciclos y de aristas paralelas.",
+        "d": "Tiene aristas con más de dos extremos o vértices."
+      },
+      "respuesta": "b",
+      "explicacion": "Las aristas con más de dos extremos son propias de los hipergrafos."
+    },
+    {
+      "pregunta": "La valencia o grado de un vértice de un grafo es:",
+      "opciones": {
+        "a": "La distancia desde él hasta el vértice más lejano.",
+        "b": "El número de caminos que pasan por él.",
+        "c": "El peso de la arista más larga que llega a él.",
+        "d": "El número de aristas que confluyen en él."
+      },
+      "respuesta": "d",
+      "explicacion": "La distancia mayor entre pares de vértices es el diámetro."
+    },
+    {
+      "pregunta": "Un grafo completo con 6 vértices tiene:",
+      "opciones": {
+        "a": "15 aristas.",
+        "b": "6 aristas.",
+        "c": "36 aristas.",
+        "d": "30 aristas."
+      },
+      "respuesta": "a",
+      "explicacion": "n(n − 1)/2 = 6·5/2 = 15."
+    },
+    {
+      "pregunta": "Una característica deseable (no obligatoria) de un algoritmo es:",
+      "opciones": {
+        "a": "La precisión: indicar sin ambigüedad el orden de cada paso.",
+        "b": "El determinismo: dar el mismo resultado con los mismos datos.",
+        "c": "La finitud: terminar tras un número finito de pasos.",
+        "d": "La eficiencia: consumir pocos recursos de tiempo, memoria y procesadores."
+      },
+      "respuesta": "d",
+      "explicacion": "La generalidad también es deseable; finitud, precisión y determinismo son obligatorias."
+    },
+    {
+      "pregunta": "Dos bucles anidados que recorren cada uno de 1 a n tienen una complejidad:",
+      "opciones": {
+        "a": "O(2n).",
+        "b": "O(n²).",
+        "c": "O(n log n).",
+        "d": "O(n)."
+      },
+      "respuesta": "b",
+      "explicacion": "También es O(n²) si el bucle interno va hasta i: n(n + 1)/2."
+    },
+    {
+      "pregunta": "Una limitación del análisis de complejidad con la notación O es que:",
+      "opciones": {
+        "a": "No sirve para pocos datos, porque supone que n es grande, e ignora las constantes.",
+        "b": "Requiere ejecutar el algoritmo en un ordenador concreto para medir el tiempo empleado.",
+        "c": "Solo sirve para algoritmos recursivos y no para los iterativos con bucles anidados.",
+        "d": "No permite comparar algoritmos de ordenación."
+      },
+      "respuesta": "a",
+      "explicacion": "También supone memoria infinita."
+    },
+    {
+      "pregunta": "Con un conjunto ordenado de un millón de elementos, la búsqueda binaria necesita en el peor caso aproximadamente:",
+      "opciones": {
+        "a": "500.000 comparaciones.",
+        "b": "1.000 comparaciones.",
+        "c": "20 comparaciones.",
+        "d": "1.000.000 de comparaciones."
+      },
+      "respuesta": "c",
+      "explicacion": "2²⁰ ≈ 1.048.576; la secuencial necesitaría hasta un millón."
+    },
+    {
+      "pregunta": "El algoritmo de ordenación por inserción es especialmente eficiente cuando:",
+      "opciones": {
+        "a": "Los datos están en orden inverso, porque cada inserción se hace al principio.",
+        "b": "Los datos están almacenados en una tabla hash.",
+        "c": "Hay muchos elementos completamente aleatorios y sin claves repetidas.",
+        "d": "Los datos están casi ordenados, porque su comportamiento se acerca a lineal."
+      },
+      "respuesta": "d",
+      "explicacion": "Inserta cada elemento en su sitio dentro de la parte ya ordenada, como al ordenar cartas."
+    },
+    {
+      "pregunta": "El algoritmo de ordenación de la burbuja:",
+      "opciones": {
+        "a": "Elige un elemento pivote y particiona el vector en menores y mayores, ordenando cada parte de forma recursiva.",
+        "b": "Compara pares adyacentes e intercambia los desordenados, de modo que en cada pasada el mayor llega al final.",
+        "c": "Construye un montículo y extrae el máximo.",
+        "d": "Divide el vector en dos mitades, las ordena de forma recursiva y después las mezcla en un vector auxiliar."
+      },
+      "respuesta": "b",
+      "explicacion": "En su versión mejorada se detiene si una pasada no hace intercambios: O(n) si ya está ordenado."
+    },
+    {
+      "pregunta": "Mergesort se basa en la técnica de:",
+      "opciones": {
+        "a": "Programación dinámica: guarda los resultados parciales en una tabla.",
+        "b": "Algoritmo voraz.",
+        "c": "Divide y vencerás: divide en dos mitades, las ordena y las mezcla.",
+        "d": "Vuelta atrás (backtracking): prueba combinaciones y retrocede."
+      },
+      "respuesta": "c",
+      "explicacion": "La mezcla es O(n) con un array auxiliar."
+    },
+    {
+      "pregunta": "Un algoritmo de ordenación es estable cuando:",
+      "opciones": {
+        "a": "Siempre tiene la misma complejidad en todos los casos.",
+        "b": "No usa recursividad y se implementa con bucles anidados.",
+        "c": "Conserva el orden relativo de los elementos con clave igual.",
+        "d": "No usa memoria extra además del propio vector a ordenar."
+      },
+      "respuesta": "c",
+      "explicacion": "Mergesort, inserción y burbuja son estables; quicksort, selección y heapsort no."
+    },
+    {
+      "pregunta": "Según el temario, en la organización de ficheros, el clúster es:",
+      "opciones": {
+        "a": "La división física de tamaño fijo del disco, mínima direccionable por la controladora.",
+        "b": "Un fragmento de fichero formado por varios bloques contiguos del mismo tamaño en el disco.",
+        "c": "Una división lógica de tamaño variable definida por el usuario.",
+        "d": "La unidad mínima asignable a un fichero, formada por un número fijo de sectores contiguos."
+      },
+      "respuesta": "d",
+      "explicacion": "Sector: división física mínima; extent: varios clústeres contiguos; bloque: división lógica."
+    },
+    {
+      "pregunta": "En un fichero desordenado (montón):",
+      "opciones": {
+        "a": "La inserción exige hacer hueco para mantener el orden por la clave.",
+        "b": "El acceso por clave es directo mediante una función hash sobre el campo.",
+        "c": "La búsqueda es binaria por el campo de ordenación.",
+        "d": "La inserción al final es muy eficiente, pero la búsqueda es lineal."
+      },
+      "respuesta": "d",
+      "explicacion": "Se suele usar con caminos de acceso adicionales (índices)."
+    },
+    {
+      "pregunta": "Los formatos ofimáticos abiertos ODF y OOXML se corresponden, respectivamente, con:",
+      "opciones": {
+        "a": "Dos formatos propietarios de Microsoft para documentos de Office.",
+        "b": "OpenDocument, de OASIS, y Office Open XML, ISO/IEC 29500.",
+        "c": "Dos formatos de imagen vectorial del W3C basados en XML.",
+        "d": "Dos formatos de compresión de audio."
+      },
+      "respuesta": "b",
+      "explicacion": "El formato vectorial del W3C es SVG."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes formatos de audio comprime sin pérdida?",
+      "opciones": {
+        "a": "OGG Vorbis.",
+        "b": "WMA estándar.",
+        "c": "FLAC.",
+        "d": "MP3."
+      },
+      "respuesta": "c",
+      "explicacion": "MP3 y Vorbis comprimen con pérdida; WAV va sin comprimir."
+    },
+    {
+      "pregunta": "Los sistemas de ficheros que utilizan la técnica copy-on-write (COW), que permite instantáneas baratas, incluyen:",
+      "opciones": {
+        "a": "ZFS, Btrfs, APFS y ReFS.",
+        "b": "FAT16, FAT32 y exFAT.",
+        "c": "ISO 9660, UDF y NTFS.",
+        "d": "ext2, ext3 y HPFS."
+      },
+      "respuesta": "a",
+      "explicacion": "COW escribe la nueva versión en otro lugar y actualiza los punteros."
+    }
+  ]
+}

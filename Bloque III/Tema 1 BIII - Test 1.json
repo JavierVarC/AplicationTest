@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 1 BIII - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "La arquitectura ANSI/X3/SPARC define tres niveles de abstracción en una base de datos:",
+      "opciones": {
+        "a": "Usuario, aplicación y sistema.",
+        "b": "Externo, conceptual e interno.",
+        "c": "Presentación, negocio y datos.",
+        "d": "Físico, lógico y de red."
+      },
+      "respuesta": "b",
+      "explicacion": "Informe provisional de 1975; el grupo se creó en 1972."
+    },
+    {
+      "pregunta": "En la arquitectura ANSI/SPARC, el nivel más cercano al almacenamiento físico, que describe cómo se almacenan los datos en el soporte, es el:",
+      "opciones": {
+        "a": "Interno.",
+        "b": "Lógico de usuario.",
+        "c": "Externo.",
+        "d": "Conceptual."
+      },
+      "respuesta": "a",
+      "explicacion": "Incluye índices, estructuras de almacenamiento y caminos de acceso."
+    },
+    {
+      "pregunta": "Según el temario, en la arquitectura ANSI/SPARC, el único que trabaja a nivel conceptual es:",
+      "opciones": {
+        "a": "El operador del sistema.",
+        "b": "El usuario final.",
+        "c": "El programador de aplicaciones.",
+        "d": "El administrador."
+      },
+      "respuesta": "d",
+      "explicacion": "Los usuarios trabajan a nivel externo con subconjuntos de la estructura conceptual."
+    },
+    {
+      "pregunta": "Habrá tantos esquemas externos (subesquemas) como:",
+      "opciones": {
+        "a": "Esquemas internos.",
+        "b": "Tablas de la base de datos.",
+        "c": "Tipos de usuarios.",
+        "d": "Discos físicos."
+      },
+      "respuesta": "c",
+      "explicacion": "Un usuario puede acceder a varios esquemas externos y uno puede ser compartido."
+    },
+    {
+      "pregunta": "El modelo Entidad/Relación lo propuso Peter Chen en el año:",
+      "opciones": {
+        "a": "1984.",
+        "b": "1970.",
+        "c": "1976.",
+        "d": "1972."
+      },
+      "respuesta": "c",
+      "explicacion": "Codd propuso el modelo relacional en 1970 y sus reglas en 1984."
+    },
+    {
+      "pregunta": "En el modelo E/R, una entidad débil:",
+      "opciones": {
+        "a": "Tiene existencia propia y atributos clave propios, pero participa siempre de forma obligatoria en sus relaciones.",
+        "b": "Depende en existencia de una entidad regular, no tiene clave propia y se representa con dos rectángulos concéntricos.",
+        "c": "Se representa con un rombo doble y depende en identificación de una relación, no de otra entidad.",
+        "d": "Es la que tiene menos atributos."
+      },
+      "respuesta": "b",
+      "explicacion": "La entidad fuerte se representa con un rectángulo simple."
+    },
+    {
+      "pregunta": "En el modelo E/R, el grado de una relación es:",
+      "opciones": {
+        "a": "El número de tuplas de la relación.",
+        "b": "El número de entidades que participan en ella.",
+        "c": "La cardinalidad máxima de la entidad que participa.",
+        "d": "El número de atributos propios de la relación."
+      },
+      "respuesta": "b",
+      "explicacion": "En el modelo relacional, en cambio, el grado de una tabla es su número de columnas."
+    },
+    {
+      "pregunta": "Una clave candidata es:",
+      "opciones": {
+        "a": "Un atributo que referencia la clave primaria de otra tabla.",
+        "b": "Cualquier conjunto de atributos que distingue las entidades, aunque tenga atributos innecesarios.",
+        "c": "Una superclave que no contiene ningún subconjunto que también sea superclave.",
+        "d": "La clave elegida por el diseñador."
+      },
+      "respuesta": "c",
+      "explicacion": "Toda candidata es superclave, pero no toda superclave es candidata."
+    },
+    {
+      "pregunta": "Respecto a la clave foránea, es correcto que:",
+      "opciones": {
+        "a": "Puede repetirse y ser nula, y garantiza la integridad referencial.",
+        "b": "Debe ser siempre la clave primaria de su propia tabla y de la tabla referenciada.",
+        "c": "No puede repetirse ni ser nula, igual que la clave primaria.",
+        "d": "Solo puede haber una por tabla."
+      },
+      "respuesta": "a",
+      "explicacion": "La clave primaria es la que no admite nulos ni repetidos."
+    },
+    {
+      "pregunta": "Un atributo multivalorado, como el teléfono de una persona con varios números, se representa en el diagrama E/R con:",
+      "opciones": {
+        "a": "Un óvalo subrayado.",
+        "b": "Un rombo doble.",
+        "c": "Un doble óvalo.",
+        "d": "Dos rectángulos concéntricos."
+      },
+      "respuesta": "c",
+      "explicacion": "El identificador aparece subrayado."
+    },
+    {
+      "pregunta": "En el modelo E/R, la relación entre un empleado y un departamento en la que cada empleado pertenece a un solo departamento y un departamento tiene varios empleados es de tipo:",
+      "opciones": {
+        "a": "1:1.",
+        "b": "N:M.",
+        "c": "1:N.",
+        "d": "0:1."
+      },
+      "respuesta": "c",
+      "explicacion": "La cardinalidad máxima o tipo de correspondencia puede ser 1:1, 1:N o N:M."
+    },
+    {
+      "pregunta": "En una jerarquía del E/R extendido, la letra «d» dentro del triángulo indica que la jerarquía es:",
+      "opciones": {
+        "a": "Unión por categorías de varias superentidades distintas.",
+        "b": "Con solapamiento: un elemento puede estar en varias subentidades.",
+        "c": "Total.",
+        "d": "Disjunta: cada elemento está como mucho en una subentidad."
+      },
+      "respuesta": "d",
+      "explicacion": "O o círculo: solapada; U: unión por categorías; doble línea: total."
+    },
+    {
+      "pregunta": "Una jerarquía es total cuando:",
+      "opciones": {
+        "a": "Cada elemento está en exactamente dos subentidades.",
+        "b": "Puede haber elementos de la superentidad que no estén en ninguna subentidad.",
+        "c": "La superentidad no tiene atributos.",
+        "d": "Cada elemento de la superentidad está en al menos una subentidad."
+      },
+      "respuesta": "d",
+      "explicacion": "Se representa con doble línea entre el supertipo y el triángulo."
+    },
+    {
+      "pregunta": "En una generalización del E/R extendido, los atributos comunes a las subentidades:",
+      "opciones": {
+        "a": "Se eliminan del modelo.",
+        "b": "Suben a la superentidad.",
+        "c": "Se duplican en cada subentidad.",
+        "d": "Pasan a una relación N:M."
+      },
+      "respuesta": "b",
+      "explicacion": "Los atributos individuales se quedan en las subentidades."
+    },
+    {
+      "pregunta": "Según el temario, la dependencia en identificación:",
+      "opciones": {
+        "a": "No guarda relación con la dependencia en existencia.",
+        "b": "Implica siempre dependencia en existencia, pero no al revés.",
+        "c": "Solo se da entre entidades fuertes.",
+        "d": "Es más débil que la dependencia en existencia y no la implica."
+      },
+      "respuesta": "b",
+      "explicacion": "Ejemplo: LÍNEA_PEDIDO se identifica por (NumPedido + NumLínea)."
+    },
+    {
+      "pregunta": "En las reglas de paso del E/R al modelo relacional, una relación N:M:",
+      "opciones": {
+        "a": "Se transforma siempre en una tabla nueva, cuya clave une los identificadores de las entidades.",
+        "b": "Se transforma en un atributo multivalorado de la entidad con mayor número de ocurrencias.",
+        "c": "No se transforma: desaparece.",
+        "d": "Se transforma propagando la clave del lado N al lado M como clave ajena, sin crear tabla nueva."
+      },
+      "respuesta": "a",
+      "explicacion": "Si la relación tiene atributos, pasan a ser columnas de la nueva tabla."
+    },
+    {
+      "pregunta": "En las reglas de paso, una relación 1:N:",
+      "opciones": {
+        "a": "No crea tabla nueva: la clave del lado 1 se propaga como clave ajena al lado N.",
+        "b": "Se propaga la clave del lado N al lado 1 como clave ajena, sin crear tabla nueva.",
+        "c": "Genera siempre una tabla nueva, cuya clave es la concatenación de ambos identificadores.",
+        "d": "Se fusionan ambas entidades en una sola tabla."
+      },
+      "respuesta": "a",
+      "explicacion": "La 1:1 es un caso particular de la 1:N."
+    },
+    {
+      "pregunta": "En el modelo relacional, la intensión de una relación es:",
+      "opciones": {
+        "a": "El conjunto de tuplas en un momento dado.",
+        "b": "La unión de todos los dominios.",
+        "c": "Su esquema, la parte invariante.",
+        "d": "El número de tuplas."
+      },
+      "respuesta": "c",
+      "explicacion": "La extensión es el conjunto de tuplas (parte variable)."
+    },
+    {
+      "pregunta": "En la lógica trivaluada de SQL, el resultado de TRUE OR NULL es:",
+      "opciones": {
+        "a": "Error de ejecución.",
+        "b": "NULL.",
+        "c": "FALSE.",
+        "d": "TRUE."
+      },
+      "respuesta": "d",
+      "explicacion": "TRUE OR cualquier cosa = TRUE; FALSE AND cualquier cosa = FALSE."
+    },
+    {
+      "pregunta": "La restricción de dominio del modelo relacional establece que:",
+      "opciones": {
+        "a": "Los valores de los atributos deben ser atómicos.",
+        "b": "La clave primaria no puede ser nula.",
+        "c": "No puede haber tuplas repetidas.",
+        "d": "Las claves foráneas deben referir a tuplas existentes."
+      },
+      "respuesta": "a",
+      "explicacion": "No puede haber tuplas repetidas: restricción de clave; PK no nula: identidad de la entidad; FK válida: integridad referencial."
+    },
+    {
+      "pregunta": "Según el temario, para considerarse relacional, un gestor debe cumplir al menos:",
+      "opciones": {
+        "a": "Las 13 reglas de Codd.",
+        "b": "10 de las reglas de Codd.",
+        "c": "3 de las reglas de Codd.",
+        "d": "6 de las reglas de Codd."
+      },
+      "respuesta": "d",
+      "explicacion": "Las reglas, publicadas en 1984, van de la 0 a la 12."
+    },
+    {
+      "pregunta": "La regla 2 de Codd (del acceso garantizado) establece que todo dato es accesible mediante:",
+      "opciones": {
+        "a": "Un índice obligatorio.",
+        "b": "El nombre de la tabla, el de la columna y el valor de la clave primaria.",
+        "c": "Un lenguaje de bajo nivel que recorre la tabla fila a fila.",
+        "d": "Un puntero físico a su posición en el disco y el nombre de la tabla."
+      },
+      "respuesta": "b",
+      "explicacion": "La regla 1 establece que toda la información se representa como valores en tablas."
+    },
+    {
+      "pregunta": "La regla 12 de Codd (de la no subversión) establece que:",
+      "opciones": {
+        "a": "Toda la información se representa en tablas.",
+        "b": "El SGBD debe actualizar todas las vistas que sean teóricamente actualizables, incluidas las de varias tablas.",
+        "c": "Las consultas deben funcionar igual en bases de datos distribuidas que en una base de datos centralizada.",
+        "d": "Si hay un lenguaje de bajo nivel, no puede usarse para saltarse las reglas de integridad de los de alto nivel."
+      },
+      "respuesta": "d",
+      "explicacion": "La regla 6 trata de las vistas y la 11, de la independencia de distribución."
+    },
+    {
+      "pregunta": "La normalización es:",
+      "opciones": {
+        "a": "Un proceso, posterior al diseño, que organiza atributos y tablas para minimizar la redundancia eliminando dependencias.",
+        "b": "Un método de indexación de tablas.",
+        "c": "Un proceso para aumentar la redundancia de las tablas con el fin de mejorar el rendimiento de las consultas.",
+        "d": "Una técnica de diseño conceptual que sustituye al modelo E/R y define las entidades y sus relaciones."
+      },
+      "respuesta": "a",
+      "explicacion": "Aumentar la redundancia por rendimiento sería desnormalizar."
+    },
+    {
+      "pregunta": "Según Métrica v3, una base de datos relacional se considera suficientemente normalizada si cumple hasta la:",
+      "opciones": {
+        "a": "Quinta forma normal (5FN).",
+        "b": "Forma normal de Boyce-Codd (FNBC).",
+        "c": "Tercera forma normal (3FN).",
+        "d": "Primera forma normal (1FN)."
+      },
+      "respuesta": "c",
+      "explicacion": "Lo afirma el propio temario."
+    },
+    {
+      "pregunta": "Una tabla está en 1FN si:",
+      "opciones": {
+        "a": "Todos los atributos no principales dependen de forma completa de la clave primaria.",
+        "b": "No tiene grupos repetitivos: cada atributo de una tupla tiene un solo valor.",
+        "c": "Todos los atributos determinantes son claves candidatas de la tabla.",
+        "d": "No hay dependencias transitivas."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo demás describe 2FN, 3FN y FNBC."
+    },
+    {
+      "pregunta": "Una tabla en 1FN cuya clave primaria es simple (de un solo atributo):",
+      "opciones": {
+        "a": "Está automáticamente en 3FN, porque no caben dependencias transitivas.",
+        "b": "No puede estar nunca en 2FN.",
+        "c": "Está automáticamente en FNBC, porque solo tiene un determinante.",
+        "d": "Está automáticamente en 2FN, porque no caben dependencias parciales."
+      },
+      "respuesta": "d",
+      "explicacion": "Las dependencias parciales solo son posibles con claves compuestas."
+    },
+    {
+      "pregunta": "Una tabla está en FNBC si está en 3FN y además:",
+      "opciones": {
+        "a": "No tiene valores nulos en ningún atributo no principal.",
+        "b": "Todos los atributos determinantes son claves candidatas.",
+        "c": "No puede descomponerse sin pérdida de información.",
+        "d": "No tiene dependencias multivaluadas no triviales."
+      },
+      "respuesta": "b",
+      "explicacion": "La 4FN trata las dependencias multivaluadas."
+    },
+    {
+      "pregunta": "En el álgebra relacional, ¿cuál de las siguientes NO es una de las seis operaciones fundamentales?",
+      "opciones": {
+        "a": "La intersección (∩).",
+        "b": "La selección (σ).",
+        "c": "La proyección (Π).",
+        "d": "El renombramiento (ρ)."
+      },
+      "respuesta": "a",
+      "explicacion": "Fundamentales: σ, Π, ∪, −, × y ρ. Intersección, join y división son derivadas."
+    },
+    {
+      "pregunta": "Para poder aplicar la unión o la diferencia en el álgebra relacional, las relaciones deben ser compatibles, es decir:",
+      "opciones": {
+        "a": "Tener el mismo número de atributos y dominios iguales en los atributos i-ésimos.",
+        "b": "Pertenecer a la misma base de datos física y tener la misma clave primaria.",
+        "c": "Tener el mismo número de tuplas y los mismos nombres de atributos.",
+        "d": "Tener la misma clave primaria."
+      },
+      "respuesta": "a",
+      "explicacion": "Lo mismo se exige para la intersección."
+    }
+  ]
+}

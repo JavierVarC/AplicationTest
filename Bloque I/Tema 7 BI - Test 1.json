@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 7 BI - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "El Reglamento (UE) 2016/679 (RGPD):",
+      "opciones": {
+        "a": "Es de 27 de abril de 2016 y es aplicable desde el 7 de diciembre de 2018.",
+        "b": "Es de 27 de abril de 2016 y es aplicable desde el 25 de mayo de 2018.",
+        "c": "Es de 5 de diciembre de 2018 y es aplicable desde su publicación.",
+        "d": "Es de 25 de mayo de 2016 y es aplicable desde el 27 de abril de 2018."
+      },
+      "respuesta": "b",
+      "explicacion": "RGPD: 27-4-2016; entró en vigor a los 20 días (25-5-2016) y es aplicable desde el 25-5-2018. La LOPDGDD es de 5-12-2018 y entró en vigor el 7-12-2018."
+    },
+    {
+      "pregunta": "La Ley Orgánica 3/2018, de 5 de diciembre (LOPDGDD), se estructura en:",
+      "opciones": {
+        "a": "97 artículos distribuidos en 10 títulos.",
+        "b": "97 artículos distribuidos en 11 títulos.",
+        "c": "79 artículos distribuidos en 10 títulos.",
+        "d": "99 artículos distribuidos en 11 capítulos."
+      },
+      "respuesta": "a",
+      "explicacion": "LOPDGDD: 97 artículos y 10 títulos (el X, arts. 79-97, regula los derechos digitales). El RGPD tiene 99 artículos y 11 capítulos."
+    },
+    {
+      "pregunta": "Según el artículo 4 del RGPD, son datos personales:",
+      "opciones": {
+        "a": "Toda información sobre una persona física identificada o identificable.",
+        "b": "Toda información contenida en un fichero automatizado.",
+        "c": "Toda información sobre una persona física o jurídica identificada.",
+        "d": "Solo la información que permite identificar directamente a una persona, como el nombre o el DNI."
+      },
+      "respuesta": "a",
+      "explicacion": "Incluye los datos que permiten identificar indirectamente mediante un identificador, como un identificador en línea (IP, MAC). Las personas jurídicas no están protegidas."
+    },
+    {
+      "pregunta": "Según el RGPD, el tratamiento de datos personales de manera que ya no puedan atribuirse a un interesado sin utilizar información adicional, que figura por separado y sujeta a medidas técnicas y organizativas, se denomina:",
+      "opciones": {
+        "a": "Bloqueo.",
+        "b": "Limitación del tratamiento.",
+        "c": "Seudonimización.",
+        "d": "Anonimización."
+      },
+      "respuesta": "c",
+      "explicacion": "Los datos seudonimizados siguen siendo personales; los anonimizados dejan de serlo."
+    },
+    {
+      "pregunta": "Según el RGPD, el responsable del tratamiento es quien:",
+      "opciones": {
+        "a": "Recibe la comunicación de los datos personales.",
+        "b": "Trata datos personales por cuenta de otro, siguiendo sus instrucciones documentadas.",
+        "c": "Solo o junto con otros, determina los fines y medios del tratamiento.",
+        "d": "Supervisa el cumplimiento del RGPD en la organización y asesora al encargado."
+      },
+      "respuesta": "c",
+      "explicacion": "El encargado trata por cuenta del responsable; el DPD supervisa; el destinatario recibe la comunicación."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es uno de los principios relativos al tratamiento del artículo 5.1 del RGPD?",
+      "opciones": {
+        "a": "Integridad y confidencialidad.",
+        "b": "Principio de calidad del servicio.",
+        "c": "Limitación del plazo de conservación.",
+        "d": "Minimización de datos."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 5.1: licitud, lealtad y transparencia; limitación de la finalidad; minimización; exactitud; limitación del plazo de conservación; integridad y confidencialidad. Y el 5.2: responsabilidad proactiva."
+    },
+    {
+      "pregunta": "El principio de responsabilidad proactiva del artículo 5.2 del RGPD significa que el responsable:",
+      "opciones": {
+        "a": "Será responsable del cumplimiento de los principios y capaz de demostrarlo.",
+        "b": "Debe inscribir sus ficheros en el registro de la autoridad de control.",
+        "c": "Responde solidariamente con el encargado de todas las infracciones.",
+        "d": "Debe obtener siempre el consentimiento expreso e informado del interesado afectado."
+      },
+      "respuesta": "a",
+      "explicacion": "Accountability: cumplir y poder demostrarlo. El RGPD suprimió la inscripción de ficheros."
+    },
+    {
+      "pregunta": "Según el artículo 6 del RGPD, el interés legítimo del responsable como base de licitud:",
+      "opciones": {
+        "a": "Es la única base de licitud aplicable a los tratamientos de las Administraciones Públicas.",
+        "b": "Solo puede invocarse con el consentimiento expreso del interesado.",
+        "c": "No se aplica a los tratamientos de las autoridades públicas en el ejercicio de sus funciones.",
+        "d": "Prevalece siempre sobre los derechos e intereses del interesado, sin necesidad de ponderación."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 6.1.f in fine. Las Administraciones se basan normalmente en la obligación legal o en la misión de interés público."
+    },
+    {
+      "pregunta": "Según el artículo 7 de la LOPDGDD, el tratamiento de los datos personales de un menor de edad únicamente podrá fundarse en su consentimiento cuando:",
+      "opciones": {
+        "a": "Sea mayor de dieciséis años.",
+        "b": "Sea mayor de trece años.",
+        "c": "Haya cumplido doce años y lo autorice el Ministerio Fiscal.",
+        "d": "Sea mayor de catorce años."
+      },
+      "respuesta": "d",
+      "explicacion": "España fijó la edad en 14 años (el RGPD permite entre 13 y 16). Por debajo, consienten los titulares de la patria potestad o tutela."
+    },
+    {
+      "pregunta": "Según el artículo 12 del RGPD, el responsable debe responder a la solicitud de ejercicio de un derecho:",
+      "opciones": {
+        "a": "En el plazo de diez días hábiles, prorrogable por otros diez si la solicitud es compleja.",
+        "b": "Sin dilación indebida y, como máximo, en un mes, prorrogable otros dos meses si es necesario.",
+        "c": "En el plazo de un mes, prorrogable otro mes, y si no responde se entiende estimada la solicitud.",
+        "d": "En el plazo de tres meses, sin prórroga."
+      },
+      "respuesta": "b",
+      "explicacion": "Un mes + dos meses según la complejidad y el número de solicitudes; el ejercicio es gratuito."
+    },
+    {
+      "pregunta": "Según el artículo 15 del RGPD, en el derecho de acceso:",
+      "opciones": {
+        "a": "Se facilita gratis una primera copia de los datos tratados, y puede cobrarse un canon razonable por las adicionales.",
+        "b": "Solo se informa de si se tratan o no los datos, sin facilitar copia.",
+        "c": "Todas las copias de los datos objeto de tratamiento son gratuitas, con independencia de su número y de su formato.",
+        "d": "El responsable puede cobrar un canon razonable por la primera copia, siendo gratuitas las copias adicionales posteriores."
+      },
+      "respuesta": "a",
+      "explicacion": "El acceso incluye la confirmación y la información sobre fines, categorías, destinatarios, plazo de conservación, origen, etc."
+    },
+    {
+      "pregunta": "El derecho a la portabilidad de los datos (art. 20 RGPD):",
+      "opciones": {
+        "a": "Procede en todo tratamiento, incluidos los basados en una misión de interés público o en una obligación legal.",
+        "b": "Solo procede respecto de datos tratados en papel.",
+        "c": "Solo procede si el tratamiento se basa en el consentimiento o en un contrato y se hace por medios automatizados.",
+        "d": "Permite exigir la supresión inmediata de los datos en el responsable de origen una vez transmitidos al nuevo."
+      },
+      "respuesta": "c",
+      "explicacion": "No se aplica al tratamiento necesario para una misión de interés público o el ejercicio de poderes públicos."
+    },
+    {
+      "pregunta": "Frente a un tratamiento con fines de mercadotecnia directa, el derecho de oposición del interesado:",
+      "opciones": {
+        "a": "Puede rechazarse si el responsable acredita motivos legítimos imperiosos.",
+        "b": "Solo puede ejercerse en la primera comunicación comercial recibida, mediante un procedimiento gratuito.",
+        "c": "Solo procede si el interesado acredita un perjuicio económico o moral derivado del envío.",
+        "d": "Es absoluto: los datos dejarán de tratarse para esos fines, sin ponderación alguna."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 21.2-3 RGPD. Debe mencionarse explícitamente al interesado a más tardar en la primera comunicación."
+    },
+    {
+      "pregunta": "Según el artículo 22 del RGPD, ¿cuál de las siguientes es una excepción al derecho a no ser objeto de decisiones individuales automatizadas?",
+      "opciones": {
+        "a": "Que la decisión sea necesaria para celebrar o ejecutar un contrato entre el interesado y el responsable.",
+        "b": "Que la decisión no produzca efectos jurídicos superiores a 1.000 euros ni afecte de modo significativo al interesado.",
+        "c": "Que el responsable haya designado un DPD.",
+        "d": "Que la decisión la adopte una empresa de más de 250 empleados que haya designado un Delegado de Protección de Datos."
+      },
+      "respuesta": "a",
+      "explicacion": "Excepciones: contrato, autorización por Derecho o consentimiento explícito. En los casos de contrato y consentimiento, derecho a intervención humana, a expresar su punto de vista y a impugnar."
+    },
+    {
+      "pregunta": "El denominado «derecho al olvido» se corresponde, en el RGPD, con el derecho de:",
+      "opciones": {
+        "a": "Limitación del tratamiento (art. 18).",
+        "b": "Oposición (art. 21).",
+        "c": "Supresión (art. 17).",
+        "d": "Rectificación (art. 16)."
+      },
+      "respuesta": "c",
+      "explicacion": "ARSULIPO: acceso (15), rectificación (16), supresión u olvido (17), limitación (18), portabilidad (20) y oposición (21)."
+    },
+    {
+      "pregunta": "Según el artículo 25 del RGPD, la protección de datos por defecto implica que:",
+      "opciones": {
+        "a": "Se notifiquen por defecto todas las brechas de seguridad a los interesados afectados, sin excepción alguna.",
+        "b": "Se designe por defecto un DPD.",
+        "c": "Solo se traten los datos necesarios para cada fin y, por defecto, no sean accesibles a un número indeterminado de personas.",
+        "d": "Se apliquen medidas técnicas como la seudonimización desde la fase de diseño del sistema y antes de iniciar el tratamiento."
+      },
+      "respuesta": "c",
+      "explicacion": "La protección desde el diseño aplica medidas (por ejemplo, la seudonimización) al determinar los medios; la protección por defecto limita los datos tratados a lo necesario."
+    },
+    {
+      "pregunta": "Según el artículo 28 del RGPD, el encargado del tratamiento no recurrirá a otro encargado:",
+      "opciones": {
+        "a": "Sin la autorización previa por escrito, específica o general, del responsable.",
+        "b": "Sin comunicarlo previamente a la autoridad de control y al Delegado de Protección de Datos.",
+        "c": "En ningún caso.",
+        "d": "Sin el consentimiento expreso de los interesados cuyos datos se van a tratar."
+      },
+      "respuesta": "a",
+      "explicacion": "Con autorización general, debe informar de los cambios para que el responsable pueda oponerse. El encargado inicial sigue respondiendo de lo que haga el subencargado."
+    },
+    {
+      "pregunta": "Según el artículo 30.5 del RGPD, la obligación de llevar el registro de actividades de tratamiento no se aplica, como regla general, a:",
+      "opciones": {
+        "a": "Las Administraciones Públicas y sus organismos vinculados, que sustituyen el registro por el inventario público de actividades de tratamiento.",
+        "b": "Los encargados del tratamiento.",
+        "c": "Las empresas que hayan designado un Delegado de Protección de Datos, salvo que traten categorías especiales de datos o datos penales.",
+        "d": "Las organizaciones de menos de 250 empleados, salvo que el tratamiento entrañe riesgo, no sea ocasional o incluya datos especiales o penales."
+      },
+      "respuesta": "d",
+      "explicacion": "Las entidades del art. 77.1 LOPDGDD (sector público) deben además publicar un inventario de sus actividades de tratamiento."
+    },
+    {
+      "pregunta": "Según el artículo 33 del RGPD, la violación de la seguridad de los datos personales debe notificarse a la autoridad de control:",
+      "opciones": {
+        "a": "En el plazo de 24 horas desde que se produzca la violación, con independencia del riesgo que suponga para los derechos de los interesados.",
+        "b": "Sin dilación indebida y, si es posible, en 72 horas desde que se tenga constancia, salvo que sea improbable que suponga un riesgo.",
+        "c": "En el plazo de 72 horas solo si afecta a categorías especiales de datos o a menores, y en un mes en los demás casos.",
+        "d": "En el plazo de un mes desde que se tenga constancia."
+      },
+      "respuesta": "b",
+      "explicacion": "Si se notifica después de 72 horas, deben indicarse los motivos de la dilación."
+    },
+    {
+      "pregunta": "La comunicación de una brecha de seguridad a los interesados (art. 34 RGPD) NO será necesaria cuando:",
+      "opciones": {
+        "a": "Ya se haya notificado la brecha a la autoridad de control dentro del plazo de 72 horas.",
+        "b": "Los datos afectados fueran ininteligibles para personas no autorizadas, por ejemplo por cifrado.",
+        "c": "La brecha afecte a menos de cien personas y no incluya categorías especiales de datos ni datos de menores.",
+        "d": "El responsable sea una Administración Pública."
+      },
+      "respuesta": "b",
+      "explicacion": "Tampoco si se han tomado medidas que eliminan el alto riesgo; si supone un esfuerzo desproporcionado, se hace una comunicación pública."
+    },
+    {
+      "pregunta": "Según el artículo 36 del RGPD, cuando el responsable realiza una consulta previa a la autoridad de control, esta debe asesorarle por escrito en un plazo de:",
+      "opciones": {
+        "a": "Ocho semanas, prorrogable seis semanas.",
+        "b": "Tres meses, sin prórroga.",
+        "c": "Un mes, prorrogable dos meses.",
+        "d": "Seis semanas, prorrogable ocho semanas."
+      },
+      "respuesta": "a",
+      "explicacion": "Procede si la EIPD muestra un alto riesgo que el responsable no mitiga. La autoridad informa de la prórroga en el plazo de un mes."
+    },
+    {
+      "pregunta": "Según el artículo 37 del RGPD, la designación de un Delegado de Protección de Datos es obligatoria cuando el tratamiento lo lleve a cabo:",
+      "opciones": {
+        "a": "Cualquier empresa de más de 250 trabajadores que trate datos personales de sus clientes.",
+        "b": "Una autoridad u organismo público, salvo los tribunales en ejercicio de su función judicial.",
+        "c": "Cualquier responsable que realice transferencias internacionales.",
+        "d": "Cualquier responsable que trate datos de salud, aunque no lo haga a gran escala ni de forma habitual."
+      },
+      "respuesta": "b",
+      "explicacion": "También cuando las actividades principales consistan en la observación habitual y sistemática a gran escala o en el tratamiento a gran escala de categorías especiales o datos penales."
+    },
+    {
+      "pregunta": "Según el artículo 38 del RGPD y el 36 de la LOPDGDD, el Delegado de Protección de Datos:",
+      "opciones": {
+        "a": "Puede ser sancionado por la AEPD por las infracciones cometidas por el responsable del tratamiento.",
+        "b": "Depende jerárquicamente del responsable de seguridad de la información y recibe sus instrucciones.",
+        "c": "Debe tener obligatoriamente la certificación del esquema de la AEPD.",
+        "d": "No recibe instrucciones en el ejercicio de sus funciones y rinde cuentas al más alto nivel jerárquico."
+      },
+      "respuesta": "d",
+      "explicacion": "No puede ser destituido ni sancionado por desempeñar sus funciones (salvo dolo o negligencia grave) y no está sujeto al régimen sancionador; la certificación es voluntaria."
+    },
+    {
+      "pregunta": "La Agencia Española de Protección de Datos es, según el artículo 44 de la LOPDGDD:",
+      "opciones": {
+        "a": "Un organismo autónomo adscrito al Ministerio del Interior, con personalidad jurídica propia, plena capacidad de obrar y patrimonio propio.",
+        "b": "Una autoridad administrativa independiente estatal, con personalidad jurídica, que se relaciona con el Gobierno por el Ministerio de Justicia.",
+        "c": "Una agencia estatal adscrita al Ministerio para la Transformación Digital, con autonomía funcional, presupuesto propio y personalidad jurídica.",
+        "d": "Un órgano de las Cortes Generales."
+      },
+      "respuesta": "b",
+      "explicacion": "Denominación oficial: «Agencia Española de Protección de Datos, Autoridad Administrativa Independiente». Su Estatuto es el RD 389/2021."
+    },
+    {
+      "pregunta": "Según el artículo 48 de la LOPDGDD, la Presidencia y el Adjunto de la AEPD tienen un mandato de:",
+      "opciones": {
+        "a": "Cinco años, no renovable en ningún caso.",
+        "b": "Cinco años, renovable por otro período igual.",
+        "c": "Cuatro años, renovable una sola vez por otros cuatro.",
+        "d": "Seis años, no renovable."
+      },
+      "respuesta": "b",
+      "explicacion": "Se nombran por real decreto, tras ratificación por la Comisión de Justicia del Congreso por 3/5 en primera votación o mayoría absoluta en segunda."
+    },
+    {
+      "pregunta": "El Consejo Consultivo de la AEPD (art. 49 LOPDGDD):",
+      "opciones": {
+        "a": "Se reúne mensualmente y sus decisiones son vinculantes para la Presidencia de la Agencia.",
+        "b": "Elige a la Presidencia de la Agencia por mayoría de tres quintos.",
+        "c": "Dicta las resoluciones sancionadoras de la Agencia y se reúne al menos una vez al semestre.",
+        "d": "Asesora a la Presidencia, se reúne al menos cada semestre y sus decisiones no son vinculantes."
+      },
+      "respuesta": "d",
+      "explicacion": "Sus miembros los nombra el Ministro de Justicia por orden publicada en el BOE."
+    },
+    {
+      "pregunta": "Según el artículo 83.5 del RGPD, la infracción de los principios básicos del tratamiento, incluidas las condiciones del consentimiento, se sanciona con multa de hasta:",
+      "opciones": {
+        "a": "20.000.000 euros o, en una empresa, el 4 % del volumen de negocio anual global del ejercicio anterior, la de mayor cuantía.",
+        "b": "10.000.000 euros o, en una empresa, el 2 % del volumen de negocio anual global del ejercicio anterior, la de menor cuantía.",
+        "c": "600.000 euros.",
+        "d": "20.000.000 euros o, en una empresa, el 4 % del volumen de negocio en España del ejercicio anterior, la de menor cuantía."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 83.5: principios, consentimiento, derechos, transferencias y desobediencia a la autoridad (20 M€ / 4 %). Art. 83.4: obligaciones del responsable y del encargado (10 M€ / 2 %)."
+    },
+    {
+      "pregunta": "Según el artículo 78 de la LOPDGDD, las sanciones de importe igual o inferior a 40.000 euros prescriben:",
+      "opciones": {
+        "a": "A los seis meses.",
+        "b": "A los tres años.",
+        "c": "Al año.",
+        "d": "A los dos años."
+      },
+      "respuesta": "c",
+      "explicacion": "Sanciones: ≤ 40.000 € → 1 año; 40.001-300.000 € → 2 años; > 300.000 € → 3 años."
+    },
+    {
+      "pregunta": "El derecho a la desconexión digital en el ámbito laboral se regula en el artículo de la LOPDGDD:",
+      "opciones": {
+        "a": "87.",
+        "b": "93.",
+        "c": "89.",
+        "d": "88."
+      },
+      "respuesta": "d",
+      "explicacion": "87: intimidad y dispositivos digitales; 88: desconexión digital; 89: videovigilancia y grabación de sonidos; 93: derecho al olvido en búsquedas de Internet."
+    },
+    {
+      "pregunta": "¿Qué herramienta de la AEPD ayuda al responsable a valorar si está obligado a notificar a la Agencia una brecha de seguridad?",
+      "opciones": {
+        "a": "EVALÚA-RIESGO RGPD.",
+        "b": "COMUNICA-BRECHA RGPD.",
+        "c": "GESTIONA RGPD.",
+        "d": "ASESORA BRECHA."
+      },
+      "respuesta": "d",
+      "explicacion": "Asesora Brecha: ¿notifico a la AEPD? (art. 33). Comunica-Brecha: ¿informo a los afectados? (art. 34). Evalúa-Riesgo: ¿necesito una EIPD?"
+    }
+  ]
+}

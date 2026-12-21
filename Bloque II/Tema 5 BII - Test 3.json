@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 5 BII - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Un SGBD es:",
+      "opciones": {
+        "a": "El software que almacena de forma confiable las bases de datos, gestiona sus relaciones y restricciones y ofrece acceso.",
+        "b": "Un fichero que contiene todos los datos de la organización y la descripción de sus relaciones y restricciones.",
+        "c": "Un lenguaje de programación de propósito general con instrucciones para acceder a ficheros indexados.",
+        "d": "Un sistema operativo para servidores."
+      },
+      "respuesta": "a",
+      "explicacion": "Garantiza integridad, seguridad, concurrencia y recuperación."
+    },
+    {
+      "pregunta": "En un SGBD, el problema de los accesos concurrentes aparece principalmente cuando:",
+      "opciones": {
+        "a": "Los datos están indexados.",
+        "b": "Varios usuarios leen los mismos datos.",
+        "c": "Solo hay un usuario conectado.",
+        "d": "Al menos un usuario actualiza los datos."
+      },
+      "respuesta": "d",
+      "explicacion": "Leer en paralelo es fácil; actualizar exige gestionar bloqueos."
+    },
+    {
+      "pregunta": "Las sentencias SELECT, INSERT, UPDATE y DELETE pertenecen al:",
+      "opciones": {
+        "a": "Lenguaje de manipulación de datos (LMD/DML).",
+        "b": "Lenguaje de control de datos (LCD/DCL).",
+        "c": "Lenguaje de definición de datos (LDD/DDL).",
+        "d": "Lenguaje de control de transacciones."
+      },
+      "respuesta": "a",
+      "explicacion": "En los relacionales, el LMD es SQL o QBE."
+    },
+    {
+      "pregunta": "ASN.1, que el texto cita como LDD, es en realidad:",
+      "opciones": {
+        "a": "Una notación para describir estructuras de datos en protocolos de comunicaciones, como X.509.",
+        "b": "Un lenguaje de consulta de bases de datos NoSQL documentales basado en JSON.",
+        "c": "Un motor de almacenamiento de MySQL.",
+        "d": "El lenguaje de definición de datos estándar de SQL, normalizado por ISO junto con el LMD."
+      },
+      "respuesta": "a",
+      "explicacion": "El LDD de referencia es la parte DDL de SQL."
+    },
+    {
+      "pregunta": "El gestor de ficheros de un SGBD:",
+      "opciones": {
+        "a": "Comprueba los permisos de los usuarios y la integridad de las transacciones.",
+        "b": "Realiza directamente la E/S física sobre el disco, sin pasar por el sistema operativo.",
+        "c": "Maneja los ficheros y las estructuras e índices del esquema interno, pero pide la E/S al SO.",
+        "d": "Optimiza las consultas."
+      },
+      "respuesta": "c",
+      "explicacion": "La E/S la hacen los métodos de acceso del SO."
+    },
+    {
+      "pregunta": "La propiedad ACID que garantiza que una transacción no ve los cambios intermedios de otras es el:",
+      "opciones": {
+        "a": "Atomicidad.",
+        "b": "Aislamiento.",
+        "c": "Durabilidad.",
+        "d": "Consistencia."
+      },
+      "respuesta": "b",
+      "explicacion": "El estándar SQL define cuatro niveles de aislamiento."
+    },
+    {
+      "pregunta": "En una transferencia bancaria implementada como transacción, si falla la segunda actualización:",
+      "opciones": {
+        "a": "Se ejecuta ROLLBACK y no se aplica ninguna de las dos actualizaciones.",
+        "b": "Se ejecuta COMMIT automáticamente.",
+        "c": "Se aplican ambas actualizaciones igualmente y se registra el error en el log.",
+        "d": "Se confirma la primera actualización con COMMIT y se descarta la segunda."
+      },
+      "respuesta": "a",
+      "explicacion": "Es la atomicidad: todo o nada."
+    },
+    {
+      "pregunta": "El nivel de aislamiento SQL más estricto es:",
+      "opciones": {
+        "a": "REPEATABLE READ.",
+        "b": "SERIALIZABLE.",
+        "c": "READ COMMITTED.",
+        "d": "READ UNCOMMITTED."
+      },
+      "respuesta": "b",
+      "explicacion": "Evita lecturas sucias, no repetibles y fantasmas."
+    },
+    {
+      "pregunta": "El motor de almacenamiento Archive de MySQL:",
+      "opciones": {
+        "a": "Descarta todo lo que recibe, como un agujero negro.",
+        "b": "Es transaccional ACID con bloqueo a nivel de fila.",
+        "c": "Guarda los datos comprimidos y solo admite inserciones.",
+        "d": "Es el motor de MySQL Cluster."
+      },
+      "respuesta": "c",
+      "explicacion": "BlackHole descarta los datos; NDB es el motor de MySQL Cluster."
+    },
+    {
+      "pregunta": "En el diseño de bases de datos, el esquema físico depende:",
+      "opciones": {
+        "a": "Únicamente del tipo de SGBD (relacional, red…).",
+        "b": "De ningún producto ni modelo.",
+        "c": "Solo del modelo conceptual.",
+        "d": "Del SGBD concreto que se vaya a utilizar."
+      },
+      "respuesta": "d",
+      "explicacion": "El lógico depende del tipo de SGBD; el conceptual es independiente."
+    },
+    {
+      "pregunta": "En el modelo relacional, la cardinalidad de una relación es:",
+      "opciones": {
+        "a": "El número de claves ajenas.",
+        "b": "El número de dominios.",
+        "c": "El número de atributos (columnas).",
+        "d": "El número de tuplas (filas)."
+      },
+      "respuesta": "d",
+      "explicacion": "El grado es el número de atributos."
+    },
+    {
+      "pregunta": "Toda relación del modelo relacional tiene:",
+      "opciones": {
+        "a": "Al menos una clave candidata.",
+        "b": "Exactamente una clave ajena.",
+        "c": "Al menos dos claves alternativas.",
+        "d": "Una clave compuesta obligatoriamente."
+      },
+      "respuesta": "a",
+      "explicacion": "Candidatas = primaria + alternativas."
+    },
+    {
+      "pregunta": "Una clave compuesta es:",
+      "opciones": {
+        "a": "Una clave que referencia otra relación.",
+        "b": "Una clave sin valores repetidos.",
+        "c": "Una clave candidata no elegida como primaria.",
+        "d": "Una clave formada por varios atributos."
+      },
+      "respuesta": "d",
+      "explicacion": "La no elegida es la alternativa; la que referencia otra relación, la ajena."
+    },
+    {
+      "pregunta": "En SQL, la opción ON DELETE SET NULL de una clave ajena:",
+      "opciones": {
+        "a": "Borra también las tuplas que referencian a la tupla borrada, en cascada.",
+        "b": "Pone a nulo la clave ajena de las tuplas que referencian la borrada, si admite nulos.",
+        "c": "Impide el borrado de la tupla referenciada mientras existan otras que la referencien.",
+        "d": "Borra la tabla completa."
+      },
+      "respuesta": "b",
+      "explicacion": "RESTRICT impide el borrado; CASCADE lo propaga."
+    },
+    {
+      "pregunta": "Las relaciones temporales y sin nombre del modelo relacional son, por ejemplo:",
+      "opciones": {
+        "a": "Las vistas.",
+        "b": "Las relaciones base, que se almacenan físicamente en la base de datos.",
+        "c": "Los resultados intermedios o finales de las consultas no materializados.",
+        "d": "Las instantáneas, que almacenan sus datos y se refrescan periódicamente."
+      },
+      "respuesta": "c",
+      "explicacion": "Las relaciones base, las vistas y las instantáneas son nominadas y persistentes."
+    },
+    {
+      "pregunta": "En las bases de datos orientadas a objetos, cada objeto tiene:",
+      "opciones": {
+        "a": "Un índice B+ obligatorio.",
+        "b": "Un nombre de fichero propio en el que se serializan sus atributos.",
+        "c": "Un identificador único (OID) independiente de los valores de sus atributos.",
+        "d": "Una clave primaria formada por sus atributos, como en el modelo relacional."
+      },
+      "respuesta": "c",
+      "explicacion": "Además tiene estado, comportamiento e interrelaciones."
+    },
+    {
+      "pregunta": "Una de las razones por las que los SGBD orientados a objetos no triunfaron es que:",
+      "opciones": {
+        "a": "No permitían almacenar objetos persistentes de forma transaccional ni concurrente.",
+        "b": "No disponían de ningún lenguaje de consulta.",
+        "c": "Su cuota de mercado era muy pequeña (en torno al 5 %) frente a las relacionales.",
+        "d": "No admitían la herencia ni el polimorfismo entre clases de objetos persistentes."
+      },
+      "respuesta": "c",
+      "explicacion": "El enfoque objeto-relacional (relacional extendido) se impuso."
+    },
+    {
+      "pregunta": "Un ORM (mapeo objeto-relacional):",
+      "opciones": {
+        "a": "Es un tipo de base de datos NoSQL que guarda los objetos serializados en JSON.",
+        "b": "Es un SGBD orientado a objetos puro que almacena los objetos con su identificador.",
+        "c": "Es un motor de almacenamiento.",
+        "d": "Traduce entre los objetos del programa y las tablas relacionales, sin ser un SGBD OO."
+      },
+      "respuesta": "d",
+      "explicacion": "Ejemplos: Hibernate, Entity Framework, SQLAlchemy."
+    },
+    {
+      "pregunta": "Según el temario, entre las características de un SGBDR figura la escalabilidad mediante:",
+      "opciones": {
+        "a": "Escalado horizontal sin esquema fijo ni transacciones ACID.",
+        "b": "Consistencia eventual entre réplicas y particionado automático.",
+        "c": "Eliminación de las transacciones.",
+        "d": "Grid computing y clúster, con alta disponibilidad y balanceo."
+      },
+      "respuesta": "d",
+      "explicacion": "Ejemplos: DB2 u Oracle 10g."
+    },
+    {
+      "pregunta": "Según el temario, el primer SGBD comercial en usar SQL fue en realidad:",
+      "opciones": {
+        "a": "Oracle V2, en 1979.",
+        "b": "PostgreSQL, en 1996.",
+        "c": "SQL Server, en 1989.",
+        "d": "DB2, en 1983."
+      },
+      "respuesta": "a",
+      "explicacion": "El texto atribuye ese hito a DB2, pero históricamente fue Oracle V2. SQL nació en IBM (System R)."
+    },
+    {
+      "pregunta": "Cassandra es una base de datos NoSQL:",
+      "opciones": {
+        "a": "En grafo.",
+        "b": "Orientada a columnas (híbrida clave-valor/tabular), creada por Facebook, con un anillo de nodos iguales.",
+        "c": "Clave-valor en memoria para caché, creada por Salvatore Sanfilippo, con persistencia opcional.",
+        "d": "Documental basada en documentos BSON, creada por 10gen, con arquitectura maestro-esclavo y réplicas."
+      },
+      "respuesta": "b",
+      "explicacion": "Usa el lenguaje CQL."
+    },
+    {
+      "pregunta": "En Cassandra, una columna es:",
+      "opciones": {
+        "a": "Un nodo de un grafo.",
+        "b": "Un documento BSON dentro de una colección.",
+        "c": "Un triplete de nombre, valor y timestamp.",
+        "d": "Una tabla relacional con su clave primaria."
+      },
+      "respuesta": "c",
+      "explicacion": "La súper columna contiene otras columnas y no tiene timestamp."
+    },
+    {
+      "pregunta": "En MongoDB, la consulta db.users.find({ age: { $gt: 18 } }) equivale en SQL a:",
+      "opciones": {
+        "a": "SELECT * FROM users WHERE age < 18.",
+        "b": "SELECT * FROM users WHERE age > 18.",
+        "c": "DELETE FROM users WHERE age > 18.",
+        "d": "SELECT * FROM users WHERE age = 18."
+      },
+      "respuesta": "b",
+      "explicacion": "$gt significa «mayor que»."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes bases de datos es de tipo clave-valor?",
+      "opciones": {
+        "a": "DynamoDB.",
+        "b": "BigTable.",
+        "c": "CouchDB.",
+        "d": "OrientDB."
+      },
+      "respuesta": "a",
+      "explicacion": "CouchDB es documental; OrientDB, en grafo; BigTable, tabular."
+    },
+    {
+      "pregunta": "Un data lake (lago de datos) es:",
+      "opciones": {
+        "a": "Un data warehouse con los datos ya filtrados, limpiados y agregados según un esquema único.",
+        "b": "Un repositorio que guarda los datos en crudo y completos, en formato nativo y con varios esquemas.",
+        "c": "Un tipo de base de datos en grafo.",
+        "d": "Un motor de almacenamiento transaccional que guarda los datos en formato columnar."
+      },
+      "respuesta": "b",
+      "explicacion": "Después cada grupo obtiene versiones filtradas o procesadas."
+    },
+    {
+      "pregunta": "Business Analytics, frente a Business Intelligence:",
+      "opciones": {
+        "a": "Usa el análisis estadístico para obtener conocimiento nuevo; BI usa métricas sobre el rendimiento pasado.",
+        "b": "No usa estadística.",
+        "c": "Solo trabaja con datos pasados y métricas de rendimiento, mientras que BI predice el futuro con estadística.",
+        "d": "Es sinónimo exacto de BI, ya que ambos usan las mismas métricas para medir el rendimiento pasado."
+      },
+      "respuesta": "a",
+      "explicacion": "BA busca descubrir; BI mide."
+    },
+    {
+      "pregunta": "En un proyecto Big Data, el rol que asegura que los datos de entrada sean limpios y precisos durante todo su ciclo de vida es el:",
+      "opciones": {
+        "a": "Explorador de datos.",
+        "b": "Científico de datos.",
+        "c": "Arquitecto de datos.",
+        "d": "Higienista de datos."
+      },
+      "respuesta": "d",
+      "explicacion": "El explorador descubre los datos; el arquitecto los organiza; el científico crea modelos."
+    },
+    {
+      "pregunta": "El tamaño de bloque por defecto de HDFS desde Hadoop 2 es:",
+      "opciones": {
+        "a": "64 MB, con un factor de réplica por defecto de 2.",
+        "b": "1 GB, con factor de réplica 5 en todos los nodos.",
+        "c": "128 MB, con un factor de réplica por defecto de 3.",
+        "d": "4 KB, sin factor de réplica."
+      },
+      "respuesta": "c",
+      "explicacion": "En Hadoop 1 era de 64 MB."
+    },
+    {
+      "pregunta": "La herramienta del ecosistema Hadoop que coordina las aplicaciones distribuidas (configuración, nombres, sincronización y elección de líder) es:",
+      "opciones": {
+        "a": "Ambari, la consola.",
+        "b": "ZooKeeper.",
+        "c": "Oozie, el planificador.",
+        "d": "Kafka, la mensajería."
+      },
+      "respuesta": "b",
+      "explicacion": "Oozie planifica flujos; Ambari administra el clúster; Kafka es mensajería."
+    },
+    {
+      "pregunta": "Apache Spark se diferencia de MapReduce en que:",
+      "opciones": {
+        "a": "Solo procesa por lotes en disco, por lo que es más lento pero más fiable.",
+        "b": "Procesa los datos en memoria, por lo que es mucho más rápido (hasta 100 veces).",
+        "c": "Solo funciona con datos relacionales.",
+        "d": "Es una base de datos NoSQL columnar que sustituye a HBase sobre HDFS."
+      },
+      "respuesta": "b",
+      "explicacion": "Está escrito en Scala e incluye Spark SQL."
+    }
+  ]
+}

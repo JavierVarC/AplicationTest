@@ -1,0 +1,335 @@
+{
+  "titulo": "DTD - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Una DTD interna se declara:",
+      "opciones": {
+        "a": "Dentro del elemento raíz con el atributo xmlns:dtd.",
+        "b": "Dentro de <!DOCTYPE raiz [ ... ]> en el propio documento XML.",
+        "c": "En un fichero aparte enlazado con la instrucción <?xml-dtd href=\"...\"?>.",
+        "d": "Al final del documento, tras cerrar el elemento raíz."
+      },
+      "respuesta": "b",
+      "explicacion": "Las declaraciones internas forman el subconjunto interno; las externas se enlazan con SYSTEM o PUBLIC."
+    },
+    {
+      "pregunta": "La declaración <!DOCTYPE biblioteca SYSTEM \"biblioteca.dtd\"> indica que:",
+      "opciones": {
+        "a": "El elemento raíz es biblioteca y su DTD externa está en biblioteca.dtd.",
+        "b": "El elemento raíz puede ser cualquiera que esté definido en el fichero.",
+        "c": "biblioteca.dtd es un esquema XSD que se valida con el modo SYSTEM.",
+        "d": "El documento usa la DTD pública estándar del sistema operativo para bibliotecas."
+      },
+      "respuesta": "a",
+      "explicacion": "El nombre del DOCTYPE debe coincidir con el elemento raíz; PUBLIC añade un identificador público formal (FPI)."
+    },
+    {
+      "pregunta": "En una declaración de elemento, #PCDATA significa:",
+      "opciones": {
+        "a": "Un contenido opcional que puede omitirse, equivalente al indicador de cardinalidad ?.",
+        "b": "Datos de caracteres sin analizar: texto que el analizador no interpreta y copia tal cual al resultado.",
+        "c": "Datos binarios codificados en Base64 que el analizador decodifica automáticamente.",
+        "d": "Datos de caracteres analizados: texto en el que el analizador reconoce marcado y entidades."
+      },
+      "respuesta": "d",
+      "explicacion": "Las secciones CDATA del documento son las que contienen texto que no se analiza."
+    },
+    {
+      "pregunta": "En <!ELEMENT libro (titulo, autor+, resumen?)>, el elemento autor:",
+      "opciones": {
+        "a": "Debe aparecer exactamente una vez, antes que titulo.",
+        "b": "Debe aparecer una o más veces, después de titulo.",
+        "c": "Puede aparecer cero o más veces, en cualquier posición.",
+        "d": "Es opcional y puede aparecer como mucho una sola vez."
+      },
+      "respuesta": "b",
+      "explicacion": "Los indicadores son ? (cero o una), * (cero o más) y + (una o más); la coma impone el orden."
+    },
+    {
+      "pregunta": "En un modelo de contenido de una DTD, el carácter | indica:",
+      "opciones": {
+        "a": "Secuencia: deben aparecer todas en ese mismo orden.",
+        "b": "Agrupación: se tratan como un único elemento.",
+        "c": "Repetición: el elemento se repite sin límite.",
+        "d": "Elección: debe aparecer una de las alternativas."
+      },
+      "respuesta": "d",
+      "explicacion": "La coma indica secuencia y los paréntesis agrupan; | permite elegir entre varias opciones."
+    },
+    {
+      "pregunta": "La declaración <!ELEMENT br EMPTY> significa que br:",
+      "opciones": {
+        "a": "No puede tener contenido, aunque sí atributos.",
+        "b": "Solo puede contener texto, sin elementos.",
+        "c": "Debe tener al menos un atributo obligatorio declarado.",
+        "d": "Puede contener cualquier elemento o texto."
+      },
+      "respuesta": "a",
+      "explicacion": "Puede escribirse como <br/> o <br></br>; ANY, en cambio, permite cualquier contenido declarado."
+    },
+    {
+      "pregunta": "La forma correcta de declarar contenido mixto (texto con elementos b e i) es:",
+      "opciones": {
+        "a": "<!ELEMENT p (b | i | #PCDATA)+>",
+        "b": "<!ELEMENT p (#PCDATA)* (b | i)*>",
+        "c": "<!ELEMENT p (#PCDATA | b | i)*>",
+        "d": "<!ELEMENT p (#PCDATA, b, i)*>"
+      },
+      "respuesta": "c",
+      "explicacion": "En el contenido mixto #PCDATA debe ir primero, solo con elecciones | y con el grupo terminado en *."
+    },
+    {
+      "pregunta": "Un atributo de tipo ID en una DTD:",
+      "opciones": {
+        "a": "Puede empezar por un dígito y contener espacios si se escribe entre comillas dobles.",
+        "b": "Debe ser un número entero positivo que el analizador incrementa automáticamente.",
+        "c": "Puede repetirse en varios elementos del documento si pertenecen a tipos de elemento distintos.",
+        "d": "Debe ser un nombre XML válido y único en el documento, y cada elemento tiene como mucho uno."
+      },
+      "respuesta": "d",
+      "explicacion": "Además, un atributo ID debe declararse #IMPLIED o #REQUIRED, nunca con un valor por defecto."
+    },
+    {
+      "pregunta": "En <!ATTLIST pedido estado (pendiente|enviado) \"pendiente\">, si el atributo no aparece:",
+      "opciones": {
+        "a": "El documento deja de ser válido.",
+        "b": "El analizador asume el valor pendiente.",
+        "c": "Se toma el primer valor de la enumeración.",
+        "d": "El atributo queda con valor vacío."
+      },
+      "respuesta": "b",
+      "explicacion": "El literal final es el valor por defecto; #REQUIRED obligaría a indicarlo y #IMPLIED lo dejaría sin valor."
+    },
+    {
+      "pregunta": "La declaración por defecto #FIXED \"1.0\" en un atributo indica que:",
+      "opciones": {
+        "a": "El atributo es obligatorio y puede tomar cualquier valor mayor que 1.0.",
+        "b": "El atributo es opcional y no se le asigna ningún valor si se omite.",
+        "c": "El valor 1.0 solo se usa si el atributo aparece vacío en el documento.",
+        "d": "Si aparece, su valor debe ser 1.0, y si no aparece se asume 1.0."
+      },
+      "respuesta": "d",
+      "explicacion": "#IMPLIED deja el atributo opcional sin valor por defecto y #REQUIRED lo hace obligatorio."
+    },
+    {
+      "pregunta": "Una entidad general declarada como <!ENTITY empresa \"ACME S.A.\"> se usa en el documento como:",
+      "opciones": {
+        "a": "%empresa;",
+        "b": "$empresa",
+        "c": "&empresa;",
+        "d": "#empresa;"
+      },
+      "respuesta": "c",
+      "explicacion": "El analizador sustituye la referencia por el texto de reemplazo; % se reserva para entidades de parámetro."
+    },
+    {
+      "pregunta": "Las entidades de parámetro, declaradas con <!ENTITY % nombre ...>:",
+      "opciones": {
+        "a": "Solo pueden usarse en el contenido del documento, con &nombre;.",
+        "b": "Solo pueden usarse dentro de la DTD, referenciadas con %nombre;.",
+        "c": "Sirven para pasar parámetros al analizador desde la línea de comandos.",
+        "d": "Se usan para declarar los valores por defecto de los atributos."
+      },
+      "respuesta": "b",
+      "explicacion": "Permiten reutilizar fragmentos de declaraciones, por ejemplo una lista común de atributos."
+    },
+    {
+      "pregunta": "¿Cuántas entidades predefinidas tiene XML y cuáles son?",
+      "opciones": {
+        "a": "Seis: &lt; &gt; &amp; &apos; &quot; &nbsp;",
+        "b": "Cuatro: &lt; &gt; &amp; &nbsp;",
+        "c": "Cinco: &lt; &gt; &amp; &apos; &quot;",
+        "d": "Tres: &lt; &gt; &amp;"
+      },
+      "respuesta": "c",
+      "explicacion": "&nbsp; existe en HTML, pero en XML habría que declararla en la DTD."
+    },
+    {
+      "pregunta": "Una entidad externa no analizada (por ejemplo, una imagen) se declara con:",
+      "opciones": {
+        "a": "SYSTEM \"foto.jpg\" CDATA jpeg, sin ninguna declaración más.",
+        "b": "PUBLIC \"foto.jpg\" BINARY jpeg, con un atributo ENTITY.",
+        "c": "%foto SYSTEM \"foto.jpg\", como entidad de parámetro externa analizada.",
+        "d": "SYSTEM \"foto.jpg\" NDATA jpeg, con una notación jpeg declarada."
+      },
+      "respuesta": "d",
+      "explicacion": "La notación se declara con <!NOTATION jpeg SYSTEM \"image/jpeg\"> y la entidad se referencia desde un atributo de tipo ENTITY."
+    },
+    {
+      "pregunta": "En la declaración XML, standalone=\"yes\" indica que:",
+      "opciones": {
+        "a": "El documento puede abrirse sin un analizador XML, como texto plano.",
+        "b": "El documento no tiene ninguna DTD asociada y no puede validarse contra ninguna.",
+        "c": "El documento no depende de declaraciones externas que afecten a su contenido.",
+        "d": "El documento contiene una única etiqueta raíz sin elementos hijos."
+      },
+      "respuesta": "c",
+      "explicacion": "Con standalone=\"yes\" el analizador sabe que las declaraciones externas no cambian, por ejemplo, valores por defecto."
+    },
+    {
+      "pregunta": "Si una misma entidad se declara en el subconjunto interno y en la DTD externa:",
+      "opciones": {
+        "a": "Prevalece la de la DTD externa, porque se considera la definición oficial.",
+        "b": "Se concatenan los dos textos de reemplazo en una sola entidad.",
+        "c": "El documento es erróneo y el analizador lo rechaza siempre.",
+        "d": "Prevalece la del subconjunto interno, porque se procesa primero."
+      },
+      "respuesta": "d",
+      "explicacion": "Cuando una entidad se declara varias veces, vale la primera declaración, y el subconjunto interno se lee antes."
+    },
+    {
+      "pregunta": "Las secciones condicionales <![INCLUDE[ ... ]]> e <![IGNORE[ ... ]]>:",
+      "opciones": {
+        "a": "Solo pueden usarse en el subconjunto interno del DOCTYPE.",
+        "b": "Solo pueden usarse en el subconjunto externo de la DTD.",
+        "c": "Pueden usarse en cualquier lugar, incluidos los atributos.",
+        "d": "Solo pueden usarse en el contenido del documento XML."
+      },
+      "respuesta": "b",
+      "explicacion": "Combinadas con entidades de parámetro permiten activar o desactivar partes de una DTD."
+    },
+    {
+      "pregunta": "Una limitación de las DTD frente a XML Schema es que:",
+      "opciones": {
+        "a": "No permiten declarar atributos obligatorios ni valores por defecto para los atributos.",
+        "b": "No tienen tipos de datos para el contenido ni soportan bien los espacios de nombres.",
+        "c": "No pueden enlazarse desde un fichero externo y deben incluirse en cada documento.",
+        "d": "No permiten indicar el orden ni la cardinalidad de los elementos hijos de un elemento."
+      },
+      "respuesta": "b",
+      "explicacion": "Además, su sintaxis no es XML, por lo que no pueden tratarse con las herramientas XML habituales."
+    },
+    {
+      "pregunta": "Con <!ELEMENT libro (titulo, autor+, precio?)>, ¿cuál de estos contenidos de libro es válido?",
+      "opciones": {
+        "a": "<titulo/><autor/><autor/>",
+        "b": "<autor/><titulo/><precio/>",
+        "c": "<titulo/><precio/>",
+        "d": "<titulo/><autor/><precio/><precio/>"
+      },
+      "respuesta": "a",
+      "explicacion": "Debe haber un titulo, al menos un autor después y, como mucho, un precio al final."
+    },
+    {
+      "pregunta": "Un atributo de tipo IDREFS contiene:",
+      "opciones": {
+        "a": "Una lista de valores ID existentes, separados por espacios.",
+        "b": "Un identificador único que se genera de forma automática.",
+        "c": "Una lista de nombres de fichero de otros documentos XML.",
+        "d": "Un único valor ID que debe existir en el mismo documento XML."
+      },
+      "respuesta": "a",
+      "explicacion": "Cada valor debe coincidir con el ID de algún elemento del documento; IDREF admite uno solo."
+    },
+    {
+      "pregunta": "¿Qué modelo de contenido es incorrecto en una DTD?",
+      "opciones": {
+        "a": "<!ELEMENT p (b, (c | d)*)>",
+        "b": "<!ELEMENT p (#PCDATA, b)>",
+        "c": "<!ELEMENT p (#PCDATA | b)*>",
+        "d": "<!ELEMENT p (#PCDATA)>"
+      },
+      "respuesta": "b",
+      "explicacion": "#PCDATA no puede combinarse en secuencia con elementos; el contenido mixto solo admite elecciones con *."
+    },
+    {
+      "pregunta": "Un tipo de atributo NMTOKEN admite:",
+      "opciones": {
+        "a": "Un token de caracteres de nombre, que puede empezar por dígito, sin espacios.",
+        "b": "Una referencia a una notación declarada con NOTATION en la misma DTD.",
+        "c": "Cualquier texto, incluidos espacios en blanco, entidades y caracteres especiales.",
+        "d": "Un nombre único en el documento que no puede repetirse en otros elementos."
+      },
+      "respuesta": "a",
+      "explicacion": "A diferencia de ID, no tiene que ser único ni empezar por letra; NMTOKENS admite una lista separada por espacios."
+    },
+    {
+      "pregunta": "Según las restricciones de validez de XML, un mismo tipo de elemento:",
+      "opciones": {
+        "a": "No puede declararse con <!ELEMENT> más de una vez.",
+        "b": "Puede declararse varias veces y vale la última declaración.",
+        "c": "Debe declararse una vez en la DTD interna y otra en la externa.",
+        "d": "Puede declararse varias veces si cambia el modelo de contenido."
+      },
+      "respuesta": "a",
+      "explicacion": "Los atributos, en cambio, sí pueden declararse en varias ATTLIST y prevalece la primera definición de cada uno."
+    },
+    {
+      "pregunta": "Para incluir en un documento XML un fragmento con muchos caracteres < y & sin escaparlos se usa:",
+      "opciones": {
+        "a": "Una entidad de parámetro %texto;.",
+        "b": "Una instrucción <?text ... ?>.",
+        "c": "Una sección <![CDATA[ ... ]]>.",
+        "d": "Un comentario <!-- ... -->."
+      },
+      "respuesta": "c",
+      "explicacion": "El contenido de una sección CDATA no se analiza; termina con la secuencia ]]>, que no puede aparecer dentro."
+    },
+    {
+      "pregunta": "Para que un documento sea válido respecto a su DTD, el nombre que aparece en <!DOCTYPE nombre ...> debe:",
+      "opciones": {
+        "a": "Coincidir con el nombre del fichero que contiene la DTD.",
+        "b": "Ser un identificador público registrado ante el W3C.",
+        "c": "Coincidir con el nombre del elemento raíz del documento.",
+        "d": "Ser el nombre de cualquier elemento declarado en la DTD."
+      },
+      "respuesta": "c",
+      "explicacion": "Es una de las restricciones de validez: el DOCTYPE identifica el tipo del elemento raíz."
+    },
+    {
+      "pregunta": "La relación entre documento válido y documento bien formado es que:",
+      "opciones": {
+        "a": "Todo documento válido está bien formado, pero no al revés.",
+        "b": "Un documento puede ser válido aunque no esté bien formado.",
+        "c": "Son conceptos equivalentes cuando existe una DTD interna.",
+        "d": "Todo documento bien formado es válido, pero no al revés."
+      },
+      "respuesta": "a",
+      "explicacion": "Bien formado significa cumplir la sintaxis XML; válido, además, cumplir una DTD o un esquema."
+    },
+    {
+      "pregunta": "La declaración <!ENTITY cap1 SYSTEM \"capitulo1.xml\"> permite:",
+      "opciones": {
+        "a": "Incluir el contenido de otro fichero XML en el documento con &cap1;.",
+        "b": "Declarar un espacio de nombres asociado al fichero capitulo1.xml.",
+        "c": "Enlazar una hoja de estilos XSLT externa para transformar el documento.",
+        "d": "Validar el documento contra el esquema contenido en capitulo1.xml."
+      },
+      "respuesta": "a",
+      "explicacion": "Es una entidad general externa analizada; su contenido debe ser un fragmento XML bien formado."
+    },
+    {
+      "pregunta": "La referencia de carácter &#x41; representa:",
+      "opciones": {
+        "a": "Una entidad llamada x41 declarada en la DTD.",
+        "b": "El carácter número 41 decimal, el paréntesis ).",
+        "c": "El carácter A (código Unicode hexadecimal 41).",
+        "d": "El carácter a minúscula en codificación ASCII."
+      },
+      "respuesta": "c",
+      "explicacion": "&#65; es la forma decimal equivalente; las referencias de carácter no necesitan declararse."
+    },
+    {
+      "pregunta": "En una DTD, los nombres de elementos y atributos:",
+      "opciones": {
+        "a": "Deben escribirse siempre en mayúsculas para que el analizador los reconozca.",
+        "b": "No distinguen entre mayúsculas y minúsculas, igual que ocurre en HTML.",
+        "c": "Solo pueden contener letras ASCII, sin guiones, puntos ni dígitos.",
+        "d": "Distinguen entre mayúsculas y minúsculas: Libro y libro son distintos."
+      },
+      "respuesta": "d",
+      "explicacion": "XML es sensible a mayúsculas; los nombres pueden contener letras, dígitos, guiones, puntos y guiones bajos."
+    },
+    {
+      "pregunta": "Un atributo de tipo enumerado con dos valores se declara como:",
+      "opciones": {
+        "a": "<!ATTLIST luz estado {on, off} #REQUIRED>",
+        "b": "<!ATTLIST luz estado (on|off) #REQUIRED>",
+        "c": "<!ATTLIST luz estado CDATA (on|off) #REQUIRED>",
+        "d": "<!ATTLIST luz estado ENUM \"on,off\" #REQUIRED>"
+      },
+      "respuesta": "b",
+      "explicacion": "La lista de valores entre paréntesis y separados por | define el tipo enumerado."
+    }
+  ]
+}

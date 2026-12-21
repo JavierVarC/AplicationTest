@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 2 BI - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Según el artículo 66.2 de la Constitución, las Cortes Generales:",
+      "opciones": {
+        "a": "Elaboran y aprueban los Presupuestos Generales del Estado, dirigen la política interior y exterior y controlan la acción de las Comunidades Autónomas.",
+        "b": "Ejercen la potestad legislativa del Estado, aprueban sus Presupuestos, controlan la acción del Gobierno y las demás competencias que les atribuya la Constitución.",
+        "c": "Ejercen la potestad legislativa y reglamentaria del Estado, aprueban sus Presupuestos y dirigen la Administración civil y militar conforme a la Constitución.",
+        "d": "Ejercen la potestad legislativa, controlan la acción del Gobierno y ejercen la función ejecutiva en materia presupuestaria y las que les atribuyan las leyes."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 66.2 CE. La elaboración de los Presupuestos y la dirección de la política interior y exterior corresponden al Gobierno; las Cortes los aprueban."
+    },
+    {
+      "pregunta": "Conforme al artículo 67.1 de la Constitución, está prohibido:",
+      "opciones": {
+        "a": "Acumular el acta de una Asamblea de Comunidad Autónoma con la de Senador designado o electo.",
+        "b": "Ser Senador designado por una Comunidad Autónoma y miembro de su parlamento autonómico.",
+        "c": "Ser al mismo tiempo Diputado al Congreso y miembro del Gobierno de la Nación.",
+        "d": "Acumular el acta de una Asamblea de Comunidad Autónoma con la de Diputado al Congreso."
+      },
+      "respuesta": "d",
+      "explicacion": "El art. 67.1 prohíbe ser miembro de las dos Cámaras y acumular el acta autonómica con la de Diputado, pero no con la de Senador. Los miembros del Gobierno sí pueden ser parlamentarios."
+    },
+    {
+      "pregunta": "Según el artículo 68.1 de la Constitución, el Congreso se compone de:",
+      "opciones": {
+        "a": "350 Diputados.",
+        "b": "Un mínimo de 350 y un máximo de 400 Diputados.",
+        "c": "Un mínimo de 300 y un máximo de 400 Diputados.",
+        "d": "Un mínimo de 300 y un máximo de 350 Diputados."
+      },
+      "respuesta": "c",
+      "explicacion": "La CE fija una horquilla de 300 a 400; la cifra de 350 la establece la LOREG (art. 162)."
+    },
+    {
+      "pregunta": "Las poblaciones de Ceuta y Melilla están representadas en el Congreso de los Diputados por:",
+      "opciones": {
+        "a": "Un Diputado conjuntamente.",
+        "b": "Dos Diputados cada una de ellas.",
+        "c": "Un Diputado cada una de ellas.",
+        "d": "El mínimo inicial de dos Diputados que corresponde a cada provincia."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 68.2 CE: un Diputado cada una. En el Senado, en cambio, eligen dos senadores cada una (art. 69.4)."
+    },
+    {
+      "pregunta": "Según el artículo 68.6 de la Constitución, las elecciones tendrán lugar:",
+      "opciones": {
+        "a": "Entre los treinta y los sesenta días desde la terminación del mandato, y el Congreso electo se convocará dentro de los quince días siguientes.",
+        "b": "En los cincuenta y cuatro días siguientes a la convocatoria, y el Congreso electo deberá ser convocado dentro de los veinticinco días siguientes.",
+        "c": "Entre los treinta y los sesenta días desde que termine el mandato, y el Congreso electo se convocará en los veinticinco días siguientes.",
+        "d": "Entre los quince y los cuarenta y cinco días desde la terminación del mandato, y el Congreso electo se convocará en los treinta días siguientes."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 68.6 CE: elecciones entre 30 y 60 días desde el fin del mandato; Congreso electo convocado en 25 días."
+    },
+    {
+      "pregunta": "En cada provincia, según el artículo 69.2 de la Constitución, se elegirán:",
+      "opciones": {
+        "a": "Cuatro Senadores por sufragio universal, libre, igual, directo y secreto.",
+        "b": "Cuatro Senadores, designados por la Diputación Provincial entre los Diputados provinciales.",
+        "c": "Cuatro Senadores en las provincias peninsulares y tres en las insulares, por sufragio universal.",
+        "d": "Tres Senadores por sufragio universal directo, más uno por cada millón de habitantes."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 69.2. En las provincias insulares la circunscripción es la isla (3 a cada isla mayor y 1 a cada isla menor)."
+    },
+    {
+      "pregunta": "Según el artículo 69.5 de la Constitución, las Comunidades Autónomas designarán:",
+      "opciones": {
+        "a": "Un Senador y otro más por cada millón de habitantes, designados por la Asamblea legislativa o, en su defecto, por su órgano colegiado superior.",
+        "b": "Dos Senadores y otro más por cada millón de habitantes de su territorio, designados por el Presidente de la Comunidad Autónoma oído su Gobierno.",
+        "c": "Un Senador por cada millón de habitantes de su territorio, elegido por sufragio universal directo de los ciudadanos de la Comunidad Autónoma.",
+        "d": "Un Senador y otro más por cada medio millón de habitantes, designados por el Consejo de Gobierno a propuesta de los grupos parlamentarios."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 69.5 CE: 1 + 1 por millón; designa la Asamblea legislativa o, en su defecto, el órgano colegiado superior, según los Estatutos, asegurando la representación proporcional."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO figura entre las causas de inelegibilidad e incompatibilidad que el artículo 70.1 de la Constitución impone en todo caso a Diputados y Senadores?",
+      "opciones": {
+        "a": "Ser miembro del Gobierno.",
+        "b": "Ser miembro de las Juntas Electorales.",
+        "c": "Ser Magistrado, Juez o Fiscal en activo.",
+        "d": "Ser Defensor del Pueblo."
+      },
+      "respuesta": "a",
+      "explicacion": "El art. 70.1.b incluye a los altos cargos de la Administración del Estado que determine la ley, con la excepción de los miembros del Gobierno, que sí pueden ser parlamentarios."
+    },
+    {
+      "pregunta": "La validez de las actas y credenciales de los miembros de ambas Cámaras, según el artículo 70.2 de la Constitución:",
+      "opciones": {
+        "a": "Será verificada por la Mesa de cada Cámara, sin posibilidad de recurso.",
+        "b": "Será controlada por el Tribunal Constitucional mediante recurso de amparo electoral.",
+        "c": "Estará sometida al control judicial, en los términos que establezca la ley electoral.",
+        "d": "Será comprobada por la Junta Electoral Central, cuya decisión es definitiva."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 70.2 CE: control judicial, en los términos de la ley electoral (LOREG)."
+    },
+    {
+      "pregunta": "De acuerdo con el artículo 71.2 de la Constitución, durante su mandato los Diputados y Senadores:",
+      "opciones": {
+        "a": "Solo podrán ser detenidos en caso de flagrante delito y no podrán ser inculpados ni procesados sin autorización de su Cámara.",
+        "b": "No podrán ser inculpados ni procesados por las opiniones manifestadas, salvo autorización expresa de la Mesa de la Cámara respectiva.",
+        "c": "No podrán ser detenidos en ningún caso, ni siquiera en flagrante delito, sin la previa autorización de la Cámara respectiva.",
+        "d": "Solo podrán ser detenidos en caso de flagrante delito, y para procesarlos basta la autorización de la Sala de lo Penal del Tribunal Supremo."
+      },
+      "respuesta": "a",
+      "explicacion": "Es la inmunidad parlamentaria: detención solo en flagrante delito y suplicatorio (autorización de la Cámara) para inculpar o procesar."
+    },
+    {
+      "pregunta": "En las causas contra Diputados y Senadores será competente:",
+      "opciones": {
+        "a": "El Pleno del Tribunal Supremo.",
+        "b": "El Tribunal Superior de Justicia de la Comunidad Autónoma por la que fue elegido.",
+        "c": "La Sala de lo Penal de la Audiencia Nacional.",
+        "d": "La Sala de lo Penal del Tribunal Supremo."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 71.3 CE (aforamiento): Sala de lo Penal del Tribunal Supremo."
+    },
+    {
+      "pregunta": "Según el artículo 72.1 de la Constitución, los Reglamentos de las Cámaras y su reforma:",
+      "opciones": {
+        "a": "Serán aprobados por mayoría simple en una votación final sobre su totalidad.",
+        "b": "Requerirán la mayoría absoluta en el Congreso y la mayoría simple en el Senado, en votación final.",
+        "c": "Requerirán la aprobación por mayoría de tres quintos de cada una de las Cámaras.",
+        "d": "Serán sometidos a una votación final sobre su totalidad, que requerirá la mayoría absoluta."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 72.1 CE: votación final de totalidad por mayoría absoluta. El Reglamento de las Cortes Generales para sesiones conjuntas también se aprueba por mayoría absoluta de cada Cámara (art. 72.2)."
+    },
+    {
+      "pregunta": "Las sesiones conjuntas de ambas Cámaras serán presididas por:",
+      "opciones": {
+        "a": "El Presidente de mayor edad de las dos Cámaras.",
+        "b": "El Presidente del Senado.",
+        "c": "El Presidente del Congreso.",
+        "d": "El Presidente del Gobierno."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 72.2 CE: las sesiones conjuntas las preside el Presidente del Congreso y se rigen por un Reglamento de las Cortes Generales aprobado por mayoría absoluta de cada Cámara."
+    },
+    {
+      "pregunta": "Los períodos ordinarios de sesiones de las Cámaras, según el artículo 73.1 de la Constitución, son:",
+      "opciones": {
+        "a": "De septiembre a diciembre y de enero a junio.",
+        "b": "De octubre a diciembre y de febrero a junio.",
+        "c": "De septiembre a enero y de marzo a julio.",
+        "d": "De septiembre a diciembre y de febrero a junio."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 73.1 CE. Enero y julio-agosto quedan fuera de los períodos ordinarios."
+    },
+    {
+      "pregunta": "¿Quién NO puede solicitar la reunión de las Cámaras en sesiones extraordinarias según el artículo 73.2 de la Constitución?",
+      "opciones": {
+        "a": "La mayoría absoluta de los miembros de cualquiera de las Cámaras.",
+        "b": "El Gobierno.",
+        "c": "El Rey.",
+        "d": "La Diputación Permanente."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 73.2: pueden pedirlas el Gobierno, la Diputación Permanente o la mayoría absoluta de los miembros de cualquiera de las Cámaras."
+    },
+    {
+      "pregunta": "Según el artículo 75 de la Constitución, ¿cuál de los siguientes asuntos PUEDE ser objeto de delegación en las Comisiones Legislativas Permanentes?",
+      "opciones": {
+        "a": "La aprobación de un proyecto de ley ordinaria.",
+        "b": "La aprobación de una ley orgánica.",
+        "c": "La aprobación de los Presupuestos Generales del Estado.",
+        "d": "La aprobación de una ley de bases."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 75.3: quedan exceptuados de la delegación la reforma constitucional, las cuestiones internacionales, las leyes orgánicas y de bases y los Presupuestos Generales del Estado."
+    },
+    {
+      "pregunta": "Las conclusiones de las Comisiones de investigación del artículo 76 de la Constitución:",
+      "opciones": {
+        "a": "Vinculan a los Tribunales en cuanto a los hechos declarados probados, y su resultado se comunica al Ministerio Fiscal.",
+        "b": "No vinculan a los Tribunales, aunque su resultado puede comunicarse al Ministerio Fiscal para ejercer las acciones oportunas.",
+        "c": "Deben remitirse en todo caso al Tribunal Supremo para su enjuiciamiento, sin perjuicio de su publicación oficial.",
+        "d": "Solo pueden adoptarse en Comisiones conjuntas del Congreso y del Senado, y no vinculan a ningún otro poder del Estado."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 76.1 CE: no vinculan a los Tribunales ni afectan a las resoluciones judiciales. Pueden crearlas el Congreso, el Senado o ambas Cámaras conjuntamente."
+    },
+    {
+      "pregunta": "Según el artículo 78.1 de la Constitución, la Diputación Permanente de cada Cámara estará compuesta por:",
+      "opciones": {
+        "a": "Un máximo de veintiún miembros, que representarán a los grupos parlamentarios en proporción a su número.",
+        "b": "Un mínimo de veintiún miembros, que representan a los grupos en proporción a su importancia numérica.",
+        "c": "Un mínimo de quince miembros, con igual representación de todos los grupos parlamentarios constituidos.",
+        "d": "Veintiún miembros elegidos por la Mesa de la Cámara a propuesta de la Junta de Portavoces."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 78.1 CE: mínimo (no máximo) de 21 miembros, en proporción a la importancia numérica de los grupos."
+    },
+    {
+      "pregunta": "Según el artículo 79 de la Constitución, para ser válidos, los acuerdos de las Cámaras deberán ser aprobados con carácter general por:",
+      "opciones": {
+        "a": "La mayoría absoluta de los miembros de derecho de la Cámara.",
+        "b": "La mayoría de los miembros presentes.",
+        "c": "La mayoría de tres quintos de los miembros presentes.",
+        "d": "La mayoría de los miembros de la Mesa."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 79.2: mayoría de los miembros presentes, sin perjuicio de las mayorías especiales de la CE, las leyes orgánicas y los Reglamentos para la elección de personas. El quórum es la asistencia de la mayoría de sus miembros (79.1)."
+    },
+    {
+      "pregunta": "El Tribunal Constitucional se compone de doce miembros nombrados por el Rey, de los cuales:",
+      "opciones": {
+        "a": "Cuatro a propuesta del Congreso y cuatro del Senado por mayoría de tres quintos, dos a propuesta del Gobierno y dos del CGPJ.",
+        "b": "Cuatro a propuesta del Congreso por mayoría absoluta, cuatro del Senado por mayoría de tres quintos, dos del Gobierno y dos del CGPJ.",
+        "c": "Cuatro a propuesta del Congreso, cuatro a propuesta del Senado y cuatro a propuesta del Consejo General del Poder Judicial.",
+        "d": "Cuatro a propuesta del Congreso y del Senado por mayoría de tres quintos, cuatro a propuesta del Gobierno y cuatro del CGPJ."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 159.1 CE: reparto 4-4-2-2; Congreso y Senado por mayoría de 3/5."
+    },
+    {
+      "pregunta": "Los miembros del Tribunal Constitucional deberán ser nombrados entre:",
+      "opciones": {
+        "a": "Magistrados, Fiscales y Abogados del Estado con más de quince años de antigüedad en la carrera, a propuesta del Consejo General del Poder Judicial.",
+        "b": "Magistrados, Fiscales, Profesores de Universidad, funcionarios y Abogados, juristas de reconocida competencia con más de quince años de ejercicio.",
+        "c": "Magistrados del Tribunal Supremo y Catedráticos de Derecho Constitucional, todos ellos juristas con más de diez años de ejercicio profesional.",
+        "d": "Juristas de reconocida competencia con más de veinte años de ejercicio profesional, propuestos por los colegios de abogados y las universidades."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 159.2 CE: más de quince años de ejercicio profesional."
+    },
+    {
+      "pregunta": "Según el artículo 160 de la Constitución, el Presidente del Tribunal Constitucional:",
+      "opciones": {
+        "a": "Será elegido por las Cortes Generales entre los magistrados del Tribunal, por un período de tres años.",
+        "b": "Será nombrado por el Rey a propuesta del Gobierno, entre sus miembros, por un período de nueve años.",
+        "c": "Será nombrado por el Rey a propuesta del Consejo General del Poder Judicial, por un período de cinco años.",
+        "d": "Será nombrado por el Rey entre sus miembros, a propuesta del Tribunal en pleno, por tres años."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 160 CE: propuesta del Pleno del TC, nombramiento por el Rey, tres años. Según la LOTC, se elige por votación secreta y es reelegible una sola vez."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO está legitimado para interponer el recurso de inconstitucionalidad según el artículo 162.1.a) de la Constitución?",
+      "opciones": {
+        "a": "El Ministerio Fiscal.",
+        "b": "Cincuenta Senadores.",
+        "c": "El Defensor del Pueblo.",
+        "d": "Los órganos colegiados ejecutivos de las Comunidades Autónomas."
+      },
+      "respuesta": "a",
+      "explicacion": "Legitimados: Presidente del Gobierno, Defensor del Pueblo, 50 Diputados, 50 Senadores, órganos colegiados ejecutivos de las CCAA y, en su caso, sus Asambleas. El Ministerio Fiscal solo puede interponer el recurso de amparo."
+    },
+    {
+      "pregunta": "La cuestión de inconstitucionalidad del artículo 163 de la Constitución:",
+      "opciones": {
+        "a": "La plantea cualquier persona con interés legítimo ante el Tribunal Constitucional y suspende automáticamente la aplicación de la ley impugnada.",
+        "b": "La plantea el Gobierno contra disposiciones y resoluciones de las Comunidades Autónomas y produce la suspensión de la norma durante cinco meses.",
+        "c": "La plantea un juez cuando una norma con rango de ley aplicable al caso, de la que dependa el fallo, puede ser inconstitucional, y no suspende nada.",
+        "d": "La plantea un órgano judicial cuando duda de la constitucionalidad de una ley y suspende su vigencia general hasta que el Tribunal dicte sentencia."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 163 CE: la plantean jueces y tribunales; sus efectos en ningún caso son suspensivos. La impugnación del Gobierno contra disposiciones autonómicas (art. 161.2) sí suspende."
+    },
+    {
+      "pregunta": "Según el artículo 164.1 de la Constitución, las sentencias del Tribunal Constitucional:",
+      "opciones": {
+        "a": "Se publican en el BOE sin los votos particulares, que se notifican a las partes.",
+        "b": "Tienen el valor de cosa juzgada a partir del día siguiente de su publicación y no cabe recurso alguno contra ellas.",
+        "c": "Tienen el valor de cosa juzgada desde su publicación y solo cabe contra ellas recurso de súplica ante el Pleno.",
+        "d": "Solo tienen efectos entre las partes, incluidas las que declaran la inconstitucionalidad de una ley."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 164.1: publicación en el BOE con los votos particulares; cosa juzgada desde el día siguiente; sin recurso; las que declaran la inconstitucionalidad de una ley tienen plenos efectos frente a todos."
+    },
+    {
+      "pregunta": "En la organización del Tribunal Constitucional, la Sala Segunda está presidida por:",
+      "opciones": {
+        "a": "El Magistrado de mayor edad de la Sala.",
+        "b": "El Vicepresidente del Tribunal.",
+        "c": "El Presidente del Tribunal.",
+        "d": "El Magistrado más antiguo de la Sala."
+      },
+      "respuesta": "b",
+      "explicacion": "Hay dos Salas de seis magistrados: la Primera la preside el Presidente y la Segunda el Vicepresidente. En su defecto, preside el magistrado más antiguo (y, a igual antigüedad, el de más edad)."
+    },
+    {
+      "pregunta": "El Defensor del Pueblo es elegido por las Cortes Generales:",
+      "opciones": {
+        "a": "Por mayoría de dos tercios, para un período de nueve años.",
+        "b": "Por mayoría absoluta, para un período de cuatro años.",
+        "c": "Por mayoría de tres quintos, para un período de cuatro años coincidente con la legislatura.",
+        "d": "Por mayoría de tres quintos, para un período de cinco años."
+      },
+      "respuesta": "d",
+      "explicacion": "LO 3/1981: mayoría de 3/5 y mandato de cinco años, que no coincide con la legislatura (4 años) ni con el de los magistrados del TC (9 años)."
+    },
+    {
+      "pregunta": "Las quejas ante el Defensor del Pueblo deberán presentarse:",
+      "opciones": {
+        "a": "Por cualquier medio, incluso anónimo, en el plazo de tres meses desde que se tuvo conocimiento de los hechos.",
+        "b": "Por escrito o verbalmente, en el plazo máximo de seis meses desde que se produjeron los hechos objeto de queja.",
+        "c": "Por escrito, con abogado y procurador, en el plazo de un año desde la resolución administrativa que se impugna.",
+        "d": "Por escrito, firmadas por el interesado, en el plazo máximo de un año desde que se tuvo conocimiento de los hechos."
+      },
+      "respuesta": "d",
+      "explicacion": "Pueden presentarlas cualquier persona natural o jurídica con interés legítimo, por escrito y firmadas, en el plazo de un año; la intervención es gratuita."
+    },
+    {
+      "pregunta": "En caso de imposibilidad temporal o cese del Defensor del Pueblo:",
+      "opciones": {
+        "a": "Le sustituye el Presidente de la Comisión Mixta Congreso-Senado.",
+        "b": "Le sustituyen, por su orden, el Adjunto Primero y el Adjunto Segundo.",
+        "c": "Le sustituye el Presidente del Congreso hasta la elección del nuevo titular.",
+        "d": "Le sustituye el Adjunto que designen conjuntamente los Presidentes de ambas Cámaras."
+      },
+      "respuesta": "b",
+      "explicacion": "El Defensor cuenta con un Adjunto Primero y un Adjunto Segundo, en los que puede delegar y que le sustituyen por su orden."
+    },
+    {
+      "pregunta": "El Defensor del Pueblo ejerce las funciones de Mecanismo Nacional de Prevención de la Tortura (MNP):",
+      "opciones": {
+        "a": "Desde noviembre de 2009, tras ratificar España el Protocolo Facultativo de la Convención contra la Tortura.",
+        "b": "Desde su creación por la Ley Orgánica 3/1981, como parte de su misión de defensa de los derechos.",
+        "c": "Desde la reforma de la Ley Orgánica 3/1981 de 2019, en aplicación del Convenio Europeo de Derechos Humanos.",
+        "d": "Desde 2002, en aplicación del Estatuto de Roma de la Corte Penal Internacional ratificado por España."
+      },
+      "respuesta": "a",
+      "explicacion": "Desde noviembre de 2009 actúa como MNP, tras ratificar España el Protocolo Facultativo (ONU, 18-12-2002). Informa cada año a las Cortes y al Subcomité para la Prevención de la Tortura."
+    }
+  ]
+}

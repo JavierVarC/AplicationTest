@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mis Tests</title>
+<style>
+  :root{
+    --bg:#f5f6f8; --panel:#ffffff; --text:#1d2330; --muted:#6b7280; --line:#e3e6eb;
+    --accent:#2f5bd3; --accent-soft:#e8eefc; --ok:#1f8a4c; --ok-soft:#e3f5ea;
+    --bad:#c4372f; --bad-soft:#fbe7e5; --warn:#a86b00; --warn-soft:#fdf3dc;
+    --radius:12px; --shadow:0 1px 3px rgba(0,0,0,.06),0 4px 14px rgba(0,0,0,.04);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#14171d; --panel:#1c2028; --text:#e6e8ec; --muted:#9aa3b2; --line:#2c323d;
+      --accent:#7a9cf5; --accent-soft:#232c42; --ok:#4cc483; --ok-soft:#1b3326;
+      --bad:#ef7a72; --bad-soft:#3a2120; --warn:#e7b04a; --warn-soft:#3a2f17;
+      --shadow:none;
+    }
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.5}
+  button{font:inherit;cursor:pointer}
+  header{display:flex;align-items:center;gap:12px;padding:14px 22px;background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+  header h1{font-size:18px;margin:0;font-weight:650}
+  header .sp{flex:1}
+  .btn{border:1px solid var(--line);background:var(--panel);color:var(--text);padding:8px 14px;border-radius:9px}
+  .btn:hover{border-color:var(--accent)}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn.primary:hover{filter:brightness(1.07)}
+  .btn:disabled{opacity:.45;cursor:default}
+  .btn.small{padding:5px 10px;font-size:14px}
+  .wrap{max-width:1150px;margin:0 auto;padding:22px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px}
+  .muted{color:var(--muted)}
+  .hidden{display:none !important}
+
+  /* Inicio */
+  #start{max-width:640px;margin:50px auto;text-align:center}
+  #start h2{margin-top:0}
+  #start .actions{display:flex;flex-direction:column;gap:10px;align-items:center;margin:22px 0}
+  details{text-align:left;margin-top:18px}
+  summary{cursor:pointer;color:var(--accent)}
+  pre{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;overflow:auto;font-size:13px}
+
+  /* Biblioteca */
+  #library{display:grid;grid-template-columns:260px 1fr;gap:20px}
+  @media (max-width:780px){#library{grid-template-columns:1fr}}
+  .blocks{padding:10px}
+  .block-item{display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;border:0;background:none;color:var(--text);padding:10px 12px;border-radius:8px}
+  .block-item:hover{background:var(--bg)}
+  .block-item.active{background:var(--accent-soft);color:var(--accent);font-weight:600}
+  .pill{font-size:12px;background:var(--bg);color:var(--muted);padding:1px 8px;border-radius:20px;border:1px solid var(--line)}
+  .tests h2{margin:0 0 4px}
+  .test-row{display:flex;align-items:center;gap:14px;padding:13px 0;border-top:1px solid var(--line)}
+  .test-row:first-of-type{border-top:0}
+  .test-row .info{flex:1;min-width:0}
+  .test-row .name{font-weight:600;overflow-wrap:anywhere}
+  .test-row .meta{font-size:13px;color:var(--muted)}
+  .test-row.error .name{color:var(--bad)}
+  .badge{font-size:12px;padding:2px 8px;border-radius:20px;font-weight:600}
+  .badge.ok{background:var(--ok-soft);color:var(--ok)}
+  .badge.mid{background:var(--warn-soft);color:var(--warn)}
+  .badge.bad{background:var(--bad-soft);color:var(--bad)}
+  .mix{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:14px 0 6px;padding:12px;background:var(--bg);border-radius:9px}
+
+  /* Configuración */
+  .modal-bg{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+  .modal{max-width:440px;width:100%}
+  .modal h3{margin-top:0}
+  .opt{display:flex;justify-content:space-between;align-items:center;padding:9px 0;border-top:1px solid var(--line);gap:12px}
+  .opt:first-of-type{border-top:0}
+  select,input[type=number]{font:inherit;padding:5px 8px;border-radius:7px;border:1px solid var(--line);background:var(--panel);color:var(--text)}
+  input[type=checkbox]{width:18px;height:18px;accent-color:var(--accent)}
+  .modal .foot{display:flex;justify-content:flex-end;gap:10px;margin-top:16px}
+
+  /* Test */
+  #quiz{max-width:820px;margin:0 auto}
+  .qtop{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px;flex-wrap:wrap}
+  .progress{height:6px;background:var(--line);border-radius:6px;overflow:hidden;margin-bottom:18px}
+  .progress>div{height:100%;background:var(--accent);transition:width .2s}
+  .qtext{font-size:19px;font-weight:550;margin:4px 0 18px;white-space:pre-wrap}
+  .src{font-size:12px;color:var(--muted)}
+  .option{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:13px 15px;margin-bottom:10px;border:1.5px solid var(--line);background:var(--panel);color:var(--text);border-radius:10px}
+  .option:hover:not(:disabled){border-color:var(--accent)}
+  .option .l{flex:0 0 28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--bg);font-weight:700;text-transform:uppercase}
+  .option .t{padding-top:2px;white-space:pre-wrap}
+  .option.sel{border-color:var(--accent);background:var(--accent-soft)}
+  .option.sel .l{background:var(--accent);color:#fff}
+  .option.right{border-color:var(--ok);background:var(--ok-soft)}
+  .option.right .l{background:var(--ok);color:#fff}
+  .option.wrong{border-color:var(--bad);background:var(--bad-soft)}
+  .option.wrong .l{background:var(--bad);color:#fff}
+  .option:disabled{cursor:default}
+  .expl{margin-top:6px;padding:12px 14px;border-radius:9px;background:var(--bg);border-left:4px solid var(--accent);white-space:pre-wrap}
+  .verdict{font-weight:700;margin-top:4px}
+  .verdict.ok{color:var(--ok)} .verdict.bad{color:var(--bad)}
+  .nav{display:flex;justify-content:space-between;gap:10px;margin-top:18px;flex-wrap:wrap}
+  .grid{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}
+  .grid button{width:36px;height:32px;border-radius:7px;border:1px solid var(--line);background:var(--panel);color:var(--text);font-size:13px}
+  .grid button.ans{background:var(--accent-soft);border-color:var(--accent)}
+  .grid button.r{background:var(--ok-soft);border-color:var(--ok);color:var(--ok)}
+  .grid button.w{background:var(--bad-soft);border-color:var(--bad);color:var(--bad)}
+  .grid button.cur{outline:2px solid var(--accent);outline-offset:1px}
+  .grid button.flag::after{content:"•";color:var(--warn);position:relative;top:-8px;left:1px}
+  .kbd{font-size:12px;color:var(--muted);margin-top:14px}
+
+  /* Resultados */
+  .score{display:flex;gap:14px;flex-wrap:wrap;margin:16px 0}
+  .score .s{flex:1;min-width:120px;background:var(--bg);border-radius:10px;padding:12px 14px}
+  .score .s b{display:block;font-size:26px}
+  .review-item{border-top:1px solid var(--line);padding:14px 0}
+  .review-item .q{font-weight:600;white-space:pre-wrap}
+  .review-item .a{font-size:14px;margin-top:4px}
+  .filter{display:flex;gap:6px;margin:10px 0}
+  .warnbox{background:var(--warn-soft);color:var(--warn);padding:10px 12px;border-radius:8px;font-size:14px;margin-top:10px}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>📚 Mis Tests</h1>
+  <span id="folderName" class="muted"></span>
+  <span class="sp"></span>
+  <button id="btnHome" class="btn small hidden">Inicio</button>
+  <button id="btnReload" class="btn small hidden" title="Volver a leer la carpeta (por si has añadido archivos)">↻ Recargar</button>
+  <button id="btnChange" class="btn small hidden">Cambiar carpeta</button>
+</header>
+
+<div class="wrap">
+
+  <!-- INICIO -->
+  <section id="start" class="card">
+    <h2>Abre tu carpeta TEST</h2>
+    <p class="muted">Selecciona la carpeta <b>TEST</b> del escritorio. Dentro, cada subcarpeta es un bloque (Bloque I, Bloque II…) con sus archivos .json.</p>
+    <div class="actions">
+      <button id="btnResume" class="btn primary hidden">Continuar con «<span id="resumeName"></span>»</button>
+      <button id="btnPick" class="btn primary">Seleccionar carpeta TEST</button>
+      <label id="fallbackWrap" class="btn hidden" style="display:inline-block">
+        Seleccionar carpeta TEST
+        <input id="fallbackInput" type="file" webkitdirectory multiple style="display:none">
+      </label>
+      <span id="browserNote" class="muted" style="font-size:13px"></span>
+    </div>
+    <details>
+      <summary>Formato de los archivos JSON</summary>
+      <pre>{
+  "titulo": "Tema 1 - La Constitución",
+  "preguntas": [
+    {
+      "pregunta": "¿En qué año se aprobó la Constitución española?",
+      "opciones": {
+        "a": "1976",
+        "b": "1978",
+        "c": "1980",
+        "d": "1982"
+      },
+      "respuesta": "b",
+      "explicacion": "Fue ratificada en referéndum el 6 de diciembre de 1978."
+    }
+  ]
+}</pre>
+      <p class="muted" style="font-size:14px">"titulo" y "explicacion" son opcionales. También se aceptan "opciones" como lista ["...","...","...","..."] y "correcta" en lugar de "respuesta".</p>
+    </details>
+  </section>
+
+  <!-- BIBLIOTECA -->
+  <section id="library" class="hidden">
+    <aside class="card blocks" id="blockList"></aside>
+    <main class="card tests" id="testList"></main>
+  </section>
+
+  <!-- TEST -->
+  <section id="quiz" class="hidden"></section>
+
+  <!-- RESULTADOS -->
+  <section id="results" class="hidden" style="max-width:820px;margin:0 auto"></section>
+</div>
+
+<!-- Ajustes antes de empezar -->
+<div id="setup" class="modal-bg hidden">
+  <div class="modal card">
+    <h3 id="setupTitle">Empezar test</h3>
+    <div class="opt"><span>Número de preguntas</span><span><input id="optN" type="number" min="1" style="width:80px"> <span id="optNmax" class="muted"></span></span></div>
+    <div class="opt"><span>Barajar preguntas</span><input id="optShuffleQ" type="checkbox"></div>
+    <div class="opt"><span>Barajar respuestas</span><input id="optShuffleO" type="checkbox"></div>
+    <div class="opt"><span>Corregir al momento<br><span class="muted" style="font-size:13px">Si no, ves la nota al terminar</span></span><input id="optInstant" type="checkbox"></div>
+    <div class="opt"><span>Penalización por fallo</span>
+      <select id="optPen">
+        <option value="0">Sin penalización</option>
+        <option value="0.25">−1/4 (resta 1 cada 4 fallos)</option>
+        <option value="0.3333333">−1/3 (resta 1 cada 3 fallos)</option>
+        <option value="0.5">−1/2</option>
+        <option value="1">−1 (un fallo resta un acierto)</option>
+      </select>
+    </div>
+    <div class="foot">
+      <button id="setupCancel" class="btn">Cancelar</button>
+      <button id="setupGo" class="btn primary">Empezar</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ---------------- Utilidades ---------------- */
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const LETTERS = ["a","b","c","d","e","f"];
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+function shuffle(a){ a = a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
+
+// Orden natural que entiende números romanos: Bloque I, II, III, IV, V... y Tema 2 antes que Tema 10
+function romanToInt(s){
+  const m={I:1,V:5,X:10,L:50,C:100,D:500,M:1000}; let t=0;
+  for(let i=0;i<s.length;i++){ const a=m[s[i]], b=m[s[i+1]]; t += (b && b>a) ? -a : a; } return t;
+}
+function sortKey(name){
+  return name.replace(/\.json$/i,"").replace(/\b([IVXLCDM]+)\b/g, (r) => /^M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$/.test(r) ? String(romanToInt(r)).padStart(5,"0") : r);
+}
+const natCmp = (a,b) => sortKey(a).localeCompare(sortKey(b), "es", {numeric:true, sensitivity:"base"});
+
+/* ---------------- IndexedDB: recordar la carpeta ---------------- */
+const idb = {
+  db(){ return new Promise((res,rej)=>{ const r=indexedDB.open("mis-tests",1); r.onupgradeneeded=()=>r.result.createObjectStore("kv"); r.onsuccess=()=>res(r.result); r.onerror=()=>rej(r.error); }); },
+  async get(k){ const db=await this.db(); return new Promise((res,rej)=>{ const r=db.transaction("kv").objectStore("kv").get(k); r.onsuccess=()=>res(r.result); r.onerror=()=>rej(r.error); }); },
+  async set(k,v){ const db=await this.db(); return new Promise((res,rej)=>{ const t=db.transaction("kv","readwrite"); t.objectStore("kv").put(v,k); t.oncomplete=()=>res(); t.onerror=()=>rej(t.error); }); }
+};
+
+/* ---------------- Lectura y normalización de JSON ---------------- */
+function normalizeTest(data, fileName){
+  const list = Array.isArray(data) ? data : (data.preguntas || data.questions || data.test || []);
+  const title = (!Array.isArray(data) && (data.titulo || data.title || data.nombre)) || fileName.replace(/\.json$/i,"").replace(/^.*\//,"");
+  const questions = []; let skipped = 0;
+  (Array.isArray(list) ? list : []).forEach((q) => {
+    const text = q.pregunta ?? q.enunciado ?? q.question ?? q.texto;
+    let raw = q.opciones ?? q.respuestas ?? q.options ?? q.answers;
+    let options = [];
+    if (Array.isArray(raw)) {
+      options = raw.map((t,i) => ({ key: LETTERS[i], text: String(t).replace(/^\s*[a-fA-F]\s*[\)\.\-:]\s*/,"") }));
+    } else if (raw && typeof raw === "object") {
+      options = Object.keys(raw).map(k => ({ key: k.trim().toLowerCase(), text: String(raw[k]) }));
+    } else {
+      options = LETTERS.filter(l => q[l] != null || q[l.toUpperCase()] != null).map(l => ({ key: l, text: String(q[l] ?? q[l.toUpperCase()]) }));
+    }
+    let ans = q.respuesta ?? q.correcta ?? q.respuesta_correcta ?? q.solucion ?? q.answer ?? q.correct;
+    if (typeof ans === "number") ans = LETTERS[ans - 1]; // 1=a, 2=b...
+    ans = String(ans ?? "").trim().toLowerCase().replace(/^([a-f])[\)\.\s].*$/,"$1");
+    const expl = q.explicacion ?? q.justificacion ?? q.explanation ?? q.comentario ?? "";
+    if (!text || options.length < 2 || !options.some(o => o.key === ans)) { skipped++; return; }
+    questions.push({ text: String(text), options, answer: ans, expl: String(expl || "") });
+  });
+  return { title, questions, skipped };
+}
+
+let LIB = { name:"", blocks:new Map() }; // blockName -> [{id, file, title, questions, skipped, error}]
+let source = null; // {type:'handle', handle} | {type:'files', files}
+
+async function parseEntry(block, relName, getText){
+  const id = block + "/" + relName;
+  let entry = { id, file: relName, title: relName.replace(/\.json$/i,""), questions: [], skipped: 0, error: null };
+  try {
+    let txt = await getText();
+    txt = txt.replace(/^﻿/, "");
+    const t = normalizeTest(JSON.parse(txt), relName);
+    Object.assign(entry, t);
+    if (!t.questions.length) entry.error = "No se encontraron preguntas válidas";
+  } catch(e) { entry.error = "JSON no válido: " + e.message; }
+  if (!LIB.blocks.has(block)) LIB.blocks.set(block, []);
+  LIB.blocks.get(block).push(entry);
+}
+
+async function scanHandle(root){
+  LIB = { name: root.name, blocks: new Map() };
+  const jobs = [];
+  async function walk(dir, block, prefix){
+    for await (const [name, h] of dir.entries()) {
+      if (name.startsWith(".")) continue;
+      if (h.kind === "directory") await walk(h, block ?? name, block ? prefix + name + "/" : "");
+      else if (/\.json$/i.test(name)) jobs.push(parseEntry(block ?? "Sin bloque", prefix + name, async () => (await h.getFile()).text()));
+    }
+  }
+  await walk(root, null, "");
+  await Promise.all(jobs);
+}
+
+async function scanFiles(files){
+  const arr = [...files].filter(f => /\.json$/i.test(f.name));
+  const rootName = (files[0]?.webkitRelativePath || "").split("/")[0] || "TEST";
+  LIB = { name: rootName, blocks: new Map() };
+  await Promise.all(arr.map(f => {
+    const parts = f.webkitRelativePath.split("/").slice(1); // quitar carpeta raíz
+    if (parts.some(p => p.startsWith("."))) return;
+    const block = parts.length > 1 ? parts[0] : "Sin bloque";
+    const rel = parts.length > 1 ? parts.slice(1).join("/") : parts[0];
+    return parseEntry(block, rel, () => f.text());
+  }));
+}
+
+/* ---------------- Modo web (GitHub Pages) ---------------- */
+// Lista de tests: primero se pregunta a GitHub qué archivos hay en el repositorio (así los tests nuevos
+// aparecen solos); si no es posible, se usa lista.txt, con una ruta por línea.
+async function listWeb(){
+  const m = location.hostname.match(/^([^.]+)\.github\.io$/i);
+  if (m) {
+    try {
+      const parts = location.pathname.split("/").filter(p => p && !/\.html?$/i.test(p)).map(decodeURIComponent);
+      const repo = parts.length ? parts[0] : location.hostname;
+      const base = parts.slice(1).map(p => p + "/").join("");
+      const r = await fetch(`https://api.github.com/repos/${m[1]}/${encodeURIComponent(repo)}/git/trees/HEAD?recursive=1`);
+      if (r.ok) {
+        const paths = (await r.json()).tree.filter(t => t.type === "blob" && t.path.startsWith(base)).map(t => t.path.slice(base.length)).filter(isTestPath);
+        if (paths.length) return paths;
+      }
+    } catch(e) {}
+  }
+  const r = await fetch("lista.txt", { cache: "no-cache" });
+  if (!r.ok) throw new Error("no se encuentra lista.txt");
+  return (await r.text()).replace(/^\uFEFF/, "").split(/\r?\n/).map(l => l.trim()).filter(isTestPath);
+}
+const isTestPath = p => /\.json$/i.test(p) && p.includes("/") && !p.split("/").some(x => x.startsWith("."));
+async function scanWeb(){
+  const paths = await listWeb();
+  LIB = { name: "Web", blocks: new Map() };
+  await Promise.all(paths.map(p => {
+    const i = p.indexOf("/");
+    return parseEntry(p.slice(0, i), p.slice(i + 1), async () => {
+      const r = await fetch(p.split("/").map(encodeURIComponent).join("/"), { cache: "no-cache" });
+      if (!r.ok) throw new Error("no se pudo descargar (" + r.status + ")");
+      return r.text();
+    });
+  }));
+}
+
+async function loadSource(){
+  if (source.type === "web") await scanWeb();
+  else if (source.type === "handle") await scanHandle(source.handle);
+  else await scanFiles(source.files);
+  for (const list of LIB.blocks.values()) list.sort((a,b) => natCmp(a.file, b.file));
+  $("#folderName").textContent = source.type === "web" ? "" : "· " + LIB.name;
+  (source.type === "web" ? ["#btnReload","#btnHome"] : ["#btnReload","#btnChange","#btnHome"]).forEach(s => $(s).classList.remove("hidden"));
+  if (source.type === "files") $("#btnReload").title = "Vuelve a seleccionar la carpeta para leer cambios";
+  showLibrary();
+}
+
+/* ---------------- Pantalla de inicio ---------------- */
+const hasFSA = "showDirectoryPicker" in window;
+async function initStart(){
+  if (!hasFSA) {
+    $("#btnPick").classList.add("hidden");
+    $("#fallbackWrap").classList.remove("hidden");
+    $("#browserNote").textContent = "Consejo: con Chrome o Edge la carpeta se recuerda y no tendrás que seleccionarla cada vez.";
+    return;
+  }
+  try {
+    const h = await idb.get("root");
+    if (h) { $("#resumeName").textContent = h.name; $("#btnResume").classList.remove("hidden"); $("#btnPick").classList.replace("primary","btn"); $("#btnPick").textContent = "Elegir otra carpeta"; }
+  } catch(e) {}
+}
+async function pickFolder(){
+  try {
+    const h = await window.showDirectoryPicker({ id: "carpeta-test", mode: "read", startIn: "desktop" });
+    try { await idb.set("root", h); } catch(e) {}
+    source = { type: "handle", handle: h };
+    await loadSource();
+  } catch(e) { if (e.name !== "AbortError") alert("No se pudo abrir la carpeta: " + e.message); }
+}
+$("#btnPick").onclick = pickFolder;
+$("#btnResume").onclick = async () => {
+  try {
+    const h = await idb.get("root");
+    let p = await h.queryPermission({ mode: "read" });
+    if (p !== "granted") p = await h.requestPermission({ mode: "read" });
+    if (p !== "granted") return;
+    source = { type: "handle", handle: h };
+    await loadSource();
+  } catch(e) { alert("No se pudo reabrir la carpeta (¿la has movido o renombrado?). Selecciónala de nuevo."); pickFolder(); }
+};
+$("#fallbackInput").onchange = async (e) => { if (!e.target.files.length) return; source = { type: "files", files: e.target.files }; await loadSource(); };
+$("#btnReload").onclick = async () => {
+  if (source?.type === "handle" || source?.type === "web") { const keep = currentBlock; await loadSource(); if (keep && LIB.blocks.has(keep)) selectBlock(keep); }
+  else $("#fallbackInput").click();
+};
+$("#btnChange").onclick = () => hasFSA ? pickFolder() : $("#fallbackInput").click();
+$("#btnHome").onclick = () => { if (quiz && !quiz.finished && quiz.answers.some(a => a) && !confirm("¿Salir del test? Se perderá el progreso.")) return; showLibrary(); };
+
+/* ---------------- Biblioteca ---------------- */
+let currentBlock = null;
+function showOnly(id){ ["#start","#library","#quiz","#results"].forEach(s => $(s).classList.toggle("hidden", s !== id)); window.scrollTo(0,0); }
+
+function showLibrary(){
+  quiz = null;
+  showOnly("#library");
+  const names = [...LIB.blocks.keys()].sort(natCmp);
+  if (!names.length) {
+    $("#blockList").innerHTML = "";
+    $("#testList").innerHTML = `<h2>No hay tests todavía</h2><p class="muted">Crea subcarpetas (Bloque I, Bloque II…) dentro de <b>${esc(LIB.name)}</b> y mete en ellas tus archivos .json. Luego pulsa «Recargar».</p>`;
+    return;
+  }
+  $("#blockList").innerHTML = names.map(n => {
+    const tests = LIB.blocks.get(n);
+    return `<button class="block-item" data-b="${esc(n)}"><span>${esc(n)}</span><span class="pill">${tests.length}</span></button>`;
+  }).join("");
+  $("#blockList").querySelectorAll(".block-item").forEach(b => b.onclick = () => selectBlock(b.dataset.b));
+  selectBlock(currentBlock && LIB.blocks.has(currentBlock) ? currentBlock : names[0]);
+}
+
+function gradeBadge(score){
+  if (score == null) return "";
+  const cls = score >= 7 ? "ok" : score >= 5 ? "mid" : "bad";
+  return `<span class="badge ${cls}">${score.toFixed(2).replace(".",",")}</span>`;
+}
+
+function selectBlock(name){
+  currentBlock = name;
+  $("#blockList").querySelectorAll(".block-item").forEach(b => b.classList.toggle("active", b.dataset.b === name));
+  const tests = LIB.blocks.get(name);
+  const valid = tests.filter(t => !t.error);
+  const totalQ = valid.reduce((s,t) => s + t.questions.length, 0);
+  let html = `<h2>${esc(name)}</h2><div class="muted">${tests.length} test${tests.length!==1?"s":""} · ${totalQ} preguntas</div>`;
+  if (valid.length > 1) {
+    html += `<div class="mix"><b>Test mezclado del bloque</b><span class="muted">preguntas al azar de todos los tests</span><span class="sp" style="flex:1"></span><button class="btn primary small" id="btnMix">Empezar</button></div>`;
+  }
+  html += `<div style="margin-top:8px">` + tests.map((t,i) => {
+    const h = store.get("hist:" + LIB.name + "/" + t.id, null);
+    if (t.error) return `<div class="test-row error"><div class="info"><div class="name">⚠ ${esc(t.file)}</div><div class="meta">${esc(t.error)}</div></div></div>`;
+    const meta = [`${t.questions.length} preguntas`];
+    if (t.skipped) meta.push(`${t.skipped} ignorada${t.skipped>1?"s":""} por formato`);
+    if (h) meta.push(`${h.attempts} intento${h.attempts>1?"s":""} · mejor ${h.best.toFixed(2).replace(".",",")}`);
+    return `<div class="test-row"><div class="info"><div class="name">${esc(t.title)}</div><div class="meta">${meta.join(" · ")}${t.title !== t.file.replace(/\.json$/i,"") ? ` · <span>${esc(t.file)}</span>` : ""}</div></div>
+      ${h ? gradeBadge(h.last) : ""}<button class="btn small primary" data-i="${i}">Hacer test</button></div>`;
+  }).join("") + `</div>`;
+  $("#testList").innerHTML = html;
+  $("#testList").querySelectorAll("button[data-i]").forEach(b => b.onclick = () => {
+    const t = tests[+b.dataset.i];
+    openSetup({ title: t.title, histKey: "hist:" + LIB.name + "/" + t.id, pool: t.questions.map(q => ({...q, src: t.title})) });
+  });
+  const mix = $("#btnMix");
+  if (mix) mix.onclick = () => openSetup({ title: name + " · mezclado", histKey: null, isMix: true,
+      pool: valid.flatMap(t => t.questions.map(q => ({...q, src: t.title}))) });
+}
+
+/* ---------------- Ajustes ---------------- */
+let pending = null;
+function openSetup(p){
+  pending = p;
+  const s = store.get("settings", { shuffleQ:false, shuffleO:false, instant:true, pen:"0" });
+  $("#setupTitle").textContent = p.title;
+  $("#optN").max = p.pool.length;
+  $("#optN").value = p.isMix ? Math.min(p.pool.length, s.mixN || 30) : p.pool.length;
+  $("#optNmax").textContent = "de " + p.pool.length;
+  $("#optShuffleQ").checked = p.isMix ? true : s.shuffleQ;
+  $("#optShuffleO").checked = s.shuffleO;
+  $("#optInstant").checked = s.instant;
+  $("#optPen").value = s.pen;
+  $("#setup").classList.remove("hidden");
+}
+$("#setupCancel").onclick = () => $("#setup").classList.add("hidden");
+$("#setup").onclick = (e) => { if (e.target.id === "setup") $("#setup").classList.add("hidden"); };
+$("#setupGo").onclick = () => {
+  const n = Math.max(1, Math.min(pending.pool.length, parseInt($("#optN").value) || pending.pool.length));
+  const settings = { shuffleQ: $("#optShuffleQ").checked, shuffleO: $("#optShuffleO").checked, instant: $("#optInstant").checked, pen: $("#optPen").value };
+  const prev = store.get("settings", {});
+  store.set("settings", pending.isMix ? { ...prev, instant: settings.instant, pen: settings.pen, shuffleO: settings.shuffleO, mixN: n } : { ...prev, ...settings });
+  $("#setup").classList.add("hidden");
+  let qs = settings.shuffleQ ? shuffle(pending.pool) : pending.pool.slice();
+  qs = qs.slice(0, n).map(q => ({ ...q, view: settings.shuffleO ? shuffle(q.options) : q.options.slice() }));
+  startQuiz({ title: pending.title, histKey: pending.histKey, questions: qs, settings });
+};
+
+/* ---------------- Test ---------------- */
+let quiz = null;
+function startQuiz(q){
+  quiz = { ...q, idx: 0, answers: Array(q.questions.length).fill(null), flags: Array(q.questions.length).fill(false), finished: false };
+  showOnly("#quiz");
+  renderQuestion();
+}
+function isLocked(i){ return quiz.settings.instant && quiz.answers[i] != null; }
+
+function renderQuestion(){
+  const i = quiz.idx, q = quiz.questions[i], sel = quiz.answers[i], locked = isLocked(i);
+  const answered = quiz.answers.filter(a => a != null).length;
+  let html = `<div class="card">
+    <div class="qtop"><b>${esc(quiz.title)}</b><span class="muted">Pregunta ${i+1} de ${quiz.questions.length} · respondidas ${answered}</span></div>
+    <div class="progress"><div style="width:${(answered/quiz.questions.length)*100}%"></div></div>
+    ${q.src && quiz.title.includes("mezclado") || quiz.isRetry ? `<div class="src">${esc(q.src)}</div>` : ""}
+    <div class="qtext">${esc(q.text)}</div>`;
+  q.view.forEach((o, k) => {
+    let cls = "";
+    if (locked) { if (o.key === q.answer) cls = "right"; else if (o.key === sel) cls = "wrong"; }
+    else if (o.key === sel) cls = "sel";
+    html += `<button class="option ${cls}" data-k="${esc(o.key)}" ${locked ? "disabled" : ""}><span class="l">${LETTERS[k]}</span><span class="t">${esc(o.text)}</span></button>`;
+  });
+  if (locked) {
+    const ok = sel === q.answer;
+    const correctLetter = LETTERS[q.view.findIndex(o => o.key === q.answer)];
+    html += `<div class="verdict ${ok ? "ok" : "bad"}">${ok ? "✔ Correcto" : "✘ Incorrecto · la respuesta correcta es la " + correctLetter.toUpperCase()}</div>`;
+    if (q.expl) html += `<div class="expl">${esc(q.expl)}</div>`;
+  }
+  html += `<div class="nav">
+      <button class="btn" id="prev" ${i===0?"disabled":""}>← Anterior</button>
+      <span style="display:flex;gap:8px;flex-wrap:wrap">
+        ${!locked && sel != null ? `<button class="btn" id="clear">Dejar en blanco</button>` : ""}
+        <button class="btn" id="flag">${quiz.flags[i] ? "★ Marcada" : "☆ Marcar para revisar"}</button>
+        ${i < quiz.questions.length-1 ? `<button class="btn primary" id="next">Siguiente →</button>` : ""}
+        <button class="btn ${i === quiz.questions.length-1 ? "primary" : ""}" id="finish">Terminar y corregir</button>
+      </span>
+    </div>
+    <div class="grid">${quiz.questions.map((qq, j) => {
+      let c = "";
+      if (quiz.answers[j] != null) c = quiz.settings.instant ? (quiz.answers[j] === qq.answer ? "r" : "w") : "ans";
+      return `<button class="${c} ${j===i?"cur":""} ${quiz.flags[j]?"flag":""}" data-j="${j}">${j+1}</button>`;
+    }).join("")}</div>
+    <div class="kbd">Atajos: A B C D o 1 2 3 4 para responder · ← → para moverte · Enter para avanzar</div>
+  </div>`;
+  $("#quiz").innerHTML = html;
+  $("#quiz").querySelectorAll(".option").forEach(b => b.onclick = () => choose(b.dataset.k));
+  $("#quiz").querySelectorAll(".grid button").forEach(b => b.onclick = () => go(+b.dataset.j));
+  $("#prev").onclick = () => go(i-1);
+  const nx = $("#next"); if (nx) nx.onclick = () => go(i+1);
+  const cl = $("#clear"); if (cl) cl.onclick = () => { quiz.answers[i] = null; renderQuestion(); };
+  $("#flag").onclick = () => { quiz.flags[i] = !quiz.flags[i]; renderQuestion(); };
+  $("#finish").onclick = finish;
+}
+function choose(key){
+  if (isLocked(quiz.idx)) return;
+  quiz.answers[quiz.idx] = key;
+  renderQuestion();
+}
+function go(j){ if (j < 0 || j >= quiz.questions.length) return; quiz.idx = j; renderQuestion(); window.scrollTo(0,0); }
+
+document.addEventListener("keydown", (e) => {
+  if (!quiz || quiz.finished || $("#quiz").classList.contains("hidden") || !$("#setup").classList.contains("hidden")) return;
+  if (e.target.tagName === "INPUT" || e.target.tagName === "SELECT") return;
+  const k = e.key.toLowerCase();
+  const q = quiz.questions[quiz.idx];
+  let pos = LETTERS.indexOf(k); if (pos < 0 && /^[1-6]$/.test(k)) pos = +k - 1;
+  if (pos >= 0 && pos < q.view.length && !e.ctrlKey && !e.metaKey) { choose(q.view[pos].key); e.preventDefault(); }
+  else if (e.key === "ArrowRight" || e.key === "Enter") { if (quiz.idx < quiz.questions.length-1) go(quiz.idx+1); e.preventDefault(); }
+  else if (e.key === "ArrowLeft") go(quiz.idx-1);
+});
+
+/* ---------------- Resultados ---------------- */
+function finish(){
+  const blank = quiz.answers.filter(a => a == null).length;
+  if (blank && !confirm(`Tienes ${blank} pregunta${blank>1?"s":""} sin responder. ¿Terminar igualmente?`)) return;
+  quiz.finished = true;
+  const total = quiz.questions.length;
+  let ok = 0, bad = 0;
+  quiz.questions.forEach((q,i) => { if (quiz.answers[i] == null) return; quiz.answers[i] === q.answer ? ok++ : bad++; });
+  const pen = parseFloat(quiz.settings.pen);
+  const net = ok - bad * pen;
+  const grade = Math.max(0, net / total * 10);
+  if (quiz.histKey) {
+    const h = store.get(quiz.histKey, { attempts: 0, best: 0 });
+    store.set(quiz.histKey, { attempts: h.attempts + 1, best: Math.max(h.best, grade), last: grade, date: Date.now() });
+  }
+  quiz.result = { ok, bad, blank, grade, net };
+  renderResults("all");
+}
+
+function renderResults(filter){
+  showOnly("#results");
+  const { ok, bad, blank, grade, net } = quiz.result;
+  const total = quiz.questions.length;
+  const fmt = n => (Math.round(n*100)/100).toString().replace(".",",");
+  const pct = n => Math.round(n/total*100) + "%";
+  const failed = quiz.questions.filter((q,i) => quiz.answers[i] !== q.answer);
+  let html = `<div class="card">
+    <h2 style="margin:0">${esc(quiz.title)}</h2>
+    <div class="score">
+      <div class="s">Nota<b style="color:${grade>=5?"var(--ok)":"var(--bad)"}">${fmt(grade)} / 10</b></div>
+      <div class="s">Aciertos<b>${ok}</b><span class="muted">${pct(ok)}</span></div>
+      <div class="s">Fallos<b>${bad}</b><span class="muted">${pct(bad)}</span></div>
+      <div class="s">En blanco<b>${blank}</b><span class="muted">${pct(blank)}</span></div>
+    </div>
+    ${parseFloat(quiz.settings.pen) > 0 ? `<div class="muted" style="font-size:14px">Puntuación neta con penalización: ${fmt(net)} de ${total}</div>` : ""}
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
+      ${failed.length ? `<button class="btn primary" id="retryFailed">Repetir fallos y en blanco (${failed.length})</button>` : ""}
+      <button class="btn" id="retryAll">Repetir test</button>
+      <button class="btn" id="backLib">Volver a ${esc(currentBlock || "inicio")}</button>
+    </div>
+  </div>
+  <div class="card" style="margin-top:18px">
+    <h3 style="margin-top:0">Revisión</h3>
+    <div class="filter">
+      ${[["all","Todas"],["bad","Falladas"],["blank","En blanco"],["ok","Acertadas"],["flag","Marcadas"]].map(([k,l]) => `<button class="btn small ${filter===k?"primary":""}" data-f="${k}">${l}</button>`).join("")}
+    </div>`;
+  quiz.questions.forEach((q,i) => {
+    const a = quiz.answers[i];
+    const st = a == null ? "blank" : a === q.answer ? "ok" : "bad";
+    if (filter === "flag" ? !quiz.flags[i] : (filter !== "all" && filter !== st)) return;
+    const letterOf = key => LETTERS[q.view.findIndex(o => o.key === key)].toUpperCase();
+    const textOf = key => q.view.find(o => o.key === key).text;
+    html += `<div class="review-item">
+      <div class="q">${i+1}. ${esc(q.text)}</div>
+      ${q.src && (quiz.title.includes("mezclado") || quiz.isRetry) ? `<div class="src">${esc(q.src)}</div>` : ""}
+      <div class="a">${st === "ok" ? `<span style="color:var(--ok)">✔ ${letterOf(a)}) ${esc(textOf(a))}</span>`
+        : `${a == null ? `<span class="muted">Sin responder</span>` : `<span style="color:var(--bad)">✘ Tu respuesta: ${letterOf(a)}) ${esc(textOf(a))}</span>`}<br>
+           <span style="color:var(--ok)">Correcta: ${letterOf(q.answer)}) ${esc(textOf(q.answer))}</span>`}</div>
+      ${q.expl ? `<div class="expl" style="font-size:14px">${esc(q.expl)}</div>` : ""}
+    </div>`;
+  });
+  html += `</div>`;
+  $("#results").innerHTML = html;
+  $("#results").querySelectorAll("[data-f]").forEach(b => b.onclick = () => renderResults(b.dataset.f));
+  const rf = $("#retryFailed");
+  if (rf) rf.onclick = () => {
+    const qs = failed.map(q => ({ ...q, view: quiz.settings.shuffleO ? shuffle(q.options) : q.options.slice() }));
+    startQuiz({ title: quiz.title.replace(/ · repaso de fallos$/,"") + " · repaso de fallos", histKey: null, questions: quiz.settings.shuffleQ ? shuffle(qs) : qs, settings: quiz.settings });
+    quiz.isRetry = true; renderQuestion();
+  };
+  $("#retryAll").onclick = () => {
+    const qs = quiz.questions.map(q => ({ ...q, view: quiz.settings.shuffleO ? shuffle(q.options) : q.options.slice() }));
+    startQuiz({ title: quiz.title, histKey: quiz.histKey, questions: quiz.settings.shuffleQ ? shuffle(qs) : qs, settings: quiz.settings });
+  };
+  $("#backLib").onclick = showLibrary;
+}
+
+async function boot(){
+  if (/^https?:$/.test(location.protocol)) {
+    const box = $("#start"), html = box.querySelector("h2").textContent;
+    [...box.children].forEach((c,i) => { if (i) c.classList.add("hidden"); });
+    box.querySelector("h2").textContent = "Cargando tests…";
+    try { source = { type: "web" }; await loadSource(); return; }
+    catch(e) {
+      source = null;
+      [...box.children].forEach(c => c.classList.remove("hidden"));
+      box.querySelector("h2").textContent = html;
+      await initStart();
+      $("#browserNote").textContent = "No se pudieron cargar los tests de la web: " + e.message;
+      return;
+    }
+  }
+  initStart(); // abierto como archivo del ordenador: funciona como siempre
+}
+boot();
+</script>
+</body>
+</html>

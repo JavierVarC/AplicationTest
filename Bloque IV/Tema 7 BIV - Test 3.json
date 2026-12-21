@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 7 BIV - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "La primitiva OSI indication sirve para:",
+      "opciones": {
+        "a": "Informar al otro extremo de un evento.",
+        "b": "Solicitar un servicio a la capa inferior.",
+        "c": "Confirmar una solicitud previa.",
+        "d": "Responder a un evento indicado por el otro extremo."
+      },
+      "respuesta": "a",
+      "explicacion": "Request solicita; response responde; confirm confirma."
+    },
+    {
+      "pregunta": "En los sockets de Berkeley, el servidor ejecuta:",
+      "opciones": {
+        "a": "Solo CONNECT.",
+        "b": "SEND y CLOSE sin crear socket.",
+        "c": "SOCKET, BIND, LISTEN y ACCEPT.",
+        "d": "SOCKET y CONNECT."
+      },
+      "respuesta": "c",
+      "explicacion": "El cliente ejecuta SOCKET y CONNECT, sin BIND."
+    },
+    {
+      "pregunta": "En la capa de transporte, el TSAP en Internet es:",
+      "opciones": {
+        "a": "El puerto.",
+        "b": "El número de secuencia.",
+        "c": "La dirección MAC.",
+        "d": "La dirección IP."
+      },
+      "respuesta": "a",
+      "explicacion": "Las direcciones IP son NSAP."
+    },
+    {
+      "pregunta": "La capa OSI de red se encarga de:",
+      "opciones": {
+        "a": "El control del diálogo y la sincronización entre las aplicaciones.",
+        "b": "El encaminamiento de los paquetes y el control de congestión de la subred.",
+        "c": "Dividir los datos en tramas y controlar los errores y el flujo de cada enlace.",
+        "d": "La sintaxis de los datos."
+      },
+      "respuesta": "b",
+      "explicacion": "La de enlace divide en tramas."
+    },
+    {
+      "pregunta": "El origen del modelo TCP/IP es:",
+      "opciones": {
+        "a": "ARPANET, la red de investigación del Departamento de Defensa de EE. UU.",
+        "b": "La ISO, como alternativa simplificada al modelo OSI de siete capas en 1984.",
+        "c": "La ITU-T.",
+        "d": "Xerox PARC, como evolución de las redes Ethernet de los años 70."
+      },
+      "respuesta": "a",
+      "explicacion": "Debía sobrevivir a la pérdida de hardware sin cortar las conversaciones."
+    },
+    {
+      "pregunta": "IP ofrece un servicio:",
+      "opciones": {
+        "a": "Con confirmación de cada paquete recibido por el destino.",
+        "b": "Con control de congestión.",
+        "c": "Orientado a conexión y fiable, con confirmación.",
+        "d": "De mejor esfuerzo, sin conexión y sin garantías de entrega."
+      },
+      "respuesta": "d",
+      "explicacion": "La fiabilidad la aporta TCP."
+    },
+    {
+      "pregunta": "El campo de Servicios diferenciados de IPv4 usa hoy:",
+      "opciones": {
+        "a": "8 bits para la etiqueta de flujo.",
+        "b": "16 bits para la clase de servicio (QoS).",
+        "c": "6 bits para la clase de servicio (DSCP).",
+        "d": "3 bits de prioridad (precedencia) sin más."
+      },
+      "respuesta": "c",
+      "explicacion": "Antes se llamaba Tipo de servicio."
+    },
+    {
+      "pregunta": "La dirección 200.7.33.1 es de clase:",
+      "opciones": {
+        "a": "B.",
+        "b": "A.",
+        "c": "D.",
+        "d": "C."
+      },
+      "respuesta": "d",
+      "explicacion": "200 está entre 192 y 223."
+    },
+    {
+      "pregunta": "Una subred /30 se usa habitualmente para:",
+      "opciones": {
+        "a": "Redes con 30 hosts utilizables dentro de la misma subred local.",
+        "b": "Redes de clase A con muchos hosts y subredes.",
+        "c": "Enlaces punto a punto, porque solo tiene 2 hosts utilizables.",
+        "d": "Multicast."
+      },
+      "respuesta": "c",
+      "explicacion": "2^2 − 2 = 2."
+    },
+    {
+      "pregunta": "La dirección de red de 10.1.77.200/20 es:",
+      "opciones": {
+        "a": "10.1.0.0.",
+        "b": "10.1.64.0.",
+        "c": "10.1.77.0.",
+        "d": "10.1.72.0."
+      },
+      "respuesta": "b",
+      "explicacion": "Una /20 avanza de 16 en 16 en el tercer byte: 64 ≤ 77 < 80."
+    },
+    {
+      "pregunta": "Una red /21 tiene:",
+      "opciones": {
+        "a": "1022 hosts utilizables.",
+        "b": "2046 hosts utilizables.",
+        "c": "2044 hosts utilizables.",
+        "d": "2048 hosts utilizables."
+      },
+      "respuesta": "b",
+      "explicacion": "2^11 − 2 = 2046."
+    },
+    {
+      "pregunta": "La dirección IPv6 de una dirección IPv4 mapeada tiene la forma:",
+      "opciones": {
+        "a": "2002:a.b.c.d.",
+        "b": "FE80::ffff:a.b.c.d.",
+        "c": "::ffff:a.b.c.d.",
+        "d": "FF02::a.b.c.d."
+      },
+      "respuesta": "c",
+      "explicacion": "2002:: es el prefijo de 6to4."
+    },
+    {
+      "pregunta": "El prefijo 2002::/16 en IPv6 corresponde a:",
+      "opciones": {
+        "a": "6to4.",
+        "b": "Teredo.",
+        "c": "Multicast.",
+        "d": "Enlace local."
+      },
+      "respuesta": "a",
+      "explicacion": "Teredo usa 2001::/32."
+    },
+    {
+      "pregunta": "La dirección multicast IPv6 FF02::2 identifica a:",
+      "opciones": {
+        "a": "El router designado OSPF.",
+        "b": "Todos los routers del enlace.",
+        "c": "Todos los nodos del enlace.",
+        "d": "Todas las interfaces del nodo."
+      },
+      "respuesta": "b",
+      "explicacion": "FF02::1 identifica a todos los nodos del enlace."
+    },
+    {
+      "pregunta": "En IPv6, el protocolo que gestiona los grupos multicast es:",
+      "opciones": {
+        "a": "ICMPv6 tipo 133 (RS).",
+        "b": "NDP, que sustituye a ARP.",
+        "c": "RARP, que sustituye a BOOTP.",
+        "d": "MLD, que sustituye a IGMP."
+      },
+      "respuesta": "d",
+      "explicacion": "MLDv1 se basa en IGMPv2 y MLDv2, en IGMPv3."
+    },
+    {
+      "pregunta": "En la notación IPv6, la abreviatura «::»:",
+      "opciones": {
+        "a": "Sustituye a un único cero.",
+        "b": "Puede aparecer tantas veces como se quiera.",
+        "c": "Indica multicast.",
+        "d": "Solo puede aparecer una vez en la dirección."
+      },
+      "respuesta": "d",
+      "explicacion": "Si apareciera dos veces, la dirección sería ambigua."
+    },
+    {
+      "pregunta": "RARP obtiene:",
+      "opciones": {
+        "a": "El nombre del equipo a partir de la IP, mediante un servidor DNS.",
+        "b": "La dirección IP a partir de la MAC, mediante un servidor RARP.",
+        "c": "La máscara de subred.",
+        "d": "La dirección MAC a partir de la IP, mediante difusión en la LAN."
+      },
+      "respuesta": "b",
+      "explicacion": "Se pensó para estaciones sin disco."
+    },
+    {
+      "pregunta": "IGMP sirve para:",
+      "opciones": {
+        "a": "Gestionar los grupos multicast entre hosts y routers.",
+        "b": "Asignar direcciones IP a los hosts de un grupo de forma dinámica.",
+        "c": "Resolver las direcciones MAC de los vecinos.",
+        "d": "Notificar errores."
+      },
+      "respuesta": "a",
+      "explicacion": "Las direcciones multicast son de clase D."
+    },
+    {
+      "pregunta": "En OSPF, el router designado (DR) se usa para:",
+      "opciones": {
+        "a": "Asignar las direcciones IP de los routers de la LAN por DHCP.",
+        "b": "Reducir los intercambios en una LAN de n(n−1)/2 a n−1.",
+        "c": "Conectar distintos sistemas autónomos entre sí mediante BGP.",
+        "d": "Cifrar el tráfico."
+      },
+      "respuesta": "b",
+      "explicacion": "Usa la dirección multicast 224.0.0.6."
+    },
+    {
+      "pregunta": "La distancia administrativa de una ruta estática es:",
+      "opciones": {
+        "a": "110.",
+        "b": "120.",
+        "c": "0.",
+        "d": "1."
+      },
+      "respuesta": "d",
+      "explicacion": "Cuanto más baja, más fiable se considera la ruta."
+    },
+    {
+      "pregunta": "ESPANIX es:",
+      "opciones": {
+        "a": "Un protocolo de encaminamiento.",
+        "b": "Un registro regional de Internet que asigna direcciones en España.",
+        "c": "Un punto neutro de intercambio de tráfico entre ISP en Madrid.",
+        "d": "Un sistema autónomo de RedIRIS que une las universidades."
+      },
+      "respuesta": "c",
+      "explicacion": "Se creó en 1997."
+    },
+    {
+      "pregunta": "El NAT estático se caracteriza por:",
+      "opciones": {
+        "a": "Traducir IPv6 a IPv4.",
+        "b": "Multiplexar muchas direcciones locales en una sola dirección global distinguiéndolas por puertos.",
+        "c": "Una correspondencia unívoca entre direcciones locales y globales, útil para publicar servidores.",
+        "d": "Usar un pool de direcciones globales que se asignan a las locales según se necesitan."
+      },
+      "respuesta": "c",
+      "explicacion": "El dinámico usa un pool; NAPT multiplexa por puertos."
+    },
+    {
+      "pregunta": "En TCP, el número de ACK indica:",
+      "opciones": {
+        "a": "El número del primer byte del segmento.",
+        "b": "El siguiente byte que se espera recibir.",
+        "c": "El tamaño de la ventana.",
+        "d": "El último byte recibido."
+      },
+      "respuesta": "b",
+      "explicacion": "El número de secuencia es el del primer byte del segmento."
+    },
+    {
+      "pregunta": "El flag RST de TCP sirve para:",
+      "opciones": {
+        "a": "Reiniciar o rechazar una conexión de forma abrupta.",
+        "b": "Iniciar la conexión con el acuerdo de tres vías.",
+        "c": "Indicar datos urgentes.",
+        "d": "Cerrar la conexión de forma ordenada y confirmada."
+      },
+      "respuesta": "a",
+      "explicacion": "FIN cierra de forma ordenada; SYN inicia."
+    },
+    {
+      "pregunta": "Si la ventana TCP vale 0:",
+      "opciones": {
+        "a": "El receptor no acepta datos, aunque sí ACK, RST y FIN.",
+        "b": "El emisor puede enviar sin límite hasta recibir un ACK.",
+        "c": "Se pide retransmitir.",
+        "d": "La conexión se cierra de inmediato con un segmento RST."
+      },
+      "respuesta": "a",
+      "explicacion": "La ventana refleja el búfer libre del receptor."
+    },
+    {
+      "pregunta": "SCTP se caracteriza por:",
+      "opciones": {
+        "a": "Ser no fiable como UDP, pero con control de congestión como TCP.",
+        "b": "Ser un protocolo de encaminamiento de mensajes entre redes.",
+        "c": "Ser fiable como TCP, pero orientado a mensajes como UDP.",
+        "d": "No tener control de flujo."
+      },
+      "respuesta": "c",
+      "explicacion": "DCCP es no fiable con control de congestión."
+    },
+    {
+      "pregunta": "El puerto 1521/tcp corresponde a:",
+      "opciones": {
+        "a": "PostgreSQL.",
+        "b": "El listener de Oracle.",
+        "c": "Microsoft SQL Server (TDS).",
+        "d": "MySQL."
+      },
+      "respuesta": "b",
+      "explicacion": "SQL Server: 1433; MySQL: 3306; PostgreSQL: 5432."
+    },
+    {
+      "pregunta": "RSVP se caracteriza por:",
+      "opciones": {
+        "a": "Traducir números E.164.",
+        "b": "Controlar la reproducción de un flujo multimedia.",
+        "c": "Transportar el audio y vídeo en tiempo real.",
+        "d": "Reservar recursos para obtener QoS y ser símplex."
+      },
+      "respuesta": "d",
+      "explicacion": "Para una comunicación bidireccional hacen falta dos reservas."
+    },
+    {
+      "pregunta": "En IP móvil, el Home Agent:",
+      "opciones": {
+        "a": "Intercepta los paquetes dirigidos al móvil y los envía por un túnel a la care-of address.",
+        "b": "Asigna la dirección permanente del móvil por DHCP cada vez que cambia de red.",
+        "c": "Es el registro regional.",
+        "d": "Es el agente de la red visitada, que asigna la care-of address al móvil cuando este llega."
+      },
+      "respuesta": "a",
+      "explicacion": "El Foreign Agent está en la red visitada."
+    },
+    {
+      "pregunta": "El comando ipconfig /flushdns:",
+      "opciones": {
+        "a": "Libera la dirección IPv4 del adaptador.",
+        "b": "Muestra toda la configuración.",
+        "c": "Renueva la dirección IPv4 del adaptador.",
+        "d": "Purga la caché de resolución DNS."
+      },
+      "respuesta": "d",
+      "explicacion": "/release libera; /renew renueva; /all muestra todo."
+    }
+  ]
+}

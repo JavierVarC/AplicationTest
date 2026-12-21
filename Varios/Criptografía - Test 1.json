@@ -1,0 +1,335 @@
+{
+  "titulo": "Criptografía - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "La diferencia esencial entre criptografía simétrica y asimétrica es que:",
+      "opciones": {
+        "a": "La asimétrica usa la misma clave para cifrar y descifrar; la simétrica, un par de claves pública y privada.",
+        "b": "La simétrica usa la misma clave para cifrar y descifrar; la asimétrica, un par de claves pública y privada.",
+        "c": "La simétrica solo sirve para firmar documentos y la asimétrica solo para cifrar grandes volúmenes de datos.",
+        "d": "La simétrica es siempre más lenta que la asimétrica y por eso se usa solo para intercambiar las claves."
+      },
+      "respuesta": "b",
+      "explicacion": "La simétrica es mucho más rápida; la asimétrica resuelve la distribución de claves y permite la firma digital."
+    },
+    {
+      "pregunta": "AES trabaja con:",
+      "opciones": {
+        "a": "Bloques de 256 bits y claves de hasta 1024 bits.",
+        "b": "Bloques de 64 bits y claves de 56 bits efectivos (más paridad).",
+        "c": "Bloques de 128 bits y claves de 128, 192 o 256 bits.",
+        "d": "Flujos de bits sin bloques y claves de 40 bits."
+      },
+      "respuesta": "c",
+      "explicacion": "AES es el algoritmo Rijndael, ganador del concurso del NIST en 2001."
+    },
+    {
+      "pregunta": "La seguridad del algoritmo RSA se basa en la dificultad de:",
+      "opciones": {
+        "a": "Invertir una red de Feistel con dieciséis rondas.",
+        "b": "Encontrar colisiones en una función hash de 256 bits.",
+        "c": "Calcular el logaritmo discreto en curvas elípticas.",
+        "d": "Factorizar el producto de dos números primos grandes."
+      },
+      "respuesta": "d",
+      "explicacion": "El logaritmo discreto en curvas elípticas es la base de ECC; Feistel es la estructura de DES."
+    },
+    {
+      "pregunta": "El protocolo Diffie-Hellman permite:",
+      "opciones": {
+        "a": "Acordar una clave secreta compartida a través de un canal inseguro.",
+        "b": "Calcular el resumen de un mensaje para comprobar su integridad.",
+        "c": "Cifrar directamente grandes volúmenes de datos de forma rápida.",
+        "d": "Firmar digitalmente un documento con la clave privada del propio emisor."
+      },
+      "respuesta": "a",
+      "explicacion": "Por sí solo no autentica a las partes, por lo que es vulnerable a un ataque de intermediario si no se combina con autenticación."
+    },
+    {
+      "pregunta": "La propiedad de resistencia a colisiones de una función hash significa que es computacionalmente inviable:",
+      "opciones": {
+        "a": "Producir resúmenes de longitud variable.",
+        "b": "Calcular el resumen de un mensaje de gran tamaño.",
+        "c": "Obtener el mensaje original a partir de su resumen calculado.",
+        "d": "Encontrar dos mensajes distintos que produzcan el mismo resumen."
+      },
+      "respuesta": "d",
+      "explicacion": "Obtener el mensaje a partir del resumen corresponde a la resistencia a la preimagen."
+    },
+    {
+      "pregunta": "Las funciones hash MD5 y SHA-1 se consideran inseguras porque:",
+      "opciones": {
+        "a": "Su resultado puede descifrarse con la clave.",
+        "b": "Solo funcionan con mensajes de texto ASCII.",
+        "c": "Se han encontrado colisiones en la práctica.",
+        "d": "Producen resúmenes de longitud variable."
+      },
+      "respuesta": "c",
+      "explicacion": "Para nuevos usos se recomiendan SHA-2 (como SHA-256) o SHA-3."
+    },
+    {
+      "pregunta": "Un HMAC proporciona:",
+      "opciones": {
+        "a": "Integridad y autenticación del origen del mensaje mediante una clave secreta compartida.",
+        "b": "Compresión del mensaje antes de enviarlo para reducir el tamaño de la transmisión.",
+        "c": "No repudio del emisor, porque solo él conoce la clave privada con la que se calcula.",
+        "d": "Confidencialidad del mensaje mediante el cifrado con la clave pública del destinatario final."
+      },
+      "respuesta": "a",
+      "explicacion": "Como la clave es compartida, el receptor también podría generar el HMAC, así que no aporta no repudio."
+    },
+    {
+      "pregunta": "Para firmar digitalmente un documento, el emisor:",
+      "opciones": {
+        "a": "Calcula el hash del documento y lo cifra con su clave privada.",
+        "b": "Cifra el documento con una clave simétrica compartida con el receptor.",
+        "c": "Calcula el hash del documento y lo cifra con la clave pública del receptor.",
+        "d": "Cifra el documento entero con su clave pública y envía el resultado."
+      },
+      "respuesta": "a",
+      "explicacion": "El receptor verifica la firma con la clave pública del emisor; la firma aporta integridad, autenticación y no repudio."
+    },
+    {
+      "pregunta": "Para enviar un mensaje confidencial con criptografía asimétrica, el emisor lo cifra con:",
+      "opciones": {
+        "a": "La clave privada del destinatario.",
+        "b": "Su propia clave pública.",
+        "c": "Su propia clave privada.",
+        "d": "La clave pública del destinatario."
+      },
+      "respuesta": "d",
+      "explicacion": "Solo el destinatario, que posee la clave privada correspondiente, puede descifrarlo."
+    },
+    {
+      "pregunta": "El modo de operación ECB es inseguro para la mayoría de usos porque:",
+      "opciones": {
+        "a": "Necesita un vector de inicialización secreto que no puede transmitirse.",
+        "b": "Convierte el cifrado de bloque en un cifrado de flujo sin ningún tipo de autenticación.",
+        "c": "Solo admite claves de 56 bits y no puede usarse con el algoritmo AES.",
+        "d": "Cifra igual los bloques de texto en claro idénticos, dejando ver patrones."
+      },
+      "respuesta": "d",
+      "explicacion": "CBC, CTR o GCM evitan ese problema; GCM añade además autenticación (cifrado autenticado)."
+    },
+    {
+      "pregunta": "El modo GCM (Galois/Counter Mode) se caracteriza por:",
+      "opciones": {
+        "a": "Ser un algoritmo de firma basado en curvas elípticas de Galois.",
+        "b": "Cifrar cada bloque de forma independiente sin vector de inicialización.",
+        "c": "Encadenar cada bloque con el anterior mediante una operación XOR.",
+        "d": "Ofrecer cifrado autenticado: confidencialidad e integridad a la vez."
+      },
+      "respuesta": "d",
+      "explicacion": "Es el modo AEAD más usado en TLS; no debe reutilizarse nunca el mismo nonce con la misma clave."
+    },
+    {
+      "pregunta": "En una infraestructura de clave pública (PKI), la autoridad de certificación (CA):",
+      "opciones": {
+        "a": "Guarda una copia de las claves privadas de todos los usuarios por si se pierden.",
+        "b": "Genera las contraseñas de acceso de los usuarios a los servicios de la organización.",
+        "c": "Emite y firma los certificados que vinculan una clave pública con su titular.",
+        "d": "Cifra todas las comunicaciones entre los usuarios con su propia clave privada."
+      },
+      "respuesta": "c",
+      "explicacion": "La autoridad de registro (RA) verifica la identidad del solicitante; las CRL y OCSP informan de los certificados revocados."
+    },
+    {
+      "pregunta": "El protocolo OCSP sirve para:",
+      "opciones": {
+        "a": "Solicitar a una CA la emisión de un certificado digital nuevo.",
+        "b": "Consultar en línea el estado de revocación de un certificado.",
+        "c": "Cifrar el canal entre el navegador y el servidor web.",
+        "d": "Sincronizar la hora de los servidores de la PKI."
+      },
+      "respuesta": "b",
+      "explicacion": "Es una alternativa a descargar la lista completa de certificados revocados (CRL)."
+    },
+    {
+      "pregunta": "El principio de Kerckhoffs establece que un criptosistema debe ser seguro:",
+      "opciones": {
+        "a": "Solo si su algoritmo de cifrado se mantiene en secreto.",
+        "b": "Aunque todo sobre él sea público, salvo la clave.",
+        "c": "Aunque la clave se publique junto al texto.",
+        "d": "Solo si la clave tiene más de 4096 bits."
+      },
+      "respuesta": "b",
+      "explicacion": "La seguridad por oscuridad del algoritmo no se considera una protección fiable."
+    },
+    {
+      "pregunta": "El cifrado de libreta de un solo uso (one-time pad) ofrece secreto perfecto si:",
+      "opciones": {
+        "a": "El mensaje se cifra dos veces seguidas con la misma clave corta repetida.",
+        "b": "La clave es verdaderamente aleatoria, tan larga como el mensaje y nunca se reutiliza.",
+        "c": "La clave tiene 256 bits y se usa para cifrar todos los mensajes del día.",
+        "d": "La clave es una palabra del diccionario y se cambia una vez al mes como mínimo por seguridad."
+      },
+      "respuesta": "b",
+      "explicacion": "Shannon demostró su secreto perfecto, pero su gestión de claves lo hace poco práctico."
+    },
+    {
+      "pregunta": "En cuanto a nivel de seguridad aproximado, una clave de curva elíptica de 256 bits equivale a:",
+      "opciones": {
+        "a": "Una clave RSA de unos 3072 bits.",
+        "b": "Una clave RSA de unos 512 bits.",
+        "c": "Una clave RSA de 256 bits.",
+        "d": "Una clave AES de unos 512 bits."
+      },
+      "respuesta": "a",
+      "explicacion": "Ambas ofrecen aproximadamente la seguridad de una clave simétrica de 128 bits."
+    },
+    {
+      "pregunta": "La propiedad de secreto perfecto hacia adelante (Perfect Forward Secrecy) garantiza que:",
+      "opciones": {
+        "a": "Si se compromete la clave privada a largo plazo, no puedan descifrarse las sesiones pasadas.",
+        "b": "La clave de sesión se reutilice en todas las conexiones para mejorar el rendimiento.",
+        "c": "El certificado del servidor no pueda revocarse mientras haya sesiones activas en curso.",
+        "d": "Las sesiones futuras no puedan establecerse si se compromete la clave privada del servidor web."
+      },
+      "respuesta": "a",
+      "explicacion": "Se consigue con intercambios Diffie-Hellman efímeros (DHE o ECDHE), obligatorios en TLS 1.3."
+    },
+    {
+      "pregunta": "Un ordenador cuántico suficientemente potente pondría en peligro sobre todo:",
+      "opciones": {
+        "a": "Las funciones hash, que dejarían de producir resúmenes fijos.",
+        "b": "AES-256 y SHA-3, por el algoritmo de Shor.",
+        "c": "RSA y la criptografía de curva elíptica, por el algoritmo de Shor.",
+        "d": "Los cifrados clásicos de sustitución simple, por el algoritmo de Grover."
+      },
+      "respuesta": "c",
+      "explicacion": "El algoritmo de Grover solo reduce a la mitad la seguridad efectiva de las claves simétricas, por lo que AES-256 se considera resistente."
+    },
+    {
+      "pregunta": "Los primeros estándares de criptografía poscuántica publicados por el NIST en 2024 incluyen:",
+      "opciones": {
+        "a": "RSA-8192 para encapsular las claves y ECDSA con curvas de 521 bits para las firmas.",
+        "b": "ML-KEM (basado en Kyber) para encapsular claves y ML-DSA (Dilithium) para firmas.",
+        "c": "3DES con cuatro claves para cifrar y MD6 como función resumen poscuántica.",
+        "d": "AES-512 para encapsular claves y SHA-4 como nueva función de firma resistente."
+      },
+      "respuesta": "b",
+      "explicacion": "También se publicó SLH-DSA (SPHINCS+), un esquema de firma basado en funciones hash."
+    },
+    {
+      "pregunta": "Para almacenar contraseñas de forma segura se recomienda:",
+      "opciones": {
+        "a": "Cifrarlas con AES-256 y guardar la clave de cifrado en la misma base de datos.",
+        "b": "Guardar su hash SHA-256 sin sal para poder compararlas rápido.",
+        "c": "Una función de derivación lenta con sal, como Argon2, bcrypt o scrypt.",
+        "d": "Codificarlas en Base64 para que no se lean a simple vista."
+      },
+      "respuesta": "c",
+      "explicacion": "La lentitud deliberada dificulta los ataques de fuerza bruta y la sal impide reutilizar tablas precalculadas."
+    },
+    {
+      "pregunta": "La sal (salt) en el almacenamiento de contraseñas sirve para:",
+      "opciones": {
+        "a": "Que contraseñas iguales den resúmenes distintos e inutilizar las tablas precalculadas.",
+        "b": "Cifrar la contraseña de forma reversible para poder recuperarla si el usuario la olvida.",
+        "c": "Acortar el resumen de la contraseña para ahorrar espacio en la base de datos.",
+        "d": "Comprobar que la contraseña cumple los requisitos mínimos de complejidad."
+      },
+      "respuesta": "a",
+      "explicacion": "La sal no es secreta: se guarda junto al resumen, pero es distinta para cada contraseña."
+    },
+    {
+      "pregunta": "¿Cuántas claves hacen falta para que 10 personas se comuniquen entre sí por parejas con criptografía simétrica?",
+      "opciones": {
+        "a": "10.",
+        "b": "100.",
+        "c": "20.",
+        "d": "45."
+      },
+      "respuesta": "d",
+      "explicacion": "Se necesita una clave por pareja: n(n−1)/2 = 10·9/2. Con criptografía asimétrica bastan 10 pares de claves."
+    },
+    {
+      "pregunta": "La criptografía híbrida, usada por ejemplo en TLS o PGP, consiste en:",
+      "opciones": {
+        "a": "Cifrar los datos dos veces seguidas, primero con AES y después con 3DES, para mayor seguridad.",
+        "b": "Usar criptografía asimétrica para intercambiar una clave de sesión y simétrica para cifrar los datos.",
+        "c": "Combinar una función hash con un algoritmo de compresión para reducir el tamaño de los datos.",
+        "d": "Usar criptografía simétrica para intercambiar una clave de sesión y asimétrica para cifrar los datos."
+      },
+      "respuesta": "b",
+      "explicacion": "Así se combina la comodidad de la asimétrica con la rapidez de la simétrica."
+    },
+    {
+      "pregunta": "El cifrado de Vigenère es un ejemplo de:",
+      "opciones": {
+        "a": "Cifrado polialfabético por sustitución.",
+        "b": "Función hash sin clave secreta.",
+        "c": "Cifrado asimétrico de clave pública.",
+        "d": "Cifrado monoalfabético por transposición."
+      },
+      "respuesta": "a",
+      "explicacion": "El cifrado César es monoalfabético; el análisis de frecuencias es eficaz contra los cifrados monoalfabéticos."
+    },
+    {
+      "pregunta": "Según Shannon, los dos principios que debe cumplir un buen cifrado son:",
+      "opciones": {
+        "a": "Confusión y difusión.",
+        "b": "Compresión y codificación.",
+        "c": "Sustitución y paridad.",
+        "d": "Rapidez y portabilidad."
+      },
+      "respuesta": "a",
+      "explicacion": "La confusión oculta la relación entre clave y texto cifrado; la difusión reparte la influencia de cada bit del texto en claro."
+    },
+    {
+      "pregunta": "Respecto al intercambio de claves, TLS 1.3:",
+      "opciones": {
+        "a": "Elimina el cifrado de los datos y solo mantiene la autenticación del servidor.",
+        "b": "Elimina el intercambio de claves RSA estático y exige Diffie-Hellman efímero.",
+        "c": "Recupera el intercambio de claves RSA estático y prohíbe Diffie-Hellman.",
+        "d": "Permite de nuevo los cifrados RC4 y 3DES por compatibilidad con equipos antiguos."
+      },
+      "respuesta": "b",
+      "explicacion": "TLS 1.3 también reduce el saludo a una sola ida y vuelta y elimina algoritmos débiles."
+    },
+    {
+      "pregunta": "La esteganografía se diferencia de la criptografía en que:",
+      "opciones": {
+        "a": "Es un tipo de cifrado asimétrico con dos claves distintas.",
+        "b": "Hace el mensaje ininteligible, en lugar de ocultar su propia existencia.",
+        "c": "Oculta la existencia del mensaje, en lugar de hacerlo ininteligible.",
+        "d": "Solo puede usarse con mensajes de texto y nunca con imágenes."
+      },
+      "respuesta": "c",
+      "explicacion": "Puede combinarse con la criptografía, por ejemplo ocultando un mensaje cifrado dentro de una imagen."
+    },
+    {
+      "pregunta": "La codificación Base64:",
+      "opciones": {
+        "a": "Es un cifrado simétrico con una clave fija de 64 bits definida en el estándar.",
+        "b": "Es un cifrado asimétrico que usa una clave pública de 64 bits para cada mensaje.",
+        "c": "No es un cifrado: transforma datos binarios en texto y cualquiera puede revertirla.",
+        "d": "Es una función hash que produce siempre un resumen de 64 caracteres de longitud fija."
+      },
+      "respuesta": "c",
+      "explicacion": "Sirve para transportar binarios por canales de texto, como el correo o JSON, sin ofrecer confidencialidad."
+    },
+    {
+      "pregunta": "El algoritmo DES se basa en:",
+      "opciones": {
+        "a": "Una red de sustitución-permutación de 10 rondas con clave de 128 bits.",
+        "b": "Una red de Feistel de 16 rondas con clave efectiva de 56 bits.",
+        "c": "Un generador de flujo pseudoaleatorio con una clave de 40 bits.",
+        "d": "La factorización de números primos grandes con claves de 1024 bits."
+      },
+      "respuesta": "b",
+      "explicacion": "Su clave corta permitió romperlo por fuerza bruta a finales de los años 90; 3DES lo aplica tres veces."
+    },
+    {
+      "pregunta": "Para generar claves criptográficas hay que usar:",
+      "opciones": {
+        "a": "La función rand() del lenguaje inicializada con la fecha y la hora del sistema.",
+        "b": "Una frase conocida por el usuario sin ningún proceso de derivación.",
+        "c": "La dirección MAC del equipo combinada con el nombre del usuario.",
+        "d": "Un generador de números aleatorios criptográficamente seguro (CSPRNG)."
+      },
+      "respuesta": "d",
+      "explicacion": "Un generador predecible permite al atacante reproducir las claves generadas."
+    }
+  ]
+}

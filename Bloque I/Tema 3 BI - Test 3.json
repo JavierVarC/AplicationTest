@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 3 BI - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "El Título IV y el Título V de la Constitución llevan, respectivamente, las rúbricas:",
+      "opciones": {
+        "a": "«Del Gobierno» y «Del control parlamentario de la acción del Gobierno y de la Administración».",
+        "b": "«Del Poder Ejecutivo» y «De las relaciones entre el Gobierno y las Cortes Generales».",
+        "c": "«Del Gobierno y de la Administración» y «De las Cortes Generales y del control del Gobierno».",
+        "d": "«Del Gobierno y de la Administración» y «De las relaciones entre el Gobierno y las Cortes Generales»."
+      },
+      "respuesta": "d",
+      "explicacion": "Título IV: arts. 97-107; Título V: arts. 108-116 (incluye el art. 116, estados excepcionales)."
+    },
+    {
+      "pregunta": "En la primera votación de investidura, un candidato obtiene 170 votos a favor, 160 en contra y 20 abstenciones en un Congreso de 350 Diputados. ¿Qué ocurre?",
+      "opciones": {
+        "a": "No queda investido; 48 horas después se vota de nuevo y le bastaría la mayoría simple.",
+        "b": "No queda investido y se abre el plazo de dos meses tras el cual se disuelven automáticamente las Cámaras.",
+        "c": "Queda investido, porque obtiene más votos a favor que en contra.",
+        "d": "No queda investido, y el Rey debe proponer un nuevo candidato tras una nueva ronda de consultas."
+      },
+      "respuesta": "a",
+      "explicacion": "En la 1.ª votación necesita mayoría absoluta (176). En la 2.ª, a las 48 horas, bastan más síes que noes (170 frente a 160)."
+    },
+    {
+      "pregunta": "En el procedimiento de investidura del Presidente del Gobierno, el Senado:",
+      "opciones": {
+        "a": "No interviene, ya que solo el Congreso otorga la confianza.",
+        "b": "Vota en sesión conjunta con el Congreso.",
+        "c": "Interviene solo si el candidato no obtiene la mayoría absoluta en el Congreso.",
+        "d": "Debe ratificar por mayoría simple la confianza otorgada por el Congreso."
+      },
+      "respuesta": "a",
+      "explicacion": "Arts. 99 y 108: la confianza la otorga exclusivamente el Congreso."
+    },
+    {
+      "pregunta": "El plazo de dos meses del artículo 99.5 de la Constitución, tras el cual se disuelven las Cámaras si ningún candidato obtiene la confianza, se computa desde:",
+      "opciones": {
+        "a": "La constitución del nuevo Congreso.",
+        "b": "La celebración de las elecciones generales.",
+        "c": "La primera votación de investidura.",
+        "d": "La primera ronda de consultas del Rey."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 99.5 CE: dos meses a partir de la primera votación de investidura."
+    },
+    {
+      "pregunta": "¿En cuál de los siguientes supuestos NO se sigue el procedimiento de investidura del artículo 99 para designar al Presidente del Gobierno?",
+      "opciones": {
+        "a": "Tras la dimisión del Presidente del Gobierno.",
+        "b": "Tras la renovación del Congreso por elecciones generales.",
+        "c": "Tras la denegación de una cuestión de confianza.",
+        "d": "Tras la aprobación de una moción de censura."
+      },
+      "respuesta": "d",
+      "explicacion": "Si prospera la moción de censura, el candidato incluido en ella se entiende investido automáticamente y el Rey le nombra (art. 114.2)."
+    },
+    {
+      "pregunta": "Según el artículo 114.1 de la Constitución, si el Congreso niega su confianza al Gobierno:",
+      "opciones": {
+        "a": "El Presidente deberá proponer la disolución de las Cortes Generales.",
+        "b": "El Gobierno continuará en plenitud de funciones hasta las siguientes elecciones generales.",
+        "c": "El Rey nombrará Presidente al líder del principal grupo de la oposición.",
+        "d": "Presentará su dimisión al Rey y se designará Presidente conforme al artículo 99."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 114.1 CE: dimisión y nueva investidura por el art. 99."
+    },
+    {
+      "pregunta": "Según el artículo 113.3 de la Constitución, la moción de censura:",
+      "opciones": {
+        "a": "No podrá votarse hasta pasados cinco días desde su presentación, y en los dos primeros días caben mociones alternativas.",
+        "b": "Deberá ser votada en los cinco días siguientes a su presentación, y en los dos primeros podrán presentarse alternativas.",
+        "c": "No podrá ser votada hasta que transcurran cinco días desde su presentación, sin que quepan mociones alternativas.",
+        "d": "No podrá ser votada hasta que transcurran dos días, y en los cinco siguientes podrán presentarse alternativas."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 113.3 CE: plazo de enfriamiento de 5 días; alternativas en los 2 primeros días."
+    },
+    {
+      "pregunta": "Según el artículo 115.2 de la Constitución, la propuesta de disolución de las Cámaras:",
+      "opciones": {
+        "a": "No podrá presentarse sin la autorización previa del Congreso.",
+        "b": "No podrá presentarse cuando esté en trámite una cuestión de confianza.",
+        "c": "No podrá presentarse durante el período de sesiones.",
+        "d": "No podrá presentarse cuando esté en trámite una moción de censura."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 115.2 CE literal. Tampoco puede proponerla el Presidente en funciones."
+    },
+    {
+      "pregunta": "Según el artículo 115.1 de la Constitución, la disolución anticipada:",
+      "opciones": {
+        "a": "La propone el Presidente, previa deliberación del Consejo de Ministros y bajo su responsabilidad; puede afectar a una o ambas Cámaras y el decreto fija las elecciones.",
+        "b": "La propone el Presidente del Gobierno previa autorización del Congreso, puede afectar a una o a ambas Cámaras, y el decreto fijará la fecha de las elecciones.",
+        "c": "La decreta el Presidente del Gobierno, con el refrendo del Presidente del Congreso.",
+        "d": "La acuerda el Consejo de Ministros por mayoría, a propuesta del Presidente, y debe afectar siempre a ambas Cámaras; el decreto fijará la fecha de las elecciones."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 115.1 CE: propuesta del Presidente bajo su exclusiva responsabilidad; la decreta el Rey (con refrendo del Presidente del Gobierno)."
+    },
+    {
+      "pregunta": "¿Ante qué Cámara puede plantearse la cuestión de confianza?",
+      "opciones": {
+        "a": "Ante el Senado cuando el Congreso esté disuelto.",
+        "b": "Solo ante el Congreso de los Diputados.",
+        "c": "Ante las Cortes Generales en sesión conjunta.",
+        "d": "Ante el Congreso o ante el Senado, a elección del Presidente."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 112 CE: la cuestión de confianza solo se plantea ante el Congreso."
+    },
+    {
+      "pregunta": "Respecto a las preguntas e interpelaciones parlamentarias, es correcto que:",
+      "opciones": {
+        "a": "La pregunta puede dar lugar a una moción de censura, mientras que la interpelación solo admite réplica.",
+        "b": "Solo pueden formularse en el Congreso de los Diputados.",
+        "c": "La interpelación trata de la orientación política general y puede dar lugar a una moción; la pregunta no.",
+        "d": "Ambas pueden dar lugar a una moción en la que la Cámara manifieste su posición sobre la cuestión planteada."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 111.2 CE: toda interpelación podrá dar lugar a una moción. Preguntas e interpelaciones se formulan en ambas Cámaras."
+    },
+    {
+      "pregunta": "Según el artículo 111.1 de la Constitución, para el debate de interpelaciones y preguntas:",
+      "opciones": {
+        "a": "Los Reglamentos de las Cámaras establecerán un tiempo mínimo semanal.",
+        "b": "Los Reglamentos establecerán un tiempo máximo quincenal.",
+        "c": "El Gobierno fijará el tiempo que considere oportuno.",
+        "d": "La Constitución fija un mínimo de una sesión mensual de control al Gobierno."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 111.1 CE literal."
+    },
+    {
+      "pregunta": "En 2026 el Congreso aprobó una moción, consecuencia de interpelación, que instaba al Presidente del Gobierno a someterse a una cuestión de confianza. Según el temario, esta moción:",
+      "opciones": {
+        "a": "Obliga al Presidente a plantear la cuestión de confianza en el plazo de cinco días, so pena de cese automático del Gobierno.",
+        "b": "Expresa la posición de la Cámara, sin efectos jurídicos, porque solo el Presidente puede plantear la cuestión de confianza.",
+        "c": "Obliga al Presidente a proponer la disolución de las Cortes.",
+        "d": "Equivale a una moción de censura y produce el cese del Gobierno, que continuará en funciones hasta la nueva investidura."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 112 CE: la iniciativa de la cuestión de confianza es exclusiva del Presidente, previa deliberación del Consejo de Ministros."
+    },
+    {
+      "pregunta": "Desde 1978, la única moción de censura aprobada por el Congreso de los Diputados fue la de:",
+      "opciones": {
+        "a": "1980.",
+        "b": "2018.",
+        "c": "1987.",
+        "d": "2023."
+      },
+      "respuesta": "b",
+      "explicacion": "Se han debatido seis (1980, 1987, 2017, 2018, 2020 y 2023); solo prosperó la de 2018."
+    },
+    {
+      "pregunta": "Respecto a las cuestiones de confianza planteadas desde 1978, según el temario:",
+      "opciones": {
+        "a": "No se ha planteado ninguna desde la aprobación de la Constitución, aunque sí mociones de censura.",
+        "b": "Ha habido dos, en 1980 y en 1990, y ambas fueron superadas por el Gobierno.",
+        "c": "Ha habido tres, y la última, de 2020, fue rechazada.",
+        "d": "Ha habido una, en 2018, que perdió el Gobierno."
+      },
+      "respuesta": "b",
+      "explicacion": "1980 (Suárez) y 1990 (González), ambas superadas."
+    },
+    {
+      "pregunta": "En relación con el control del Gobierno, es correcto que:",
+      "opciones": {
+        "a": "Ambas Cámaras pueden exigir la responsabilidad política mediante la moción de censura.",
+        "b": "El Senado puede exigir la responsabilidad política del Gobierno mediante una moción de reprobación.",
+        "c": "Solo el Congreso puede controlar al Gobierno mediante preguntas e interpelaciones.",
+        "d": "Ambas Cámaras controlan al Gobierno, pero solo el Congreso puede exigirle responsabilidad política."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 66.2: las Cortes controlan al Gobierno; art. 108: la responsabilidad política solo se exige ante el Congreso."
+    },
+    {
+      "pregunta": "Compare la iniciativa de la moción de censura con la de la acusación por traición contra el Gobierno (art. 102.2):",
+      "opciones": {
+        "a": "Ambas requieren 1/10 de los Diputados y se aprueban por mayoría absoluta.",
+        "b": "La moción requiere 1/4 de los Diputados y la acusación 1/10; ambas se aprueban por mayoría simple del Congreso.",
+        "c": "La moción requiere 1/10 de los Diputados y la acusación 1/4 del Congreso; ambas se aprueban por mayoría absoluta.",
+        "d": "La moción requiere 1/10 y se aprueba por mayoría absoluta; la acusación requiere 1/4 y se aprueba por mayoría de 3/5."
+      },
+      "respuesta": "c",
+      "explicacion": "Moción de censura: 1/10 y mayoría absoluta (art. 113). Acusación por traición o delito contra la seguridad del Estado: 1/4 del Congreso y mayoría absoluta (art. 102.2)."
+    },
+    {
+      "pregunta": "Según el Real Decreto 405/1992, los Ex-Presidentes del Gobierno tienen derecho, entre otros, a:",
+      "opciones": {
+        "a": "Dos puestos de trabajo de libre designación, coche oficial con conductor y libre pase en los transportes del Estado.",
+        "b": "Una pensión equivalente al sueldo del Presidente en ejercicio y escolta personal en todo caso.",
+        "c": "Formar parte del Consejo de Estado como miembros natos con derecho a voto en el Pleno y en la Comisión Permanente.",
+        "d": "Un escaño vitalicio en el Senado con voz y voto, y un puesto de trabajo de libre designación en su Gabinete."
+      },
+      "respuesta": "a",
+      "explicacion": "RD 405/1992: tratamiento de Presidente, dos puestos de trabajo (niveles 30 y 18), dotación para gastos, automóvil oficial, seguridad que estime Interior, libre pase en transportes del Estado y derechos pasivos."
+    },
+    {
+      "pregunta": "El régimen de incompatibilidades de los miembros del Gobierno, al que remite el artículo 98.4 de la Constitución, se recoge en:",
+      "opciones": {
+        "a": "La Ley 53/1984, de incompatibilidades del personal al servicio de las Administraciones Públicas.",
+        "b": "El Real Decreto 707/1979, de 5 de abril, sobre la fórmula de juramento de cargos y funciones públicas.",
+        "c": "La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno.",
+        "d": "La Ley 3/2015, de 30 de marzo, reguladora del ejercicio del alto cargo de la Administración General del Estado."
+      },
+      "respuesta": "d",
+      "explicacion": "Ley 3/2015, del alto cargo de la AGE. La Ley 53/1984 se aplica al personal al servicio de las Administraciones."
+    },
+    {
+      "pregunta": "Según el artículo 7 de la Ley 50/1997, el Secretario de Estado es:",
+      "opciones": {
+        "a": "Un miembro del Gobierno responsable de un sector específico de un Departamento, que asiste al Consejo de Ministros con voz y sin voto.",
+        "b": "Un órgano superior de la AGE, directamente responsable de ejecutar la acción del Gobierno en un sector específico de un Departamento.",
+        "c": "Un órgano de colaboración que actúa siempre bajo la dirección del Presidente del Gobierno.",
+        "d": "Un órgano directivo de la AGE, dependiente del Subsecretario del Departamento, que ejecuta la acción del Gobierno en su sector."
+      },
+      "respuesta": "b",
+      "explicacion": "Actúa bajo la dirección del Ministro o, si está adscrito a la Presidencia, del Presidente. Su existencia en los Ministerios es potestativa."
+    },
+    {
+      "pregunta": "¿A qué órgano corresponde crear, modificar y suprimir los órganos directivos de los Departamentos Ministeriales?",
+      "opciones": {
+        "a": "Al Ministro titular del Departamento.",
+        "b": "A las Cortes Generales.",
+        "c": "Al Consejo de Ministros.",
+        "d": "Al Presidente del Gobierno."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 5 Ley 50/1997. Al Presidente le corresponde crear los Departamentos y las Secretarías de Estado."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es un contenido obligatorio del Real Decreto de creación de una Comisión Delegada del Gobierno?",
+      "opciones": {
+        "a": "El miembro de la Comisión que ejerce la Secretaría.",
+        "b": "El miembro del Gobierno que asume la presidencia.",
+        "c": "El presupuesto asignado a la Comisión.",
+        "d": "Los miembros del Gobierno y, en su caso, Secretarios de Estado que la integran."
+      },
+      "respuesta": "c",
+      "explicacion": "El RD debe fijar: quién la preside, quiénes la integran, sus funciones y quién ejerce la Secretaría."
+    },
+    {
+      "pregunta": "Respecto a las facultades del Gobierno en funciones, señale la afirmación correcta:",
+      "opciones": {
+        "a": "Su Presidente puede plantear una cuestión de confianza.",
+        "b": "Puede presentar proyectos de ley al Congreso.",
+        "c": "Puede aprobar el proyecto de Ley de Presupuestos Generales del Estado.",
+        "d": "Puede aprobar reales decretos-leyes en casos de urgencia."
+      },
+      "respuesta": "d",
+      "explicacion": "El Gobierno en funciones se limita al despacho ordinario, salvo urgencia o interés general justificados; no puede presentar proyectos de ley ni aprobar el de Presupuestos, y su Presidente no puede plantear la cuestión de confianza."
+    },
+    {
+      "pregunta": "Conforme al artículo 2.2 de la Ley 50/1997, corresponde al Presidente del Gobierno proponer al Rey la convocatoria de un referéndum consultivo:",
+      "opciones": {
+        "a": "Previa deliberación del Consejo de Ministros y autorización del Senado.",
+        "b": "Previa autorización de las Cortes Generales en sesión conjunta.",
+        "c": "Previa autorización del Congreso de los Diputados.",
+        "d": "Previo dictamen del Consejo de Estado."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 92 CE y art. 2.2.e Ley 50/1997. La autorización del referéndum consultivo es competencia exclusiva del Congreso."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es uno de los principios del Gobierno Abierto según la Alianza para el Gobierno Abierto (OGP)?",
+      "opciones": {
+        "a": "Estabilidad presupuestaria.",
+        "b": "Tecnología e innovación abierta.",
+        "c": "Transparencia y apertura.",
+        "d": "Rendición de cuentas."
+      },
+      "respuesta": "a",
+      "explicacion": "Principios OGP: transparencia, participación ciudadana, rendición de cuentas y tecnología e innovación."
+    },
+    {
+      "pregunta": "En el Plan de Acción español para la Agenda 2030, los Planes de Gobierno Abierto se consideran política palanca por su contribución al:",
+      "opciones": {
+        "a": "ODS 4, educación de calidad.",
+        "b": "ODS 16, paz, justicia e instituciones sólidas.",
+        "c": "ODS 17, alianzas para lograr los objetivos.",
+        "d": "ODS 9, industria, innovación e infraestructura."
+      },
+      "respuesta": "b",
+      "explicacion": "La Agenda 2030 (septiembre de 2015, 17 ODS) vincula el Gobierno Abierto con el ODS 16."
+    },
+    {
+      "pregunta": "En materia de Gobierno Abierto, cada Administración tiene competencia exclusiva, salvo en transparencia, donde las obligaciones comunes las fija:",
+      "opciones": {
+        "a": "El Real Decreto 1/2024, de Gobierno Abierto de la Administración General del Estado.",
+        "b": "La Ley 19/2013, de 9 de diciembre, de transparencia y buen gobierno.",
+        "c": "La Ley 37/2007, sobre reutilización de la información del sector público.",
+        "d": "La Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común."
+      },
+      "respuesta": "b",
+      "explicacion": "La Ley 19/2013 fija obligaciones de transparencia comunes a todas las Administraciones."
+    },
+    {
+      "pregunta": "El Foro de Gobierno Abierto es el órgano de diálogo con la sociedad civil, y está integrado por:",
+      "opciones": {
+        "a": "Representantes de las Comunidades Autónomas y de la FEMP.",
+        "b": "Igual número de representantes de las Administraciones Públicas y de la sociedad civil.",
+        "c": "Representantes de la AGE exclusivamente, con presencia de un observador de la sociedad civil.",
+        "d": "Los responsables de las Unidades de Información de Transparencia de todos los ministerios."
+      },
+      "respuesta": "b",
+      "explicacion": "Composición paritaria. El Grupo interministerial lo forman los responsables de las Unidades de Información de Transparencia y lo coordina la DG de Gobernanza Pública."
+    },
+    {
+      "pregunta": "El IV Plan de Gobierno Abierto (2020-2024), aprobado el 29 de octubre de 2020, se estructuró en:",
+      "opciones": {
+        "a": "17 compromisos, uno por cada Objetivo de Desarrollo Sostenible de la Agenda 2030.",
+        "b": "218 iniciativas agrupadas en 10 compromisos, sin objetivos ni iniciativas autonómicas.",
+        "c": "10 compromisos en 4 objetivos, más un quinto bloque de iniciativas autonómicas y locales.",
+        "d": "4 compromisos agrupados en 10 objetivos."
+      },
+      "respuesta": "c",
+      "explicacion": "IV Plan: objetivos de transparencia y rendición de cuentas, participación, integridad y sensibilización y formación, más el bloque territorial. Las 218 iniciativas en 10 compromisos son del V Plan."
+    },
+    {
+      "pregunta": "Según el temario, el V Plan de Gobierno Abierto, vigente actualmente:",
+      "opciones": {
+        "a": "Abarca 2025-2029, lo aprobó el Foro de Gobierno Abierto el 6 de octubre de 2025 y recoge 218 iniciativas en 10 compromisos.",
+        "b": "Abarca el período 2026-2030, lo aprobó la Comisión Sectorial de Gobierno Abierto y recoge 218 iniciativas en 17 compromisos.",
+        "c": "Abarca el período 2024-2028, lo aprobó el Consejo de Ministros por Real Decreto y recoge 10 compromisos en 4 objetivos.",
+        "d": "Abarca el período 2025-2029 y recoge 10 compromisos en 4 objetivos, igual que el IV Plan."
+      },
+      "respuesta": "a",
+      "explicacion": "V Plan 2025-2029: aprobado el 6-10-2025, 218 iniciativas en 10 compromisos, vigente hasta octubre de 2029."
+    }
+  ]
+}

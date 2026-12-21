@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 2 BIII - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, un lenguaje de programación es:",
+      "opciones": {
+        "a": "El conjunto de instrucciones en binario que ejecuta directamente la CPU de un ordenador.",
+        "b": "El sistema operativo de un ordenador.",
+        "c": "Un programa que traduce el código fuente a código máquina y genera un ejecutable.",
+        "d": "El conjunto de notaciones, símbolos y reglas sintácticas que permiten escribir un algoritmo."
+      },
+      "respuesta": "d",
+      "explicacion": "La CPU solo entiende lenguaje máquina; los demás lenguajes se compilan o interpretan."
+    },
+    {
+      "pregunta": "En un lenguaje compilado:",
+      "opciones": {
+        "a": "El código se ejecuta línea a línea mediante un intérprete, sin generar un ejecutable independiente del fuente.",
+        "b": "El fuente se traduce entero a código máquina antes de ejecutarse, generando un ejecutable que no necesita el fuente.",
+        "c": "Es necesario distribuir siempre el código fuente junto al ejecutable para que pueda funcionar en otra máquina.",
+        "d": "No existe traducción a código máquina."
+      },
+      "respuesta": "b",
+      "explicacion": "Ventajas: velocidad, optimización y distribución más segura."
+    },
+    {
+      "pregunta": "Una ventaja de los lenguajes interpretados frente a los compilados es:",
+      "opciones": {
+        "a": "Que se distribuyen como ejecutables binarios independientes de la plataforma.",
+        "b": "Su mayor velocidad de ejecución, al no tener que traducir el código previamente.",
+        "c": "Su mayor portabilidad y flexibilidad, si hay intérprete en la plataforma.",
+        "d": "Que protegen mejor el código fuente."
+      },
+      "respuesta": "c",
+      "explicacion": "Su inconveniente es la menor velocidad."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes lenguajes es típicamente compilado?",
+      "opciones": {
+        "a": "Ruby.",
+        "b": "Bash.",
+        "c": "Rust.",
+        "d": "Python."
+      },
+      "respuesta": "c",
+      "explicacion": "Python, Ruby y Bash son interpretados."
+    },
+    {
+      "pregunta": "Java y C# se consideran lenguajes híbridos porque:",
+      "opciones": {
+        "a": "Solo funcionan en navegadores web.",
+        "b": "Se interpretan línea a línea sin compilación previa, aunque generan un fichero intermedio opcional.",
+        "c": "Se compilan directamente a código máquina de cada CPU y después se interpretan en el navegador.",
+        "d": "Se compilan a un código intermedio (bytecode o CIL) que ejecuta una máquina virtual (JVM o CLR)."
+      },
+      "respuesta": "d",
+      "explicacion": "Tienen esta doble fase de compilación e interpretación."
+    },
+    {
+      "pregunta": "El paradigma de programación basado en secuencias de instrucciones que modifican el estado del programa es el:",
+      "opciones": {
+        "a": "Imperativo.",
+        "b": "Funcional.",
+        "c": "Lógico.",
+        "d": "Declarativo."
+      },
+      "respuesta": "a",
+      "explicacion": "Ejemplos: C, Pascal, Fortran, Cobol."
+    },
+    {
+      "pregunta": "El paradigma funcional se caracteriza por:",
+      "opciones": {
+        "a": "Basarse en hechos, reglas y un motor de inferencia que deduce nuevas conclusiones.",
+        "b": "Basarse en funciones matemáticas puras, la inmutabilidad y la recursión en vez de bucles.",
+        "c": "Describir el resultado deseado en lugar del procedimiento para obtenerlo, como hace SQL.",
+        "d": "Organizar el código en objetos con atributos y métodos."
+      },
+      "respuesta": "b",
+      "explicacion": "Ejemplos: Haskell, Lisp, Scheme, ML."
+    },
+    {
+      "pregunta": "Prolog es un ejemplo de lenguaje del paradigma:",
+      "opciones": {
+        "a": "Imperativo.",
+        "b": "Orientado a objetos.",
+        "c": "Reactivo.",
+        "d": "Lógico."
+      },
+      "respuesta": "d",
+      "explicacion": "El programa son hechos y reglas que resuelve un motor de inferencia."
+    },
+    {
+      "pregunta": "Según el temario, las constantes son:",
+      "opciones": {
+        "a": "Palabras que designan los elementos del programa.",
+        "b": "Datos cuyo valor se puede modificar en cualquier momento de la ejecución.",
+        "c": "Datos que no cambian durante toda la ejecución del programa.",
+        "d": "Líneas del programa que el compilador no considera parte del código ejecutable."
+      },
+      "respuesta": "c",
+      "explicacion": "Las modificables son variables; las palabras que designan elementos, identificadores; las líneas ignoradas, comentarios."
+    },
+    {
+      "pregunta": "Según su ámbito, una variable local es:",
+      "opciones": {
+        "a": "La que solo es válida en una parte del programa.",
+        "b": "La que no tiene valor inicial asignado al declararla.",
+        "c": "La que no puede modificarse.",
+        "d": "La que es válida en todo el programa y sus subprogramas."
+      },
+      "respuesta": "a",
+      "explicacion": "Las globales son válidas en todo el programa."
+    },
+    {
+      "pregunta": "Por norma general, un identificador:",
+      "opciones": {
+        "a": "Puede contener espacios si se escribe entre comillas dobles.",
+        "b": "Debe empezar por una letra y no puede contener espacios.",
+        "c": "Debe coincidir con una palabra reservada del lenguaje utilizado.",
+        "d": "Puede comenzar por un dígito."
+      },
+      "respuesta": "b",
+      "explicacion": "La longitud máxima y las palabras reservadas dependen del compilador."
+    },
+    {
+      "pregunta": "El tipo de un dato determina:",
+      "opciones": {
+        "a": "El espacio de memoria reservado, los valores posibles y las operaciones permitidas.",
+        "b": "La posición del dato en el disco, el formato de su fichero y su nombre interno.",
+        "c": "Únicamente el valor inicial.",
+        "d": "Solo el nombre del dato y el ámbito en el que puede utilizarse."
+      },
+      "respuesta": "a",
+      "explicacion": "Todo dato tiene identificador, tipo y valor."
+    },
+    {
+      "pregunta": "El puntero es un tipo de dato:",
+      "opciones": {
+        "a": "Derivado, que contiene la dirección de memoria de otra variable.",
+        "b": "Lógico.",
+        "c": "Básico numérico real, con parte entera y decimal.",
+        "d": "Estructurado estático, como un array de enteros de tamaño fijo."
+      },
+      "respuesta": "a",
+      "explicacion": "Es muy útil para operaciones con estructuras y llamadas a módulos."
+    },
+    {
+      "pregunta": "Según el temario, las pilas y las colas son estructuras de datos:",
+      "opciones": {
+        "a": "Estáticas y no lineales.",
+        "b": "Externas y estáticas.",
+        "c": "Dinámicas y lineales.",
+        "d": "Dinámicas y no lineales."
+      },
+      "respuesta": "c",
+      "explicacion": "Los árboles y grafos son no lineales; la tabla (array) es estática."
+    },
+    {
+      "pregunta": "El resultado de evaluar 2 + 3 * 4 es:",
+      "opciones": {
+        "a": "9.",
+        "b": "24.",
+        "c": "14.",
+        "d": "20."
+      },
+      "respuesta": "c",
+      "explicacion": "El producto tiene mayor prioridad que la suma: 3 · 4 = 12; 2 + 12 = 14."
+    },
+    {
+      "pregunta": "El resultado de 17 mod 5 es:",
+      "opciones": {
+        "a": "5.",
+        "b": "3,4.",
+        "c": "3.",
+        "d": "2."
+      },
+      "respuesta": "d",
+      "explicacion": "El módulo es el resto de la división entera: 17 = 3 · 5 + 2."
+    },
+    {
+      "pregunta": "Según el orden de precedencia del temario, de los siguientes operadores el que se evalúa en último lugar es:",
+      "opciones": {
+        "a": "NOT.",
+        "b": "Los relacionales.",
+        "c": "OR.",
+        "d": "AND."
+      },
+      "respuesta": "c",
+      "explicacion": "Paréntesis → signo → potencia → * / mod → + − → concatenación → relacionales → NOT → AND → OR."
+    },
+    {
+      "pregunta": "Las instrucciones de entrada, asignación y salida se denominan, según el temario:",
+      "opciones": {
+        "a": "Instrucciones primitivas.",
+        "b": "Instrucciones de salto.",
+        "c": "Instrucciones de definición de datos.",
+        "d": "Instrucciones de control."
+      },
+      "respuesta": "a",
+      "explicacion": "Las de control incluyen salto, condicionales e iterativas."
+    },
+    {
+      "pregunta": "Un salto incondicional (GOTO sin condición):",
+      "opciones": {
+        "a": "Altera siempre la secuencia del programa.",
+        "b": "No altera nunca la secuencia.",
+        "c": "Es un tipo de bucle for.",
+        "d": "Solo altera la secuencia cuando se cumple una condición."
+      },
+      "respuesta": "a",
+      "explicacion": "El salto condicional altera la secuencia solo si se cumple una condición."
+    },
+    {
+      "pregunta": "Un bucle while:",
+      "opciones": {
+        "a": "Se ejecuta un número de veces fijado de antemano mediante una variable contador.",
+        "b": "Se ejecuta siempre al menos una vez, porque la condición se evalúa al final.",
+        "c": "Evalúa la condición después de cada iteración.",
+        "d": "Evalúa la condición antes de cada vuelta, por lo que puede ejecutarse 0 veces."
+      },
+      "respuesta": "d",
+      "explicacion": "El do-while se ejecuta al menos una vez; el for, un número fijo."
+    },
+    {
+      "pregunta": "En el código «i = 0; do { i = i + 1; } while (i < 0);», el cuerpo del bucle se ejecuta:",
+      "opciones": {
+        "a": "Dos veces.",
+        "b": "Una vez.",
+        "c": "Ninguna vez.",
+        "d": "Infinitas veces."
+      },
+      "respuesta": "b",
+      "explicacion": "El do-while evalúa la condición después: se ejecuta una vez y, como 1 < 0 es falso, termina."
+    },
+    {
+      "pregunta": "Un subprograma recursivo necesita para terminar:",
+      "opciones": {
+        "a": "Un caso base.",
+        "b": "Un bucle for interno.",
+        "c": "Una variable global.",
+        "d": "Un salto incondicional."
+      },
+      "respuesta": "a",
+      "explicacion": "Sin caso base, las llamadas serían infinitas y desbordarían la pila."
+    },
+    {
+      "pregunta": "El principal inconveniente de la recursividad frente a la iteración es que:",
+      "opciones": {
+        "a": "Solo existe en los lenguajes funcionales, como Haskell o Lisp.",
+        "b": "Es menos eficiente, porque cada llamada ocupa memoria en la pila.",
+        "c": "Produce programas menos elegantes.",
+        "d": "No puede resolver problemas que tengan una definición recursiva clara."
+      },
+      "respuesta": "b",
+      "explicacion": "Su ventaja es la elegancia y simplicidad en problemas recursivos."
+    },
+    {
+      "pregunta": "Si la función recursiva fact(n) devuelve 1 cuando n = 0 y n · fact(n − 1) en otro caso, fact(4) vale:",
+      "opciones": {
+        "a": "16.",
+        "b": "10.",
+        "c": "24.",
+        "d": "4."
+      },
+      "respuesta": "c",
+      "explicacion": "4 · 3 · 2 · 1 = 24."
+    },
+    {
+      "pregunta": "El diseño descendente (top-down) consiste en:",
+      "opciones": {
+        "a": "Empezar por los módulos de base y combinarlos hasta obtener el programa completo.",
+        "b": "Probar primero los módulos de más bajo nivel y después los que los utilizan.",
+        "c": "Escribir todo el programa en un único bloque.",
+        "d": "Descomponer sucesivamente el programa inicial, refinando poco a poco sus instrucciones."
+      },
+      "respuesta": "d",
+      "explicacion": "Surgen así los conceptos de parámetros, procedimientos, funciones y recursividad."
+    },
+    {
+      "pregunta": "En el paso de parámetros por valor:",
+      "opciones": {
+        "a": "El parámetro debe ser una constante global declarada al principio del programa.",
+        "b": "Se pasa una copia, y los cambios dentro del subprograma no afectan a la variable original.",
+        "c": "No se pasa ningún dato.",
+        "d": "Se pasa la dirección de la variable, y los cambios dentro del subprograma afectan a la original."
+      },
+      "respuesta": "b",
+      "explicacion": "Por referencia se pasa la dirección."
+    },
+    {
+      "pregunta": "En Python, un comentario de una línea se escribe con:",
+      "opciones": {
+        "a": "#.",
+        "b": "//.",
+        "c": "--.",
+        "d": "/* */."
+      },
+      "respuesta": "a",
+      "explicacion": "// y /* */: familia C; --: SQL y Haskell."
+    },
+    {
+      "pregunta": "La diferencia entre un contador y un acumulador es que:",
+      "opciones": {
+        "a": "El acumulador varía en una cantidad constante y el contador, en una variable.",
+        "b": "No hay diferencia.",
+        "c": "El contador solo puede tomar dos valores y el acumulador, cualquier valor.",
+        "d": "El contador varía en una cantidad constante y el acumulador, en una variable."
+      },
+      "respuesta": "d",
+      "explicacion": "El que solo toma dos valores es el interruptor (flag)."
+    },
+    {
+      "pregunta": "Las pruebas de caja blanca:",
+      "opciones": {
+        "a": "Las realiza el cliente en su propio entorno, sin conocer el código interno del módulo probado.",
+        "b": "Se centran en el código interno del módulo, con cobertura de segmentos, ramas, condiciones y bucles.",
+        "c": "Solo miden tiempos de respuesta.",
+        "d": "Se limitan a lo que se ve desde el exterior del módulo, según la especificación de entradas y salidas."
+      },
+      "respuesta": "b",
+      "explicacion": "También se llaman estructurales o de caja transparente."
+    },
+    {
+      "pregunta": "Las pruebas beta:",
+      "opciones": {
+        "a": "Se realizan en el entorno del desarrollador, con un experto a mano y de forma controlada.",
+        "b": "Se hacen tras las alfa, en el entorno del cliente y fuera del control del desarrollador.",
+        "c": "Se hacen antes de las pruebas de integración, sobre cada módulo por separado.",
+        "d": "Son pruebas de unidad de caja blanca."
+      },
+      "respuesta": "b",
+      "explicacion": "Las alfa se hacen en el entorno controlado del desarrollador."
+    }
+  ]
+}

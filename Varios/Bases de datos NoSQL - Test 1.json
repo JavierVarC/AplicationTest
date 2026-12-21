@@ -1,0 +1,335 @@
+{
+  "titulo": "Bases de datos NoSQL - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "El teorema CAP afirma que, ante una partición de red, un sistema distribuido debe elegir entre:",
+      "opciones": {
+        "a": "Disponibilidad y escalabilidad.",
+        "b": "Consistencia y durabilidad.",
+        "c": "Consistencia y disponibilidad.",
+        "d": "Atomicidad y aislamiento."
+      },
+      "respuesta": "c",
+      "explicacion": "Las tres propiedades son consistencia, disponibilidad y tolerancia a particiones; la tolerancia a particiones es inevitable en sistemas distribuidos."
+    },
+    {
+      "pregunta": "El acrónimo BASE, que describe a muchas bases de datos NoSQL, significa:",
+      "opciones": {
+        "a": "Batch Access, Strong consistency, Exclusive locks.",
+        "b": "Basically Available, Soft state, Eventually consistent.",
+        "c": "Balanced Availability, Synchronous replication, Elasticity.",
+        "d": "Binary Archive, Sorted Entries, Encrypted storage."
+      },
+      "respuesta": "b",
+      "explicacion": "Se contrapone a ACID: prioriza la disponibilidad y acepta consistencia eventual."
+    },
+    {
+      "pregunta": "MongoDB es una base de datos NoSQL de tipo:",
+      "opciones": {
+        "a": "De familias de columnas, que guarda filas con columnas dispersas.",
+        "b": "Documental, que guarda documentos BSON agrupados en colecciones.",
+        "c": "De grafos, que guarda nodos y relaciones con propiedades.",
+        "d": "Clave-valor en memoria, que guarda cadenas asociadas a claves."
+      },
+      "respuesta": "b",
+      "explicacion": "Redis es clave-valor, Neo4j es de grafos y Cassandra o HBase son de familias de columnas."
+    },
+    {
+      "pregunta": "Para una red social en la que importa recorrer relaciones entre personas (amigos de amigos), el tipo de base NoSQL más adecuado es:",
+      "opciones": {
+        "a": "Una base de familias de columnas, como HBase.",
+        "b": "Una base de datos de grafos, como Neo4j.",
+        "c": "Una base documental, como CouchDB o Couchbase.",
+        "d": "Una base de datos clave-valor, como Redis."
+      },
+      "respuesta": "b",
+      "explicacion": "Las bases de grafos recorren relaciones sin las costosas uniones de las bases relacionales."
+    },
+    {
+      "pregunta": "El sharding en una base de datos NoSQL consiste en:",
+      "opciones": {
+        "a": "Repartir los datos horizontalmente entre varios nodos según una clave de partición.",
+        "b": "Copiar todos los datos en varios nodos para que haya réplicas idénticas en cada uno.",
+        "c": "Dividir cada documento en varias tablas normalizadas para evitar los duplicados.",
+        "d": "Comprimir los documentos antes de guardarlos para reducir el espacio en disco."
+      },
+      "respuesta": "a",
+      "explicacion": "La copia de los datos en varios nodos es la replicación; ambas técnicas suelen combinarse."
+    },
+    {
+      "pregunta": "En Cassandra, el nivel de consistencia QUORUM en una operación exige respuesta de:",
+      "opciones": {
+        "a": "Todas las réplicas de todos los centros de datos.",
+        "b": "La mayoría de las réplicas de ese dato.",
+        "c": "El nodo maestro del clúster de Cassandra.",
+        "d": "Una sola réplica, la más cercana al cliente."
+      },
+      "respuesta": "b",
+      "explicacion": "Cassandra no tiene nodo maestro: es un anillo de nodos iguales con consistencia configurable por operación."
+    },
+    {
+      "pregunta": "En un sistema replicado con N réplicas, si se cumple que R + W > N (lecturas R y escrituras W):",
+      "opciones": {
+        "a": "Toda lectura solapa con la última escritura y se obtiene consistencia fuerte.",
+        "b": "Las escrituras se aplican solo en memoria y se pierden si se reinicia un nodo.",
+        "c": "El sistema deja de estar disponible en cuanto falla una cualquiera de las réplicas.",
+        "d": "Las lecturas pueden devolver datos antiguos aunque todas las réplicas respondan."
+      },
+      "respuesta": "a",
+      "explicacion": "Con N = 3, R = 2 y W = 2, cualquier lectura incluye al menos una réplica con la escritura más reciente."
+    },
+    {
+      "pregunta": "El lenguaje de consultas de Neo4j es:",
+      "opciones": {
+        "a": "CQL.",
+        "b": "HiveQL.",
+        "c": "N1QL.",
+        "d": "Cypher."
+      },
+      "respuesta": "d",
+      "explicacion": "CQL es el lenguaje de Cassandra, HiveQL el de Hive y N1QL (hoy SQL++) el de Couchbase."
+    },
+    {
+      "pregunta": "La consulta Cypher MATCH (a:Persona {nombre:'Ana'})-[:AMIGO]->(b) RETURN b.nombre devuelve:",
+      "opciones": {
+        "a": "El número de relaciones AMIGO que tiene Ana con otras personas de la base de datos.",
+        "b": "El nombre de Ana si tiene al menos una relación AMIGO con cualquier otra persona.",
+        "c": "Todas las personas de la base de datos que no tienen ninguna relación de tipo AMIGO.",
+        "d": "Los nombres de las personas con las que Ana tiene una relación AMIGO saliente."
+      },
+      "respuesta": "d",
+      "explicacion": "El patrón entre paréntesis representa nodos y el de corchetes, la relación con su dirección."
+    },
+    {
+      "pregunta": "Redis se caracteriza por:",
+      "opciones": {
+        "a": "Ofrecer únicamente transacciones distribuidas ACID entre varios centros de datos remotos.",
+        "b": "Guardar los datos en memoria con estructuras como cadenas, listas, conjuntos y hashes.",
+        "c": "Guardar los datos solo en disco en ficheros CSV que se cargan bajo demanda.",
+        "d": "Ser una base de grafos con un lenguaje de consultas declarativo propio."
+      },
+      "respuesta": "b",
+      "explicacion": "Puede persistir en disco con instantáneas (RDB) o con un registro de operaciones (AOF)."
+    },
+    {
+      "pregunta": "En MongoDB, la consulta db.clientes.find({ edad: { $gt: 30 } }) devuelve:",
+      "opciones": {
+        "a": "Los documentos de clientes cuya edad es mayor que 30.",
+        "b": "Los 30 primeros documentos de la colección de clientes.",
+        "c": "El número de clientes cuya edad es mayor que 30 años.",
+        "d": "Los documentos de clientes cuya edad es mayor o igual que 30."
+      },
+      "respuesta": "a",
+      "explicacion": "$gte sería mayor o igual; para contar se usa countDocuments()."
+    },
+    {
+      "pregunta": "En el diseño de esquemas documentales, embeber (embedding) los datos relacionados es preferible cuando:",
+      "opciones": {
+        "a": "Los datos relacionados se actualizan por separado y se comparten entre muchos documentos.",
+        "b": "Se necesita aplicar integridad referencial estricta entre varias colecciones.",
+        "c": "Los datos se leen juntos con frecuencia y la parte embebida no crece sin límite.",
+        "d": "La parte relacionada puede crecer indefinidamente, como el histórico de un sensor."
+      },
+      "respuesta": "c",
+      "explicacion": "Las referencias entre documentos convienen cuando los datos se comparten o crecen mucho."
+    },
+    {
+      "pregunta": "El tamaño máximo de un documento BSON en MongoDB es:",
+      "opciones": {
+        "a": "16 MB.",
+        "b": "64 KB.",
+        "c": "1 MB.",
+        "d": "2 GB."
+      },
+      "respuesta": "a",
+      "explicacion": "Para ficheros mayores MongoDB ofrece GridFS, que los divide en fragmentos."
+    },
+    {
+      "pregunta": "Hoy, el término NoSQL se interpreta habitualmente como:",
+      "opciones": {
+        "a": "«Network Oriented SQL»: SQL distribuido en redes de área amplia.",
+        "b": "«No SQL at all»: sistemas que prohíben cualquier lenguaje de consultas.",
+        "c": "«New Object SQL»: la versión orientada a objetos del estándar SQL.",
+        "d": "«Not only SQL»: sistemas no relacionales que pueden complementar a SQL."
+      },
+      "respuesta": "d",
+      "explicacion": "Muchos sistemas NoSQL ofrecen hoy lenguajes parecidos a SQL, como CQL o SQL++."
+    },
+    {
+      "pregunta": "Los artículos que inspiraron muchas bases NoSQL fueron:",
+      "opciones": {
+        "a": "MapReduce de Yahoo (2002) y Spanner de Oracle (2004).",
+        "b": "Bigtable de Google (2006) y Dynamo de Amazon (2007).",
+        "c": "System R de IBM (1974) e Ingres de Berkeley (1976).",
+        "d": "CODASYL (1971) y el modelo relacional de Codd (1970)."
+      },
+      "respuesta": "b",
+      "explicacion": "Bigtable inspiró HBase y Cassandra (en el modelo de datos); Dynamo inspiró Cassandra, Riak y DynamoDB."
+    },
+    {
+      "pregunta": "Cassandra usa el protocolo gossip para:",
+      "opciones": {
+        "a": "Que los nodos intercambien información sobre el estado de los demás nodos del clúster.",
+        "b": "Cifrar las comunicaciones entre los clientes y los nodos del clúster con TLS.",
+        "c": "Elegir un nodo maestro que coordine todas las escrituras del clúster.",
+        "d": "Comprimir los datos antes de enviarlos a las réplicas situadas en otros centros de datos."
+      },
+      "respuesta": "a",
+      "explicacion": "Cassandra no tiene maestro; el particionado usa hash consistente sobre un anillo de tokens."
+    },
+    {
+      "pregunta": "Las bases de datos NoSQL suelen escalar:",
+      "opciones": {
+        "a": "Horizontalmente, añadiendo más nodos baratos al clúster.",
+        "b": "Solo en la nube pública, nunca en servidores propios.",
+        "c": "Verticalmente, sustituyendo el servidor por otro más potente.",
+        "d": "Solo para lecturas, porque las escrituras no pueden repartirse."
+      },
+      "respuesta": "a",
+      "explicacion": "El escalado horizontal (scale out) es uno de los motivos de su aparición frente a las bases relacionales clásicas."
+    },
+    {
+      "pregunta": "HBase es una base de datos de familias de columnas que:",
+      "opciones": {
+        "a": "Funciona solo en memoria y no admite datos en disco.",
+        "b": "Es una base de grafos que usa el lenguaje Cypher de Neo4j.",
+        "c": "Se ejecuta sobre HDFS de Hadoop y sigue el modelo de Bigtable.",
+        "d": "Guarda documentos JSON y se consulta con SQL estándar."
+      },
+      "respuesta": "c",
+      "explicacion": "Se usa para accesos aleatorios de lectura y escritura sobre grandes volúmenes en el ecosistema Hadoop."
+    },
+    {
+      "pregunta": "El término NewSQL se refiere a sistemas que:",
+      "opciones": {
+        "a": "Usan versiones del estándar SQL posteriores a 2016 con soporte de documentos JSON.",
+        "b": "Son bases de datos relacionales clásicas instaladas en un único servidor muy potente.",
+        "c": "Sustituyen SQL por consultas en JSON y renuncian a las transacciones ACID para poder escalar mejor.",
+        "d": "Ofrecen SQL y transacciones ACID con escalabilidad horizontal, como Google Spanner o CockroachDB."
+      },
+      "respuesta": "d",
+      "explicacion": "Intentan combinar las garantías relacionales con la escalabilidad de NoSQL."
+    },
+    {
+      "pregunta": "Desde la versión 4.0, MongoDB admite:",
+      "opciones": {
+        "a": "El lenguaje SQL estándar como única forma de consulta.",
+        "b": "Un esquema fijo obligatorio por colección.",
+        "c": "Transacciones ACID sobre varios documentos.",
+        "d": "Uniones con claves ajenas obligatorias."
+      },
+      "respuesta": "c",
+      "explicacion": "Antes solo garantizaba la atomicidad de las operaciones sobre un único documento."
+    },
+    {
+      "pregunta": "Elasticsearch se utiliza principalmente como:",
+      "opciones": {
+        "a": "Motor de búsqueda y análisis de documentos JSON basado en índices invertidos.",
+        "b": "Sistema de ficheros distribuido para guardar bloques de datos de gran tamaño.",
+        "c": "Base de grafos para calcular rutas entre nodos conectados.",
+        "d": "Base de datos relacional distribuida con transacciones ACID."
+      },
+      "respuesta": "a",
+      "explicacion": "Se basa en Apache Lucene y forma parte de la pila ELK (Elasticsearch, Logstash, Kibana)."
+    },
+    {
+      "pregunta": "Una caché de sesiones web con caducidad automática encaja mejor en:",
+      "opciones": {
+        "a": "Una base de grafos como Neo4j, con relaciones entre las distintas sesiones.",
+        "b": "Una base clave-valor como Redis, con tiempos de vida (TTL) por clave.",
+        "c": "Una base documental con transacciones de varios documentos.",
+        "d": "Un almacén de familias de columnas como HBase sobre HDFS."
+      },
+      "respuesta": "b",
+      "explicacion": "Redis permite fijar la caducidad con EXPIRE y ofrece lecturas y escrituras en memoria muy rápidas."
+    },
+    {
+      "pregunta": "La consistencia eventual significa que:",
+      "opciones": {
+        "a": "Las escrituras se aplican solo si todas las réplicas están disponibles a la vez.",
+        "b": "Todas las réplicas tienen siempre el mismo valor en cualquier instante de tiempo.",
+        "c": "Los datos se borran automáticamente tras un periodo de tiempo configurado.",
+        "d": "Si no hay nuevas escrituras, todas las réplicas acabarán teniendo el mismo valor."
+      },
+      "respuesta": "d",
+      "explicacion": "Mientras tanto, una lectura puede devolver un valor antiguo."
+    },
+    {
+      "pregunta": "Para guardar grandes volúmenes de datos de series temporales con muchas escrituras, como lecturas de sensores, suele elegirse:",
+      "opciones": {
+        "a": "Una base orientada a objetos, como ObjectDB.",
+        "b": "Una base de grafos distribuida, como Neo4j o JanusGraph.",
+        "c": "Una base de familias de columnas, como Cassandra.",
+        "d": "Una hoja de cálculo compartida en la nube."
+      },
+      "respuesta": "c",
+      "explicacion": "Cassandra está optimizada para escrituras masivas y distribuidas."
+    },
+    {
+      "pregunta": "En las bases de datos NoSQL, las uniones (joins) entre colecciones:",
+      "opciones": {
+        "a": "Suelen estar limitadas o no existir, por lo que se tiende a desnormalizar los datos.",
+        "b": "Se hacen siempre con claves ajenas que el gestor comprueba en cada escritura.",
+        "c": "Son más eficientes que en SQL porque se calculan siempre en el lado del cliente de la aplicación.",
+        "d": "Son obligatorias, porque todos los datos deben estar normalizados en 3FN."
+      },
+      "respuesta": "a",
+      "explicacion": "MongoDB ofrece $lookup en su canal de agregación, pero el diseño suele evitar las uniones frecuentes."
+    },
+    {
+      "pregunta": "El canal de agregación (aggregation pipeline) de MongoDB:",
+      "opciones": {
+        "a": "Divide la colección entre varios nodos según una clave de partición.",
+        "b": "Replica los documentos de una colección en otros centros de datos.",
+        "c": "Procesa los documentos a través de etapas como $match, $group y $project.",
+        "d": "Convierte automáticamente los documentos BSON en tablas relacionales normalizadas."
+      },
+      "respuesta": "c",
+      "explicacion": "Sustituye en la práctica al antiguo mecanismo mapReduce de MongoDB."
+    },
+    {
+      "pregunta": "Que una base NoSQL sea «sin esquema» (schema-less) significa que:",
+      "opciones": {
+        "a": "El esquema se define una sola vez y no puede modificarse nunca después.",
+        "b": "Los datos se guardan siempre como texto plano sin ningún tipo de estructura interna.",
+        "c": "Los registros de una misma colección pueden tener estructuras distintas sin declararlas antes.",
+        "d": "No es posible definir ninguna regla de validación ni ningún índice sobre los datos de una colección."
+      },
+      "respuesta": "c",
+      "explicacion": "El esquema pasa a ser responsabilidad de la aplicación; muchos sistemas permiten además reglas de validación opcionales."
+    },
+    {
+      "pregunta": "Amazon DynamoDB es:",
+      "opciones": {
+        "a": "Un motor relacional compatible con MySQL y PostgreSQL de AWS.",
+        "b": "Un servicio gestionado NoSQL de clave-valor y documental en la nube de AWS.",
+        "c": "Un sistema de ficheros distribuido de AWS para almacenar bloques de datos.",
+        "d": "Un servicio gestionado de bases de grafos con el lenguaje Cypher."
+      },
+      "respuesta": "b",
+      "explicacion": "Se basa en las ideas del artículo Dynamo, aunque su implementación es distinta."
+    },
+    {
+      "pregunta": "En Redis, el comando EXPIRE clave 60:",
+      "opciones": {
+        "a": "Guarda la clave en disco cada 60 segundos para no perderla.",
+        "b": "Hace que la clave solo pueda leerse 60 veces antes de borrarse.",
+        "c": "Bloquea la clave durante 60 segundos para que nadie la modifique.",
+        "d": "Hace que la clave se borre automáticamente pasados 60 segundos."
+      },
+      "respuesta": "d",
+      "explicacion": "El tiempo de vida restante se consulta con TTL clave."
+    },
+    {
+      "pregunta": "En MongoDB, un conjunto de réplicas (replica set) está formado por:",
+      "opciones": {
+        "a": "Varios fragmentos (shards) que reparten los datos sin que existan copias de ninguno de ellos.",
+        "b": "Varios nodos primarios que reciben escrituras a la vez y se sincronizan entre ellos cada noche.",
+        "c": "Un único nodo que guarda varias copias de cada documento en distintos discos locales.",
+        "d": "Un nodo primario que recibe las escrituras y varios secundarios que replican sus datos."
+      },
+      "respuesta": "d",
+      "explicacion": "Si el primario falla, los secundarios eligen automáticamente un nuevo primario."
+    }
+  ]
+}

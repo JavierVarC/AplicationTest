@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 5 BIII - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "La plataforma Java se define como:",
+      "opciones": {
+        "a": "Un conjunto de tecnologías (servidores, aplicaciones, especificaciones y APIs) para desarrollar y ejecutar Java.",
+        "b": "Un IDE de Oracle.",
+        "c": "Únicamente el lenguaje de programación Java y su compilador, sin las bibliotecas ni la máquina virtual.",
+        "d": "Un sistema operativo para servidores que ejecuta directamente el bytecode sin máquina virtual."
+      },
+      "respuesta": "a",
+      "explicacion": "Java es a la vez lenguaje y plataforma."
+    },
+    {
+      "pregunta": "Java EE está orientada a:",
+      "opciones": {
+        "a": "Aplicaciones de escritorio exclusivamente, con interfaces Swing o JavaFX.",
+        "b": "Programación de microcontroladores.",
+        "c": "Dispositivos con recursos restringidos, como teléfonos y tarjetas.",
+        "d": "Aplicaciones de N capas distribuidas que se ejecutan en el servidor."
+      },
+      "respuesta": "d",
+      "explicacion": "Java ME es para dispositivos restringidos."
+    },
+    {
+      "pregunta": "Un producto desarrollado con un determinado JDK necesita para ejecutarse:",
+      "opciones": {
+        "a": "Un JRE equivalente o superior.",
+        "b": "Un JRE inferior.",
+        "c": "Ningún entorno de ejecución adicional.",
+        "d": "Exactamente el mismo JDK con el que se compiló."
+      },
+      "respuesta": "a",
+      "explicacion": "En una máquina pueden coexistir varios JRE."
+    },
+    {
+      "pregunta": "La característica que llegó en Java 21 para mejorar la concurrencia es:",
+      "opciones": {
+        "a": "Los virtual threads.",
+        "b": "Los genéricos con borrado de tipos.",
+        "c": "Swing.",
+        "d": "Las expresiones lambda."
+      },
+      "respuesta": "a",
+      "explicacion": "Genéricos: Java 5; Swing: Java 1.2; lambdas: Java 8."
+    },
+    {
+      "pregunta": "En un JAR firmado, los ficheros .SF contienen:",
+      "opciones": {
+        "a": "El código fuente.",
+        "b": "Información de firma de las clases, uno por fichero firmado.",
+        "c": "La configuración del servidor web y de los descriptores de despliegue.",
+        "d": "Las imágenes y recursos de la aplicación comprimidos con DEFLATE."
+      },
+      "respuesta": "b",
+      "explicacion": "Las firmas digitales llevan extensiones como .RSA o .DSA."
+    },
+    {
+      "pregunta": "El comando java -jar app.jar ejecuta:",
+      "opciones": {
+        "a": "El primer fichero .class por orden alfabético.",
+        "b": "La clase indicada como Main-Class en el MANIFEST.MF.",
+        "c": "El fichero web.xml del descriptor de despliegue.",
+        "d": "Todas las clases del JAR a la vez, en orden de dependencia."
+      },
+      "respuesta": "b",
+      "explicacion": "jar tf app.jar lista el contenido."
+    },
+    {
+      "pregunta": "Los compiladores nativos de Java:",
+      "opciones": {
+        "a": "Compilan directamente a código máquina de un entorno concreto, perdiendo la portabilidad.",
+        "b": "Solo existen para Java ME.",
+        "c": "Generan siempre bytecode portable que se ejecuta en cualquier JVM sin modificaciones.",
+        "d": "Son siempre más rápidos que la JVM porque eliminan la recolección de basura."
+      },
+      "respuesta": "a",
+      "explicacion": "La JVM puede hacer optimizaciones imposibles en código nativo."
+    },
+    {
+      "pregunta": "En Swing, el hilo que maneja la interfaz gráfica de forma segura en aplicaciones multihilo es el:",
+      "opciones": {
+        "a": "JIT.",
+        "b": "Main thread de la JVM exclusivamente.",
+        "c": "EDT (Event Dispatch Thread).",
+        "d": "GC (Garbage Collector)."
+      },
+      "respuesta": "c",
+      "explicacion": "Los componentes Swing siguen la arquitectura MVC."
+    },
+    {
+      "pregunta": "El Look and Feel por defecto de Swing es:",
+      "opciones": {
+        "a": "Aqua.",
+        "b": "Nimbus.",
+        "c": "Motif.",
+        "d": "Metal."
+      },
+      "respuesta": "d",
+      "explicacion": "Otros: Windows, Motif y Nimbus."
+    },
+    {
+      "pregunta": "El driver JDBC de tipo III:",
+      "opciones": {
+        "a": "Usa una API nativa del cliente.",
+        "b": "Traduce las llamadas a un protocolo independiente del SGBD y las envía a un servidor intermedio.",
+        "c": "Es 100 % Java y usa directamente el protocolo nativo del SGBD, sin servidor intermedio.",
+        "d": "Usa el puente JDBC-ODBC y requiere tener ODBC configurado en cada máquina cliente."
+      },
+      "respuesta": "b",
+      "explicacion": "Los tipos III y IV no requieren software nativo en el cliente."
+    },
+    {
+      "pregunta": "JAXP es la API de Java para:",
+      "opciones": {
+        "a": "Validar y parsear XML con DOM, SAX y StAX, y transformarlo con XSLT.",
+        "b": "Enviar y recibir correo electrónico mediante SMTP, POP3 e IMAP.",
+        "c": "Gestionar transacciones distribuidas entre varios recursos XA.",
+        "d": "Acceder a directorios LDAP."
+      },
+      "respuesta": "a",
+      "explicacion": "JavaMail envía correo; JNDI accede a directorios."
+    },
+    {
+      "pregunta": "El IDE académico de la Universidad de Kent pensado para aprender la programación orientada a objetos es:",
+      "opciones": {
+        "a": "IntelliJ IDEA.",
+        "b": "JDeveloper.",
+        "c": "NetBeans.",
+        "d": "BlueJ."
+      },
+      "respuesta": "d",
+      "explicacion": "NetBeans es de Apache; JDeveloper, de Oracle; IntelliJ, de JetBrains."
+    },
+    {
+      "pregunta": "En el MVC clásico de escritorio, cuando cambia el modelo:",
+      "opciones": {
+        "a": "El controlador recarga toda la aplicación y vuelve a crear todas las vistas.",
+        "b": "Emite eventos que la vista captura para actualizarse sola, como en el patrón Observer.",
+        "c": "Se reinicia la JVM.",
+        "d": "La vista no se entera nunca y el usuario debe pulsar un botón para refrescarla."
+      },
+      "respuesta": "b",
+      "explicacion": "En el MVC web, la vista no se actualiza sola: hay que hacer una nueva petición."
+    },
+    {
+      "pregunta": "Según el temario, Java EE apareció para:",
+      "opciones": {
+        "a": "Reducir los problemas del desarrollo multicapa en Internet, como la heterogeneidad, la integración y los servidores propietarios.",
+        "b": "Sustituir definitivamente a Java SE en los servidores y unificar el desarrollo de aplicaciones de escritorio y de servidor.",
+        "c": "Crear interfaces gráficas de escritorio más ricas que las de Swing y AWT, con componentes ligeros y CSS.",
+        "d": "Programar dispositivos móviles."
+      },
+      "respuesta": "a",
+      "explicacion": "Sus especificaciones son la referencia de casi todos los fabricantes de servidores."
+    },
+    {
+      "pregunta": "Los servlets son adecuados para:",
+      "opciones": {
+        "a": "Sustituir a la base de datos.",
+        "b": "Secuencias de control complejas, controladores MVC y salidas binarias, pero no para generar el HTML.",
+        "c": "Ejecutarse en el navegador del cliente y generar la interfaz HTML sin necesidad de servidor.",
+        "d": "Generar grandes cantidades de HTML de forma sencilla, mejor que con páginas JSP o plantillas."
+      },
+      "respuesta": "b",
+      "explicacion": "Para generar la interfaz se usan JSP o JSF."
+    },
+    {
+      "pregunta": "En el ciclo de vida de un servlet, con la primera petición el contenedor:",
+      "opciones": {
+        "a": "Envía el servlet al navegador.",
+        "b": "Crea un objeto nuevo para cada petición y lo destruye al enviar la respuesta.",
+        "c": "Crea un objeto de la clase, y esa instancia atiende muchas peticiones concurrentes.",
+        "d": "Compila el servlet a código nativo y lo carga en la memoria del servidor web."
+      },
+      "respuesta": "c",
+      "explicacion": "Para cada petición, el contenedor crea o reutiliza un hilo."
+    },
+    {
+      "pregunta": "Un message-driven bean (MDB):",
+      "opciones": {
+        "a": "Mantiene el estado conversacional del cliente durante toda su sesión.",
+        "b": "Es un componente web.",
+        "c": "Es un EJB asíncrono de tipo listener que procesa mensajes, normalmente JMS.",
+        "d": "Tiene una única instancia por aplicación, compartida por todos los clientes."
+      },
+      "respuesta": "c",
+      "explicacion": "Se usa para operaciones costosas o de duración indeterminada."
+    },
+    {
+      "pregunta": "Los stateful session beans, al ser pesados, cuando se agota la memoria:",
+      "opciones": {
+        "a": "Se convierten en stateless y pierden su estado conversacional.",
+        "b": "Se destruyen sin más y el cliente pierde su estado.",
+        "c": "Pasan al cliente.",
+        "d": "El contenedor los escribe en disco (pasivación)."
+      },
+      "respuesta": "d",
+      "explicacion": "Mantienen el estado del cliente durante la conversación."
+    },
+    {
+      "pregunta": "La diferencia entre un servidor web, un contenedor web y un servidor de aplicaciones es que:",
+      "opciones": {
+        "a": "Son tres nombres para el mismo producto, aunque el servidor de aplicaciones añade herramientas de administración y monitorización para el despliegue de aplicaciones.",
+        "b": "El servidor web sirve páginas estáticas, el contenedor web ejecuta servlets y JSP y el servidor de aplicaciones añade el contenedor EJB y las APIs Java EE.",
+        "c": "El servidor web ejecuta EJB.",
+        "d": "El contenedor web es más completo que el servidor de aplicaciones, porque ejecuta servlets, JSP y EJB, mientras que el servidor de aplicaciones solo sirve páginas."
+      },
+      "respuesta": "b",
+      "explicacion": "Apache HTTP o IIS: servidor web; Tomcat: contenedor web; WildFly: servidor de aplicaciones."
+    },
+    {
+      "pregunta": "La API JAAS de Java proporciona:",
+      "opciones": {
+        "a": "Mensajería asíncrona entre aplicaciones mediante colas, temas (topics) y suscriptores duraderos.",
+        "b": "Mapeo objeto-relacional.",
+        "c": "Autenticación y control de acceso de usuarios y grupos, sin depender del mecanismo base.",
+        "d": "Procesamiento y transformación de documentos XML con DOM, SAX y XSLT."
+      },
+      "respuesta": "c",
+      "explicacion": "Puede apoyarse en Kerberos o en usuario y contraseña."
+    },
+    {
+      "pregunta": "La Arquitectura de Conectores (JCA) de Java EE permite:",
+      "opciones": {
+        "a": "Conectar componentes Swing.",
+        "b": "Conectar el navegador del cliente con el servidor web mediante WebSockets y HTTP/2.",
+        "c": "Conectar con bases de datos relacionales exclusivamente mediante drivers JDBC de tipo IV.",
+        "d": "Enlazar Java EE con otros sistemas, como ERP o mainframes, mediante resource adapters."
+      },
+      "respuesta": "d",
+      "explicacion": "Define contratos de conexiones, transacciones, seguridad e hilos."
+    },
+    {
+      "pregunta": "Según el temario, el lema de Hibernate es que, para la persistencia, basta con:",
+      "opciones": {
+        "a": "Heredar de una clase base propietaria de Hibernate e implementar sus métodos de persistencia.",
+        "b": "Implementar interfaces EJB.",
+        "c": "Escribir POJOs, un XML de mapeo (o anotaciones) y llamar a unos pocos métodos de su API.",
+        "d": "Escribir todo el SQL a mano y mapear cada columna en un fichero de propiedades."
+      },
+      "respuesta": "c",
+      "explicacion": "No exige implementar interfaces propietarias: usa reflexión y Javassist."
+    },
+    {
+      "pregunta": "Quarkus y Micronaut son frameworks Java orientados a:",
+      "opciones": {
+        "a": "Aplicaciones cloud-native, microservicios y serverless.",
+        "b": "Programación de applets.",
+        "c": "Mantenimiento de sistemas legacy basados en Struts y EJB 2.",
+        "d": "Aplicaciones de escritorio con Swing y JavaFX."
+      },
+      "respuesta": "a",
+      "explicacion": "Quarkus está optimizado para GraalVM."
+    },
+    {
+      "pregunta": "En Java, la diferencia entre throw y throws es que:",
+      "opciones": {
+        "a": "Son sinónimos.",
+        "b": "throws lanza una excepción y throw declara que un método puede lanzarla.",
+        "c": "throw lanza una excepción y throws declara que un método puede lanzarla.",
+        "d": "throw solo se usa en interfaces y throws, en clases abstractas."
+      },
+      "respuesta": "c",
+      "explicacion": "final es un modificador; finally, un bloque que se ejecuta siempre."
+    },
+    {
+      "pregunta": "En Java, el tipo primitivo char representa:",
+      "opciones": {
+        "a": "Un carácter Unicode de 16 bits.",
+        "b": "Un carácter ASCII de 7 bits.",
+        "c": "Un número en coma flotante de 32 bits.",
+        "d": "Un entero de 64 bits."
+      },
+      "respuesta": "a",
+      "explicacion": "byte 8, short 16, int 32, long 64 bits; float 32, double 64."
+    },
+    {
+      "pregunta": "Jakarta EE 11 se publicó en tres perfiles:",
+      "opciones": {
+        "a": "SE Profile, EE Profile y ME Profile.",
+        "b": "Client, Server y Cloud.",
+        "c": "Lite, Standard y Enterprise Edition.",
+        "d": "Core Profile, Web Profile y Platform."
+      },
+      "respuesta": "d",
+      "explicacion": "Core Profile en diciembre de 2024, Web Profile en abril de 2025 y Platform en junio de 2025."
+    },
+    {
+      "pregunta": "En .NET, el recolector de basura clasifica los objetos en:",
+      "opciones": {
+        "a": "Una única zona sin generaciones.",
+        "b": "Dos zonas: young y old.",
+        "c": "Tres generaciones (0, 1 y 2).",
+        "d": "Cinco generaciones."
+      },
+      "respuesta": "c",
+      "explicacion": "Se dispara al superar el límite de memoria de una generación, entre otros casos."
+    },
+    {
+      "pregunta": "La equivalencia de JDBC en el entorno .NET es:",
+      "opciones": {
+        "a": "LINQ to SQL.",
+        "b": "ADO.NET.",
+        "c": "WCF Data Services.",
+        "d": "IIS Express."
+      },
+      "respuesta": "b",
+      "explicacion": "JPA/Hibernate ≈ Entity Framework; JAX-WS ≈ WCF; Tomcat/WildFly ≈ IIS."
+    },
+    {
+      "pregunta": "En ADO.NET, el DataAdapter:",
+      "opciones": {
+        "a": "Es una secuencia de filas de solo lectura y solo avance que se obtiene directamente de la base de datos.",
+        "b": "Representa la conexión física con el origen de datos y gestiona las transacciones abiertas.",
+        "c": "Es una tabla en memoria.",
+        "d": "Hace de puente entre el DataSet y el origen: lo carga y reconcilia los cambios con la base de datos."
+      },
+      "respuesta": "d",
+      "explicacion": "Usa objetos Command para cargar y actualizar."
+    },
+    {
+      "pregunta": "De mayor a menor, el orden de los tipos de cohesión es:",
+      "opciones": {
+        "a": "Funcional, lógica, coincidental, temporal, secuencial, procedimental y comunicacional.",
+        "b": "Funcional, secuencial, comunicacional, procedimental, temporal, lógica y coincidental.",
+        "c": "Coincidental, lógica, temporal, procedimental, comunicacional, secuencial y funcional.",
+        "d": "Secuencial, funcional, lógica, temporal, comunicacional, procedimental y coincidental."
+      },
+      "respuesta": "b",
+      "explicacion": "La funcional es la más alta y la coincidental la más baja."
+    }
+  ]
+}

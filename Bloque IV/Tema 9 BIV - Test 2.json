@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 9 BIV - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "Los cinco servicios principales de un SOC son:",
+      "opciones": {
+        "a": "Identificación, protección, recuperación, copia y archivo.",
+        "b": "Monitorización, detección, respuesta, prevención y cumplimiento.",
+        "c": "Fallos, configuración, contabilidad, prestaciones y seguridad.",
+        "d": "Análisis, diseño, desarrollo, pruebas e implantación."
+      },
+      "respuesta": "b",
+      "explicacion": "La monitorización es continua, 24/7."
+    },
+    {
+      "pregunta": "La herramienta NDR (Network Detection and Response):",
+      "opciones": {
+        "a": "Cifra los discos.",
+        "b": "Detecta amenazas en el tráfico de red con IA, como movimientos laterales o exfiltración.",
+        "c": "Gestiona las identidades y los accesos privilegiados de los administradores de la red.",
+        "d": "Gestiona los tickets de los incidentes y automatiza la respuesta con playbooks (SOAR)."
+      },
+      "respuesta": "b",
+      "explicacion": "El EDR se centra en los endpoints."
+    },
+    {
+      "pregunta": "Una TIP (Threat Intelligence Platform) gestiona:",
+      "opciones": {
+        "a": "Las copias de seguridad de los sistemas y su restauración tras un incidente de malware.",
+        "b": "La configuración de los switches.",
+        "c": "Indicadores de amenazas como IP maliciosas, hashes de malware y dominios sospechosos.",
+        "d": "Los parches del sistema operativo y de las aplicaciones de todos los equipos de la red."
+      },
+      "respuesta": "c",
+      "explicacion": "MISP es un ejemplo; en el CCN, REYES."
+    },
+    {
+      "pregunta": "El sandboxing consiste en:",
+      "opciones": {
+        "a": "Borrar los metadatos y la información oculta de los archivos antes de compartirlos.",
+        "b": "Ejecutar archivos sospechosos en un entorno aislado para analizar su comportamiento.",
+        "c": "Bloquear todo el tráfico entrante de los archivos sospechosos hasta que se analicen.",
+        "d": "Cifrar el correo."
+      },
+      "respuesta": "b",
+      "explicacion": "Ejemplos: Cuckoo Sandbox o, en el CCN, ADA."
+    },
+    {
+      "pregunta": "La DLP (Data Loss Prevention) sirve para:",
+      "opciones": {
+        "a": "Gestionar los riesgos y el cumplimiento normativo de la organización.",
+        "b": "Detectar las vulnerabilidades de los sistemas antes de que se exploten.",
+        "c": "Evitar que datos sensibles salgan de la organización sin autorización.",
+        "d": "Correlacionar logs."
+      },
+      "respuesta": "c",
+      "explicacion": "Es una herramienta de cumplimiento."
+    },
+    {
+      "pregunta": "CSPM (Cloud Security Posture Management):",
+      "opciones": {
+        "a": "Filtra el correo.",
+        "b": "Analiza el comportamiento de los usuarios en la nube y detecta anomalías.",
+        "c": "Revisa la configuración de seguridad en la nube y corrige fallos.",
+        "d": "Gestiona las identidades y los accesos a los recursos de la nube."
+      },
+      "respuesta": "c",
+      "explicacion": "Ejemplos: Prisma Cloud o Wiz."
+    },
+    {
+      "pregunta": "En los ejercicios de simulación de ataques, el Red Team:",
+      "opciones": {
+        "a": "Defiende la infraestructura frente a los ataques.",
+        "b": "Gestiona los tickets y los informes del ejercicio.",
+        "c": "Coordina a ambos equipos y comparte lo aprendido.",
+        "d": "Simula ataques para encontrar vulnerabilidades."
+      },
+      "respuesta": "d",
+      "explicacion": "El Blue Team defiende."
+    },
+    {
+      "pregunta": "En el catálogo del COCS, el servicio PRO.1 corresponde a:",
+      "opciones": {
+        "a": "El informe de estado de seguridad de los organismos adheridos (INES).",
+        "b": "El asesoramiento legal.",
+        "c": "La seguridad perimetral hasta capa 7 (firewall, IDS/IPS y WAF).",
+        "d": "El análisis forense de los equipos comprometidos."
+      },
+      "respuesta": "c",
+      "explicacion": "La familia PRO agrupa los servicios de protección."
+    },
+    {
+      "pregunta": "En una prueba de seguridad de caja negra:",
+      "opciones": {
+        "a": "El auditor conoce solo algunos aspectos de la infraestructura.",
+        "b": "El auditor no conoce la infraestructura tecnológica.",
+        "c": "El auditor tiene toda la información técnica del sistema.",
+        "d": "No se hace ninguna prueba."
+      },
+      "respuesta": "b",
+      "explicacion": "La caja blanca da información completa; la gris, parcial."
+    },
+    {
+      "pregunta": "El sistema de alerta temprana SAT-SARA vigila:",
+      "opciones": {
+        "a": "El tráfico entre el organismo e Internet.",
+        "b": "Las redes industriales.",
+        "c": "Los dispositivos móviles.",
+        "d": "El tráfico que circula por la Red SARA."
+      },
+      "respuesta": "d",
+      "explicacion": "SAT-INET vigila Internet; SAT-ICS, las redes industriales."
+    },
+    {
+      "pregunta": "La herramienta del CCN-CERT para la detección de amenazas persistentes avanzadas (APT) es:",
+      "opciones": {
+        "a": "ELENA.",
+        "b": "CARMEN.",
+        "c": "ENMA.",
+        "d": "LORETO."
+      },
+      "respuesta": "b",
+      "explicacion": "ELENA es un simulador; LORETO, almacenamiento en la nube."
+    },
+    {
+      "pregunta": "ADA es la plataforma del CCN para:",
+      "opciones": {
+        "a": "La gobernanza del ENS.",
+        "b": "El borrado seguro de los metadatos de los ficheros, que integra METAOLVIDO y OLVIDO.",
+        "c": "Los retos de seguridad y la formación de los técnicos, que integra ATENEA y VANESA.",
+        "d": "El análisis avanzado de malware con sandbox automatizado, que integra MARIA y MARTA."
+      },
+      "respuesta": "d",
+      "explicacion": "MARIA hace análisis estático; MARTA, descompilación."
+    },
+    {
+      "pregunta": "La herramienta del CCN que audita automáticamente el cumplimiento del ENS en sistemas Windows y Linux es:",
+      "opciones": {
+        "a": "CLARA.",
+        "b": "ANA.",
+        "c": "ROCÍO.",
+        "d": "INÉS."
+      },
+      "respuesta": "a",
+      "explicacion": "ANA automatiza y normaliza auditorías."
+    },
+    {
+      "pregunta": "METAOLVIDO sirve para:",
+      "opciones": {
+        "a": "Borrar los metadatos y la información oculta de los ficheros ofimáticos.",
+        "b": "Detectar ransomware en los ficheros ofimáticos antes de abrirlos.",
+        "c": "Gestionar incidentes.",
+        "d": "Borrar de forma segura discos completos y soportes de almacenamiento."
+      },
+      "respuesta": "a",
+      "explicacion": "OLVIDO hace el borrado seguro de los soportes."
+    },
+    {
+      "pregunta": "Entre las técnicas de inspección de la seguridad perimetral, el DPI consiste en:",
+      "opciones": {
+        "a": "La inspección profunda del contenido de los paquetes.",
+        "b": "Bloquear el tráfico por el país de origen de la IP.",
+        "c": "Cifrar el tráfico saliente.",
+        "d": "Filtrar solo por puertos y direcciones de origen."
+      },
+      "respuesta": "a",
+      "explicacion": "El bloqueo por país es el geo-blocking."
+    },
+    {
+      "pregunta": "Un UTM (Unified Threat Management) es:",
+      "opciones": {
+        "a": "Un dispositivo todo en uno con cortafuegos, antivirus, IDS/IPS y otras funciones.",
+        "b": "Un SIEM en la nube que correlaciona los logs de cortafuegos, antivirus e IDS.",
+        "c": "Una herramienta de borrado.",
+        "d": "Un protocolo de VPN que unifica IPsec, TLS y WireGuard en un solo túnel cifrado."
+      },
+      "respuesta": "a",
+      "explicacion": "Simplifica la gestión de la seguridad perimetral."
+    },
+    {
+      "pregunta": "En la arquitectura de doble firewall:",
+      "opciones": {
+        "a": "Ambos firewalls están en serie dentro de la red interna, sin DMZ entre ellos.",
+        "b": "Hay un solo firewall entre Internet y la red interna, con dos interfaces y sin DMZ.",
+        "c": "No existe DMZ.",
+        "d": "Un firewall externo separa Internet de la DMZ y otro interno, la DMZ de la red interna."
+      },
+      "respuesta": "d",
+      "explicacion": "Ofrece más segmentación y control."
+    },
+    {
+      "pregunta": "Un HIDS:",
+      "opciones": {
+        "a": "Monitoriza un solo equipo: ficheros del sistema, logs, procesos e integridad.",
+        "b": "Monitoriza todo el tráfico de la red desde un puerto espejo (SPAN) del switch.",
+        "c": "Solo detecta ataques DDoS.",
+        "d": "Solo analiza el protocolo HTTP de un servidor web en busca de anomalías."
+      },
+      "respuesta": "a",
+      "explicacion": "OSSEC y Wazuh son ejemplos."
+    },
+    {
+      "pregunta": "Un IDS basado en anomalías:",
+      "opciones": {
+        "a": "Nunca genera falsos positivos, porque solo alerta cuando coincide con una firma.",
+        "b": "Aprende el comportamiento normal y detecta desviaciones, aunque puede dar falsos positivos.",
+        "c": "No puede detectar zero-day.",
+        "d": "Solo usa una base de firmas conocidas y por eso no detecta los ataques nuevos (zero-day)."
+      },
+      "respuesta": "b",
+      "explicacion": "Los basados en firmas no detectan zero-day."
+    },
+    {
+      "pregunta": "El NIPS trabaja en las capas:",
+      "opciones": {
+        "a": "2 a 4.",
+        "b": "Solo la 7.",
+        "c": "Solo la 1.",
+        "d": "5 a 7."
+      },
+      "respuesta": "a",
+      "explicacion": "Suele instalarse entre switches, firewalls y routers."
+    },
+    {
+      "pregunta": "Un cortafuegos con inspección de estado (stateful):",
+      "opciones": {
+        "a": "No filtra el tráfico.",
+        "b": "Solo mira las cabeceras de cada paquete, sin guardar el estado de las sesiones.",
+        "c": "Guarda una tabla de estado y solo admite paquetes de sesiones permitidas.",
+        "d": "Analiza el contenido de las aplicaciones hasta la capa 7, sin tabla de estado."
+      },
+      "respuesta": "c",
+      "explicacion": "Supervisa los estados TCP (SYN, ACK, FIN)."
+    },
+    {
+      "pregunta": "La arquitectura Dual-Homed Host se caracteriza por:",
+      "opciones": {
+        "a": "Un equipo con dos interfaces de red que no enruta directamente entre ellas.",
+        "b": "Un router doméstico todo en uno con dos interfaces y NAT entre ellas.",
+        "c": "Un bastion host visible desde fuera, situado detrás de un router de filtrado.",
+        "d": "Dos firewalls con DMZ."
+      },
+      "respuesta": "a",
+      "explicacion": "Todo el tráfico pasa por servicios controlados."
+    },
+    {
+      "pregunta": "En iptables, MASQUERADE es:",
+      "opciones": {
+        "a": "Un módulo de registro.",
+        "b": "Una cadena de filtrado para el tráfico reenviado.",
+        "c": "La variante de SNAT para interfaces con IP dinámica.",
+        "d": "Una variante de DNAT para publicar servidores internos."
+      },
+      "respuesta": "c",
+      "explicacion": "SNAT cambia la IP de origen."
+    },
+    {
+      "pregunta": "Entre los modos de operación de un WAF están:",
+      "opciones": {
+        "a": "Activo y pasivo de IPsec.",
+        "b": "Detección, bloqueo y aprendizaje.",
+        "c": "Túnel y transporte, igual que IPsec.",
+        "d": "Solo bloqueo, sin registro."
+      },
+      "respuesta": "b",
+      "explicacion": "También permite rate limiting frente a DDoS de capa 7."
+    },
+    {
+      "pregunta": "Una VPN SSL o WebVPN se caracteriza por:",
+      "opciones": {
+        "a": "Funcionar solo en capa 2 con un cliente PPTP en el navegador.",
+        "b": "Requerir IPsec y un cliente instalado en cada equipo del usuario.",
+        "c": "Usar TLS desde el navegador sin necesidad de instalar cliente.",
+        "d": "No cifrar el tráfico."
+      },
+      "respuesta": "c",
+      "explicacion": "Es ideal para usuarios remotos y móviles."
+    },
+    {
+      "pregunta": "GRE:",
+      "opciones": {
+        "a": "Es un protocolo de capa 7 que encapsula las sesiones web dentro de HTTPS.",
+        "b": "Encapsula paquetes de otros protocolos en IP, trabaja en la capa 3 y no cifra.",
+        "c": "Cifra con AES-256 los paquetes de otros protocolos y trabaja en la capa 2 de enlace.",
+        "d": "Sustituye a TLS."
+      },
+      "respuesta": "b",
+      "explicacion": "DMVPN añade IPsec a GRE."
+    },
+    {
+      "pregunta": "MACsec (IEEE 802.1AE):",
+      "opciones": {
+        "a": "Cifra las sesiones web entre el navegador y el servidor.",
+        "b": "Sustituye a IPsec para cifrar el tráfico por Internet.",
+        "c": "Es una VPN de capa 7.",
+        "d": "Cifra los enlaces Ethernet punto a punto en la capa 2."
+      },
+      "respuesta": "d",
+      "explicacion": "No es una VPN como tal."
+    },
+    {
+      "pregunta": "Según la guía CCN-STIC 836, el concentrador VPN debe ubicarse preferentemente:",
+      "opciones": {
+        "a": "Directamente conectado a Internet sin protección, para que los usuarios lo alcancen.",
+        "b": "En la red interna de usuarios, junto a los servidores de ficheros de la organización.",
+        "c": "En el puesto de cada usuario.",
+        "d": "En una DMZ dedicada, protegida por el firewall y sin exposición directa a Internet."
+      },
+      "respuesta": "d",
+      "explicacion": "Así se aísla del resto de servidores."
+    },
+    {
+      "pregunta": "Según el temario, los registros de accesos VPN deben conservarse como mínimo:",
+      "opciones": {
+        "a": "5 años.",
+        "b": "6 meses.",
+        "c": "10 años.",
+        "d": "2 años."
+      },
+      "respuesta": "d",
+      "explicacion": "Es un dato del temario."
+    },
+    {
+      "pregunta": "Las guías CCN-STIC de la serie 500 tratan sobre:",
+      "opciones": {
+        "a": "Entornos Windows.",
+        "b": "Dispositivos de red.",
+        "c": "Políticas generales.",
+        "d": "Entornos Linux."
+      },
+      "respuesta": "a",
+      "explicacion": "La serie 400 cubre guías generales y Linux."
+    }
+  ]
+}

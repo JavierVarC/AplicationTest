@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 5 BI - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "La LO 3/2007 se estructura en:",
+      "opciones": {
+        "a": "105 artículos distribuidos en un Título Preliminar y tres Títulos.",
+        "b": "72 artículos distribuidos en un Título Preliminar y cinco Títulos.",
+        "c": "46 artículos distribuidos en un Título Preliminar y tres Títulos.",
+        "d": "78 artículos distribuidos en un Título Preliminar y ocho Títulos."
+      },
+      "respuesta": "d",
+      "explicacion": "LO 3/2007: 78 artículos y 8 Títulos. LO 1/2004: 72 y 5. RDL 1/2013: 105 y 3. Ley 39/2006: 46 y 3."
+    },
+    {
+      "pregunta": "Según su artículo 1, la LO 3/2007 se dicta en desarrollo de los artículos de la Constitución:",
+      "opciones": {
+        "a": "9.2 y 14.",
+        "b": "10 y 14.",
+        "c": "9.2 y 49.",
+        "d": "14 y 35."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 1.1 LO 3/2007: desarrollo de los arts. 9.2 (igualdad material) y 14 (igualdad ante la ley)."
+    },
+    {
+      "pregunta": "Según el artículo 2.2 de la LO 3/2007, las obligaciones establecidas en la Ley serán de aplicación a:",
+      "opciones": {
+        "a": "Las personas físicas y jurídicas de nacionalidad española, cualquiera que sea el lugar en que se encuentren o actúen.",
+        "b": "Únicamente las Administraciones Públicas y sus organismos, así como las empresas contratistas del sector público.",
+        "c": "Toda persona física o jurídica que esté o actúe en territorio español, sea cual sea su nacionalidad, domicilio o residencia.",
+        "d": "Las empresas de más de cincuenta trabajadores."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 2 LO 3/2007: todas las personas gozan de los derechos; las obligaciones afectan a quien se encuentre o actúe en España."
+    },
+    {
+      "pregunta": "Según el artículo 6.3 de la LO 3/2007, se considera en todo caso discriminatoria:",
+      "opciones": {
+        "a": "Toda orden de discriminar, directa o indirectamente, por razón de sexo.",
+        "b": "Toda disposición neutra, aunque esté justificada por una finalidad legítima.",
+        "c": "Toda medida de acción positiva a favor de las mujeres.",
+        "d": "Toda diferencia retributiva entre categorías profesionales distintas."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 6.3. Las acciones positivas razonables y proporcionadas son legítimas, y las disposiciones neutras justificadas objetivamente no son discriminatorias."
+    },
+    {
+      "pregunta": "Exigir una estatura mínima de 1,80 metros para un puesto administrativo, requisito neutro que excluye a muchas más mujeres y no está justificado, es un ejemplo de:",
+      "opciones": {
+        "a": "Discriminación directa.",
+        "b": "Acoso por razón de sexo.",
+        "c": "Discriminación indirecta.",
+        "d": "Acción positiva."
+      },
+      "respuesta": "c",
+      "explicacion": "Criterio aparentemente neutro que pone a un sexo en desventaja particular sin justificación objetiva (art. 6.2)."
+    },
+    {
+      "pregunta": "Entre los criterios generales de actuación de los Poderes Públicos del artículo 14 de la LO 3/2007 se encuentra:",
+      "opciones": {
+        "a": "Implantar un lenguaje no sexista en el ámbito administrativo y fomentarlo en las relaciones sociales, culturales y artísticas.",
+        "b": "La reserva del cincuenta por ciento de las plazas de empleo público para mujeres en todos los cuerpos y escalas de la AGE.",
+        "c": "La supresión de los permisos de maternidad para favorecer la corresponsabilidad y su sustitución por permisos parentales comunes.",
+        "d": "La prohibición de toda diferencia de trato entre mujeres y hombres, incluidas las acciones positivas."
+      },
+      "respuesta": "a",
+      "explicacion": "El art. 14 recoge doce criterios, entre ellos el lenguaje no sexista, la participación equilibrada y la conciliación."
+    },
+    {
+      "pregunta": "Según el artículo 16 de la LO 3/2007, en los nombramientos y designaciones de los cargos de responsabilidad que les correspondan, los Poderes Públicos:",
+      "opciones": {
+        "a": "Deben nombrar en todo caso a una mujer cuando haya empate de méritos entre candidatos.",
+        "b": "Procurarán atender al principio de presencia equilibrada de mujeres y hombres.",
+        "c": "No están sujetos a ningún criterio de presencia equilibrada.",
+        "d": "Están obligados a garantizar la paridad exacta del cincuenta por ciento."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 16: «procurarán». La LO 2/2024 ha reforzado después la representación paritaria."
+    },
+    {
+      "pregunta": "Según el temario, el Plan Estratégico para la Igualdad Efectiva de Mujeres y Hombres vigente, aprobado por el Consejo de Ministros el 10 de noviembre de 2026, es:",
+      "opciones": {
+        "a": "El III Plan Estratégico 2022-2025.",
+        "b": "El V Plan Estratégico 2026-2030.",
+        "c": "El IV Plan Estratégico (IV PEIEMH) 2026-2029.",
+        "d": "El IV Plan para la igualdad de género en la AGE."
+      },
+      "respuesta": "c",
+      "explicacion": "El III PEIEMH (2022-2025) terminó; el IV PEIEMH 2026-2029 se aprobó el 10-11-2026. El IV Plan de igualdad en la AGE (art. 64) es otro plan, aprobado el 7-10-2025."
+    },
+    {
+      "pregunta": "Según el artículo 41 de la LO 3/2007, la publicidad que comporte una conducta discriminatoria de acuerdo con esta Ley:",
+      "opciones": {
+        "a": "Se considerará publicidad ilícita.",
+        "b": "Requerirá la rectificación del anunciante, sin otras consecuencias.",
+        "c": "Se considerará publicidad engañosa, sancionable por el Ministerio de Consumo.",
+        "d": "Solo será sancionable si se difunde en medios de titularidad pública."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 41 LO 3/2007, de conformidad con la Ley General de Publicidad."
+    },
+    {
+      "pregunta": "Según el artículo 46 de la LO 3/2007, los planes de igualdad de las empresas:",
+      "opciones": {
+        "a": "Son voluntarios para todas las empresas y se inscriben en el Registro Mercantil.",
+        "b": "Los aprueba unilateralmente la empresa sin negociación con la representación de los trabajadores y se inscriben en el Registro Mercantil.",
+        "c": "Pueden limitarse a un centro de trabajo concreto, sin necesidad de diagnóstico previo, y su inscripción en el Registro es voluntaria.",
+        "d": "Son un conjunto ordenado de medidas adoptado tras un diagnóstico de situación, y se inscriben obligatoriamente en el Registro de Planes."
+      },
+      "respuesta": "d",
+      "explicacion": "El diagnóstico se negocia en la Comisión Negociadora y comprende, entre otras materias, la auditoría salarial; el plan abarca toda la empresa."
+    },
+    {
+      "pregunta": "Según el artículo 64 de la LO 3/2007, el Plan para la Igualdad entre mujeres y hombres en la AGE:",
+      "opciones": {
+        "a": "Lo aprueba el Gobierno al inicio de cada legislatura, negociado con la representación del personal, y el Consejo de Ministros lo evalúa cada año.",
+        "b": "Lo aprueban las Cortes Generales al inicio de cada legislatura, a propuesta del Gobierno, y lo evalúa anualmente la Comisión de Igualdad.",
+        "c": "Lo aprueba cada Ministerio con carácter bienal, previa negociación con las organizaciones sindicales, y lo evalúa el Instituto de las Mujeres.",
+        "d": "Lo aprueba el Instituto de las Mujeres cada cinco años."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 64. El vigente es el IV Plan para la igualdad de género en la AGE, aprobado el 7-10-2025."
+    },
+    {
+      "pregunta": "Las Unidades de Igualdad del artículo 77 de la LO 3/2007:",
+      "opciones": {
+        "a": "Existen solo en los Ministerios con competencias sociales y elaboran los informes de impacto de género.",
+        "b": "Son un único órgano colegiado adscrito al Ministerio de Igualdad que coordina a todos los Departamentos.",
+        "c": "Son órganos de participación de las asociaciones de mujeres.",
+        "d": "Existen en todos los Ministerios y, entre otras funciones, asesoran en el informe de impacto de género."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 77: en cada Ministerio, un órgano directivo con funciones de estadística, estudios, asesoramiento en el impacto de género, formación y vigilancia del cumplimiento."
+    },
+    {
+      "pregunta": "La LO 1/2004 entró en vigor:",
+      "opciones": {
+        "a": "A los veinte días de su publicación en el BOE, salvo el Título III, a los seis meses.",
+        "b": "A los treinta días de su publicación, salvo los Títulos IV y V, a los seis meses.",
+        "c": "Al día siguiente de su publicación en el BOE, salvo los Títulos IV y V, al año.",
+        "d": "A los seis meses de su publicación, en su totalidad."
+      },
+      "respuesta": "b",
+      "explicacion": "Publicada el 29-12-2004; los Títulos IV (tutela penal) y V (tutela judicial) entraron en vigor a los seis meses."
+    },
+    {
+      "pregunta": "Según el artículo 1.4 de la LO 1/2004, la violencia de género a que se refiere la Ley también comprende:",
+      "opciones": {
+        "a": "La violencia ejercida entre hermanos convivientes.",
+        "b": "La violencia ejercida en el ámbito laboral por razón de sexo, incluido el acoso sexual por parte de los superiores.",
+        "c": "La violencia ejercida sobre sus familiares o allegados menores de edad para causar perjuicio o daño a las mujeres.",
+        "d": "La violencia ejercida por las mujeres sobre sus parejas o exparejas, cuando exista o haya existido convivencia."
+      },
+      "respuesta": "c",
+      "explicacion": "Es la llamada violencia vicaria (art. 1.4 LO 1/2004)."
+    },
+    {
+      "pregunta": "Según la LO 1/2004, las funcionarias públicas víctimas de violencia de género tienen derecho, entre otros, a:",
+      "opciones": {
+        "a": "Reducir o reordenar su tiempo de trabajo, la movilidad geográfica y la excedencia, justificándose las ausencias derivadas de la violencia.",
+        "b": "La jubilación anticipada con el cien por cien de la pensión y el ascenso automático al grupo superior tras un año de servicio.",
+        "c": "Una pensión extraordinaria equivalente a su sueldo y la jubilación anticipada, justificándose las ausencias derivadas de la violencia.",
+        "d": "El ascenso automático al grupo superior."
+      },
+      "respuesta": "a",
+      "explicacion": "Arts. 24-26 LO 1/2004 y art. 89.5 TREBEP."
+    },
+    {
+      "pregunta": "La Delegación del Gobierno contra la Violencia de Género, según el artículo 29 de la LO 1/2004:",
+      "opciones": {
+        "a": "Está adscrita al Ministerio de Igualdad, formula las políticas públicas en la materia y elabora la Macroencuesta de Violencia.",
+        "b": "Depende del Ministerio del Interior, coordina las unidades policiales especializadas y elabora la estadística oficial de víctimas.",
+        "c": "Es un órgano consultivo adscrito al Consejo General del Poder Judicial que elabora la Macroencuesta de Violencia contra las Mujeres.",
+        "d": "Es el órgano que juzga los delitos de violencia de género."
+      },
+      "respuesta": "a",
+      "explicacion": "Su titular está legitimado ante los órganos jurisdiccionales para defender los derechos tutelados."
+    },
+    {
+      "pregunta": "El Observatorio Estatal de Violencia sobre la Mujer (art. 30 LO 1/2004):",
+      "opciones": {
+        "a": "Es un órgano colegiado de asesoramiento y evaluación que remite al Gobierno y a las Comunidades un informe anual sobre la violencia.",
+        "b": "Es el órgano que formula las políticas públicas contra la violencia de género y presenta un informe semestral al Fiscal General.",
+        "c": "Es un servicio de atención telefónica a las víctimas que remite a las Comunidades Autónomas una memoria anual de sus llamadas.",
+        "d": "Presenta un informe semestral al Fiscal General del Estado."
+      },
+      "respuesta": "a",
+      "explicacion": "El informe semestral al Fiscal General lo presenta el Fiscal contra la Violencia sobre la Mujer."
+    },
+    {
+      "pregunta": "Según el artículo 16 de la LO 1/2004, en el seno del Consejo Interterritorial del Sistema Nacional de Salud se constituirá:",
+      "opciones": {
+        "a": "El Observatorio Estatal de Violencia sobre la Mujer, con funciones de evaluación de las medidas sanitarias.",
+        "b": "Una Unidad de Igualdad para el ámbito sanitario, encargada de elaborar los protocolos de actuación.",
+        "c": "Una Comisión contra la Violencia de Género que apoye, oriente y evalúe las medidas sanitarias.",
+        "d": "La Delegación del Gobierno contra la Violencia de Género."
+      },
+      "respuesta": "c",
+      "explicacion": "La Comisión emite un informe anual que se remite al Observatorio Estatal y al Pleno del Consejo Interterritorial."
+    },
+    {
+      "pregunta": "Según el artículo 26 de la Ley 39/2006, la dependencia severa (Grado II) se da cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria:",
+      "opciones": {
+        "a": "Al menos una vez al día, o tiene necesidades de apoyo intermitente o limitado para su autonomía personal.",
+        "b": "Dos o tres veces al día, pero sin requerir el apoyo permanente de un cuidador, o tiene necesidades de apoyo extenso.",
+        "c": "Una vez a la semana, con apoyo intermitente.",
+        "d": "Varias veces al día y, por su pérdida total de autonomía, necesita el apoyo indispensable y continuo de otra persona."
+      },
+      "respuesta": "b",
+      "explicacion": "Truco: Grado I → 1 vez; Grado II → 2 o 3 veces; Grado III → varias veces."
+    },
+    {
+      "pregunta": "El Grado III+ o de dependencia extrema, introducido por la Ley 3/2024, se refiere a:",
+      "opciones": {
+        "a": "Personas mayores de 80 años con Grado III que necesitan cuidados continuos durante las veinticuatro horas.",
+        "b": "Personas con Grado III con ELA en fase avanzada u otras enfermedades de alta complejidad e irreversibles.",
+        "c": "Personas con Grado II que viven solas y carecen de cuidadores familiares o de su entorno próximo.",
+        "d": "Menores de tres años con discapacidad reconocida."
+      },
+      "respuesta": "b",
+      "explicacion": "DA 17.ª Ley 39/2006 (Ley 3/2024, de 30 de octubre): nivel mínimo de protección específico garantizado por la AGE."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes NO es una actividad básica de la vida diaria según la definición del artículo 2 de la Ley 39/2006?",
+      "opciones": {
+        "a": "Reconocer personas y objetos y orientarse.",
+        "b": "La movilidad esencial dentro y fuera del domicilio.",
+        "c": "El cuidado personal y la higiene diaria.",
+        "d": "La gestión de las propias finanzas e inversiones."
+      },
+      "respuesta": "d",
+      "explicacion": "ABVD: cuidado personal, actividades domésticas básicas, movilidad esencial, reconocer personas y objetos, orientarse, entender y ejecutar órdenes o tareas sencillas."
+    },
+    {
+      "pregunta": "Según el artículo 2 de la Ley 39/2006, el tercer sector está formado por:",
+      "opciones": {
+        "a": "Las empresas privadas concertadas con las Comunidades Autónomas para prestar servicios de atención a la dependencia.",
+        "b": "Los cuidadores no profesionales del entorno familiar.",
+        "c": "Organizaciones privadas surgidas de la iniciativa ciudadana o social, solidarias, con fines de interés general y sin ánimo de lucro.",
+        "d": "Las entidades públicas empresariales y las sociedades mercantiles estatales que prestan servicios sociales sin ánimo de lucro."
+      },
+      "respuesta": "c",
+      "explicacion": "Definición legal de tercer sector (art. 2.8 Ley 39/2006)."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes NO forma parte del catálogo de servicios del artículo 15 de la Ley 39/2006, sino de las prestaciones económicas?",
+      "opciones": {
+        "a": "El servicio de ayuda a domicilio.",
+        "b": "La teleasistencia.",
+        "c": "La prestación de asistencia personal.",
+        "d": "El servicio de Centro de Día y de Noche."
+      },
+      "respuesta": "c",
+      "explicacion": "Catálogo de servicios: prevención y promoción de la autonomía, teleasistencia, ayuda a domicilio, Centro de Día y de Noche y atención residencial. Las prestaciones económicas son la vinculada al servicio, la de cuidados en el entorno familiar y la de asistencia personal."
+    },
+    {
+      "pregunta": "En el sistema de atención a la dependencia, las modalidades de intervención más adecuadas entre los servicios y prestaciones del grado reconocido se determinan en:",
+      "opciones": {
+        "a": "El baremo de valoración de la dependencia.",
+        "b": "El Plan Estratégico del Consejo Territorial.",
+        "c": "El Marco de cooperación interadministrativa.",
+        "d": "El Programa Individual de Atención (PIA)."
+      },
+      "respuesta": "d",
+      "explicacion": "El PIA concreta los servicios o prestaciones para cada beneficiario."
+    },
+    {
+      "pregunta": "Según el RDL 1/2013, la accesibilidad universal:",
+      "opciones": {
+        "a": "Es la participación activa de las organizaciones representativas de personas con discapacidad y de sus familias en la elaboración de las políticas oficiales.",
+        "b": "La condición que deben cumplir entornos, procesos, bienes, productos y servicios para ser comprensibles, utilizables y practicables por todos, incluida la accesibilidad cognitiva.",
+        "c": "Es la adaptación posterior y personalizada de un entorno, bien o servicio para una persona concreta con discapacidad, siempre que no suponga una carga desproporcionada o indebida.",
+        "d": "Solo se refiere a la eliminación de barreras arquitectónicas."
+      },
+      "respuesta": "b",
+      "explicacion": "La accesibilidad universal presupone el diseño universal, sin perjuicio de los ajustes razonables. La accesibilidad cognitiva incluye lectura fácil y pictogramas."
+    },
+    {
+      "pregunta": "Según el RDL 1/2013, el trato discriminatorio que recibe una persona o grupo por su relación con otra persona con discapacidad se denomina:",
+      "opciones": {
+        "a": "Discriminación múltiple.",
+        "b": "Discriminación por asociación.",
+        "c": "Acoso por razón de discapacidad.",
+        "d": "Discriminación indirecta."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 2 RDL 1/2013."
+    },
+    {
+      "pregunta": "Según la Ley 4/2023, la rectificación registral de la mención relativa al sexo puede solicitarla la persona por sí misma:",
+      "opciones": {
+        "a": "Desde los catorce años.",
+        "b": "Desde los dieciséis años.",
+        "c": "Desde los doce años, con autorización judicial.",
+        "d": "Desde los dieciocho años."
+      },
+      "respuesta": "b",
+      "explicacion": "Rectificación registral desde los 16 años por sí misma; es reversible a los 6 meses."
+    },
+    {
+      "pregunta": "Según el artículo 3 de la Ley 4/2023, la discriminación que se produce cuando concurren o interactúan diversas causas generando una forma específica de discriminación se denomina:",
+      "opciones": {
+        "a": "Discriminación por error.",
+        "b": "Discriminación múltiple.",
+        "c": "Discriminación por asociación.",
+        "d": "Discriminación interseccional."
+      },
+      "respuesta": "d",
+      "explicacion": "Múltiple: dos o más causas, simultánea o consecutivamente; interseccional: las causas interactúan y generan una forma específica de discriminación."
+    },
+    {
+      "pregunta": "Según el artículo 15 de la Ley 4/2023, las empresas de más de cincuenta personas trabajadoras deberán contar con un conjunto planificado de medidas y un protocolo de actuación frente al acoso por razón de orientación sexual, identidad sexual, expresión de género o características sexuales en el plazo de:",
+      "opciones": {
+        "a": "Tres meses a partir de la entrada en vigor de la ley.",
+        "b": "Seis meses a partir de la entrada en vigor de la ley.",
+        "c": "Dos años a partir de la entrada en vigor de la ley.",
+        "d": "Doce meses a partir de la entrada en vigor de la ley."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 15 Ley 4/2023: más de 50 trabajadores, 12 meses. En la LO 3/2007 el plan de igualdad es obligatorio desde 50 trabajadores."
+    },
+    {
+      "pregunta": "Según el artículo 81 de la Ley 4/2023, las sanciones impuestas por infracciones muy graves prescriben a los:",
+      "opciones": {
+        "a": "Tres años.",
+        "b": "Dos años.",
+        "c": "Cinco años.",
+        "d": "Cuatro años."
+      },
+      "respuesta": "b",
+      "explicacion": "En la Ley 4/2023 las sanciones prescriben antes que las infracciones: sanciones 2 años / 1 año / 6 meses."
+    }
+  ]
+}

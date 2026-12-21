@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 8 BI - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "La Comisión Europea define la administración electrónica como:",
+      "opciones": {
+        "a": "La sustitución progresiva de los empleados públicos por sistemas automatizados de tramitación y de atención a la ciudadanía.",
+        "b": "La publicación de la información pública en Internet.",
+        "c": "El uso de las TIC en las Administraciones, junto con cambios organizativos y nuevas aptitudes, para mejorar los servicios y la democracia.",
+        "d": "La digitalización de todos los documentos en papel de la Administración y su sustitución por documentos electrónicos firmados y archivados."
+      },
+      "respuesta": "c",
+      "explicacion": "La Ley 11/2007 convirtió la relación electrónica en un derecho del ciudadano."
+    },
+    {
+      "pregunta": "Según el artículo 1 de la Ley 39/2015, su objeto incluye regular:",
+      "opciones": {
+        "a": "El régimen jurídico de los contratos del sector público, el procedimiento administrativo común y los principios de la iniciativa legislativa y de la potestad reglamentaria del Gobierno.",
+        "b": "La organización y el funcionamiento de la AGE y de su sector público institucional, las relaciones interadministrativas y los principios de la potestad sancionadora.",
+        "c": "Los requisitos de validez y eficacia de los actos, el procedimiento común (incluidos el sancionador y el de responsabilidad) y los principios de la iniciativa legislativa y reglamentaria.",
+        "d": "El estatuto de los empleados públicos."
+      },
+      "respuesta": "c",
+      "explicacion": "La organización de la AGE y del sector público institucional es objeto de la Ley 40/2015."
+    },
+    {
+      "pregunta": "El principio de personalización y proactividad del artículo 2 del RD 203/2021 se refiere a:",
+      "opciones": {
+        "a": "La obligación de las AAPP de usar estándares abiertos y de adaptarse a las preferencias tecnológicas de cada usuario.",
+        "b": "La exigencia de medidas de seguridad proporcionales a cada trámite y adaptadas al perfil de riesgo del usuario.",
+        "c": "La garantía de acceso de las personas con discapacidad.",
+        "d": "Que las AAPP, a partir del conocimiento del usuario, ofrezcan servicios precumplimentados y se anticipen a sus necesidades."
+      },
+      "respuesta": "d",
+      "explicacion": "Neutralidad tecnológica: estándares abiertos; accesibilidad: personas con discapacidad y mayores; proporcionalidad: garantías adecuadas a cada trámite."
+    },
+    {
+      "pregunta": "Según el artículo 53 de la Ley 39/2015, los interesados en un procedimiento tienen derecho a:",
+      "opciones": {
+        "a": "Que el procedimiento se resuelva siempre a su favor si la Administración no dicta resolución en plazo.",
+        "b": "Que no se les exija el pago de tasas.",
+        "c": "No aportar datos y documentos que ya obren en poder de las Administraciones o que hayan elaborado estas.",
+        "d": "Presentar sus escritos exclusivamente en papel, aunque estén obligados a relacionarse electrónicamente."
+      },
+      "respuesta": "c",
+      "explicacion": "También a conocer el estado de tramitación, obtener copias y no presentar originales salvo excepción."
+    },
+    {
+      "pregunta": "Un abogado (profesión de colegiación obligatoria) presenta un escrito en nombre propio para solicitar una beca para su hijo, sin relación con su actividad profesional. Según el artículo 14 de la Ley 39/2015:",
+      "opciones": {
+        "a": "Está obligado en todo caso, por ser profesional colegiado, con independencia del objeto del trámite.",
+        "b": "No está obligado en ese trámite, porque la obligación solo alcanza a los que realice en ejercicio de su profesión.",
+        "c": "Está obligado solo si dispone de certificado electrónico, aunque el trámite no guarde relación con su profesión.",
+        "d": "Debe hacerlo a través de su Colegio profesional."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo mismo ocurre con el empleado público, obligado solo por su condición de empleado."
+    },
+    {
+      "pregunta": "Los asientos mínimos del registro electrónico de apoderamientos incluyen, entre otros:",
+      "opciones": {
+        "a": "Los datos del poderdante y del apoderado, la fecha de inscripción, el plazo de vigencia del poder y su tipo.",
+        "b": "El número de procedimientos tramitados con el poder y la remuneración pactada entre poderdante y apoderado.",
+        "c": "La firma manuscrita del notario.",
+        "d": "El motivo del apoderamiento, el patrimonio del poderdante y la firma manuscrita del notario autorizante."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 6.2 Ley 39/2015."
+    },
+    {
+      "pregunta": "Según el artículo 16 de la Ley 39/2015, el registro electrónico emitirá automáticamente un recibo que consistirá en:",
+      "opciones": {
+        "a": "Una copia autenticada del documento, con la fecha y hora de presentación y el número de registro.",
+        "b": "Un correo electrónico de confirmación sin valor jurídico, con la fecha y hora de presentación.",
+        "c": "Un mensaje SMS al teléfono del interesado.",
+        "d": "Un justificante en papel sellado por la oficina, con el número de entrada de registro asignado."
+      },
+      "respuesta": "a",
+      "explicacion": "El recibo garantiza la integridad y el no repudio."
+    },
+    {
+      "pregunta": "Si en la presentación de documentos en el registro electrónico se detecta código malicioso:",
+      "opciones": {
+        "a": "Se requerirá la subsanación al interesado.",
+        "b": "Se impondrá una sanción al interesado.",
+        "c": "Se remitirá el documento al CCN-CERT sin comunicarlo al interesado.",
+        "d": "El documento se tendrá por presentado igualmente."
+      },
+      "respuesta": "a",
+      "explicacion": "También, si el tamaño supera la capacidad del SIR, se usa un repositorio de intercambio de ficheros."
+    },
+    {
+      "pregunta": "Según el artículo 19 de la Ley 39/2015, la comparecencia de las personas ante las oficinas públicas, ya sea presencialmente o por medios electrónicos:",
+      "opciones": {
+        "a": "Solo puede ser presencial.",
+        "b": "Solo será obligatoria cuando lo prevea una norma con rango de ley.",
+        "c": "Es obligatoria en todos los procedimientos iniciados a solicitud del interesado.",
+        "d": "Puede exigirse mediante cualquier circular o instrucción interna del órgano."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 19.1 Ley 39/2015."
+    },
+    {
+      "pregunta": "Una notificación electrónica se pone a disposición en la sede electrónica y en la DEHú. El interesado accede primero a través de la DEHú. A efectos del cómputo de plazos:",
+      "opciones": {
+        "a": "Se toma la fecha del aviso por correo electrónico.",
+        "b": "Se toma siempre la fecha de la sede electrónica, aunque el acceso se produzca después.",
+        "c": "Se toma la fecha de puesta a disposición en la sede electrónica, aunque el acceso sea anterior.",
+        "d": "Se toma la fecha y hora de acceso en la DEHú, por ser el sistema en el que se produjo primero."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 43.3 Ley 39/2015 y art. 42 RD 203/2021."
+    },
+    {
+      "pregunta": "Según el artículo 44 del RD 203/2021, cuando una incidencia técnica imposibilite el funcionamiento ordinario del sistema de notificaciones:",
+      "opciones": {
+        "a": "Las notificaciones se entienden practicadas automáticamente al finalizar el plazo de diez días naturales.",
+        "b": "Los emisores pueden ampliar el plazo no vencido para comparecer y acceder, publicándolo en su sede.",
+        "c": "Se suspenden todos los procedimientos durante un mes, publicándose la suspensión en la sede electrónica.",
+        "d": "Debe notificarse por anuncio en el BOE."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 44 RD 203/2021."
+    },
+    {
+      "pregunta": "Según el artículo 42 de la Ley 39/2015, cuando la notificación se practique en papel:",
+      "opciones": {
+        "a": "No podrá ponerse a disposición en la sede electrónica, para evitar la duplicidad de notificaciones y de cómputos de plazos diferentes.",
+        "b": "Se archiva sin más trámite si el interesado está ausente.",
+        "c": "Solo será válida si la recibe personalmente el interesado, y si está ausente se repetirá el intento en una hora distinta en los tres días siguientes.",
+        "d": "Se pondrá también a disposición en la sede electrónica y, si el interesado accede, se le ofrecerá recibir las siguientes por vía electrónica."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 42.1 Ley 39/2015."
+    },
+    {
+      "pregunta": "Según el temario, los metadatos mínimos obligatorios del documento y del expediente electrónicos se fijan en:",
+      "opciones": {
+        "a": "El Reglamento eIDAS.",
+        "b": "La Ley 37/2007, sobre reutilización de la información del sector público.",
+        "c": "El anexo II del ENS y la Guía CCN-STIC 803 de valoración.",
+        "d": "Las NTI de Documento electrónico y de Expediente electrónico."
+      },
+      "respuesta": "d",
+      "explicacion": "Los aspectos generales, en la NTI de Política de gestión de documentos y en el esquema e-EMGDE."
+    },
+    {
+      "pregunta": "Según el artículo 27 de la Ley 39/2015, las copias auténticas de documentos privados:",
+      "opciones": {
+        "a": "Solo las puede expedir un notario, salvo que la ley autorice a las oficinas de asistencia en materia de registros.",
+        "b": "Solo surten efectos administrativos; las realizadas por una Administración valen en las restantes.",
+        "c": "No pueden expedirse en ningún caso.",
+        "d": "Tienen plena validez civil y mercantil, además de administrativa, ante cualquier Administración."
+      },
+      "respuesta": "b",
+      "explicacion": "Pueden expedirlas funcionarios habilitados o actuaciones administrativas automatizadas."
+    },
+    {
+      "pregunta": "Según el artículo 53 del RD 203/2021, los documentos aportados por el interesado en un dispositivo que no pueda devolverse:",
+      "opciones": {
+        "a": "Se conservan durante seis meses a disposición del interesado para su recogida.",
+        "b": "Se conservan indefinidamente en el archivo electrónico del órgano destinatario.",
+        "c": "Se destruyen inmediatamente.",
+        "d": "Se remiten al Archivo Histórico Nacional para su custodia permanente."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 53 RD 203/2021."
+    },
+    {
+      "pregunta": "Según el artículo 3.2 de la Ley 40/2015, las Administraciones Públicas se relacionarán entre sí y con sus órganos, organismos públicos y entidades vinculados o dependientes:",
+      "opciones": {
+        "a": "Por medios electrónicos que aseguren la interoperabilidad y seguridad, protejan los datos y faciliten la prestación conjunta de servicios.",
+        "b": "Mediante correo electrónico ordinario.",
+        "c": "Exclusivamente mediante la Red SARA y el correo electrónico corporativo, sin otras exigencias de interoperabilidad o de seguridad.",
+        "d": "Preferentemente en papel, salvo acuerdo en contrario, mediante comunicaciones que garanticen la protección de los datos personales."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 3.2 Ley 40/2015."
+    },
+    {
+      "pregunta": "Según el artículo 46 de la Ley 40/2015, los medios o soportes en que se almacenen los documentos electrónicos deberán contar con medidas de seguridad conforme a:",
+      "opciones": {
+        "a": "El Esquema Nacional de Interoperabilidad exclusivamente.",
+        "b": "El Esquema Nacional de Seguridad.",
+        "c": "La norma ISO 9001.",
+        "d": "El Reglamento eIDAS."
+      },
+      "respuesta": "b",
+      "explicacion": "Entre ellas: identificación de usuarios, control de accesos, protección de datos y conservación a largo plazo."
+    },
+    {
+      "pregunta": "Según la disposición adicional novena de la Ley 40/2015, la Comisión Sectorial de Administración Electrónica es:",
+      "opciones": {
+        "a": "Un órgano del CCN para la gestión de los incidentes de seguridad que afecten a las Administraciones Públicas.",
+        "b": "La comisión parlamentaria de control de la transformación digital del sector público estatal.",
+        "c": "Un órgano consultivo de la AEPD.",
+        "d": "El órgano técnico de cooperación de la AGE, las CC. AA. y las Entidades Locales en administración electrónica."
+      },
+      "respuesta": "d",
+      "explicacion": "Asegura la compatibilidad e interoperabilidad, impulsa la administración electrónica y coordina la información administrativa. Además, recoge el informe del estado de la seguridad del ENS."
+    },
+    {
+      "pregunta": "Diferencia principal entre el ENS y la norma ISO 27001:",
+      "opciones": {
+        "a": "El ENS no se basa en la gestión de riesgos.",
+        "b": "El ENS es obligatorio en España para el sector público y sus proveedores, con mínimos según la categoría; la ISO 27001 es un estándar voluntario.",
+        "c": "Ambos son obligatorios para todas las empresas privadas, pero el ENS se basa en categorías del sistema y la ISO 27001 en controles del anexo A.",
+        "d": "La ISO 27001 es obligatoria para las Administraciones Públicas y sus proveedores, mientras que el ENS es un esquema voluntario de buenas prácticas."
+      },
+      "respuesta": "b",
+      "explicacion": "Ambos se basan en la gestión de riesgos, la mejora continua y los controles."
+    },
+    {
+      "pregunta": "Según el artículo 13 del ENS, el responsable del sistema es quien:",
+      "opciones": {
+        "a": "Decide sobre los requisitos de seguridad de la información y de los servicios prestados, y supervisa su implantación efectiva en el sistema.",
+        "b": "Determina los requisitos de la información tratada y valora el impacto de los incidentes que la afecten.",
+        "c": "Desarrolla la forma de implementar la seguridad en el sistema y supervisa su operación diaria, pudiendo delegar en administradores.",
+        "d": "Determina los requisitos de los servicios prestados."
+      },
+      "respuesta": "c",
+      "explicacion": "En los servicios externalizados, la empresa designa un POC (punto o persona de contacto) de seguridad."
+    },
+    {
+      "pregunta": "Según el artículo 28 del ENS, la relación de medidas de seguridad seleccionadas para un sistema se formaliza en:",
+      "opciones": {
+        "a": "La Declaración de Aplicabilidad, firmada por el responsable de la seguridad.",
+        "b": "El Plan de Continuidad del sistema, firmado por el responsable del sistema.",
+        "c": "El informe de auditoría, firmado por el auditor.",
+        "d": "La política de seguridad de la organización, firmada por el Ministro o el Consejero."
+      },
+      "respuesta": "a",
+      "explicacion": "Las medidas del anexo II son mínimos ampliables y admiten medidas compensatorias justificadas."
+    },
+    {
+      "pregunta": "Según el artículo 32 del ENS, el informe del estado de la seguridad se recoge a través de:",
+      "opciones": {
+        "a": "La Comisión Sectorial de Administración Electrónica, con metodología del CCN y la herramienta INES.",
+        "b": "La AEPD, mediante la herramienta GESTIONA y la metodología de evaluación de impacto.",
+        "c": "El INCIBE, mediante la herramienta LUCIA y la metodología de gestión de ciberincidentes del sector público.",
+        "d": "El Tribunal de Cuentas, en su fiscalización anual."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 32 ENS."
+    },
+    {
+      "pregunta": "Según el anexo I del ENS, la categoría de seguridad de un sistema:",
+      "opciones": {
+        "a": "La determina el CCN para cada sistema.",
+        "b": "Es fija durante toda la vida del sistema y, si trata varias informaciones o servicios, en cada dimensión rige el nivel menor.",
+        "c": "Se reevalúa cada año o ante cambios relevantes, y si trata varias informaciones o servicios, en cada dimensión rige el nivel mayor.",
+        "d": "Se calcula como la media de los niveles de las dimensiones y se revisa cada dos años o cuando lo indique el CCN."
+      },
+      "respuesta": "c",
+      "explicacion": "Valora el responsable de la información o del servicio y determina la categoría el responsable de la seguridad."
+    },
+    {
+      "pregunta": "En el ENS, la dimensión de seguridad que garantiza que las actuaciones de una entidad puedan ser imputadas exclusivamente a dicha entidad, y que se apoya en los registros de actividad y los sellos de tiempo, es la:",
+      "opciones": {
+        "a": "Autenticidad.",
+        "b": "Disponibilidad.",
+        "c": "Integridad.",
+        "d": "Trazabilidad."
+      },
+      "respuesta": "d",
+      "explicacion": "Copias de seguridad → disponibilidad; cifrado → confidencialidad; firma → integridad y autenticidad; logs y sellos de tiempo → trazabilidad."
+    },
+    {
+      "pregunta": "Según el glosario del ENS, la diferencia entre evento e incidente de seguridad es que:",
+      "opciones": {
+        "a": "El evento siempre causa daños a la información o a los servicios, mientras que el incidente es una mera ocurrencia sin consecuencias.",
+        "b": "No hay diferencia: son sinónimos.",
+        "c": "El evento indica un posible incumplimiento; el incidente es un suceso inesperado con consecuencias en detrimento de la seguridad.",
+        "d": "El incidente solo afecta a la disponibilidad de los servicios, mientras que el evento afecta a la confidencialidad y la integridad."
+      },
+      "respuesta": "c",
+      "explicacion": "Anexo IV del ENS."
+    },
+    {
+      "pregunta": "La dimensión de interoperabilidad que se manifiesta en la conservación de la información en soporte electrónico y en la interacción entre elementos de distintas oleadas tecnológicas es la:",
+      "opciones": {
+        "a": "Organizativa.",
+        "b": "Semántica.",
+        "c": "Técnica.",
+        "d": "Temporal."
+      },
+      "respuesta": "d",
+      "explicacion": "El ENI cita las dimensiones organizativa, semántica y técnica, sin olvidar la temporal."
+    },
+    {
+      "pregunta": "Según el artículo 15 del ENI, la hora oficial de los sistemas de las AAPP se sincronizará con:",
+      "opciones": {
+        "a": "El Centro Criptológico Nacional, que distribuye la hora a través de la Red SARA.",
+        "b": "La Agencia Estatal de Meteorología.",
+        "c": "El Real Instituto y Observatorio de la Armada y, si es posible, la hora oficial europea.",
+        "d": "Un servidor NTP comercial elegido por cada Administración, con referencia a la hora UTC."
+      },
+      "respuesta": "c",
+      "explicacion": "El ROA custodia la hora legal en España."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es uno de los instrumentos para la interoperabilidad previstos en la disposición adicional primera del ENI?",
+      "opciones": {
+        "a": "El Sistema de Información Administrativa (SIA).",
+        "b": "El Sistema de Información del Registro Mercantil.",
+        "c": "El Centro de Interoperabilidad Semántica (CISE).",
+        "d": "El Centro de Transferencia de Tecnología (CTT)."
+      },
+      "respuesta": "b",
+      "explicacion": "Los cuatro instrumentos son SIA, CISE, CTT y DIR3."
+    },
+    {
+      "pregunta": "La Norma Técnica de Interoperabilidad que regula la asignación de direcciones IP en la red de comunicaciones de las Administraciones Públicas, evitando duplicidades, es la de:",
+      "opciones": {
+        "a": "Plan de direccionamiento.",
+        "b": "Catálogo de estándares.",
+        "c": "Requisitos de conexión a la Red de comunicaciones de las AAPP.",
+        "d": "Protocolos de intermediación de datos."
+      },
+      "respuesta": "a",
+      "explicacion": "Las NTI 13 a 23 las añadió el RD 203/2021."
+    },
+    {
+      "pregunta": "Según el glosario del ENI, un estándar abierto es aquel que:",
+      "opciones": {
+        "a": "Es de uso generalizado en el mercado, aunque sea propietario, y su utilización no supone ninguna dificultad de acceso para la ciudadanía.",
+        "b": "Es público, de uso gratuito o con un coste que no dificulte el acceso, y su uso no depende del pago de derechos de propiedad intelectual o industrial.",
+        "c": "Ha sido aprobado obligatoriamente por ISO o por otro organismo internacional de normalización, aunque su uso requiera el pago de una licencia.",
+        "d": "Solo puede ser utilizado por las Administraciones Públicas."
+      },
+      "respuesta": "b",
+      "explicacion": "La norma, en cambio, es una especificación técnica aprobada por un organismo de normalización reconocido, de cumplimiento no obligatorio."
+    }
+  ]
+}

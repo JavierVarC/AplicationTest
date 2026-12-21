@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 4 BIV - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "En Windows Server, la cuenta Invitado:",
+      "opciones": {
+        "a": "Es la cuenta del KDC.",
+        "b": "Está deshabilitada por defecto y tiene la contraseña en blanco.",
+        "c": "No se puede deshabilitar y está activa en todos los equipos.",
+        "d": "Tiene control total del sistema y no puede renombrarse."
+      },
+      "respuesta": "b",
+      "explicacion": "Está pensada para usuarios ocasionales."
+    },
+    {
+      "pregunta": "La cuenta HelpAssistant de Windows:",
+      "opciones": {
+        "a": "Es la cuenta de administración del dominio, que se crea al instalar Active Directory.",
+        "b": "Es la cuenta del KDC.",
+        "c": "Está siempre habilitada y permite el acceso remoto de soporte sin contraseña a la máquina.",
+        "d": "Se habilita durante una Asistencia remota y se deshabilita sola si no hay solicitudes."
+      },
+      "respuesta": "d",
+      "explicacion": "Es una de las cuentas predeterminadas."
+    },
+    {
+      "pregunta": "La diferencia entre un grupo de trabajo y un dominio en Windows es que:",
+      "opciones": {
+        "a": "En el dominio la autenticación está centralizada en el DC con inicio de sesión único; en el grupo de trabajo, cada equipo valida localmente.",
+        "b": "En el grupo de trabajo la autenticación está centralizada en un controlador; en el dominio, cada equipo valida a sus usuarios localmente.",
+        "c": "En el dominio no hay cuentas de usuario, solo de equipo; en el grupo de trabajo cada equipo comparte una misma base de datos de usuarios.",
+        "d": "Son sinónimos."
+      },
+      "respuesta": "a",
+      "explicacion": "AD DS almacena los datos del directorio."
+    },
+    {
+      "pregunta": "En /etc/passwd, el séptimo campo indica:",
+      "opciones": {
+        "a": "El directorio home.",
+        "b": "El shell por defecto del usuario.",
+        "c": "El GID del grupo principal.",
+        "d": "El comentario o nombre completo."
+      },
+      "respuesta": "b",
+      "explicacion": "Campos: login, x, UID, GID, comentario, home y shell."
+    },
+    {
+      "pregunta": "En /etc/shadow, un asterisco (*) en el campo de la contraseña indica:",
+      "opciones": {
+        "a": "Una contraseña vacía que permite entrar sin clave.",
+        "b": "Una contraseña caducada hace un día o más.",
+        "c": "Una cuenta nologin, que no puede iniciar sesión.",
+        "d": "Una cuenta de root."
+      },
+      "respuesta": "c",
+      "explicacion": "Es el segundo campo de /etc/shadow."
+    },
+    {
+      "pregunta": "La razón de que exista /etc/shadow es que:",
+      "opciones": {
+        "a": "Es un fichero de grupos.",
+        "b": "/etc/passwd debe ser legible por todos, así que las contraseñas cifradas van aparte, solo para root.",
+        "c": "Las contraseñas no se cifran en Linux, así que se guardan aparte en un fichero oculto para root.",
+        "d": "/etc/passwd solo puede tener 3 campos, así que el resto de información de la cuenta va aparte."
+      },
+      "respuesta": "b",
+      "explicacion": "Así se protegen frente a ataques de diccionario."
+    },
+    {
+      "pregunta": "La opción -e de useradd establece:",
+      "opciones": {
+        "a": "La fecha de expiración de la cuenta (campo 8 de shadow).",
+        "b": "El directorio home de la cuenta (campo 6 de /etc/passwd).",
+        "c": "El shell de inicio (campo 7 de passwd).",
+        "d": "El comentario o nombre completo (campo GECOS)."
+      },
+      "respuesta": "a",
+      "explicacion": "-d: home; -c: comentario; -s: shell."
+    },
+    {
+      "pregunta": "El comando que crea o actualiza usuarios en lote en Linux es:",
+      "opciones": {
+        "a": "gpasswd.",
+        "b": "newusers.",
+        "c": "useradd -b.",
+        "d": "chage."
+      },
+      "respuesta": "b",
+      "explicacion": "chpasswd cambia contraseñas en lote."
+    },
+    {
+      "pregunta": "El directorio /etc/skel contiene:",
+      "opciones": {
+        "a": "Las contraseñas cifradas de los grupos y la lista de sus administradores.",
+        "b": "Los ficheros de montaje.",
+        "c": "Los ficheros por defecto que se copian al home de las cuentas nuevas.",
+        "d": "Los ficheros especiales de los dispositivos del sistema."
+      },
+      "respuesta": "c",
+      "explicacion": "/etc/gshadow contiene las contraseñas de los grupos."
+    },
+    {
+      "pregunta": "En Linux, el dispositivo /dev/null es:",
+      "opciones": {
+        "a": "Una terminal remota conectada por SSH al equipo (pts).",
+        "b": "El ratón PS/2 conectado al equipo.",
+        "c": "Un dispositivo ficticio que no apunta a ningún sitio.",
+        "d": "El primer disco SCSI o SATA del sistema (/dev/sda)."
+      },
+      "respuesta": "c",
+      "explicacion": "psaux es el ratón PS/2."
+    },
+    {
+      "pregunta": "En la nomenclatura IDE de Linux, hdc corresponde a:",
+      "opciones": {
+        "a": "El disco esclavo del canal secundario.",
+        "b": "El disco maestro del canal primario.",
+        "c": "El disco maestro del canal secundario.",
+        "d": "El disco esclavo del canal primario."
+      },
+      "respuesta": "c",
+      "explicacion": "hda: primario maestro; hdb: primario esclavo; hdd: secundario esclavo."
+    },
+    {
+      "pregunta": "El fichero /etc/fstab de Linux contiene:",
+      "opciones": {
+        "a": "Las contraseñas cifradas de los usuarios y los parámetros de caducidad.",
+        "b": "La tabla de montajes predefinidos que mount consulta si le falta información.",
+        "c": "Los grupos.",
+        "d": "La configuración de red de cada interfaz y las rutas estáticas del sistema."
+      },
+      "respuesta": "b",
+      "explicacion": "Montaje: mount /dev/sda1 /mnt/mydrive."
+    },
+    {
+      "pregunta": "udev en Linux:",
+      "opciones": {
+        "a": "Crea y elimina dinámicamente los nodos de /dev al conectar y desconectar dispositivos.",
+        "b": "Gestiona las impresoras locales y de red con el protocolo IPP, como CUPS.",
+        "c": "Monta automáticamente los discos de red NFS y SMB al arrancar el sistema operativo.",
+        "d": "Es un sistema de ficheros."
+      },
+      "respuesta": "a",
+      "explicacion": "lspci lista el hardware detectado."
+    },
+    {
+      "pregunta": "CUPS es:",
+      "opciones": {
+        "a": "Un analizador de tráfico de red en línea de comandos.",
+        "b": "Una base de información de gestión.",
+        "c": "El protocolo de compartición de archivos de redes Windows.",
+        "d": "El sistema de impresión de UNIX, que usa el protocolo IPP."
+      },
+      "respuesta": "d",
+      "explicacion": "IPP = Internet Printing Protocol."
+    },
+    {
+      "pregunta": "SMB (Server Message Block) es:",
+      "opciones": {
+        "a": "El protocolo de aplicación para compartir archivos e impresoras en redes Windows.",
+        "b": "El protocolo de gestión de red de Microsoft, alternativa a SNMP en redes Windows.",
+        "c": "El sistema de ficheros de Linux para compartir discos en red con equipos UNIX.",
+        "d": "Un protocolo de correo."
+      },
+      "respuesta": "a",
+      "explicacion": "Su versión actual es la 3.1.1; Samba lo implementa en Linux."
+    },
+    {
+      "pregunta": "En un sistema de gestión de red, el agente:",
+      "opciones": {
+        "a": "El lenguaje de definición de los objetos de la MIB, subconjunto adaptado de ASN.1.",
+        "b": "Es la base de datos jerárquica.",
+        "c": "La estación central de gestión, que consulta el estado de todos los elementos de la red.",
+        "d": "Una aplicación de cada elemento gestionado que recoge su estado y lo envía al gestor."
+      },
+      "respuesta": "d",
+      "explicacion": "En SNMP es un servicio o demonio."
+    },
+    {
+      "pregunta": "En el mundo OSI, el protocolo de gestión de red es:",
+      "opciones": {
+        "a": "FTP; su adaptación a TCP/IP es FTAM.",
+        "b": "CMIP; su adaptación a TCP/IP es CMOT.",
+        "c": "SNMP; su adaptación a OSI es RMON.",
+        "d": "LDAP; su adaptación a OSI es X.500."
+      },
+      "respuesta": "b",
+      "explicacion": "CMIP pertenece a la serie ITU-T X.700."
+    },
+    {
+      "pregunta": "Frente a CMIP, SNMP se caracteriza por:",
+      "opciones": {
+        "a": "Consumir más recursos.",
+        "b": "Usarse solo en grandes operadoras de telecomunicaciones por su consumo de recursos.",
+        "c": "Ser orientado a conexión y basado en eventos, con un modelo de objetos complejo.",
+        "d": "Ser ligero, sin conexión (UDP), basado en sondeo y traps, y muy extendido."
+      },
+      "respuesta": "d",
+      "explicacion": "CMIP es orientado a conexión y consume más recursos."
+    },
+    {
+      "pregunta": "ASN.1 es:",
+      "opciones": {
+        "a": "Una notación abstracta para describir estructuras de datos con independencia de la máquina.",
+        "b": "Un sistema operativo de red que describe los datos con una notación independiente.",
+        "c": "Un algoritmo de cifrado.",
+        "d": "Un protocolo de transporte para enviar estructuras de datos entre máquinas de distinto tipo."
+      },
+      "respuesta": "a",
+      "explicacion": "SMI es un subconjunto adaptado de ASN.1."
+    },
+    {
+      "pregunta": "La PDU SetRequest de SNMP sirve para que el gestor:",
+      "opciones": {
+        "a": "Descubra las variables disponibles y sus valores.",
+        "b": "Reciba una notificación.",
+        "c": "Pida el valor de una o varias variables del agente.",
+        "d": "Cambie el valor de una o varias variables del agente."
+      },
+      "respuesta": "d",
+      "explicacion": "GetRequest pide; GetNextRequest descubre."
+    },
+    {
+      "pregunta": "En SNMPv1, la PDU de respuesta del agente se llamaba:",
+      "opciones": {
+        "a": "Report; después pasó a llamarse GetBulk.",
+        "b": "Trap; después pasó a llamarse SNMPv2-Notification.",
+        "c": "GetResponse; después pasó a llamarse Response.",
+        "d": "InformResponse; después pasó a ser Inform."
+      },
+      "respuesta": "c",
+      "explicacion": "SNMPv1 tenía 5 PDU."
+    },
+    {
+      "pregunta": "La RFC de SNMPv1 es la:",
+      "opciones": {
+        "a": "1157.",
+        "b": "3411.",
+        "c": "1155.",
+        "d": "2578."
+      },
+      "respuesta": "a",
+      "explicacion": "1155: SMI; 2578: SMIv2; 3411-3418: SNMPv3."
+    },
+    {
+      "pregunta": "SNMPv2u se caracteriza por:",
+      "opciones": {
+        "a": "Incluir la PDU Report.",
+        "b": "Usar seguridad basada en «parties», con la complejidad del SNMPv2 original.",
+        "c": "Ser la versión de facto basada en comunidades, igual que la seguridad de v1.",
+        "d": "Usar seguridad basada en el usuario: más segura que v1 sin la complejidad de v2."
+      },
+      "respuesta": "d",
+      "explicacion": "Está definido en las RFC 1909-1910."
+    },
+    {
+      "pregunta": "El comando snmpset de Net-SNMP necesita:",
+      "opciones": {
+        "a": "Solo el OID de la variable que se quiere cambiar.",
+        "b": "El OID, el tipo de dato y el valor que se asigna.",
+        "c": "La MIB completa.",
+        "d": "Solo la comunidad de lectura y el nombre del host."
+      },
+      "respuesta": "b",
+      "explicacion": "Requiere una comunidad de lectura y escritura."
+    },
+    {
+      "pregunta": "El comando snmptranslate:",
+      "opciones": {
+        "a": "Recorre el árbol MIB y traduce un OID a su nombre textual.",
+        "b": "Envía un trap al gestor con el OID y su valor.",
+        "c": "Modifica una variable.",
+        "d": "Hace una serie completa de getnext a partir de un OID dado."
+      },
+      "respuesta": "a",
+      "explicacion": "snmpwalk hace la serie de getnext."
+    },
+    {
+      "pregunta": "Nagios es una herramienta de:",
+      "opciones": {
+        "a": "Monitorización de servicios de red y hardware con plugins y avisos por correo o SMS.",
+        "b": "Compartición de archivos e impresoras en redes mixtas, con plugins para cada protocolo.",
+        "c": "Captura y análisis de paquetes en línea de comandos, con filtros y avisos por correo.",
+        "d": "Gestión de contraseñas."
+      },
+      "respuesta": "a",
+      "explicacion": "En Windows usa los plugins NRPE_NT o NSClient++."
+    },
+    {
+      "pregunta": "NetFlow es:",
+      "opciones": {
+        "a": "Un sistema de impresión.",
+        "b": "Un protocolo de Cisco para recoger información de los flujos IP.",
+        "c": "Un sistema de ficheros distribuido para redes Cisco.",
+        "d": "Una versión de SNMP de Cisco con cifrado de los flujos de gestión."
+      },
+      "respuesta": "b",
+      "explicacion": "Se usa en los analizadores de tráfico."
+    },
+    {
+      "pregunta": "Los contadores de tráfico, como herramientas de monitorización:",
+      "opciones": {
+        "a": "Capturan y descifran todo el tráfico que atraviesa el dispositivo para analizarlo.",
+        "b": "Muestran el origen, el destino y el tipo de tráfico de cada flujo IP de la red local.",
+        "c": "Vigilan la temperatura de los equipos.",
+        "d": "Miden solo la carga (bits o bytes por segundo), sin origen, destino ni tipo de tráfico."
+      },
+      "respuesta": "d",
+      "explicacion": "Los analizadores de tráfico muestran el tipo de tráfico."
+    },
+    {
+      "pregunta": "El comando htop de Linux:",
+      "opciones": {
+        "a": "Muestra la tabla de rutas.",
+        "b": "Lista los archivos abiertos y los procesos que los están usando.",
+        "c": "Es como top, pero interactivo y más avanzado; se instala aparte.",
+        "d": "Muestra la E/S de disco por proceso y viene incluido en sysstat."
+      },
+      "respuesta": "c",
+      "explicacion": "iotop muestra la E/S de disco."
+    },
+    {
+      "pregunta": "Los comandos w y uptime de Linux leen la información de:",
+      "opciones": {
+        "a": "/etc/passwd.",
+        "b": "/var/log/messages.",
+        "c": "/var/run/utmp.",
+        "d": "/proc/cpuinfo."
+      },
+      "respuesta": "c",
+      "explicacion": "w muestra quién está conectado; uptime, el tiempo en marcha."
+    }
+  ]
+}

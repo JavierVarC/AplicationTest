@@ -1,0 +1,335 @@
+{
+  "titulo": "C - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Según el estándar de C, el valor de sizeof(char) es:",
+      "opciones": {
+        "a": "Depende del compilador.",
+        "b": "Siempre 2.",
+        "c": "Siempre 4.",
+        "d": "Siempre 1."
+      },
+      "respuesta": "d",
+      "explicacion": "sizeof mide en múltiplos de char; lo que varía según la plataforma es el número de bits de un byte (CHAR_BIT)."
+    },
+    {
+      "pregunta": "Si int *p apunta a un array de int de 4 bytes en la dirección 1000, ¿a qué dirección apunta p + 1?",
+      "opciones": {
+        "a": "1008.",
+        "b": "1004.",
+        "c": "2000.",
+        "d": "1001."
+      },
+      "respuesta": "b",
+      "explicacion": "La aritmética de punteros avanza en múltiplos del tamaño del tipo apuntado."
+    },
+    {
+      "pregunta": "Dentro de una función void f(int v[]), la expresión sizeof(v) devuelve:",
+      "opciones": {
+        "a": "El tamaño de un puntero, porque el array se pasa como puntero.",
+        "b": "El tamaño total del array original en bytes, sea cual sea su tipo.",
+        "c": "Siempre 0, porque el tamaño del array no se conoce.",
+        "d": "El número de elementos del array que se ha pasado a f."
+      },
+      "respuesta": "a",
+      "explicacion": "Los arrays se convierten en un puntero a su primer elemento al pasarse como argumento; hay que pasar el tamaño aparte."
+    },
+    {
+      "pregunta": "Dada la declaración char s[] = \"hola\";, el valor de sizeof(s) es:",
+      "opciones": {
+        "a": "4.",
+        "b": "1.",
+        "c": "5.",
+        "d": "8."
+      },
+      "respuesta": "c",
+      "explicacion": "Se reserva un carácter más para el terminador '\\0'; strlen(s), en cambio, devuelve 4."
+    },
+    {
+      "pregunta": "La diferencia entre malloc y calloc es que:",
+      "opciones": {
+        "a": "calloc reserva la memoria en la pila y malloc la reserva en el montículo (heap).",
+        "b": "malloc libera la memoria automáticamente al salir de la función y calloc no lo hace.",
+        "c": "malloc inicializa a cero la memoria reservada y calloc la deja sin inicializar.",
+        "d": "calloc inicializa a cero la memoria reservada y malloc la deja sin inicializar."
+      },
+      "respuesta": "d",
+      "explicacion": "Ambas reservan en el montículo y la memoria debe liberarse con free."
+    },
+    {
+      "pregunta": "Una variable local declarada como static dentro de una función:",
+      "opciones": {
+        "a": "Pasa a ser visible desde todas las funciones del mismo programa.",
+        "b": "Conserva su valor entre llamadas y se inicializa una sola vez.",
+        "c": "Se reinicia a cero en cada llamada a la función que la contiene.",
+        "d": "Se almacena en la pila y desaparece al terminar la función."
+      },
+      "respuesta": "b",
+      "explicacion": "Tiene duración estática pero ámbito local; si no se inicializa, empieza valiendo 0."
+    },
+    {
+      "pregunta": "Una variable global declarada como static en un fichero .c:",
+      "opciones": {
+        "a": "Solo es visible dentro de ese fichero (enlace interno).",
+        "b": "Se convierte en constante y no puede modificarse después.",
+        "c": "Se almacena en la pila del hilo principal del programa.",
+        "d": "Es visible desde todos los ficheros que la declaren extern."
+      },
+      "respuesta": "a",
+      "explicacion": "static en el nivel de fichero limita el enlace; extern sirve para declarar variables definidas en otro fichero."
+    },
+    {
+      "pregunta": "En C, para que una función pueda modificar una variable del llamador hay que:",
+      "opciones": {
+        "a": "Pasarle la dirección de la variable (un puntero), porque los argumentos se pasan por valor.",
+        "b": "Declarar el parámetro como const, para que los cambios se copien de vuelta al salir.",
+        "c": "Pasarle la variable por referencia con el operador &, igual que se hace con las referencias de C++.",
+        "d": "Declarar la variable como global, porque las funciones no pueden recibir argumentos."
+      },
+      "respuesta": "a",
+      "explicacion": "C solo tiene paso por valor; al pasar un puntero se copia la dirección y la función accede al dato original."
+    },
+    {
+      "pregunta": "Con #define CUAD(x) x*x, ¿cuál es el valor de CUAD(1+2)?",
+      "opciones": {
+        "a": "9.",
+        "b": "6.",
+        "c": "5.",
+        "d": "3."
+      },
+      "respuesta": "c",
+      "explicacion": "La macro se expande como 1+2*1+2; por eso los parámetros y el cuerpo de las macros deben ir entre paréntesis."
+    },
+    {
+      "pregunta": "Las guardas #ifndef MI_H / #define MI_H / #endif en un fichero de cabecera sirven para:",
+      "opciones": {
+        "a": "Impedir que el fichero de cabecera pueda incluirse desde otros ficheros del proyecto.",
+        "b": "Definir una constante MI_H con el número de veces que se ha incluido la cabecera.",
+        "c": "Evitar que su contenido se incluya más de una vez en la misma unidad de compilación.",
+        "d": "Compilar la cabecera por separado para que el enlazador la añada al final del proceso."
+      },
+      "respuesta": "c",
+      "explicacion": "#pragma once es una alternativa no estándar pero muy extendida."
+    },
+    {
+      "pregunta": "La diferencia entre struct y union es que:",
+      "opciones": {
+        "a": "Un struct no puede contener punteros a otros struct y una union sí puede contenerlos.",
+        "b": "En una union todos los miembros comparten la misma memoria y su tamaño es el del mayor.",
+        "c": "Una union solo puede contener miembros de tipo entero y un struct, de cualquier tipo.",
+        "d": "En un struct todos los miembros comparten la misma memoria y su tamaño es el del mayor."
+      },
+      "respuesta": "b",
+      "explicacion": "En un struct cada miembro tiene su propia posición, con posible relleno (padding) entre ellos."
+    },
+    {
+      "pregunta": "Tras int i = 5; int a = i++; int b = ++i;, los valores de a, b e i son:",
+      "opciones": {
+        "a": "a = 5, b = 6, i = 6.",
+        "b": "a = 6, b = 6, i = 7.",
+        "c": "a = 6, b = 7, i = 7.",
+        "d": "a = 5, b = 7, i = 7."
+      },
+      "respuesta": "d",
+      "explicacion": "i++ devuelve el valor anterior y luego incrementa; ++i incrementa y devuelve el nuevo valor."
+    },
+    {
+      "pregunta": "En C99 y posteriores, ¿cuál es el resultado de -7 / 2 y de -7 % 2?",
+      "opciones": {
+        "a": "-4 y -1.",
+        "b": "-3 y -1.",
+        "c": "-4 y 1.",
+        "d": "-3 y 1."
+      },
+      "respuesta": "b",
+      "explicacion": "La división entera trunca hacia cero y el resto tiene el signo del dividendo."
+    },
+    {
+      "pregunta": "En una sentencia switch, si un case no termina con break:",
+      "opciones": {
+        "a": "El compilador da un error y obliga a añadir el break al final de ese case concreto.",
+        "b": "Se sale del switch automáticamente al terminar ese case.",
+        "c": "Se salta al bloque default y se ejecutan solo sus sentencias.",
+        "d": "La ejecución continúa con las sentencias del case siguiente (fall-through)."
+      },
+      "respuesta": "d",
+      "explicacion": "A veces se usa intencionadamente para agrupar casos; C23 añadió el atributo [[fallthrough]] para documentarlo."
+    },
+    {
+      "pregunta": "La diferencia entre const int *p y int * const p es que:",
+      "opciones": {
+        "a": "En el primero no se puede modificar el entero apuntado; en el segundo no se puede cambiar el puntero.",
+        "b": "En el primero no se puede cambiar el puntero; en el segundo no se puede modificar el entero apuntado.",
+        "c": "El primero es una sintaxis incorrecta en C y solo es válida la segunda forma de la declaración.",
+        "d": "Son equivalentes y en ambos casos ni el puntero ni el entero apuntado pueden modificarse."
+      },
+      "respuesta": "a",
+      "explicacion": "const se aplica a lo que tiene a su izquierda o, si no hay nada, a lo que tiene a su derecha."
+    },
+    {
+      "pregunta": "La declaración de un puntero llamado f a una función que recibe un int y devuelve un int es:",
+      "opciones": {
+        "a": "int (*f)(int);",
+        "b": "int *f(int);",
+        "c": "int *(f)(int);",
+        "d": "int (*f)int;"
+      },
+      "respuesta": "a",
+      "explicacion": "int *f(int); declara una función que devuelve un puntero a int; los paréntesis cambian el significado."
+    },
+    {
+      "pregunta": "Para leer un entero con scanf en la variable x se escribe:",
+      "opciones": {
+        "a": "scanf(x, \"%d\");",
+        "b": "scanf(\"%i\", *x);",
+        "c": "scanf(\"%d\", &x);",
+        "d": "scanf(\"%d\", x);"
+      },
+      "respuesta": "c",
+      "explicacion": "scanf necesita la dirección de la variable para poder escribir en ella."
+    },
+    {
+      "pregunta": "El especificador de formato de printf para mostrar una dirección de memoria (puntero) es:",
+      "opciones": {
+        "a": "%d",
+        "b": "%s",
+        "c": "%x",
+        "d": "%p"
+      },
+      "respuesta": "d",
+      "explicacion": "El argumento debe convertirse a void *; %x es para enteros sin signo en hexadecimal."
+    },
+    {
+      "pregunta": "En C, acceder a v[10] en un array declarado como int v[10]:",
+      "opciones": {
+        "a": "Lanza una excepción ArrayIndexOutOfBounds que puede capturarse.",
+        "b": "Devuelve siempre 0, porque el elemento no existe en el array.",
+        "c": "Accede de forma segura al primer elemento, por aritmética modular.",
+        "d": "Es comportamiento indefinido: no hay comprobación de límites."
+      },
+      "respuesta": "d",
+      "explicacion": "Los índices válidos van de 0 a 9; salirse puede corromper memoria o provocar fallos de segmentación."
+    },
+    {
+      "pregunta": "El estándar internacional del lenguaje C es:",
+      "opciones": {
+        "a": "ISO/IEC 14882, con revisiones como C++11, C++17 y C++20.",
+        "b": "ISO/IEC 9899, con revisiones como C99, C11, C17 y C23.",
+        "c": "ISO/IEC 9075, con revisiones como SQL:2011 y SQL:2016.",
+        "d": "ECMA-262, con ediciones anuales como ES2015 y ES2020."
+      },
+      "respuesta": "b",
+      "explicacion": "La primera versión normalizada fue ANSI C (C89), adoptada por ISO en 1990."
+    },
+    {
+      "pregunta": "Las fases de construcción de un ejecutable en C, en orden, son:",
+      "opciones": {
+        "a": "Enlazado, preprocesado, compilación y ensamblado.",
+        "b": "Preprocesado, enlazado, compilación y ensamblado.",
+        "c": "Preprocesado, compilación, ensamblado y enlazado.",
+        "d": "Compilación, preprocesado, enlazado y ensamblado."
+      },
+      "respuesta": "c",
+      "explicacion": "El preprocesador resuelve #include y #define; el enlazador une los ficheros objeto con las bibliotecas."
+    },
+    {
+      "pregunta": "Al abrir un fichero existente con fopen(nombre, \"w\"):",
+      "opciones": {
+        "a": "Se trunca a longitud cero y se escribe desde el principio.",
+        "b": "Falla con NULL porque el fichero ya existe en el disco.",
+        "c": "Se abre para añadir datos al final sin borrar lo que ya hay.",
+        "d": "Se abre solo para lectura y falla si se intenta escribir."
+      },
+      "respuesta": "a",
+      "explicacion": "Para añadir al final se usa \"a\"; \"r+\" abre para lectura y escritura sin truncar."
+    },
+    {
+      "pregunta": "Con enum color { ROJO, VERDE = 5, AZUL };, el valor de AZUL es:",
+      "opciones": {
+        "a": "2.",
+        "b": "6.",
+        "c": "0.",
+        "d": "3."
+      },
+      "respuesta": "b",
+      "explicacion": "Los enumeradores empiezan en 0 y cada uno vale el anterior más uno salvo que se indique otro valor."
+    },
+    {
+      "pregunta": "¿Cuál es el valor de las expresiones 5 & 3, 5 | 3 y 5 ^ 3?",
+      "opciones": {
+        "a": "1, 7 y 6.",
+        "b": "1, 7 y 125.",
+        "c": "8, 2 y 15.",
+        "d": "0, 8 y 2."
+      },
+      "respuesta": "a",
+      "explicacion": "En binario, 101 & 011 = 001, 101 | 011 = 111 y 101 ^ 011 = 110; ^ es el o exclusivo, no la potencia."
+    },
+    {
+      "pregunta": "Las variables locales automáticas y la memoria obtenida con malloc se almacenan, respectivamente, en:",
+      "opciones": {
+        "a": "Los registros de la CPU y la pila.",
+        "b": "La pila (stack) y el montículo (heap).",
+        "c": "El montículo (heap) y la pila (stack).",
+        "d": "El segmento de datos y el de código."
+      },
+      "respuesta": "b",
+      "explicacion": "Las variables globales y static van en el segmento de datos (o BSS si no se inicializan)."
+    },
+    {
+      "pregunta": "En la expresión if (p != NULL && p->valor > 0), si p es NULL:",
+      "opciones": {
+        "a": "El compilador da un error porque p puede ser nulo en esa expresión.",
+        "b": "No se evalúa p->valor, gracias a la evaluación en cortocircuito de &&.",
+        "c": "Se evalúan las dos partes de la condición y el programa falla al acceder a p->valor.",
+        "d": "Se evalúa primero p->valor y después la comparación con NULL."
+      },
+      "respuesta": "b",
+      "explicacion": "&& y || evalúan de izquierda a derecha y se detienen en cuanto conocen el resultado."
+    },
+    {
+      "pregunta": "La palabra clave typedef sirve para:",
+      "opciones": {
+        "a": "Comprobar en tiempo de ejecución el tipo de una variable.",
+        "b": "Convertir explícitamente una variable a otro tipo de dato.",
+        "c": "Crear un nombre alternativo (alias) para un tipo existente.",
+        "d": "Definir un tipo nuevo con su propio almacenamiento en memoria."
+      },
+      "respuesta": "c",
+      "explicacion": "Por ejemplo, typedef struct nodo Nodo; permite escribir Nodo en lugar de struct nodo."
+    },
+    {
+      "pregunta": "En int main(int argc, char *argv[]), argv[0] contiene normalmente:",
+      "opciones": {
+        "a": "El primer argumento escrito tras el nombre.",
+        "b": "La ruta del directorio de trabajo actual.",
+        "c": "El nombre con el que se invocó el programa.",
+        "d": "El número total de argumentos recibidos."
+      },
+      "respuesta": "c",
+      "explicacion": "argc incluye ese nombre, por lo que vale al menos 1; argv[argc] es un puntero nulo."
+    },
+    {
+      "pregunta": "Tras ejecutar free(p);, el puntero p:",
+      "opciones": {
+        "a": "Apunta a una nueva zona de memoria reservada con el mismo tamaño que la anterior.",
+        "b": "Pasa a valer NULL de forma automática, por lo que es seguro volver a usarlo.",
+        "c": "Se destruye y el compilador impide usarlo en el resto de la función.",
+        "d": "Sigue con la misma dirección (puntero colgante); conviene asignarle NULL."
+      },
+      "respuesta": "d",
+      "explicacion": "Usar o liberar de nuevo un puntero ya liberado es comportamiento indefinido."
+    },
+    {
+      "pregunta": "La función strcpy(destino, origen):",
+      "opciones": {
+        "a": "Copia la cadena origen en destino sin comprobar que quepa, con riesgo de desbordamiento.",
+        "b": "Concatena origen al final de destino y reserva automáticamente toda la memoria que sea necesaria.",
+        "c": "Copia como mucho el tamaño de destino y añade siempre el terminador al final.",
+        "d": "Compara las dos cadenas y devuelve 0 si son iguales y otro valor si son distintas."
+      },
+      "respuesta": "a",
+      "explicacion": "Para comparar se usa strcmp y para concatenar strcat; strncpy o snprintf permiten limitar la copia."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 5 BII - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "A diferencia de los ficheros, una base de datos almacena:",
+      "opciones": {
+        "a": "Solo los datos, mientras que su descripción se mantiene en los programas.",
+        "b": "Los datos sin restricciones semánticas, para que cada aplicación los valide.",
+        "c": "Un fichero por cada aplicación.",
+        "d": "Las interrelaciones entre los datos y su propia descripción junto a ellos."
+      },
+      "respuesta": "d",
+      "explicacion": "Los ficheros están orientados a procesos; las BD, a datos."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes tareas corresponde al administrador de la base de datos (DBA)?",
+      "opciones": {
+        "a": "Crear y mantener el esquema y las cuentas de usuario, y hacer copias de seguridad.",
+        "b": "Desarrollar las aplicaciones de usuario final y diseñar sus interfaces gráficas.",
+        "c": "Diseñar la interfaz gráfica de las aplicaciones.",
+        "d": "Administrar en exclusiva el sistema operativo y la red del servidor de bases de datos."
+      },
+      "respuesta": "a",
+      "explicacion": "Colabora con el administrador del SO, pero no lo sustituye."
+    },
+    {
+      "pregunta": "Las sentencias CREATE, ALTER y DROP pertenecen al:",
+      "opciones": {
+        "a": "Lenguaje de control de transacciones (TCL).",
+        "b": "Lenguaje de definición de datos (LDD/DDL).",
+        "c": "Lenguaje de control de datos (LCD/DCL).",
+        "d": "Lenguaje de manipulación de datos (LMD/DML)."
+      },
+      "respuesta": "b",
+      "explicacion": "Describen la estructura de la BD."
+    },
+    {
+      "pregunta": "La sentencia SAVEPOINT pertenece al lenguaje de:",
+      "opciones": {
+        "a": "Definición de datos (LDD).",
+        "b": "Control de datos (permisos).",
+        "c": "Manipulación de datos (LMD).",
+        "d": "Control de transacciones."
+      },
+      "respuesta": "d",
+      "explicacion": "Con COMMIT y ROLLBACK, agrupa instrucciones DML como unidad lógica."
+    },
+    {
+      "pregunta": "El módulo del SGBD que asegura que las operaciones concurrentes se realicen sin conflictos es el:",
+      "opciones": {
+        "a": "Planificador (scheduler).",
+        "b": "Optimizador de consultas.",
+        "c": "Preprocesador del LMD.",
+        "d": "Gestor de recuperación."
+      },
+      "respuesta": "a",
+      "explicacion": "El gestor de recuperación mantiene la consistencia ante fallos; el optimizador elige la estrategia de ejecución."
+    },
+    {
+      "pregunta": "El preprocesador del LMD de un SGBD:",
+      "opciones": {
+        "a": "Comprueba los permisos del usuario.",
+        "b": "Convierte las sentencias LMD embebidas en llamadas a funciones del lenguaje anfitrión.",
+        "c": "Convierte las sentencias LDD en metadatos que se guardan en el diccionario de datos.",
+        "d": "Transfiere los datos entre la memoria y el disco a través del sistema operativo."
+      },
+      "respuesta": "b",
+      "explicacion": "El compilador del LDD genera metadatos; el control de autorización comprueba permisos."
+    },
+    {
+      "pregunta": "La propiedad ACID que garantiza que los cambios confirmados sobreviven a una caída del sistema es la:",
+      "opciones": {
+        "a": "Durabilidad.",
+        "b": "Aislamiento.",
+        "c": "Consistencia.",
+        "d": "Atomicidad."
+      },
+      "respuesta": "a",
+      "explicacion": "El término ACID se atribuye a Jim Gray (1981)."
+    },
+    {
+      "pregunta": "El problema de concurrencia que consiste en que una transacción lea datos que otra aún no ha confirmado se denomina:",
+      "opciones": {
+        "a": "Lectura sucia.",
+        "b": "Fantasma.",
+        "c": "Lectura no repetible.",
+        "d": "Interbloqueo."
+      },
+      "respuesta": "a",
+      "explicacion": "Lectura no repetible: el mismo dato cambia entre dos lecturas; fantasma: aparecen filas nuevas."
+    },
+    {
+      "pregunta": "En MyISAM, cada tabla se almacena en tres ficheros:",
+      "opciones": {
+        "a": ".csv, .arc y .bh.",
+        "b": ".frm (formato), .MYD (datos) y .MYI (índices).",
+        "c": ".ibd (datos e índices), .frm y .log.",
+        "d": ".dat (datos), .idx (índices) y .cfg (configuración)."
+      },
+      "respuesta": "b",
+      "explicacion": "MyISAM fue el motor por defecto de MySQL antes que InnoDB."
+    },
+    {
+      "pregunta": "Aria es un motor de almacenamiento:",
+      "opciones": {
+        "a": "NoSQL distribuido de Facebook con arquitectura en anillo.",
+        "b": "Incluido en MariaDB, alternativa a MyISAM resistente a caídas.",
+        "c": "Que descarta todo lo que recibe.",
+        "d": "Transaccional ACID de Oracle para MySQL, con bloqueo por fila."
+      },
+      "respuesta": "b",
+      "explicacion": "Se llamó María y se renombró para no confundirlo con MariaDB."
+    },
+    {
+      "pregunta": "El modelo jerárquico de datos:",
+      "opciones": {
+        "a": "Organiza los datos en un grafo sin límite de arcos entre registros; su referente es el estándar CODASYL.",
+        "b": "Organiza los datos en objetos con un identificador OID; su referente es el estándar ODMG.",
+        "c": "Organiza los datos en tablas sin orden.",
+        "d": "Organiza los datos en árbol, de modo que cada hijo tiene un solo padre; su referente es IMS de IBM."
+      },
+      "respuesta": "d",
+      "explicacion": "El modelo en red usa un grafo (CODASYL)."
+    },
+    {
+      "pregunta": "El modelo relacional fue propuesto por Edgar F. Codd en 1970 en el artículo:",
+      "opciones": {
+        "a": "«The Entity-Relationship Model: Toward a Unified View of Data».",
+        "b": "«MapReduce: Simplified Data Processing on Large Clusters».",
+        "c": "«Bigtable: A Distributed Storage System for Structured Data».",
+        "d": "«A Relational Model of Data for Large Shared Data Banks»."
+      },
+      "respuesta": "d",
+      "explicacion": "El artículo del modelo E/R es de Chen (1976); los de Bigtable y MapReduce, de Google."
+    },
+    {
+      "pregunta": "En el modelo relacional, formalmente, una relación es:",
+      "opciones": {
+        "a": "Un árbol de tuplas ordenadas por la clave primaria.",
+        "b": "Un conjunto ordenado de columnas con un nombre.",
+        "c": "Un subconjunto del producto cartesiano de n dominios.",
+        "d": "Una unión de los dominios de sus atributos."
+      },
+      "respuesta": "c",
+      "explicacion": "No existe orden en las filas ni en las columnas."
+    },
+    {
+      "pregunta": "En el modelo relacional, un dominio es:",
+      "opciones": {
+        "a": "Un conjunto de valores homogéneos y atómicos, con nombre, del que toman valores los atributos.",
+        "b": "El nombre de una base de datos.",
+        "c": "El número de tuplas de una relación, también llamado cardinalidad de la relación.",
+        "d": "Una clave formada por varios atributos que identifica a cada tupla de la relación."
+      },
+      "respuesta": "a",
+      "explicacion": "Se define por intensión (regla) o por extensión (enumeración)."
+    },
+    {
+      "pregunta": "Una clave ajena (foránea):",
+      "opciones": {
+        "a": "Un conjunto de atributos cuyos valores coinciden con los de la clave primaria o candidata de otra relación o de la misma.",
+        "b": "Un conjunto de atributos que no puede tomar valores nulos en ningún caso y que coincide con la clave primaria.",
+        "c": "Es siempre la clave primaria de la relación.",
+        "d": "Un conjunto de atributos que identifica unívoca y mínimamente cada tupla de su propia relación, sin admitir nulos."
+      },
+      "respuesta": "a",
+      "explicacion": "Representa las relaciones entre los datos."
+    },
+    {
+      "pregunta": "La restricción semántica que impide que un atributo tome valor nulo es:",
+      "opciones": {
+        "a": "FOREIGN KEY (integridad referencial).",
+        "b": "CHECK sobre la clave ajena.",
+        "c": "UNIQUE (unicidad).",
+        "d": "NOT NULL (obligatoriedad)."
+      },
+      "respuesta": "d",
+      "explicacion": "UNIQUE impide valores repetidos."
+    },
+    {
+      "pregunta": "El álgebra relacional es un lenguaje:",
+      "opciones": {
+        "a": "Exclusivo de las bases de datos NoSQL, con operaciones de mapeo y reducción.",
+        "b": "De definición de datos.",
+        "c": "Procedimental, con operaciones como selección, proyección, unión, diferencia, producto y join.",
+        "d": "No procedimental, basado en predicados de lógica de primer orden sobre tuplas o dominios."
+      },
+      "respuesta": "c",
+      "explicacion": "El cálculo relacional es no procedimental."
+    },
+    {
+      "pregunta": "En la orientación a objetos, el polimorfismo es:",
+      "opciones": {
+        "a": "El identificador único de cada objeto.",
+        "b": "La ocultación de la implementación de un objeto tras una interfaz pública.",
+        "c": "Que un mismo mensaje se interprete de forma distinta según el objeto que lo recibe.",
+        "d": "La relación «parte-de» entre objetos, por la que un objeto se compone de otros."
+      },
+      "respuesta": "c",
+      "explicacion": "Agregación: «parte-de»; encapsulamiento: ocultación; OID: identificador."
+    },
+    {
+      "pregunta": "ZODB es un SGBD orientado a objetos para:",
+      "opciones": {
+        "a": "Smalltalk exclusivamente.",
+        "b": ".NET y Java.",
+        "c": "Python.",
+        "d": "Java, con APIs JPA y JDO."
+      },
+      "respuesta": "c",
+      "explicacion": "ObjectDB es para Java; db4o, para .NET y Java."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes herramientas es un ORM para PHP?",
+      "opciones": {
+        "a": "Hibernate.",
+        "b": "Peewee.",
+        "c": "Doctrine.",
+        "d": "ZODB."
+      },
+      "respuesta": "c",
+      "explicacion": "Peewee es para Python; Hibernate, para Java; ZODB es un SGBDOO."
+    },
+    {
+      "pregunta": "MySQL fue adquirida por Sun Microsystems en 2008 y pasó a manos de:",
+      "opciones": {
+        "a": "Microsoft, en 2011.",
+        "b": "Oracle, en 2010.",
+        "c": "Google, en 2012.",
+        "d": "IBM, en 2009."
+      },
+      "respuesta": "b",
+      "explicacion": "Oracle ya tenía Innobase (InnoDB) desde 2005. MariaDB es el fork de MySQL creado por Widenius."
+    },
+    {
+      "pregunta": "Las bases de datos NoSQL se caracterizan, frente a las relacionales, por:",
+      "opciones": {
+        "a": "Escalar horizontalmente, tener esquema flexible y no usar normalmente JOIN.",
+        "b": "Cumplir siempre las propiedades ACID y la consistencia inmediata.",
+        "c": "Requerir servidores muy potentes.",
+        "d": "Escalar verticalmente, exigir un esquema fijo y usar JOIN entre colecciones."
+      },
+      "respuesta": "a",
+      "explicacion": "Suelen seguir el modelo BASE y funcionan en máquinas de bajo coste."
+    },
+    {
+      "pregunta": "Redis es una base de datos NoSQL:",
+      "opciones": {
+        "a": "Columnar sobre HDFS.",
+        "b": "Clave-valor en memoria, de uso típico como caché.",
+        "c": "En grafo escrita en Java, con lenguaje Cypher.",
+        "d": "Documental basada en documentos BSON y colecciones."
+      },
+      "respuesta": "b",
+      "explicacion": "Su nombre viene de Remote Dictionary Server."
+    },
+    {
+      "pregunta": "HBase es:",
+      "opciones": {
+        "a": "Un sistema de mensajería distribuida basado en topics y particiones.",
+        "b": "Una base de datos NoSQL columnar, distribuida y escalable sobre HDFS.",
+        "c": "Un planificador de flujos de trabajo.",
+        "d": "Un data warehouse sobre Hadoop con lenguaje de consulta HiveQL."
+      },
+      "respuesta": "b",
+      "explicacion": "Hive es el data warehouse; Oozie, el planificador; Kafka, la mensajería."
+    },
+    {
+      "pregunta": "En Cassandra, el contenedor de familias de columnas, análogo a una base de datos relacional, es el:",
+      "opciones": {
+        "a": "Keyspace.",
+        "b": "Documento.",
+        "c": "Súper columna.",
+        "d": "Colección."
+      },
+      "respuesta": "a",
+      "explicacion": "La familia de columnas es análoga a la tabla."
+    },
+    {
+      "pregunta": "El modelo BASE de muchas bases de datos NoSQL significa:",
+      "opciones": {
+        "a": "Basic Atomicity, Strong Isolation, Exact consistency.",
+        "b": "Basically Available, Soft state, Eventual consistency.",
+        "c": "Binary Access, Sequential Execution.",
+        "d": "Big data, Analytics, Storage, Exchange."
+      },
+      "respuesta": "b",
+      "explicacion": "Las réplicas acaban convergiendo (consistencia eventual)."
+    },
+    {
+      "pregunta": "El concepto de Internet de las cosas (IoT) fue acuñado por:",
+      "opciones": {
+        "a": "Doug Cutting, de Yahoo, en el proyecto Hadoop.",
+        "b": "Satoshi Nakamoto, en el documento de Bitcoin de 2008.",
+        "c": "Kevin Ashton, del Auto-ID Center del MIT, en 1999.",
+        "d": "Eric Brewer, en 2000."
+      },
+      "respuesta": "c",
+      "explicacion": "Cutting creó Hadoop; Nakamoto, Bitcoin; Brewer, la conjetura CAP."
+    },
+    {
+      "pregunta": "En el modelo MapReduce, la fase intermedia que agrupa los pares con la misma clave antes de la función Reduce se denomina:",
+      "opciones": {
+        "a": "Commit.",
+        "b": "Split.",
+        "c": "Shuffle.",
+        "d": "Merge-join."
+      },
+      "respuesta": "c",
+      "explicacion": "Map produce pares (clave, valor) y Reduce los agrega por grupo."
+    },
+    {
+      "pregunta": "En Hadoop 2.0, YARN sustituye al JobTracker por:",
+      "opciones": {
+        "a": "ZooKeeper.",
+        "b": "Un NodeManager por clúster y un TaskTracker por cada nodo.",
+        "c": "Un NameNode principal y varios DataNodes con réplica de bloques.",
+        "d": "Un ResourceManager global y un ApplicationMaster por aplicación."
+      },
+      "respuesta": "d",
+      "explicacion": "El TaskTracker es sustituido por el NodeManager (uno por esclavo)."
+    },
+    {
+      "pregunta": "La herramienta del ecosistema Hadoop dedicada al aprendizaje automático y la minería de datos es:",
+      "opciones": {
+        "a": "Chukwa.",
+        "b": "Ambari.",
+        "c": "Storm.",
+        "d": "Mahout."
+      },
+      "respuesta": "d",
+      "explicacion": "Ambari administra; Storm procesa en tiempo real; Chukwa recoge logs."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 3 BIII - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, SQL pasó a ser estándar ANSI en:",
+      "opciones": {
+        "a": "1986 (SQL-86 o SQL1).",
+        "b": "1974 (SEQUEL de IBM).",
+        "c": "1999 (SQL:1999 o SQL3).",
+        "d": "1992 (SQL-92 o SQL2)."
+      },
+      "respuesta": "a",
+      "explicacion": "En 1987 se convirtió en estándar ISO."
+    },
+    {
+      "pregunta": "La versión SQL:2003 se asocia a:",
+      "opciones": {
+        "a": "El soporte de JSON y de las consultas polimórficas.",
+        "b": "El comando MERGE y las tablas temporales.",
+        "c": "El outer join y la integridad referencial.",
+        "d": "Características XML y funciones de ventana."
+      },
+      "respuesta": "d",
+      "explicacion": "SQL:2006 amplió el XML."
+    },
+    {
+      "pregunta": "El subconjunto TPL/TCL de SQL:",
+      "opciones": {
+        "a": "Concede y revoca los permisos de los usuarios sobre los objetos mediante GRANT y REVOKE.",
+        "b": "Vigila que los mandatos DML funcionen de forma coherente, con sentencias como COMMIT y ROLLBACK.",
+        "c": "Crea, modifica y elimina los objetos de la base de datos, como las tablas, las vistas y los índices.",
+        "d": "Selecciona datos."
+      },
+      "respuesta": "b",
+      "explicacion": "También incluye BEGIN TRANSACTION y SAVEPOINT."
+    },
+    {
+      "pregunta": "En el SQL interactivo:",
+      "opciones": {
+        "a": "El usuario escribe las sentencias directamente y el gestor le responde al momento.",
+        "b": "Las sentencias se construyen en ejecución.",
+        "c": "Las sentencias se insertan en un programa en C y un precompilador las envía al gestor.",
+        "d": "Las sentencias se compilan por separado del programa y después se enlazan con sus módulos."
+      },
+      "respuesta": "a",
+      "explicacion": "Es una de las tres formas del SQL estático."
+    },
+    {
+      "pregunta": "El tipo DATETIME de SQL Server almacena fechas y horas:",
+      "opciones": {
+        "a": "Desde el año 0.",
+        "b": "Solo del siglo XXI.",
+        "c": "Del 1 de enero de 1900 al 31 de diciembre de 2079.",
+        "d": "Del 1 de enero de 1753 al 31 de diciembre de 9999."
+      },
+      "respuesta": "d",
+      "explicacion": "TIMESTAMP captura un instante del sistema."
+    },
+    {
+      "pregunta": "En SQL Server, el tipo CHAR:",
+      "opciones": {
+        "a": "Es un tipo binario de longitud fija para guardar imágenes y ficheros.",
+        "b": "Es de longitud fija y no Unicode, con un máximo de 8.000 caracteres.",
+        "c": "Es de longitud variable y Unicode, con un máximo de 4.000 caracteres.",
+        "d": "Es Unicode de longitud fija con un máximo de 4.000."
+      },
+      "respuesta": "b",
+      "explicacion": "El Unicode de longitud fija es NCHAR."
+    },
+    {
+      "pregunta": "El operador SQL para comprobar si un valor está dentro de un intervalo es:",
+      "opciones": {
+        "a": "IN con una lista.",
+        "b": "EXISTS o ANY.",
+        "c": "BETWEEN.",
+        "d": "LIKE con comodines."
+      },
+      "respuesta": "c",
+      "explicacion": "LIKE: patrones; IN: listas; EXISTS: existencia de filas en una subconsulta."
+    },
+    {
+      "pregunta": "El patrón LIKE '[A-D]%' encuentra los valores que:",
+      "opciones": {
+        "a": "Terminan en A, B, C o D.",
+        "b": "No empiezan por A, B, C ni D.",
+        "c": "Contienen solo letras de la A a la D.",
+        "d": "Empiezan por A, B, C o D."
+      },
+      "respuesta": "d",
+      "explicacion": "[^rango] sería cualquier carácter que no esté en el rango."
+    },
+    {
+      "pregunta": "Según el temario, el comodín % de LIKE equivale realmente a:",
+      "opciones": {
+        "a": "Uno o más caracteres.",
+        "b": "Cero o más caracteres.",
+        "c": "Exactamente un carácter.",
+        "d": "Un dígito."
+      },
+      "respuesta": "b",
+      "explicacion": "'C%' también encuentra la «C» sola."
+    },
+    {
+      "pregunta": "Dada la tabla Arboles (Clave, Tipo, Altura, Precio, Vendido) con las filas: 1 pino 2 10 No · 2 abeto 3 12 Sí · 3 pino 2 15 No · 4 cerezo 3 14 No · 5 pino 4 13 Sí · 6 abeto 3 18 No · 7 pino 2 15 No · 8 pino 5 14 No · 9 abeto 6 16 No · 10 cerezo 4 17 Sí. ¿Qué devuelve SELECT AVG(Altura) FROM Arboles WHERE Tipo = 'abeto'?",
+      "opciones": {
+        "a": "4.",
+        "b": "12.",
+        "c": "3.",
+        "d": "6."
+      },
+      "respuesta": "a",
+      "explicacion": "(3 + 3 + 6) / 3 = 4."
+    },
+    {
+      "pregunta": "Dada la tabla Arboles (Clave, Tipo, Altura, Precio, Vendido) con las filas: 1 pino 2 10 No · 2 abeto 3 12 Sí · 3 pino 2 15 No · 4 cerezo 3 14 No · 5 pino 4 13 Sí · 6 abeto 3 18 No · 7 pino 2 15 No · 8 pino 5 14 No · 9 abeto 6 16 No · 10 cerezo 4 17 Sí. ¿Cuántas filas devuelve SELECT * FROM Arboles WHERE Precio > ALL (SELECT Precio FROM Arboles WHERE Tipo = 'cerezo')?",
+      "opciones": {
+        "a": "0.",
+        "b": "2.",
+        "c": "1.",
+        "d": "5."
+      },
+      "respuesta": "c",
+      "explicacion": "Los cerezos cuestan 14 y 17; solo el abeto de 18 supera a ambos."
+    },
+    {
+      "pregunta": "Dada la tabla Arboles (Clave, Tipo, Altura, Precio, Vendido) con las filas: 1 pino 2 10 No · 2 abeto 3 12 Sí · 3 pino 2 15 No · 4 cerezo 3 14 No · 5 pino 4 13 Sí · 6 abeto 3 18 No · 7 pino 2 15 No · 8 pino 5 14 No · 9 abeto 6 16 No · 10 cerezo 4 17 Sí. ¿Cuántas filas devuelve SELECT * FROM Arboles WHERE Precio > ANY (SELECT Precio FROM Arboles WHERE Tipo = 'cerezo')?",
+      "opciones": {
+        "a": "5.",
+        "b": "1.",
+        "c": "3.",
+        "d": "10."
+      },
+      "respuesta": "a",
+      "explicacion": "> ANY = mayor que el mínimo (14): precios 15, 18, 15, 16 y 17."
+    },
+    {
+      "pregunta": "Dada la tabla Arboles (Clave, Tipo, Altura, Precio, Vendido) con las filas: 1 pino 2 10 No · 2 abeto 3 12 Sí · 3 pino 2 15 No · 4 cerezo 3 14 No · 5 pino 4 13 Sí · 6 abeto 3 18 No · 7 pino 2 15 No · 8 pino 5 14 No · 9 abeto 6 16 No · 10 cerezo 4 17 Sí. ¿Cuántas filas devuelve SELECT Tipo, COUNT(*) FROM Arboles GROUP BY Tipo?",
+      "opciones": {
+        "a": "1.",
+        "b": "3.",
+        "c": "5.",
+        "d": "10."
+      },
+      "respuesta": "b",
+      "explicacion": "Un grupo por tipo: abeto (3), cerezo (2) y pino (5)."
+    },
+    {
+      "pregunta": "GROUP BY:",
+      "opciones": {
+        "a": "Agrupa en un único registro los que tienen valores idénticos en los campos indicados, para calcular las funciones de agregado.",
+        "b": "Ordena los registros del resultado según los campos indicados, de forma ascendente o descendente, antes de mostrarlos.",
+        "c": "Filtra filas antes de seleccionarlas.",
+        "d": "Elimina los registros duplicados del resultado sin agruparlos, igual que la cláusula DISTINCT en la lista de campos."
+      },
+      "respuesta": "a",
+      "explicacion": "Para ordenar se usa ORDER BY."
+    },
+    {
+      "pregunta": "Las subconsultas pueden usarse:",
+      "opciones": {
+        "a": "Solo en la cláusula FROM, como si fueran una tabla derivada con alias.",
+        "b": "Solo dentro de un INSERT, para obtener los valores que se van a insertar.",
+        "c": "Nunca dentro de un UPDATE.",
+        "d": "En la lista de campos de un SELECT o en un WHERE o HAVING, entre otros lugares."
+      },
+      "respuesta": "d",
+      "explicacion": "También dentro de SELECT…INTO, INSERT…INTO, DELETE y UPDATE."
+    },
+    {
+      "pregunta": "Con las tablas Departamentos (Informática, Ventas, Calidad) y Empleados (Ana y Luis en Informática, Eva en Ventas, Pablo sin departamento), un Departamentos LEFT OUTER JOIN Empleados devuelve:",
+      "opciones": {
+        "a": "5 filas.",
+        "b": "4 filas, una de ellas con NULL y Pablo.",
+        "c": "3 filas.",
+        "d": "4 filas, una de ellas con Calidad y NULL."
+      },
+      "respuesta": "d",
+      "explicacion": "La fila NULL–Pablo aparecería con un RIGHT OUTER JOIN."
+    },
+    {
+      "pregunta": "Un RIGHT OUTER JOIN devuelve:",
+      "opciones": {
+        "a": "Ninguna fila con valores nulos.",
+        "b": "Todas las filas de la tabla derecha, con NULL donde no hay correspondencia en la izquierda.",
+        "c": "Todas las filas de la tabla izquierda, con NULL donde no hay correspondencia en la derecha.",
+        "d": "Solo las filas que tienen correspondencia en ambas tablas, igual que un INNER JOIN."
+      },
+      "respuesta": "b",
+      "explicacion": "La tabla de la derecha es la dominante."
+    },
+    {
+      "pregunta": "Las funciones escalares de SQL:",
+      "opciones": {
+        "a": "Operan sobre un único dato y devuelven un único valor, como UPPER('pino').",
+        "b": "Devuelven un único valor tras aplicarse a un grupo de valores, como SUM o AVG.",
+        "c": "Solo trabajan con fechas y horas del sistema.",
+        "d": "Son sinónimo de funciones de agregado."
+      },
+      "respuesta": "a",
+      "explicacion": "Las colectivas (de agregado) operan sobre grupos."
+    },
+    {
+      "pregunta": "La función ROUND(3,456; 2) devuelve:",
+      "opciones": {
+        "a": "3,5.",
+        "b": "3,45.",
+        "c": "3,46.",
+        "d": "3."
+      },
+      "respuesta": "c",
+      "explicacion": "Redondea al número más próximo con 2 decimales."
+    },
+    {
+      "pregunta": "La función LEN('TAI C1') devuelve:",
+      "opciones": {
+        "a": "6.",
+        "b": "4.",
+        "c": "5.",
+        "d": "7."
+      },
+      "respuesta": "a",
+      "explicacion": "Cuenta todos los caracteres, incluido el espacio."
+    },
+    {
+      "pregunta": "Un UPDATE sin cláusula WHERE:",
+      "opciones": {
+        "a": "Produce siempre un error.",
+        "b": "Actualiza solo el primer registro de la tabla.",
+        "c": "Actualiza todos los registros de la tabla.",
+        "d": "No actualiza ningún registro de la tabla."
+      },
+      "respuesta": "c",
+      "explicacion": "Lo mismo ocurre con DELETE sin WHERE."
+    },
+    {
+      "pregunta": "Respecto a DELETE, TRUNCATE y DROP:",
+      "opciones": {
+        "a": "DROP solo borra las filas.",
+        "b": "Los tres eliminan la estructura de la tabla, pero solo DELETE permite deshacer la operación con ROLLBACK.",
+        "c": "DELETE borra filas y puede filtrar, TRUNCATE vacía la tabla conservando su estructura y DROP elimina el objeto.",
+        "d": "TRUNCATE permite filtrar con WHERE, DELETE vacía toda la tabla y DROP elimina solo los índices de la tabla."
+      },
+      "respuesta": "c",
+      "explicacion": "TRUNCATE y DROP son DDL; DELETE es DML."
+    },
+    {
+      "pregunta": "En CREATE INDEX de Access, la opción IGNORE NULL:",
+      "opciones": {
+        "a": "Convierte los nulos en ceros.",
+        "b": "Acepta los registros con nulos, pero no los incluye en el índice.",
+        "c": "Elimina de la tabla los registros que tienen valores nulos en el campo.",
+        "d": "Prohíbe los valores nulos en el campo indexado y da un error al insertar."
+      },
+      "respuesta": "b",
+      "explicacion": "DISALLOW NULL prohíbe los nulos."
+    },
+    {
+      "pregunta": "ALTER TABLE … DROP COLUMN sirve para:",
+      "opciones": {
+        "a": "Borrar un índice de la tabla.",
+        "b": "Borrar la tabla completa y su estructura.",
+        "c": "Borrar un campo de la tabla.",
+        "d": "Vaciar la tabla sin borrar su estructura."
+      },
+      "respuesta": "c",
+      "explicacion": "ADD COLUMN añade un campo; DROP CONSTRAINT elimina un índice."
+    },
+    {
+      "pregunta": "En un bucle WHILE de T-SQL, la instrucción CONTINUE:",
+      "opciones": {
+        "a": "Termina el procedimiento almacenado y devuelve el control al llamador.",
+        "b": "Vuelve al inicio del bucle saltándose el resto de sentencias del bloque.",
+        "c": "Repite la última sentencia.",
+        "d": "Sale del bucle y continúa con la sentencia siguiente al END."
+      },
+      "respuesta": "b",
+      "explicacion": "BREAK sale del bucle."
+    },
+    {
+      "pregunta": "Sin una transacción activa, el gestor:",
+      "opciones": {
+        "a": "Ejecuta un ROLLBACK automático.",
+        "b": "Rechaza todas las sentencias DML hasta que se inicie una transacción.",
+        "c": "Ejecuta en el acto cada INSERT, UPDATE o DELETE, sin poder deshacerlo.",
+        "d": "Deja los cambios pendientes hasta que el usuario ejecute un COMMIT explícito."
+      },
+      "respuesta": "c",
+      "explicacion": "Con transacción activa, los cambios son provisionales hasta COMMIT o ROLLBACK."
+    },
+    {
+      "pregunta": "El valor −1 de @@FETCH_STATUS indica que:",
+      "opciones": {
+        "a": "El FETCH se ejecutó correctamente.",
+        "b": "El FETCH falló.",
+        "c": "El cursor está cerrado.",
+        "d": "La fila leída desapareció."
+      },
+      "respuesta": "b",
+      "explicacion": "0: correcto; −2: la fila leída desapareció."
+    },
+    {
+      "pregunta": "Los procedimientos almacenados de sistema de SQL Server:",
+      "opciones": {
+        "a": "Empiezan por xp_ exclusivamente y están escritos en C.",
+        "b": "No pueden ejecutarse desde las aplicaciones de usuario.",
+        "c": "Los crea el usuario con CREATE PROCEDURE.",
+        "d": "Empiezan por sp_, como sp_tables o sp_helpdb."
+      },
+      "respuesta": "d",
+      "explicacion": "Los definidos por el usuario se crean con CREATE PROCEDURE."
+    },
+    {
+      "pregunta": "Una ventaja de los procedimientos almacenados frente a los scripts SQL es que:",
+      "opciones": {
+        "a": "No admiten parámetros.",
+        "b": "No pueden llamar a otros procedimientos, lo que simplifica su depuración y su seguridad.",
+        "c": "Se ejecutan en el cliente, lo que reduce la carga del servidor de bases de datos.",
+        "d": "Están precompilados y se ejecutan optimizados en el servidor, por lo que son más rápidos."
+      },
+      "respuesta": "d",
+      "explicacion": "Permiten el anidamiento."
+    },
+    {
+      "pregunta": "Respecto a los eventos programados en SQL:",
+      "opciones": {
+        "a": "ANSI SQL no tiene sintaxis oficial; MySQL los soporta con CREATE EVENT y SQL Server usa jobs.",
+        "b": "Forman parte del estándar SQL:2008 y todos los gestores los crean con la sentencia CREATE EVENT.",
+        "c": "Solo existen en SQL Server.",
+        "d": "Se crean con CREATE TRIGGER indicando una hora, en todos los gestores comerciales."
+      },
+      "respuesta": "a",
+      "explicacion": "Se usan para mantenimiento, limpieza, archivado e informes automáticos."
+    }
+  ]
+}

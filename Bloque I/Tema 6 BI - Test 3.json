@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 6 BI - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "¿Cuál de los siguientes ejes de España Digital 2026 pertenece a la dimensión de Economía?",
+      "opciones": {
+        "a": "Economía del dato e Inteligencia Artificial.",
+        "b": "Ciberseguridad.",
+        "c": "Competencias digitales.",
+        "d": "España, hub audiovisual."
+      },
+      "respuesta": "d",
+      "explicacion": "Economía: sector público, empresa y emprendimiento, transformación sectorial y sostenible y hub audiovisual. Ciberseguridad y dato e IA son de infraestructuras y tecnología."
+    },
+    {
+      "pregunta": "Según el temario, la hoja de ruta presentada por el Gobierno el 24 de febrero de 2026 como continuidad tras el fin de los fondos del Plan de Recuperación se denomina:",
+      "opciones": {
+        "a": "Plan de Digitalización de las AAPP 2026-2030.",
+        "b": "«Acelerar la soberanía digital en España» (2026-2030).",
+        "c": "Década Digital 2030 de la Unión Europea.",
+        "d": "«España Digital 2030: soberanía y competitividad» (2026-2030)."
+      },
+      "respuesta": "b",
+      "explicacion": "España Digital 2026 sigue siendo la agenda que recoge el temario."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes medidas pertenece al eje 3 del Plan de Digitalización de las AAPP 2021-2025?",
+      "opciones": {
+        "a": "La transformación digital en materia de empleo, de pensiones y de prestaciones sociales.",
+        "b": "La transformación digital de las Comunidades Autónomas y las Entidades Locales.",
+        "c": "La mejora de la experiencia de usuario.",
+        "d": "El Plan de digitalización consular y de los servicios en el exterior."
+      },
+      "respuesta": "b",
+      "explicacion": "Eje 3 (2 medidas): Ministerio de Política Territorial, y CC. AA. y EE. LL."
+    },
+    {
+      "pregunta": "Según la LSSI, los servicios de intermediación incluyen:",
+      "opciones": {
+        "a": "El acceso a Internet, la transmisión de datos, la copia temporal (caché), el alojamiento y los instrumentos de búsqueda y enlaces.",
+        "b": "Exclusivamente la contratación de bienes y servicios por vía electrónica y el envío de comunicaciones comerciales por correo electrónico.",
+        "c": "Los servicios de telefonía vocal, fax, radiodifusión y teletexto, así como el alojamiento de datos en servidores propios.",
+        "d": "Los servicios de radiodifusión y teletexto."
+      },
+      "respuesta": "a",
+      "explicacion": "Son servicios que facilitan la prestación de otros servicios de la SI o el acceso a la información."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes datos NO figura entre la información general que el prestador debe facilitar según la LSSI?",
+      "opciones": {
+        "a": "El número de visitas que recibe su sitio web.",
+        "b": "El número de identificación fiscal.",
+        "c": "Los datos de inscripción en el Registro Mercantil u otro registro público.",
+        "d": "Los códigos de conducta a los que, en su caso, esté adherido."
+      },
+      "respuesta": "a",
+      "explicacion": "La información debe ser accesible de forma permanente, fácil, directa y gratuita: identificación, registro, autorización, datos profesionales, NIF, precios y códigos de conducta."
+    },
+    {
+      "pregunta": "En la LSSI, la comisión de dos o más infracciones muy graves en el plazo de tres años puede dar lugar, además de la multa, a:",
+      "opciones": {
+        "a": "La prohibición de actuar en España durante un plazo máximo de dos años.",
+        "b": "La retirada del nombre de dominio «.es».",
+        "c": "La inhabilitación de sus administradores durante un plazo de cinco años.",
+        "d": "El cierre definitivo del prestador y el bloqueo de su sitio web."
+      },
+      "respuesta": "a",
+      "explicacion": "LSSI: multa de 150.001 a 600.000 € y, en caso de reiteración, prohibición de actuar en España hasta 2 años."
+    },
+    {
+      "pregunta": "En la LSSI, las infracciones graves y leves las sanciona:",
+      "opciones": {
+        "a": "La Agencia Española de Protección de Datos; las muy graves, el Consejo de Ministros.",
+        "b": "Red.es como entidad pública empresarial; las muy graves, la Secretaría de Estado de Digitalización e IA.",
+        "c": "El Consejo de Ministros; las muy graves, el Ministro para la Transformación Digital.",
+        "d": "La Secretaría de Estado de Digitalización e IA; las muy graves, el Ministro para la Transformación Digital."
+      },
+      "respuesta": "d",
+      "explicacion": "Igual reparto de competencias en la Ley 6/2020."
+    },
+    {
+      "pregunta": "La Ley 6/2020 se estructura en:",
+      "opciones": {
+        "a": "40 artículos distribuidos en tres Títulos.",
+        "b": "36 artículos y cuatro anexos.",
+        "c": "52 artículos distribuidos en un Título Preliminar y seis Títulos.",
+        "d": "20 artículos distribuidos en cinco Títulos."
+      },
+      "respuesta": "d",
+      "explicacion": "Títulos: I disposiciones generales, II certificados, III obligaciones y responsabilidad, IV supervisión y control, V infracciones y sanciones."
+    },
+    {
+      "pregunta": "Según el artículo 3 de la Ley 6/2020, la prueba de los documentos electrónicos privados en los que se haya utilizado un servicio de confianza cualificado se rige por:",
+      "opciones": {
+        "a": "El artículo 326.4 de la Ley de Enjuiciamiento Civil.",
+        "b": "El artículo 25 del Reglamento eIDAS exclusivamente.",
+        "c": "La Ley 39/2015.",
+        "d": "El artículo 326.3 de la Ley de Enjuiciamiento Civil."
+      },
+      "respuesta": "a",
+      "explicacion": "326.3 LEC si el servicio es no cualificado; 326.4 si es cualificado."
+    },
+    {
+      "pregunta": "Según el artículo 5.2 de la Ley 6/2020, la suspensión de la vigencia de un certificado procede, entre otros casos:",
+      "opciones": {
+        "a": "Cuando haya dudas sobre la violación del secreto de los datos de creación o la falsedad de los datos, si la declaración de prácticas lo prevé.",
+        "b": "Únicamente por resolución judicial.",
+        "c": "En todo caso de fallecimiento del firmante o de extinción de la persona jurídica representada, si la declaración de prácticas lo prevé.",
+        "d": "Cuando el prestador cese en su actividad sin transferir los certificados a otro prestador cualificado incluido en la lista de confianza."
+      },
+      "respuesta": "a",
+      "explicacion": "Si la suspensión no se levanta en plazo, el certificado se extingue."
+    },
+    {
+      "pregunta": "Un prestador cualificado decide cesar en su actividad. Según la Ley 6/2020, debe comunicarlo a sus clientes y al órgano de supervisión con una antelación mínima de:",
+      "opciones": {
+        "a": "Quince días.",
+        "b": "Dos meses.",
+        "c": "Seis meses.",
+        "d": "Un mes."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 9.3.c Ley 6/2020. No comunicar el cese es infracción leve."
+    },
+    {
+      "pregunta": "Según el artículo 11 de la Ley 6/2020, el prestador de servicios de confianza NO será responsable de los daños cuando:",
+      "opciones": {
+        "a": "Haya delegado la comprobación de la identidad del solicitante en un tercero, como una oficina de registro externa.",
+        "b": "Haya almacenado las claves del titular sin su consentimiento.",
+        "c": "Haya expedido el certificado sin comprobar la identidad del solicitante, si este no lo ha comunicado en el plazo de un mes.",
+        "d": "El titular haya sido negligente en la conservación de sus datos de creación o haya usado un certificado caducado o suspendido."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 10: el prestador responde de las personas en quienes delega. Art. 11: no responde si el titular aportó datos falsos, fue negligente o usó certificados caducados o suspendidos."
+    },
+    {
+      "pregunta": "Según la Ley 6/2020, la verificación previa para la inclusión de un prestador cualificado en la lista de confianza:",
+      "opciones": {
+        "a": "No tiene plazo de resolución.",
+        "b": "Debe resolverse en seis meses, con silencio desestimatorio.",
+        "c": "Debe resolverse en tres meses, con silencio estimatorio.",
+        "d": "Debe resolverse en un mes, con silencio estimatorio."
+      },
+      "respuesta": "b",
+      "explicacion": "El Ministerio mantiene y publica la lista de confianza (art. 16)."
+    },
+    {
+      "pregunta": "El procedimiento sancionador de la Ley 6/2020 tiene una duración máxima de:",
+      "opciones": {
+        "a": "Seis meses, o un mes en el procedimiento sancionador simplificado.",
+        "b": "Tres meses en todo caso.",
+        "c": "Nueve meses, o tres meses en el procedimiento simplificado.",
+        "d": "Un año, o seis meses en el procedimiento simplificado."
+      },
+      "respuesta": "c",
+      "explicacion": "Se rige por la Ley 39/2015. En infracciones leves o graves cabe el apercibimiento (art. 19 bis)."
+    },
+    {
+      "pregunta": "En los niveles de la firma electrónica avanzada, el nivel que añade sellos de tiempo periódicos para garantizar la verificación de la firma a muy largo plazo es:",
+      "opciones": {
+        "a": "AdES-A (Archivo).",
+        "b": "AdES-C (Cadena).",
+        "c": "AdES-BES (Básica).",
+        "d": "AdES-XL (eXtendida Largo plazo)."
+      },
+      "respuesta": "a",
+      "explicacion": "Truco: B-T-C-X-XL-A. XL añade los certificados y la información de revocación; A añade sellos de tiempo periódicos."
+    },
+    {
+      "pregunta": "Los formatos de firma admitidos en la Administración según la Norma Técnica de Interoperabilidad de Política de Firma, normalizados por el ETSI, son:",
+      "opciones": {
+        "a": "PAdES, JPEG y TIFF.",
+        "b": "XAdES, PKCS#12 y PEM.",
+        "c": "CAdES, SHA-256 y RSA.",
+        "d": "XAdES, PAdES y CAdES."
+      },
+      "respuesta": "d",
+      "explicacion": "PKCS#12 y PEM son formatos de certificado o de clave; SHA-256 y RSA son algoritmos."
+    },
+    {
+      "pregunta": "¿Qué prestador de servicios de confianza, autoridad de certificación de las Cámaras de Comercio, presta también firma en la nube según el temario?",
+      "opciones": {
+        "a": "Red.es.",
+        "b": "ENAC.",
+        "c": "FNMT-RCM (Ceres).",
+        "d": "AC Camerfirma."
+      },
+      "respuesta": "d",
+      "explicacion": "AC Camerfirma también ofrece firma en la nube."
+    },
+    {
+      "pregunta": "Según el Reglamento eIDAS, el dispositivo cualificado de creación de firma:",
+      "opciones": {
+        "a": "Debe estar siempre en posesión física del firmante, como una tarjeta inteligente o un token criptográfico USB.",
+        "b": "Es cualquier ordenador personal con un certificado cualificado instalado y protegido con contraseña robusta.",
+        "c": "Cumple el anexo II y puede ser a distancia, gestionado por un prestador cualificado en nombre del firmante.",
+        "d": "Cumple los requisitos del anexo I."
+      },
+      "respuesta": "c",
+      "explicacion": "El anexo I es el de los certificados cualificados de firma. Los dispositivos a distancia permiten la firma en la nube."
+    },
+    {
+      "pregunta": "Según el Reglamento eIDAS, el certificado cualificado de sello electrónico debe cumplir los requisitos del:",
+      "opciones": {
+        "a": "Anexo IV.",
+        "b": "Anexo I.",
+        "c": "Anexo III.",
+        "d": "Anexo II."
+      },
+      "respuesta": "c",
+      "explicacion": "Anexo I: certificado cualificado de firma; II: dispositivo cualificado; III: certificado cualificado de sello; IV: certificado cualificado de autenticación de sitio web."
+    },
+    {
+      "pregunta": "Según el Reglamento eIDAS, la persona física o jurídica que confía en una identificación electrónica, una cartera europea de identidad digital o un servicio de confianza se denomina:",
+      "opciones": {
+        "a": "Prestador de servicios de confianza.",
+        "b": "Organismo de supervisión.",
+        "c": "Parte usuaria.",
+        "d": "Firmante."
+      },
+      "respuesta": "c",
+      "explicacion": "Definición del art. 3 del Reglamento eIDAS."
+    },
+    {
+      "pregunta": "La cartera europea de identidad digital, introducida por el Reglamento (UE) 2024/1183:",
+      "opciones": {
+        "a": "Es la versión digital del pasaporte europeo, que permite almacenar y validar los datos de identidad y compartirlos con las autoridades fronterizas, sin funciones de firma.",
+        "b": "Es un medio de identificación que permite almacenar, gestionar y validar datos de identidad y atributos, compartirlos con partes usuarias y firmar o sellar de forma cualificada.",
+        "c": "Es el registro europeo de prestadores cualificados.",
+        "d": "Es un monedero electrónico que permite almacenar y gestionar medios de pago, realizar transferencias entre Estados miembros y firmar las operaciones de forma cualificada."
+      },
+      "respuesta": "b",
+      "explicacion": "Es la novedad estrella de eIDAS2, en vigor desde el 20-5-2024."
+    },
+    {
+      "pregunta": "Según el Reglamento eIDAS, el libro mayor electrónico es:",
+      "opciones": {
+        "a": "El registro contable electrónico de los prestadores cualificados, supervisado por el organismo nacional.",
+        "b": "El registro de facturas electrónicas de la Administración, que garantiza su integridad y su orden cronológico.",
+        "c": "Una secuencia de registros electrónicos que garantiza su integridad y la exactitud de su orden cronológico.",
+        "d": "La lista de confianza de cada Estado miembro."
+      },
+      "respuesta": "c",
+      "explicacion": "Incorporado por eIDAS2; se asocia a tecnologías tipo blockchain."
+    },
+    {
+      "pregunta": "La etiqueta de confianza «UE» para servicios cualificados:",
+      "opciones": {
+        "a": "Se regula en la Ley 6/2020 y puede utilizarse desde 2020 por los prestadores que superen la auditoría de conformidad de un organismo acreditado.",
+        "b": "Puede utilizarla cualquier prestador de servicios de confianza, cualificado o no, una vez comunicado el inicio de su actividad al Ministerio.",
+        "c": "Se regula en el Reglamento de Ejecución 2015/806 y puede usarse desde el 1 de julio de 2016 tras incluirse el servicio en la lista de confianza.",
+        "d": "La concede ENAC tras la evaluación de la conformidad."
+      },
+      "respuesta": "c",
+      "explicacion": "Usarla sin ser cualificado es infracción grave de la Ley 6/2020."
+    },
+    {
+      "pregunta": "Según el RD 255/2025, el DNI expedido a un menor de 4 años tiene una validez de:",
+      "opciones": {
+        "a": "Dos años.",
+        "b": "Un año.",
+        "c": "Hasta que cumpla los catorce años.",
+        "d": "Cinco años."
+      },
+      "respuesta": "a",
+      "explicacion": "Menos de 5 años: 2 años. La validez excepcional de 1 año se da, por ejemplo, ante la imposibilidad temporal de tomar las huellas."
+    },
+    {
+      "pregunta": "En el chip del DNI electrónico, los datos de filiación, la imagen de la fotografía y la imagen de la firma manuscrita se encuentran en:",
+      "opciones": {
+        "a": "La banda MRZ del reverso.",
+        "b": "La zona de seguridad, que el ciudadano puede leer en los Puntos de Actualización del DNIe.",
+        "c": "La zona de datos de gestión, accesible solo por la Dirección General de la Policía.",
+        "d": "La zona pública, de lectura sin restricciones por cualquier aplicación que acceda al chip."
+      },
+      "respuesta": "b",
+      "explicacion": "En la zona pública están los certificados de autenticación y de firma, el de la CA intermedia y el certificado x509 de componente."
+    },
+    {
+      "pregunta": "En la zona de datos criptográficos del chip del DNIe se encuentran, entre otros elementos:",
+      "opciones": {
+        "a": "La imagen de la fotografía, la imagen de la firma manuscrita y los datos de filiación.",
+        "b": "La traza de fabricación, el número de serie del soporte y el certificado de componente.",
+        "c": "Las claves RSA de autenticación y de firma y el patrón de impresión dactilar.",
+        "d": "El domicilio y el nombre de los progenitores."
+      },
+      "respuesta": "c",
+      "explicacion": "La traza de fabricación y el número de serie forman los datos de gestión."
+    },
+    {
+      "pregunta": "En el sistema del DNI electrónico, la Autoridad de Validación cuyo servicio se restringe a las Administraciones Públicas es:",
+      "opciones": {
+        "a": "El ministerio competente en materia de Función Pública.",
+        "b": "La FNMT-Real Casa de la Moneda, como prestador cualificado.",
+        "c": "El Centro Criptológico Nacional, adscrito al CNI.",
+        "d": "La Dirección General de la Policía."
+      },
+      "respuesta": "a",
+      "explicacion": "La FNMT presta la validación con carácter universal. Separar validación y certificación aísla la comprobación de vigencia de los datos del titular."
+    },
+    {
+      "pregunta": "Gracias a la estructura de datos equivalente a la del pasaporte, el DNIe 3.0:",
+      "opciones": {
+        "a": "Incorpora el visado Schengen.",
+        "b": "Sustituye al pasaporte en cualquier país del mundo, incluidos los que exigen visado.",
+        "c": "Permite pagar en comercios mediante NFC y retirar efectivo en cajeros automáticos.",
+        "d": "Puede usarse como documento de viaje y en los pasos rápidos de frontera (ABC)."
+      },
+      "respuesta": "d",
+      "explicacion": "El DNI sirve como documento de viaje en los países que lo admiten; la equivalencia con el pasaporte facilita los controles ABC."
+    },
+    {
+      "pregunta": "¿Qué elemento incorpora el DNIe 4.0 conforme al Reglamento (UE) 2019/1157?",
+      "opciones": {
+        "a": "La huella dactilar visible en el anverso.",
+        "b": "La bandera de la UE con las siglas del país emisor y el título del documento en otra lengua oficial de la UE.",
+        "c": "Un segundo chip destinado a la cartera europea de identidad digital y a la firma cualificada en la nube.",
+        "d": "El número de la Seguridad Social del titular y la huella dactilar visible en el anverso del documento."
+      },
+      "respuesta": "b",
+      "explicacion": "Presentado el 2-6-2021 en la Comisaría de Móstoles."
+    },
+    {
+      "pregunta": "Según el RD 255/2025, desde el 2 de abril de 2026, en relación con MiDNI:",
+      "opciones": {
+        "a": "El DNI físico deja de ser obligatorio para los mayores de 14 años que tengan instalada la aplicación MiDNI en su móvil.",
+        "b": "Los ciudadanos pueden identificarse con MiDNI y las entidades públicas y privadas deben aceptarlo, tras doce meses de adaptación.",
+        "c": "MiDNI pasa a almacenar los certificados de firma del DNIe.",
+        "d": "Solo las Administraciones Públicas están obligadas a aceptarlo, mientras que para las entidades privadas su aceptación es voluntaria."
+      },
+      "respuesta": "b",
+      "explicacion": "Disposición transitoria tercera del RD 255/2025."
+    }
+  ]
+}

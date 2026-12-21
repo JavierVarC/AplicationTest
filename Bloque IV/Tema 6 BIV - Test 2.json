@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 6 BIV - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "La atenuación de una señal es:",
+      "opciones": {
+        "a": "La alteración de la forma de la señal.",
+        "b": "La demora entre envío y llegada.",
+        "c": "La pérdida de potencia con la distancia.",
+        "d": "La perturbación por señales de otro circuito."
+      },
+      "respuesta": "c",
+      "explicacion": "La diafonía es la perturbación de otro circuito; la distorsión, la alteración de forma."
+    },
+    {
+      "pregunta": "El ruido blanco es:",
+      "opciones": {
+        "a": "Una interferencia de los circuitos vecinos por acoplamiento electromagnético.",
+        "b": "La pérdida de potencia de la señal en el cobre a medida que aumenta la distancia.",
+        "c": "Un retardo de propagación.",
+        "d": "Una perturbación aleatoria con la misma densidad espectral en toda la banda."
+      },
+      "respuesta": "d",
+      "explicacion": "Se considera un efecto negativo sobre la señal."
+    },
+    {
+      "pregunta": "Un sistema de comunicación lo componen:",
+      "opciones": {
+        "a": "Emisor, transmisor, canal, receptor y destino.",
+        "b": "Hub, switch y router.",
+        "c": "Cliente, servidor, protocolo de aplicación y red de acceso.",
+        "d": "Solo emisor, canal y receptor."
+      },
+      "respuesta": "a",
+      "explicacion": "El transmisor adapta la señal al medio y el receptor, al destino."
+    },
+    {
+      "pregunta": "Una señal está en banda base cuando:",
+      "opciones": {
+        "a": "Su frecuencia mínima es 0 Hz y no se modula sobre una portadora.",
+        "b": "Está modulada en frecuencia y su frecuencia mínima es la portadora.",
+        "c": "Viaja por fibra óptica.",
+        "d": "Ocupa la banda de 2,4 GHz y se modula sobre una portadora de radio."
+      },
+      "respuesta": "a",
+      "explicacion": "La modulación desplaza la señal a una portadora."
+    },
+    {
+      "pregunta": "La Ethernet 10BASE2 (thinnet) utiliza:",
+      "opciones": {
+        "a": "Coaxial fino RG-58 con conectores BNC y segmentos de hasta 185 m.",
+        "b": "Coaxial grueso RG-8 con conectores vampiro y segmentos de 500 m.",
+        "c": "Par trenzado de categoría 3 con conectores RJ-45 y 100 m.",
+        "d": "Fibra multimodo."
+      },
+      "respuesta": "a",
+      "explicacion": "10BASE5 usa coaxial grueso con segmentos de 500 m."
+    },
+    {
+      "pregunta": "El cable STP:",
+      "opciones": {
+        "a": "Solo tiene una pantalla global de aluminio y 120 Ω de impedancia.",
+        "b": "Tiene 100 Ω de impedancia.",
+        "c": "No tiene ningún apantallamiento y tiene 100 Ω de impedancia.",
+        "d": "Apantalla cada par con malla o lámina y tiene 150 Ω de impedancia."
+      },
+      "respuesta": "d",
+      "explicacion": "FTP lleva una pantalla global de aluminio."
+    },
+    {
+      "pregunta": "La categoría 8 de par trenzado:",
+      "opciones": {
+        "a": "Llega a 600 MHz con conectores GG45 y TERA, para cableado horizontal.",
+        "b": "Llega a 250 MHz y admite 10GBASE-T hasta 55 m en oficinas.",
+        "c": "Es solo para telefonía.",
+        "d": "Llega a 2 GHz y admite 25GBASE-T y 40GBASE-T, sobre todo en CPD."
+      },
+      "respuesta": "d",
+      "explicacion": "Cat 7 llega a 600 MHz con conectores GG45 o TERA."
+    },
+    {
+      "pregunta": "La categoría 5e de par trenzado tiene un ancho de banda de:",
+      "opciones": {
+        "a": "250 MHz y admite 10GBASE-T.",
+        "b": "500 MHz y admite 10GBASE-T.",
+        "c": "100 MHz y admite 1000BASE-T.",
+        "d": "16 MHz y admite 10BASE-T."
+      },
+      "respuesta": "c",
+      "explicacion": "Mejora la diafonía respecto a Cat 5."
+    },
+    {
+      "pregunta": "En la fibra óptica, la luz se confina en el núcleo gracias a:",
+      "opciones": {
+        "a": "La absorción del revestimiento, que tiene un índice de refracción mayor que el núcleo.",
+        "b": "La reflexión total interna, pues el revestimiento tiene menor índice de refracción.",
+        "c": "Un campo magnético.",
+        "d": "La dispersión de Rayleigh, que devuelve la luz al núcleo en cada imperfección del vidrio."
+      },
+      "respuesta": "b",
+      "explicacion": "La dispersión de Rayleigh es una fuente de pérdidas."
+    },
+    {
+      "pregunta": "El emisor LED en fibra óptica:",
+      "opciones": {
+        "a": "Emite luz coherente, es caro y se usa sobre todo con fibra monomodo.",
+        "b": "Emite luz incoherente, es barato y se usa con fibra multimodo.",
+        "c": "Es más caro que el láser.",
+        "d": "Solo trabaja en la tercera ventana (1550 nm) con monomodo."
+      },
+      "respuesta": "b",
+      "explicacion": "El láser emite luz coherente y se usa en monomodo."
+    },
+    {
+      "pregunta": "La fibra OM3 es:",
+      "opciones": {
+        "a": "Monomodo 9/125 µm para largas distancias, con 10 Gbps a 10 km.",
+        "b": "Multimodo de 62,5/125 µm optimizada para LED, con 1 Gbps a 300 m.",
+        "c": "Multimodo 50/125 µm optimizada para láser, con 10 Gbps a 300 m.",
+        "d": "Fibra de plástico."
+      },
+      "respuesta": "c",
+      "explicacion": "OS1 y OS2 son monomodo; OM1 es 62,5/125."
+    },
+    {
+      "pregunta": "Una red PON se caracteriza por:",
+      "opciones": {
+        "a": "Funcionar sobre el par de cobre existente con divisores pasivos en cada edificio.",
+        "b": "Necesitar línea de visión.",
+        "c": "Usar repetidores activos alimentados eléctricamente en cada portal entre la central y el usuario.",
+        "d": "Usar divisores (splitters) pasivos, sin alimentación eléctrica, entre central y usuario."
+      },
+      "respuesta": "d",
+      "explicacion": "PON = Passive Optical Network."
+    },
+    {
+      "pregunta": "En la arquitectura FTTB:",
+      "opciones": {
+        "a": "La fibra llega a cada habitación del edificio sin otro medio.",
+        "b": "La fibra llega al edificio y dentro se usa otro medio, como VDSL2 o Cat 6.",
+        "c": "La fibra llega a la antena.",
+        "d": "La fibra llega hasta cada vivienda y dentro se usa Wi-Fi o cable de categoría 6."
+      },
+      "respuesta": "b",
+      "explicacion": "FTTH: hogar; FTTA: antena; FTTR: habitación."
+    },
+    {
+      "pregunta": "La norma europea de cableado estructurado que adopta AENOR es la:",
+      "opciones": {
+        "a": "UNE-EN 50173-1:2018.",
+        "b": "ISO/IEC 11801-1 (2017).",
+        "c": "ANSI/TIA-568.2-D.",
+        "d": "UNE-EN 62304:2007."
+      },
+      "respuesta": "a",
+      "explicacion": "La TIA-568 es la norma estadounidense."
+    },
+    {
+      "pregunta": "En un SCE, la topología física es:",
+      "opciones": {
+        "a": "En anillo.",
+        "b": "En malla total.",
+        "c": "En bus.",
+        "d": "En estrella."
+      },
+      "respuesta": "d",
+      "explicacion": "Así el sistema es universal e independiente del proveedor."
+    },
+    {
+      "pregunta": "Los satélites del sistema Iridium están en órbita:",
+      "opciones": {
+        "a": "Heliosíncrona.",
+        "b": "Baja (LEO).",
+        "c": "Geoestacionaria.",
+        "d": "Media (MEO)."
+      },
+      "respuesta": "b",
+      "explicacion": "En órbita media están GPS, Glonass y Galileo."
+    },
+    {
+      "pregunta": "La antena parabólica Cassegrain se caracteriza por:",
+      "opciones": {
+        "a": "Tener un subreflector, de modo que el alimentador queda junto al plato.",
+        "b": "Usar una sección del paraboloide con el foco desplazado.",
+        "c": "No tener reflector.",
+        "d": "Tener el alimentador situado en el foco, en el centro del plato principal."
+      },
+      "respuesta": "a",
+      "explicacion": "La de foco centrado lo tiene en el centro; la offset, desplazado."
+    },
+    {
+      "pregunta": "Un switch se diferencia de un hub en que:",
+      "opciones": {
+        "a": "Separa los dominios de broadcast de cada puerto, aunque todos comparten el dominio de colisión.",
+        "b": "Crea un dominio de colisión por puerto, aunque todos comparten el dominio de broadcast.",
+        "c": "Reenvía todas las tramas a todos los puertos, como un hub, pero con más velocidad.",
+        "d": "Trabaja en el nivel físico."
+      },
+      "respuesta": "b",
+      "explicacion": "El router separa los dominios de broadcast."
+    },
+    {
+      "pregunta": "Un gateway (pasarela):",
+      "opciones": {
+        "a": "Encamina los paquetes por la dirección IP entre redes.",
+        "b": "Filtra por dirección MAC.",
+        "c": "Interconecta protocolos de alto nivel distintos traduciéndolos.",
+        "d": "Regenera la señal física y amplía la longitud máxima del segmento."
+      },
+      "respuesta": "c",
+      "explicacion": "Trabaja en los niveles 4 a 7."
+    },
+    {
+      "pregunta": "El protocolo STP (802.1D) sirve para:",
+      "opciones": {
+        "a": "Evitar bucles en redes con enlaces redundantes bloqueando puertos.",
+        "b": "Autenticar el acceso a la red de cada puerto (como 802.1X).",
+        "c": "Agregar enlaces.",
+        "d": "Etiquetar las tramas de cada VLAN en los enlaces troncales entre switches."
+      },
+      "respuesta": "a",
+      "explicacion": "Elige un root bridge e intercambia BPDU."
+    },
+    {
+      "pregunta": "La conmutación de celdas de longitud fija es propia de:",
+      "opciones": {
+        "a": "Frame Relay.",
+        "b": "X.25.",
+        "c": "ATM.",
+        "d": "IP."
+      },
+      "respuesta": "c",
+      "explicacion": "Frame Relay y X.25 usan paquetes de longitud variable."
+    },
+    {
+      "pregunta": "En la conmutación de circuitos:",
+      "opciones": {
+        "a": "No hay fase de establecimiento.",
+        "b": "Cada paquete sigue una ruta distinta y puede llegar desordenado al destino.",
+        "c": "Se reserva un camino dedicado durante toda la comunicación, con retardo constante.",
+        "d": "Los mensajes se almacenan en cada nodo y se reenvían cuando el enlace está libre."
+      },
+      "respuesta": "c",
+      "explicacion": "Sus fases son establecimiento, transferencia y desconexión."
+    },
+    {
+      "pregunta": "La técnica de modulación más usada en xDSL es:",
+      "opciones": {
+        "a": "DMT (Discrete MultiTone).",
+        "b": "QAM (en una sola portadora).",
+        "c": "FHSS (salto de frecuencia).",
+        "d": "8PSK (desplazamiento de fase)."
+      },
+      "respuesta": "a",
+      "explicacion": "Divide el espectro del par en muchas subportadoras."
+    },
+    {
+      "pregunta": "La red HFC combina:",
+      "opciones": {
+        "a": "Satélite y radio.",
+        "b": "Fibra hasta el nodo y coaxial hasta el abonado, con el estándar DOCSIS.",
+        "c": "Fibra hasta el hogar con GPON y coaxial para la televisión.",
+        "d": "Fibra hasta el edificio y par trenzado hasta el abonado, con VDSL2."
+      },
+      "respuesta": "b",
+      "explicacion": "La última versión de DOCSIS es la 4.0."
+    },
+    {
+      "pregunta": "En MPLS, el LER es:",
+      "opciones": {
+        "a": "El router de borde que pone y quita las etiquetas.",
+        "b": "El router interior que solo intercambia etiquetas (LSR).",
+        "c": "La clase de equivalencia.",
+        "d": "La tabla de etiquetas."
+      },
+      "respuesta": "a",
+      "explicacion": "El LSR interior solo intercambia etiquetas."
+    },
+    {
+      "pregunta": "ZigBee:",
+      "opciones": {
+        "a": "Trabaja a 13,56 MHz, con alcance de centímetros y 424 kbit/s.",
+        "b": "Sigue IEEE 802.15.1, consume más que Bluetooth y llega a unos 3 Mbit/s.",
+        "c": "Usa infrarrojos.",
+        "d": "Sigue IEEE 802.15.4, consume menos que Bluetooth y llega a 250 kbit/s."
+      },
+      "respuesta": "d",
+      "explicacion": "Es habitual en domótica."
+    },
+    {
+      "pregunta": "NFC trabaja en la banda de:",
+      "opciones": {
+        "a": "2,4 GHz, con un alcance de 100 metros.",
+        "b": "13,56 MHz, con un alcance de centímetros.",
+        "c": "868 MHz, con un alcance de kilómetros.",
+        "d": "5 GHz, con un alcance de unos 30 metros."
+      },
+      "respuesta": "b",
+      "explicacion": "Es una evolución de RFID."
+    },
+    {
+      "pregunta": "La seguridad WPA3 sustituye el intercambio PSK de WPA2 por:",
+      "opciones": {
+        "a": "TKIP (Temporal Key Integrity).",
+        "b": "EAP-TLS con certificados X.509 de cliente y de servidor.",
+        "c": "SAE (autenticación simultánea de iguales).",
+        "d": "WEP (con claves de 128 bits)."
+      },
+      "respuesta": "c",
+      "explicacion": "SAE resiste los ataques de diccionario sin conexión."
+    },
+    {
+      "pregunta": "WiMAX corresponde a la norma:",
+      "opciones": {
+        "a": "IEEE 802.20, con hasta 15 km (MBWA).",
+        "b": "IEEE 802.16, con hasta 70 km de cobertura.",
+        "c": "IEEE 802.15, con hasta 10 m de cobertura.",
+        "d": "IEEE 802.11, con hasta 100 m de cobertura."
+      },
+      "respuesta": "b",
+      "explicacion": "802.20 es MBWA."
+    },
+    {
+      "pregunta": "La tecnología de 3G del 3GPP es:",
+      "opciones": {
+        "a": "5G NR, con OFDM flexible.",
+        "b": "GSM, con acceso TDMA.",
+        "c": "LTE-Advanced, con OFDMA.",
+        "d": "UMTS, con acceso W-CDMA."
+      },
+      "respuesta": "d",
+      "explicacion": "CDMA2000 es el 3G de 3GPP2."
+    }
+  ]
+}

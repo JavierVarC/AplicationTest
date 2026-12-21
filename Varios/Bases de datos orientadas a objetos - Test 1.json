@@ -1,0 +1,335 @@
+{
+  "titulo": "Bases de datos orientadas a objetos - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "El estándar que definió el modelo de objetos, el lenguaje ODL y el lenguaje de consultas OQL para bases de datos orientadas a objetos es:",
+      "opciones": {
+        "a": "ANSI/SPARC (arquitectura de tres niveles).",
+        "b": "ISO/IEC 9075 en su parte de esquemas de información.",
+        "c": "CODASYL (Conference on Data Systems Languages).",
+        "d": "ODMG (Object Data Management Group)."
+      },
+      "respuesta": "d",
+      "explicacion": "La última versión fue ODMG 3.0 (2000), que incluía también enlaces con C++, Smalltalk y Java."
+    },
+    {
+      "pregunta": "El identificador de objeto (OID) en una base de datos orientada a objetos:",
+      "opciones": {
+        "a": "Lo elige el usuario a partir de los atributos, como una clave primaria del modelo relacional.",
+        "b": "Lo genera el sistema, es inmutable e independiente de los valores de los atributos.",
+        "c": "Es la dirección física del objeto en el disco y cambia al reorganizar los ficheros de datos.",
+        "d": "Cambia cada vez que se modifica algún atributo del objeto para reflejar su nueva versión."
+      },
+      "respuesta": "b",
+      "explicacion": "Gracias al OID, dos objetos con los mismos valores siguen siendo objetos distintos."
+    },
+    {
+      "pregunta": "El «desajuste de impedancia» (impedance mismatch) que las BDOO pretenden evitar se refiere a:",
+      "opciones": {
+        "a": "La diferencia entre el modelo de objetos de los lenguajes y el modelo relacional de tablas.",
+        "b": "El retardo de red entre el servidor de aplicaciones y el servidor de la base de datos.",
+        "c": "La incompatibilidad entre los distintos juegos de caracteres de los clientes y el servidor.",
+        "d": "La diferencia de velocidad entre la memoria principal y el disco donde se guardan los datos."
+      },
+      "respuesta": "a",
+      "explicacion": "Con una BDOO los objetos se guardan tal cual, sin traducirlos a filas y columnas."
+    },
+    {
+      "pregunta": "La persistencia por alcanzabilidad (persistence by reachability) significa que:",
+      "opciones": {
+        "a": "Todos los objetos creados por la aplicación son persistentes hasta que se borran a mano.",
+        "b": "Un objeto se vuelve persistente si es accesible desde un objeto raíz persistente.",
+        "c": "Solo son persistentes los objetos que se guardan explícitamente con una orden de escritura.",
+        "d": "Los objetos se guardan en disco al alcanzar un tamaño máximo en la memoria principal."
+      },
+      "respuesta": "b",
+      "explicacion": "Es el modelo propuesto por ODMG: basta con enlazar un objeto a una raíz con nombre para que persista."
+    },
+    {
+      "pregunta": "¿Cuál de estas características NO forma parte de las reglas obligatorias del Manifiesto de las BDOO (Atkinson et al., 1989)?",
+      "opciones": {
+        "a": "La persistencia, la concurrencia y la recuperación.",
+        "b": "La encapsulación y las jerarquías de tipos o clases.",
+        "c": "La normalización de los datos hasta la tercera forma normal.",
+        "d": "Los objetos complejos y la identidad propia de cada uno de los objetos."
+      },
+      "respuesta": "c",
+      "explicacion": "La normalización es propia del modelo relacional; el manifiesto exige, entre otras, identidad, encapsulación, herencia, persistencia y consultas ad hoc."
+    },
+    {
+      "pregunta": "OQL (Object Query Language) se caracteriza por:",
+      "opciones": {
+        "a": "Permitir solo consultas por OID, sin condiciones sobre los atributos de los objetos.",
+        "b": "Ser un lenguaje procedimental que recorre los objetos uno a uno mediante bucles explícitos.",
+        "c": "Tener una sintaxis parecida a SELECT de SQL y admitir expresiones de camino sobre objetos.",
+        "d": "Ser idéntico a SQL-92 y no poder llamar a los métodos de los objetos consultados."
+      },
+      "respuesta": "c",
+      "explicacion": "Una expresión de camino como p.direccion.ciudad navega por las referencias entre objetos."
+    },
+    {
+      "pregunta": "¿Cuál de estos productos es un sistema gestor de bases de datos orientado a objetos?",
+      "opciones": {
+        "a": "ObjectDB.",
+        "b": "Redis.",
+        "c": "Apache Hive.",
+        "d": "MySQL."
+      },
+      "respuesta": "a",
+      "explicacion": "Otros ejemplos son db4o, Versant, ObjectStore o GemStone; Redis es NoSQL clave-valor y Hive, SQL sobre Hadoop."
+    },
+    {
+      "pregunta": "Las bases de datos objeto-relacionales, como las que define SQL:1999, se caracterizan por:",
+      "opciones": {
+        "a": "Eliminar SQL y usar solo OQL como lenguaje de definición y manipulación de los datos.",
+        "b": "Extender el modelo relacional con tipos definidos por el usuario, herencia y referencias.",
+        "c": "Sustituir por completo las tablas por objetos sin ningún lenguaje de consultas declarativo.",
+        "d": "Almacenar los objetos en ficheros XML y consultarlos únicamente mediante XPath."
+      },
+      "respuesta": "b",
+      "explicacion": "Oracle, PostgreSQL o DB2 incorporan características objeto-relacionales."
+    },
+    {
+      "pregunta": "El documento que defendió la evolución del modelo relacional hacia el objeto-relacional, frente al manifiesto de las BDOO, fue:",
+      "opciones": {
+        "a": "El documento del grupo CODASYL sobre el modelo en red y su lenguaje de definición de datos (1971).",
+        "b": "El informe ANSI/SPARC sobre la arquitectura de tres niveles de los sistemas de bases de datos (1975).",
+        "c": "El artículo de Codd sobre el modelo relacional de datos para grandes bancos de datos compartidos (1970).",
+        "d": "El Manifiesto de los Sistemas de Bases de Datos de Tercera Generación (Stonebraker et al., 1990)."
+      },
+      "respuesta": "d",
+      "explicacion": "Defendía conservar SQL y las ventajas relacionales añadiendo tipos y funciones de usuario."
+    },
+    {
+      "pregunta": "En el modelo de objetos, la igualdad superficial (shallow) entre dos objetos significa que:",
+      "opciones": {
+        "a": "Sus atributos tienen los mismos valores, incluidas las mismas referencias a otros objetos.",
+        "b": "Pertenecen a la misma clase, aunque sus atributos tengan valores totalmente distintos.",
+        "c": "Ambos son el mismo objeto, porque comparten el mismo identificador de objeto (OID).",
+        "d": "Sus atributos y todos los objetos referenciados tienen valores iguales de forma recursiva."
+      },
+      "respuesta": "a",
+      "explicacion": "La identidad compara OID y la igualdad profunda compara recursivamente los objetos referenciados."
+    },
+    {
+      "pregunta": "Los tipos de colección del modelo de objetos ODMG son:",
+      "opciones": {
+        "a": "Set, Bag, List, Array y Dictionary.",
+        "b": "Vector, Stack, Queue, Heap y Tree.",
+        "c": "Record, Tuple, Row, Column y Cell.",
+        "d": "Table, View, Index, Cluster y Sequence."
+      },
+      "respuesta": "a",
+      "explicacion": "Set no admite duplicados, Bag sí, List está ordenada y Dictionary asocia claves y valores."
+    },
+    {
+      "pregunta": "En ODL, declarar una relación con su inversa (inverse) garantiza que:",
+      "opciones": {
+        "a": "La relación solo puede recorrerse en un sentido, desde el objeto que la declara.",
+        "b": "La relación se almacena como una tabla intermedia, igual que en el modelo relacional.",
+        "c": "El sistema mantiene automáticamente la integridad referencial en ambos sentidos.",
+        "d": "Los objetos relacionados se borran siempre en cascada al borrar cualquiera de ellos."
+      },
+      "respuesta": "c",
+      "explicacion": "Si se añade un empleado a un departamento, el empleado pasa a referenciar automáticamente a ese departamento."
+    },
+    {
+      "pregunta": "En el modelo ODMG, la extensión (extent) de una clase es:",
+      "opciones": {
+        "a": "La lista de clases que heredan directamente de esa clase.",
+        "b": "El conjunto de todas las instancias persistentes de esa clase.",
+        "c": "El espacio en disco reservado para guardar los objetos de la clase.",
+        "d": "El número máximo de objetos que puede almacenar la clase."
+      },
+      "respuesta": "b",
+      "explicacion": "Es el equivalente aproximado a una tabla y suele ser el punto de partida de las consultas OQL."
+    },
+    {
+      "pregunta": "El pointer swizzling en una BDOO consiste en:",
+      "opciones": {
+        "a": "Intercambiar los OID de dos objetos para mantener el orden de una colección.",
+        "b": "Reordenar los objetos en el disco para que los relacionados queden contiguos.",
+        "c": "Convertir los OID de las referencias en punteros de memoria al cargar los objetos.",
+        "d": "Cifrar las referencias entre objetos para que no puedan leerse desde fuera del sistema."
+      },
+      "respuesta": "c",
+      "explicacion": "Acelera la navegación entre objetos en memoria; al escribirlos, los punteros se vuelven a convertir en OID."
+    },
+    {
+      "pregunta": "Un tipo de aplicación para el que las BDOO resultan especialmente adecuadas es:",
+      "opciones": {
+        "a": "El diseño asistido por ordenador (CAD) con objetos complejos y muy relacionados.",
+        "b": "Una caché de sesiones web con claves y valores simples sin estructura interna.",
+        "c": "Un sistema de informes que solo hace sumas y agregados sobre datos planos.",
+        "d": "La contabilidad de una pequeña empresa con pocas tablas sencillas sin relaciones."
+      },
+      "respuesta": "a",
+      "explicacion": "También se usaron en multimedia, telecomunicaciones o sistemas de información geográfica."
+    },
+    {
+      "pregunta": "Un inconveniente que frenó la adopción de las BDOO fue:",
+      "opciones": {
+        "a": "La falta de un estándar ampliamente adoptado y de un lenguaje de consultas tan maduro como SQL.",
+        "b": "La obligación de normalizar todos los objetos hasta la forma normal de Boyce-Codd.",
+        "c": "La imposibilidad de representar la herencia y los objetos complejos dentro de su modelo de datos.",
+        "d": "La incapacidad de almacenar datos de forma persistente entre dos ejecuciones."
+      },
+      "respuesta": "a",
+      "explicacion": "Las herramientas ORM, como Hibernate o JPA, ofrecieron una alternativa sobre bases relacionales."
+    },
+    {
+      "pregunta": "En Oracle, un tipo de objeto se define con:",
+      "opciones": {
+        "a": "CREATE TYPE persona_t AS OBJECT (nombre VARCHAR2(50), ...);",
+        "b": "CREATE TABLE persona_t OF CLASS (nombre VARCHAR2(50), ...);",
+        "c": "CREATE CLASS persona_t EXTENDS OBJECT (nombre VARCHAR2(50), ...);",
+        "d": "CREATE OBJECT persona_t AS TABLE (nombre VARCHAR2(50), ...);"
+      },
+      "respuesta": "a",
+      "explicacion": "Después pueden crearse tablas de objetos con CREATE TABLE personas OF persona_t."
+    },
+    {
+      "pregunta": "En SQL:1999, la herencia entre tipos estructurados se declara con:",
+      "opciones": {
+        "a": "EXTENDS.",
+        "b": "IMPLEMENTS.",
+        "c": "UNDER.",
+        "d": "INHERITS."
+      },
+      "respuesta": "c",
+      "explicacion": "Por ejemplo, CREATE TYPE empleado_t UNDER persona_t; PostgreSQL usa INHERITS para la herencia entre tablas."
+    },
+    {
+      "pregunta": "En el modelo objeto-relacional, el tipo REF permite:",
+      "opciones": {
+        "a": "Referenciar un fichero externo del sistema operativo en lugar de un objeto de la base.",
+        "b": "Guardar una copia completa del objeto referenciado dentro de la fila de la tabla actual.",
+        "c": "Definir una clave ajena clásica sobre una columna numérica de otra tabla relacional.",
+        "d": "Guardar una referencia a un objeto de una tabla de objetos y navegar hasta él con DEREF."
+      },
+      "respuesta": "d",
+      "explicacion": "Una referencia apunta al OID del objeto; si el objeto se borra, la referencia queda colgante (dangling)."
+    },
+    {
+      "pregunta": "En Oracle, las colecciones que puede contener una columna de tipo objeto son:",
+      "opciones": {
+        "a": "LIST y DICTIONARY, como en OQL.",
+        "b": "VARRAY y tablas anidadas (NESTED TABLE).",
+        "c": "SET y BAG, como en el modelo ODMG.",
+        "d": "ARRAY y MAP, como en los lenguajes de programación."
+      },
+      "respuesta": "b",
+      "explicacion": "VARRAY tiene tamaño máximo y orden; una tabla anidada no tiene límite de tamaño."
+    },
+    {
+      "pregunta": "En el modelo ODMG, la diferencia entre objetos y literales es que:",
+      "opciones": {
+        "a": "Los literales son siempre persistentes y los objetos solo existen en la memoria principal.",
+        "b": "Los objetos tienen OID y los literales no, por lo que estos se identifican solo por su valor.",
+        "c": "Los literales tienen OID y los objetos no, por lo que estos se identifican solo por su valor.",
+        "d": "Los objetos solo pueden contener números y los literales solo pueden contener cadenas de texto."
+      },
+      "respuesta": "b",
+      "explicacion": "Un literal, como una fecha o una estructura, no tiene identidad propia ni existencia independiente."
+    },
+    {
+      "pregunta": "En una BDOO, los métodos de una clase:",
+      "opciones": {
+        "a": "Solo pueden ser de lectura y nunca pueden modificar el estado de los objetos.",
+        "b": "Se almacenan con la definición de la clase y encapsulan el comportamiento de los objetos.",
+        "c": "No se pueden almacenar, porque la base de datos solo guarda los atributos de los objetos.",
+        "d": "Se guardan como procedimientos almacenados independientes, sin relación con la clase."
+      },
+      "respuesta": "b",
+      "explicacion": "La encapsulación y la redefinición de métodos con enlace dinámico son reglas del manifiesto de las BDOO."
+    },
+    {
+      "pregunta": "La evolución del esquema en una BDOO resulta compleja porque:",
+      "opciones": {
+        "a": "Al cambiar una clase hay que adaptar los objetos ya almacenados y las clases que heredan de ella.",
+        "b": "Los OID dependen de los atributos y cambian todos al modificar la definición de la clase.",
+        "c": "Las clases no tienen atributos con tipo, por lo que no se puede saber qué objetos hay que cambiar.",
+        "d": "El esquema no puede modificarse nunca una vez creado y hay que crear otra base de datos."
+      },
+      "respuesta": "a",
+      "explicacion": "Algunos sistemas convierten los objetos de forma perezosa, al leerlos, o mantienen versiones de las clases."
+    },
+    {
+      "pregunta": "En las BDOO, el acceso navegacional consiste en:",
+      "opciones": {
+        "a": "Buscar los objetos mediante un índice de texto completo sobre todos sus atributos.",
+        "b": "Acceder a los objetos a través de un navegador web con una interfaz gráfica.",
+        "c": "Recorrer los objetos siguiendo sus referencias, desde un objeto a los relacionados.",
+        "d": "Consultar los objetos solo con lenguajes declarativos, como SQL, sin usar referencias."
+      },
+      "respuesta": "c",
+      "explicacion": "Las BDOO combinan el acceso navegacional con consultas declarativas mediante OQL."
+    },
+    {
+      "pregunta": "Un objeto compuesto (composite object) en una BDOO es:",
+      "opciones": {
+        "a": "Un objeto que se ha dividido en varios fragmentos repartidos entre distintos servidores de la red.",
+        "b": "Un objeto cuyos atributos son todos de tipos simples, como números y cadenas.",
+        "c": "Un objeto formado por otros objetos con los que mantiene una relación de parte-todo.",
+        "d": "Un objeto que hereda de varias clases a la vez mediante la herencia múltiple."
+      },
+      "respuesta": "c",
+      "explicacion": "Por ejemplo, un coche formado por motor, ruedas y carrocería; borrar el todo puede implicar borrar las partes."
+    },
+    {
+      "pregunta": "Las transacciones largas y la gestión de versiones de objetos son necesidades típicas de:",
+      "opciones": {
+        "a": "Los sistemas de cajeros automáticos, con operaciones muy cortas y muy frecuentes.",
+        "b": "Los sistemas de registro de eventos, que solo añaden datos al final de un fichero de texto.",
+        "c": "Las cachés de sesiones web, que guardan datos durante unos pocos minutos.",
+        "d": "Las aplicaciones de diseño, como CAD o ingeniería de software, con trabajo prolongado."
+      },
+      "respuesta": "d",
+      "explicacion": "Un diseño puede tardar días en completarse y necesitar varias versiones alternativas del mismo objeto."
+    },
+    {
+      "pregunta": "Frente a una BDOO, el uso de un ORM como Hibernate o JPA:",
+      "opciones": {
+        "a": "Sustituye la base de datos relacional por una base de objetos pura que no tiene ninguna tabla.",
+        "b": "Elimina por completo el desajuste de impedancia sin ningún coste de rendimiento.",
+        "c": "Obliga a escribir a mano todas las sentencias SQL de inserción y de consulta.",
+        "d": "Mantiene una base de datos relacional y traduce automáticamente entre objetos y tablas."
+      },
+      "respuesta": "d",
+      "explicacion": "Es hoy la solución dominante, aunque el desajuste de impedancia sigue existiendo por debajo."
+    },
+    {
+      "pregunta": "En ODL, la palabra clave key en la definición de una clase:",
+      "opciones": {
+        "a": "Declara el OID del objeto, que el usuario debe asignar manualmente al crear cada una de las instancias.",
+        "b": "Declara el atributo por el que se ordenan los objetos en las consultas OQL por defecto.",
+        "c": "Declara la clave de cifrado con la que se protegen los objetos almacenados en el disco.",
+        "d": "Declara uno o varios atributos cuyo valor debe ser único entre las instancias de la extensión."
+      },
+      "respuesta": "d",
+      "explicacion": "Las claves son opcionales en ODMG, porque la identidad de los objetos ya la garantiza el OID."
+    },
+    {
+      "pregunta": "La diferencia entre tipo y clase en muchos modelos de objetos es que:",
+      "opciones": {
+        "a": "La clase define solo la interfaz y el tipo, además, la implementación y todas las instancias creadas.",
+        "b": "El tipo solo existe en tiempo de ejecución y la clase solo existe en tiempo de compilación.",
+        "c": "Son sinónimos exactos y todos los modelos de objetos los usan de forma intercambiable.",
+        "d": "El tipo define la interfaz y el comportamiento; la clase, además, la implementación y las instancias."
+      },
+      "respuesta": "d",
+      "explicacion": "En ODMG, por ejemplo, las interfaces definen comportamiento y las clases añaden estado instanciable."
+    },
+    {
+      "pregunta": "En una BDOO, la herencia permite que:",
+      "opciones": {
+        "a": "Los usuarios hereden los permisos de acceso del administrador de la base de datos.",
+        "b": "Una subclase reutilice los atributos y métodos de su superclase y pueda redefinir estos.",
+        "c": "Un objeto herede el OID de otro objeto y se convierta en una copia idéntica de él.",
+        "d": "Las tablas de la base de datos hereden automáticamente las claves ajenas de otras tablas."
+      },
+      "respuesta": "b",
+      "explicacion": "Junto con el polimorfismo y el enlace dinámico, la herencia es una de las reglas del manifiesto de las BDOO."
+    }
+  ]
+}

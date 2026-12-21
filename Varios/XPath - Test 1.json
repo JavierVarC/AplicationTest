@@ -1,0 +1,335 @@
+{
+  "titulo": "XPath - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "La expresión XPath //libro selecciona:",
+      "opciones": {
+        "a": "Solo los elementos libro que son hijos directos del elemento raíz.",
+        "b": "Todos los elementos libro en cualquier nivel del documento.",
+        "c": "El primer elemento libro que aparece en el documento.",
+        "d": "Los atributos llamados libro de todos los elementos."
+      },
+      "respuesta": "b",
+      "explicacion": "// es la abreviatura de /descendant-or-self::node()/, por lo que busca a cualquier profundidad."
+    },
+    {
+      "pregunta": "La expresión /biblioteca/libro/@isbn selecciona:",
+      "opciones": {
+        "a": "Los libro de biblioteca que tienen un atributo isbn.",
+        "b": "Los atributos isbn de los elementos libro hijos de biblioteca.",
+        "c": "Los elementos isbn que son hijos de cada libro de la biblioteca.",
+        "d": "El texto de todos los atributos isbn del documento."
+      },
+      "respuesta": "b",
+      "explicacion": "@ es la abreviatura del eje attribute::. Para filtrar los libros que lo tienen se usaría libro[@isbn]."
+    },
+    {
+      "pregunta": "En XPath, la posición del primer nodo en un predicado como libro[1] es:",
+      "opciones": {
+        "a": "Cualquiera, porque el orden no está definido.",
+        "b": "La del último nodo, porque se cuenta al revés.",
+        "c": "0, porque las posiciones empiezan a contar en 0.",
+        "d": "1, porque las posiciones empiezan a contar en 1."
+      },
+      "respuesta": "d",
+      "explicacion": "Las posiciones se cuentan en el orden del documento (o el inverso en los ejes inversos), empezando en 1."
+    },
+    {
+      "pregunta": "La diferencia entre //libro[1] y (//libro)[1] es que:",
+      "opciones": {
+        "a": "Son equivalentes y devuelven siempre el primer libro del documento en orden.",
+        "b": "//libro[1] da el primer libro de cada padre; (//libro)[1], solo el primero del documento.",
+        "c": "(//libro)[1] da el primer libro de cada padre; //libro[1], solo el primero del documento.",
+        "d": "//libro[1] es una sintaxis errónea y solo es válida la forma con paréntesis."
+      },
+      "respuesta": "b",
+      "explicacion": "El predicado de //libro[1] se aplica al paso child::libro de cada padre; con paréntesis se aplica al conjunto completo."
+    },
+    {
+      "pregunta": "¿Qué expresión devuelve los títulos de los libros con precio mayor que 30?",
+      "opciones": {
+        "a": "//libro[precio > 30]/titulo",
+        "b": "//titulo[libro/precio > 30]",
+        "c": "//libro/titulo[precio > 30]",
+        "d": "//libro[@precio > 30]/@titulo"
+      },
+      "respuesta": "a",
+      "explicacion": "El predicado filtra los libro cuyo hijo precio supera 30 y después se seleccionan sus hijos titulo."
+    },
+    {
+      "pregunta": "La función que devuelve el número de nodos de un conjunto es:",
+      "opciones": {
+        "a": "size(//libro)",
+        "b": "length(//libro)",
+        "c": "sum(//libro)",
+        "d": "count(//libro)"
+      },
+      "respuesta": "d",
+      "explicacion": "sum() suma los valores numéricos de los nodos; string-length() mide cadenas."
+    },
+    {
+      "pregunta": "Para seleccionar el último libro de cada padre se usa:",
+      "opciones": {
+        "a": "libro[last()]",
+        "b": "libro[end()]",
+        "c": "libro[count()]",
+        "d": "libro[-1]"
+      },
+      "respuesta": "a",
+      "explicacion": "last() devuelve el tamaño del contexto; XPath no admite índices negativos."
+    },
+    {
+      "pregunta": "El eje following-sibling:: selecciona:",
+      "opciones": {
+        "a": "Todos los nodos que aparecen después en el documento XML.",
+        "b": "Los hijos del nodo de contexto en orden inverso.",
+        "c": "Los hermanos que aparecen después del nodo de contexto.",
+        "d": "Los ancestros del nodo hasta llegar a la raíz."
+      },
+      "respuesta": "c",
+      "explicacion": "following:: incluye todos los nodos posteriores que no son descendientes; preceding-sibling:: da los hermanos anteriores."
+    },
+    {
+      "pregunta": "Si en un paso no se indica eje, como en libro/titulo, el eje que se aplica es:",
+      "opciones": {
+        "a": "self::",
+        "b": "attribute::",
+        "c": "child::",
+        "d": "descendant::"
+      },
+      "respuesta": "c",
+      "explicacion": "libro/titulo equivale a child::libro/child::titulo."
+    },
+    {
+      "pregunta": "La expresión //libro[contains(titulo, 'XML')] selecciona:",
+      "opciones": {
+        "a": "Los libros con un atributo contains igual a XML.",
+        "b": "Los libros cuyo título es exactamente XML.",
+        "c": "Los títulos que contienen la palabra XML.",
+        "d": "Los libros cuyo título contiene la cadena XML."
+      },
+      "respuesta": "d",
+      "explicacion": "contains(a, b) devuelve verdadero si la cadena a contiene b; starts-with comprueba solo el inicio."
+    },
+    {
+      "pregunta": "El nodo de prueba text() selecciona:",
+      "opciones": {
+        "a": "Los comentarios incluidos en el elemento.",
+        "b": "El nombre del elemento como cadena.",
+        "c": "El valor de cadena de todos sus atributos juntos.",
+        "d": "Los nodos de texto hijos del nodo de contexto."
+      },
+      "respuesta": "d",
+      "explicacion": "Para el nombre se usa name() o local-name(); comment() selecciona comentarios."
+    },
+    {
+      "pregunta": "La expresión //*[@id] selecciona:",
+      "opciones": {
+        "a": "El elemento cuyo nombre es id.",
+        "b": "Todos los nodos del documento salvo los atributos id.",
+        "c": "Todos los elementos que tienen un atributo id.",
+        "d": "Todos los atributos id de los elementos."
+      },
+      "respuesta": "c",
+      "explicacion": "* selecciona elementos de cualquier nombre y el predicado [@id] comprueba que exista el atributo."
+    },
+    {
+      "pregunta": "El operador | en XPath sirve para:",
+      "opciones": {
+        "a": "Separar los argumentos de una llamada a una función.",
+        "b": "Elegir el primer conjunto de nodos que no esté vacío.",
+        "c": "Calcular el o lógico entre dos expresiones booleanas.",
+        "d": "Unir dos conjuntos de nodos, como //titulo | //autor."
+      },
+      "respuesta": "d",
+      "explicacion": "El o lógico se escribe con la palabra or; | une conjuntos de nodos sin duplicados, en orden del documento."
+    },
+    {
+      "pregunta": "En XPath 1.0, la comparación //precio = 10, cuando hay varios precios, es verdadera si:",
+      "opciones": {
+        "a": "El primer nodo precio en el orden del documento vale 10.",
+        "b": "Al menos uno de los nodos precio tiene el valor 10.",
+        "c": "Todos los nodos precio tienen el valor 10.",
+        "d": "La suma de todos los precios es igual a 10."
+      },
+      "respuesta": "b",
+      "explicacion": "Las comparaciones con conjuntos de nodos son existenciales: basta con que un nodo cumpla la condición."
+    },
+    {
+      "pregunta": "En XPath 1.0 la división se escribe con el operador:",
+      "opciones": {
+        "a": "idiv",
+        "b": "/",
+        "c": "÷",
+        "d": "div"
+      },
+      "respuesta": "d",
+      "explicacion": "/ se reserva para separar pasos de ruta; el resto de la división entera es mod."
+    },
+    {
+      "pregunta": "El valor de substring(\"XPath\", 2, 3) es:",
+      "opciones": {
+        "a": "\"Pat\"",
+        "b": "\"Xpa\"",
+        "c": "\"PA\"",
+        "d": "\"Path\""
+      },
+      "respuesta": "a",
+      "explicacion": "En XPath las posiciones de las cadenas empiezan en 1: desde el carácter 2, toma 3 caracteres."
+    },
+    {
+      "pregunta": "La función normalize-space():",
+      "opciones": {
+        "a": "Convierte la cadena a minúsculas y quita los acentos de todas las vocales.",
+        "b": "Sustituye los espacios de la cadena por guiones bajos para usarla de nombre.",
+        "c": "Elimina los espacios iniciales y finales y reduce los intermedios a uno solo.",
+        "d": "Elimina todos los espacios en blanco de la cadena, incluidos los intermedios."
+      },
+      "respuesta": "c",
+      "explicacion": "Trata como espacio en blanco el espacio, el tabulador y los saltos de línea."
+    },
+    {
+      "pregunta": "Dado <a><b x=\"1\"/><b x=\"2\"><c/></b></a>, ¿qué devuelve count(//b[@x > 1]/c)?",
+      "opciones": {
+        "a": "0",
+        "b": "1",
+        "c": "2",
+        "d": "3"
+      },
+      "respuesta": "b",
+      "explicacion": "Solo el segundo b tiene x mayor que 1, y tiene un único hijo c."
+    },
+    {
+      "pregunta": "El eje ancestor-or-self:: selecciona:",
+      "opciones": {
+        "a": "Solo el padre directo del nodo de contexto.",
+        "b": "El nodo de contexto y todos sus ancestros hasta la raíz.",
+        "c": "Los hermanos anteriores y el propio nodo.",
+        "d": "El nodo de contexto y todos sus descendientes directos e indirectos."
+      },
+      "respuesta": "b",
+      "explicacion": "ancestor:: excluye el propio nodo; parent:: (abreviado ..) devuelve solo el padre."
+    },
+    {
+      "pregunta": "En XPath 1.0, el modelo de datos distingue siete tipos de nodo:",
+      "opciones": {
+        "a": "Raíz, elemento, atributo, texto, espacio de nombres, instrucción de procesamiento y comentario.",
+        "b": "Documento, elemento, atributo, entidad, sección CDATA, notación y declaración de tipo de documento.",
+        "c": "Elemento, atributo, texto, número, cadena, booleano y conjunto de nodos del documento.",
+        "d": "Raíz, rama, hoja, atributo, valor, comentario y referencia a otro documento externo."
+      },
+      "respuesta": "a",
+      "explicacion": "Número, cadena, booleano y conjunto de nodos son los cuatro tipos de datos de las expresiones, no tipos de nodo."
+    },
+    {
+      "pregunta": "La función position() devuelve:",
+      "opciones": {
+        "a": "El número total de nodos del conjunto de contexto que se está evaluando.",
+        "b": "El número de línea del nodo dentro del fichero XML que se está analizando ahora.",
+        "c": "La posición del nodo de contexto dentro del conjunto que se está evaluando.",
+        "d": "La profundidad del nodo de contexto en el árbol, contando desde la raíz."
+      },
+      "respuesta": "c",
+      "explicacion": "El número total del conjunto lo da last(); libro[2] equivale a libro[position() = 2]."
+    },
+    {
+      "pregunta": "La función translate(\"hola\", \"ao\", \"AO\") devuelve:",
+      "opciones": {
+        "a": "\"AOhola\"",
+        "b": "\"hAlO\"",
+        "c": "\"hOlAAO\"",
+        "d": "\"hOlA\""
+      },
+      "respuesta": "d",
+      "explicacion": "translate sustituye carácter a carácter: cada a por A y cada o por O."
+    },
+    {
+      "pregunta": "En XPath 2.0, la diferencia entre eq y = es que:",
+      "opciones": {
+        "a": "Son sinónimos y eq se conserva solo por compatibilidad con XPath 1.0.",
+        "b": "eq compara la identidad de dos nodos y = compara solo sus nombres de elemento.",
+        "c": "eq compara valores atómicos individuales y = es una comparación general existencial.",
+        "d": "= compara valores atómicos individuales y eq es una comparación general existencial."
+      },
+      "respuesta": "c",
+      "explicacion": "eq da error si algún operando es una secuencia de más de un elemento; para la identidad de nodos se usa is."
+    },
+    {
+      "pregunta": "Una novedad de XPath 2.0 respecto a 1.0 es:",
+      "opciones": {
+        "a": "La posibilidad de usar predicados entre corchetes en cada paso.",
+        "b": "El modelo basado en secuencias y los tipos de XML Schema.",
+        "c": "Las funciones count(), sum() y contains().",
+        "d": "El eje descendant-or-self y su abreviatura //."
+      },
+      "respuesta": "b",
+      "explicacion": "XPath 2.0 añadió también expresiones for, if y cuantificadas; XPath 3.1 incorporó mapas y arrays."
+    },
+    {
+      "pregunta": "XPath se utiliza, entre otros, en:",
+      "opciones": {
+        "a": "XSLT, XQuery y las restricciones de identidad de XML Schema.",
+        "b": "HTTP, SMTP y las cabeceras de seguridad del protocolo TLS.",
+        "c": "CSS, HTML y los metadatos de los documentos ofimáticos.",
+        "d": "SQL, PL/SQL y las vistas materializadas de las bases de datos."
+      },
+      "respuesta": "a",
+      "explicacion": "xs:selector y xs:field de XSD usan un subconjunto de XPath."
+    },
+    {
+      "pregunta": "La expresión //libro[not(@prestado)] selecciona:",
+      "opciones": {
+        "a": "Los libros que no tienen el atributo prestado.",
+        "b": "Los atributos prestado con valor false.",
+        "c": "Todos los libros salvo el primero.",
+        "d": "Los libros que tienen el atributo prestado vacío."
+      },
+      "respuesta": "a",
+      "explicacion": "not() invierte el valor booleano; @prestado es verdadero si el atributo existe."
+    },
+    {
+      "pregunta": "¿Qué selecciona la expresión ../precio?",
+      "opciones": {
+        "a": "Los elementos precio hijos del padre del nodo de contexto.",
+        "b": "El elemento precio que es padre del nodo de contexto.",
+        "c": "Los elementos precio de todo el nivel superior del árbol XML.",
+        "d": "El atributo precio del nodo de contexto y de su padre."
+      },
+      "respuesta": "a",
+      "explicacion": ".. es la abreviatura de parent::node(); después se baja a sus hijos precio."
+    },
+    {
+      "pregunta": "La expresión sum(//linea/importe) devuelve:",
+      "opciones": {
+        "a": "El número de nodos importe que existen dentro de todos los elementos linea.",
+        "b": "La suma de los valores numéricos de todos los nodos importe de las líneas.",
+        "c": "La concatenación como cadena de todos los importes de las líneas.",
+        "d": "El importe de la primera línea, convertido en un número decimal."
+      },
+      "respuesta": "b",
+      "explicacion": "Si algún valor no es numérico, el resultado de sum() es NaN."
+    },
+    {
+      "pregunta": "La diferencia entre //titulo y /descendant::titulo es que:",
+      "opciones": {
+        "a": "Ambas seleccionan los mismos elementos titulo de todo el documento.",
+        "b": "/descendant::titulo incluye además los atributos llamados titulo.",
+        "c": "//titulo solo selecciona los títulos del primer nivel del documento.",
+        "d": "//titulo devuelve los nodos en orden inverso al del documento."
+      },
+      "respuesta": "a",
+      "explicacion": "Las dos expresiones devuelven el mismo conjunto, aunque // se expande internamente como descendant-or-self::node()/child::."
+    },
+    {
+      "pregunta": "La expresión //capitulo[@num = 2]/preceding-sibling::capitulo selecciona:",
+      "opciones": {
+        "a": "Los capítulos hermanos situados después del capítulo con num igual a 2.",
+        "b": "Todos los capítulos del documento, salvo el que tiene num igual a 2.",
+        "c": "Los capítulos hermanos situados antes del capítulo con num igual a 2.",
+        "d": "El capítulo padre del capítulo cuyo atributo num tiene el valor 2."
+      },
+      "respuesta": "c",
+      "explicacion": "preceding-sibling:: es un eje inverso que devuelve los hermanos anteriores al nodo de contexto."
+    }
+  ]
+}

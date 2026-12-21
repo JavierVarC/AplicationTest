@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 2 BIII - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "Cada modelo de CPU:",
+      "opciones": {
+        "a": "Solo ejecuta programas interpretados.",
+        "b": "Entiende directamente cualquier lenguaje de alto nivel sin necesidad de traducción.",
+        "c": "Comparte el mismo lenguaje máquina con todas las demás CPU del mismo fabricante.",
+        "d": "Tiene su propio lenguaje máquina y solo ejecuta programas escritos en él."
+      },
+      "respuesta": "d",
+      "explicacion": "Por eso hay que traducir los programas mediante compilación o interpretación."
+    },
+    {
+      "pregunta": "Los lenguajes de bajo nivel se caracterizan por:",
+      "opciones": {
+        "a": "Tener una sintaxis más cercana al lenguaje máquina que al humano.",
+        "b": "Parecerse al lenguaje natural para facilitar su aprendizaje.",
+        "c": "Ser siempre interpretados por una máquina virtual intermedia.",
+        "d": "No poder acceder al hardware."
+      },
+      "respuesta": "a",
+      "explicacion": "Casi todos los programas se escriben en lenguajes de alto nivel."
+    },
+    {
+      "pregunta": "Un inconveniente de los lenguajes compilados es que:",
+      "opciones": {
+        "a": "Hay que recompilar con cada cambio, y compilar puede ser lento en programas grandes.",
+        "b": "Exigen distribuir el código fuente junto con el ejecutable para cada plataforma.",
+        "c": "No permiten optimización.",
+        "d": "Son más lentos en ejecución que los interpretados, porque traducen cada línea."
+      },
+      "respuesta": "a",
+      "explicacion": "Su ventaja principal es la velocidad de ejecución."
+    },
+    {
+      "pregunta": "El intérprete V8 de Chrome ejecuta el lenguaje:",
+      "opciones": {
+        "a": "PHP 8.",
+        "b": "Ruby on Rails.",
+        "c": "JavaScript.",
+        "d": "Python 3."
+      },
+      "respuesta": "c",
+      "explicacion": "CPython: Python; Zend Engine: PHP; MRI: Ruby."
+    },
+    {
+      "pregunta": "El paradigma estructurado es un subconjunto del imperativo que:",
+      "opciones": {
+        "a": "Elimina las variables y se basa solo en funciones matemáticas puras.",
+        "b": "Añade estructuras de control bien definidas para evitar el goto.",
+        "c": "Se basa en objetos con atributos y métodos y en la herencia entre clases.",
+        "d": "Se basa en reglas lógicas."
+      },
+      "respuesta": "b",
+      "explicacion": "Divide los programas en bloques y funciones."
+    },
+    {
+      "pregunta": "El paradigma declarativo se caracteriza por:",
+      "opciones": {
+        "a": "Centrarse en qué se quiere obtener, no en cómo obtenerlo.",
+        "b": "Detallar paso a paso las instrucciones que modifican el estado.",
+        "c": "Ejecutar varios procesos simultáneamente.",
+        "d": "Reaccionar a eventos de la interfaz."
+      },
+      "respuesta": "a",
+      "explicacion": "Ejemplos: SQL, HTML (marcado), Prolog."
+    },
+    {
+      "pregunta": "Erlang y Go son lenguajes muy asociados al paradigma:",
+      "opciones": {
+        "a": "Declarativo de marcado.",
+        "b": "Concurrente o paralelo.",
+        "c": "Lógico.",
+        "d": "Funcional puro sin estado."
+      },
+      "respuesta": "b",
+      "explicacion": "Ejecutan múltiples procesos simultáneamente con hilos y sincronización."
+    },
+    {
+      "pregunta": "Python se considera un lenguaje multiparadigma porque:",
+      "opciones": {
+        "a": "Es compilado e interpretado a la vez, mediante bytecode y una máquina virtual.",
+        "b": "Admite los paradigmas imperativo, estructurado, funcional y orientado a objetos.",
+        "c": "Puede ejecutarse en cualquier sistema operativo sin necesidad de modificar el código.",
+        "d": "Solo admite el paradigma lógico."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo mismo ocurre con JavaScript o Scala."
+    },
+    {
+      "pregunta": "Un tipo de dato carácter, según el temario:",
+      "opciones": {
+        "a": "Solo puede almacenar dígitos del 0 al 9, codificados en BCD, y se usa para realizar operaciones aritméticas decimales.",
+        "b": "Contiene la dirección de memoria de otra variable que almacena una cadena de caracteres terminada en nulo.",
+        "c": "Toma únicamente los valores cierto o falso.",
+        "d": "Representa un carácter de un conjunto definido, asociado a un entero sin signo según un código como ASCII o EBCDIC."
+      },
+      "respuesta": "d",
+      "explicacion": "Por ejemplo, 'A' es 65 en ASCII."
+    },
+    {
+      "pregunta": "El tipo de dato lógico o booleano:",
+      "opciones": {
+        "a": "Representa una cadena de caracteres de longitud fija.",
+        "b": "Puede tomar cualquier valor entero positivo o negativo.",
+        "c": "Es un tipo estructurado.",
+        "d": "Solo puede tomar dos valores: cierto o falso."
+      },
+      "respuesta": "d",
+      "explicacion": "Se representa también con 1 o 0."
+    },
+    {
+      "pregunta": "Una tabla (array) es una estructura de datos:",
+      "opciones": {
+        "a": "No lineal, como un árbol.",
+        "b": "Estática, cuyo tamaño se fija en compilación y no cambia en ejecución.",
+        "c": "Dinámica, que cambia de tamaño durante la ejecución según los datos.",
+        "d": "Externa, que reside en disco y se carga en memoria por bloques."
+      },
+      "respuesta": "b",
+      "explicacion": "Las listas, pilas, colas y árboles son dinámicas."
+    },
+    {
+      "pregunta": "Un fichero o una base de datos son, según su ubicación, datos estructurados:",
+      "opciones": {
+        "a": "Internos, porque residen en memoria principal.",
+        "b": "Derivados.",
+        "c": "Externos, porque residen en un soporte externo.",
+        "d": "Estáticos lineales."
+      },
+      "respuesta": "c",
+      "explicacion": "Las tablas y listas en memoria son internas."
+    },
+    {
+      "pregunta": "El resultado de 17 div 5 (división entera) es:",
+      "opciones": {
+        "a": "3.",
+        "b": "4.",
+        "c": "2.",
+        "d": "3,4."
+      },
+      "respuesta": "a",
+      "explicacion": "17 = 3 · 5 + 2: el cociente entero es 3."
+    },
+    {
+      "pregunta": "El resultado de evaluar (8 − 2) / 3 * 2 es:",
+      "opciones": {
+        "a": "0,5.",
+        "b": "12.",
+        "c": "4.",
+        "d": "1."
+      },
+      "respuesta": "c",
+      "explicacion": "Paréntesis primero: 6. Producto y división tienen la misma prioridad y se evalúan de izquierda a derecha: 6 / 3 = 2; 2 · 2 = 4."
+    },
+    {
+      "pregunta": "El resultado de evaluar 2 + 3 * 2 ^ 2 es:",
+      "opciones": {
+        "a": "38.",
+        "b": "26.",
+        "c": "100.",
+        "d": "14."
+      },
+      "respuesta": "d",
+      "explicacion": "Potencia: 2² = 4; producto: 3 · 4 = 12; suma: 2 + 12 = 14."
+    },
+    {
+      "pregunta": "El operador relacional «distinto de» se representa en distintos lenguajes como:",
+      "opciones": {
+        "a": "% o mod.",
+        "b": "== o =.",
+        "c": "&& o AND.",
+        "d": "!= o <>."
+      },
+      "respuesta": "d",
+      "explicacion": "== es igualdad; && es conjunción; % es módulo."
+    },
+    {
+      "pregunta": "En C, la instrucción scanf(\"%d\", &x) necesita el operador & porque:",
+      "opciones": {
+        "a": "Muestra el valor de la variable x por pantalla con formato entero.",
+        "b": "Convierte la variable x en un puntero global accesible desde todo el programa.",
+        "c": "Debe conocer la dirección de memoria donde guardar el dato leído.",
+        "d": "Indica que x es una constante."
+      },
+      "respuesta": "c",
+      "explicacion": "printf recibe el valor (x), no la dirección."
+    },
+    {
+      "pregunta": "Un bucle for se utiliza cuando:",
+      "opciones": {
+        "a": "El número de iteraciones se conoce de antemano.",
+        "b": "Puede no ejecutarse nunca y no se conoce el número de iteraciones.",
+        "c": "Se quiere un salto incondicional.",
+        "d": "La condición debe evaluarse después del cuerpo."
+      },
+      "respuesta": "a",
+      "explicacion": "for (valor_inicial; condición_final; incremento)."
+    },
+    {
+      "pregunta": "En el código «i = 0; while (i < 3) { i = i + 1; }», el cuerpo del bucle se ejecuta:",
+      "opciones": {
+        "a": "3 veces.",
+        "b": "Infinitas veces.",
+        "c": "2 veces.",
+        "d": "4 veces."
+      },
+      "respuesta": "a",
+      "explicacion": "Con i = 0, 1 y 2 la condición es cierta; al llegar a 3 termina."
+    },
+    {
+      "pregunta": "La recursividad consiste en:",
+      "opciones": {
+        "a": "Repetir un bloque con un bucle for.",
+        "b": "Saltar a una etiqueta con GOTO.",
+        "c": "Llamar a un subprograma de una librería externa.",
+        "d": "Permitir que un subprograma se llame a sí mismo."
+      },
+      "respuesta": "d",
+      "explicacion": "Puede sustituir a las iteraciones en ciertos problemas."
+    },
+    {
+      "pregunta": "La recursividad es especialmente adecuada en problemas:",
+      "opciones": {
+        "a": "Que solo usan variables globales y ninguna local.",
+        "b": "Con una clara definición recursiva, como el factorial.",
+        "c": "Que requieren la máxima eficiencia en memoria.",
+        "d": "Sin caso base, que se repiten de forma indefinida."
+      },
+      "respuesta": "b",
+      "explicacion": "Produce programas más simples y elegantes."
+    },
+    {
+      "pregunta": "En el diseño top-down, la división en módulos termina cuando:",
+      "opciones": {
+        "a": "No quedan variables locales.",
+        "b": "El programa tiene exactamente diez módulos.",
+        "c": "Se han escrito todos los comentarios.",
+        "d": "Cada módulo define una tarea específica."
+      },
+      "respuesta": "d",
+      "explicacion": "Los módulos pueden estar ya creados y guardados en librerías."
+    },
+    {
+      "pregunta": "El parámetro que aparece en la definición de un subprograma se denomina:",
+      "opciones": {
+        "a": "Parámetro real o argumento.",
+        "b": "Parámetro formal.",
+        "c": "Parámetro global.",
+        "d": "Parámetro constante."
+      },
+      "respuesta": "b",
+      "explicacion": "El real es el valor que se pasa en la llamada."
+    },
+    {
+      "pregunta": "En la estructura de programa ampliada del temario, la función main es:",
+      "opciones": {
+        "a": "La declaración de variables globales.",
+        "b": "Un comentario de cabecera con el autor, la fecha y la versión del programa.",
+        "c": "La lógica principal, que coordina las llamadas y suele ser el punto de entrada.",
+        "d": "La importación de bibliotecas y la declaración de todas las variables globales."
+      },
+      "respuesta": "c",
+      "explicacion": "Las 7 partes: importación, variables, funciones, control, E/S, main y comentarios."
+    },
+    {
+      "pregunta": "En SQL y Haskell, los comentarios de una línea se escriben con:",
+      "opciones": {
+        "a": "=begin.",
+        "b": "--.",
+        "c": "#.",
+        "d": "//."
+      },
+      "respuesta": "b",
+      "explicacion": "=begin … =end es el comentario multilínea de Ruby."
+    },
+    {
+      "pregunta": "Un interruptor (flag o switch) es una variable que:",
+      "opciones": {
+        "a": "Solo toma uno de dos valores y cambia cada vez que el flujo pasa por un punto.",
+        "b": "Acumula valores variables según una función matemática definida por el usuario.",
+        "c": "Se incrementa en una cantidad constante cada vez que se ejecuta una iteración.",
+        "d": "Almacena direcciones de memoria."
+      },
+      "respuesta": "a",
+      "explicacion": "Permite tomar decisiones en el programa."
+    },
+    {
+      "pregunta": "Según el temario, el objetivo de la fase de pruebas es:",
+      "opciones": {
+        "a": "Encontrar la mayor cantidad posible de errores.",
+        "b": "Demostrar que el programa no tiene ningún error.",
+        "c": "Medir la productividad de los programadores del equipo.",
+        "d": "Documentar el código."
+      },
+      "respuesta": "a",
+      "explicacion": "Probar un programa es utilizarlo en busca de fallos."
+    },
+    {
+      "pregunta": "Con un único caso de prueba se ejecutan todas las sentencias de un módulo, pero no se prueba la rama «falso» de un if. Se ha conseguido:",
+      "opciones": {
+        "a": "El 100 % de cobertura de ramas, aunque no la de condiciones.",
+        "b": "La cobertura de especificación completa y la de todas las ramas.",
+        "c": "El 100 % de cobertura de segmentos, pero no la de ramas.",
+        "d": "La cobertura de bucles."
+      },
+      "respuesta": "c",
+      "explicacion": "Para la cobertura de ramas hace falta otro caso que recorra la salida «falso»."
+    },
+    {
+      "pregunta": "La técnica de caja negra que divide un rango amplio de valores en un conjunto reducido de clases para probar un caso de cada una se denomina:",
+      "opciones": {
+        "a": "Prueba de aguante.",
+        "b": "Cobertura de segmentos.",
+        "c": "Clases de equivalencia.",
+        "d": "Cobertura de bucles."
+      },
+      "respuesta": "c",
+      "explicacion": "Ejemplo: para una edad válida entre 18 y 65, con 3 pruebas se cubre todo el rango."
+    },
+    {
+      "pregunta": "En la integración ascendente (bottom-up):",
+      "opciones": {
+        "a": "Se empieza por los módulos más generales, lo que exige escribir módulos ficticios.",
+        "b": "Se empieza por los módulos de base, lo que evita escribir módulos ficticios.",
+        "c": "Solo intervienen los usuarios finales.",
+        "d": "Se prueba el sistema completo desde el primer día, sin probar módulos aislados."
+      },
+      "respuesta": "b",
+      "explicacion": "La descendente empieza por los módulos generales y piensa en la funcionalidad global."
+    }
+  ]
+}

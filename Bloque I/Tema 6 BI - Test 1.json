@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 6 BI - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "La agenda España Digital 2026, presentada el 8 de julio de 2022, se estructura en:",
+      "opciones": {
+        "a": "Diez ejes estratégicos sin ejes transversales.",
+        "b": "Tres ejes, diecisiete medidas y dos ejes transversales.",
+        "c": "Tres dimensiones, diez ejes estratégicos y dos ejes transversales.",
+        "d": "Cuatro dimensiones, doce ejes estratégicos y un eje transversal."
+      },
+      "respuesta": "c",
+      "explicacion": "España Digital 2026: infraestructuras y tecnología, economía y personas; 10 ejes + PERTE y RETECH; unas 50 medidas. Los 3 ejes y 17 medidas son del Plan de Digitalización de las AAPP."
+    },
+    {
+      "pregunta": "Los dos ejes transversales que añade España Digital 2026 son:",
+      "opciones": {
+        "a": "Los PERTE y las RETECH.",
+        "b": "La ciberseguridad y la inteligencia artificial.",
+        "c": "El 5G y la conectividad digital.",
+        "d": "La Carta de Derechos Digitales y las competencias digitales."
+      },
+      "respuesta": "a",
+      "explicacion": "PERTE: Proyectos Estratégicos para la Recuperación y Transformación Económica; RETECH: Redes Territoriales de Especialización Tecnológica."
+    },
+    {
+      "pregunta": "En la agenda España Digital 2026, el eje «Derechos digitales», cuyo hito es la Carta de Derechos Digitales de julio de 2021, pertenece a la dimensión de:",
+      "opciones": {
+        "a": "Ejes transversales.",
+        "b": "Personas.",
+        "c": "Economía.",
+        "d": "Infraestructuras y tecnología."
+      },
+      "respuesta": "b",
+      "explicacion": "Personas: competencias digitales (eje 9) y derechos digitales (eje 10)."
+    },
+    {
+      "pregunta": "El Plan de Digitalización de las Administraciones Públicas 2021-2025 se estructura en:",
+      "opciones": {
+        "a": "Tres ejes y diecisiete medidas.",
+        "b": "Tres ejes y doce medidas.",
+        "c": "Cuatro ejes y doce medidas.",
+        "d": "Diez ejes y cincuenta medidas."
+      },
+      "respuesta": "a",
+      "explicacion": "Eje 1 (AGE, 9 medidas), eje 2 (proyectos de alto impacto, 6) y eje 3 (territorial, 2)."
+    },
+    {
+      "pregunta": "¿En qué eje del Plan de Digitalización de las AAPP 2021-2025 se encuadran la App Factory, el GobTechLab y el Centro de Operaciones de Ciberseguridad?",
+      "opciones": {
+        "a": "En el eje 3, Transformación digital de las CC. AA. y Entidades Locales.",
+        "b": "En el eje transversal de los PERTE.",
+        "c": "En el eje 2, Proyectos de alto impacto en la digitalización del sector público.",
+        "d": "En el eje 1, Transformación digital de la Administración General del Estado."
+      },
+      "respuesta": "d",
+      "explicacion": "El eje 1 agrupa 9 medidas de la AGE; el eje 2 los proyectos tractores (sanidad, justicia, empleo…)."
+    },
+    {
+      "pregunta": "Según la LSSI, un servicio de la sociedad de la información es:",
+      "opciones": {
+        "a": "Todo servicio gratuito prestado a través de Internet.",
+        "b": "Todo servicio prestado normalmente a título oneroso, a distancia, por vía electrónica y a petición individual del destinatario, incluso sin remuneración si es actividad económica.",
+        "c": "Todo servicio público prestado por las Administraciones a través de su sede electrónica, a distancia y a petición individual del ciudadano, sea o no remunerado.",
+        "d": "Todo servicio de telecomunicaciones prestado por un operador inscrito en el registro de la CNMC, a distancia y por vía electrónica, con independencia de su remuneración."
+      },
+      "respuesta": "b",
+      "explicacion": "Ley 34/2002, anexo de definiciones."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es un servicio de la sociedad de la información según la LSSI?",
+      "opciones": {
+        "a": "El envío de comunicaciones comerciales.",
+        "b": "Los servicios de radiodifusión televisiva.",
+        "c": "Los servicios de alojamiento de datos (hosting).",
+        "d": "La organización y gestión de subastas por medios electrónicos."
+      },
+      "respuesta": "b",
+      "explicacion": "No lo son: telefonía vocal, fax o télex; correo electrónico para fines ajenos a la actividad económica; radiodifusión televisiva y sonora; teletexto."
+    },
+    {
+      "pregunta": "Según la LSSI, la prestación de servicios de la sociedad de la información:",
+      "opciones": {
+        "a": "Requiere autorización previa del Ministerio para la Transformación Digital.",
+        "b": "No está sujeta a autorización previa.",
+        "c": "Requiere inscripción previa en el Registro de prestadores de Red.es.",
+        "d": "Requiere autorización previa solo para los prestadores establecidos fuera de la UE."
+      },
+      "respuesta": "b",
+      "explicacion": "Es lo más preguntado de la LSSI. Los prestadores de la UE o el EEE actúan en régimen de libre prestación de servicios."
+    },
+    {
+      "pregunta": "Las infracciones muy graves de la LSSI se sancionan con multa de:",
+      "opciones": {
+        "a": "150.001 a 600.000 euros.",
+        "b": "150.001 a 300.000 euros.",
+        "c": "50.001 a 150.000 euros.",
+        "d": "30.001 a 150.000 euros."
+      },
+      "respuesta": "a",
+      "explicacion": "LSSI: muy graves 150.001-600.000 €, graves 30.001-150.000 €, leves hasta 30.000 €. En la Ley 6/2020, las muy graves llegan solo a 300.000 €."
+    },
+    {
+      "pregunta": "La autoridad de asignación y gestora del registro de nombres de dominio bajo el código de país «.es» es:",
+      "opciones": {
+        "a": "La Comisión Nacional de los Mercados y la Competencia.",
+        "b": "El Instituto Nacional de Ciberseguridad (INCIBE).",
+        "c": "La Secretaría de Estado de Digitalización e Inteligencia Artificial.",
+        "d": "La entidad pública empresarial Red.es."
+      },
+      "respuesta": "d",
+      "explicacion": "Red.es gestiona el registro «.es»."
+    },
+    {
+      "pregunta": "La Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza:",
+      "opciones": {
+        "a": "Sustituye al Reglamento eIDAS en el ordenamiento español y regula el DNI electrónico.",
+        "b": "Regula exclusivamente el DNI electrónico.",
+        "c": "Transpone la Directiva 1999/93/CE sobre firma electrónica y modifica parcialmente la Ley 59/2003.",
+        "d": "Complementa el Reglamento eIDAS (UE) 910/2014 y deroga la Ley 59/2003, de firma electrónica."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 1 Ley 6/2020. La Directiva 1999/93/CE la derogó el propio Reglamento eIDAS."
+    },
+    {
+      "pregunta": "Según el artículo 4 de la Ley 6/2020, el período de vigencia de los certificados cualificados:",
+      "opciones": {
+        "a": "Será indefinido mientras no se revoquen.",
+        "b": "No será superior a dos años.",
+        "c": "No será superior a cinco años.",
+        "d": "No será superior a cuatro años."
+      },
+      "respuesta": "c",
+      "explicacion": "Ley 6/2020: máximo 5 años. Los certificados del DNIe valen 2 años (RD 255/2025)."
+    },
+    {
+      "pregunta": "Según el artículo 9.3 de la Ley 6/2020, los prestadores cualificados de servicios de confianza deben conservar la información relativa a los servicios prestados durante:",
+      "opciones": {
+        "a": "Quince años desde la extinción del certificado o el fin del servicio.",
+        "b": "Diez años desde la extinción del certificado o la finalización del servicio.",
+        "c": "Veinte años desde la finalización del servicio.",
+        "d": "Cinco años desde la expedición del certificado o la prestación del servicio."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 9.3.a Ley 6/2020."
+    },
+    {
+      "pregunta": "Según la Ley 6/2020, los prestadores cualificados deben constituir un seguro de responsabilidad civil por importe mínimo de:",
+      "opciones": {
+        "a": "1.000.000 euros, más 250.000 euros por cada servicio adicional, incluidos los del sector público.",
+        "b": "3.000.000 euros, sin excepciones, tanto para los prestadores públicos como para los privados.",
+        "c": "1.500.000 euros, más 500.000 por cada tipo de servicio cualificado adicional, salvo el sector público.",
+        "d": "600.000 euros por cada servicio cualificado."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 9.3.b: 1,5 M€ + 0,5 M€ por tipo de servicio adicional; puede sustituirse por aval o seguro de caución; no exigible al sector público."
+    },
+    {
+      "pregunta": "Las infracciones muy graves de la Ley 6/2020 se sancionan con multa de:",
+      "opciones": {
+        "a": "50.001 a 150.000 euros, y las impone la Secretaría de Estado de Digitalización e Inteligencia Artificial.",
+        "b": "150.001 a 300.000 euros, y las impone el Ministro para la Transformación Digital y de la Función Pública.",
+        "c": "300.001 a 600.000 euros, y las impone el Ministro.",
+        "d": "150.001 a 600.000 euros, y las impone el Consejo de Ministros a propuesta del Ministro."
+      },
+      "respuesta": "b",
+      "explicacion": "Ley 6/2020: muy graves 150.001-300.000 € (Ministro); graves 50.001-150.000 € y leves hasta 50.000 € (SE de Digitalización e IA)."
+    },
+    {
+      "pregunta": "Cl@ve es:",
+      "opciones": {
+        "a": "El nodo español de interoperabilidad de identidades del Reglamento eIDAS, que permite a ciudadanos de otros Estados identificarse ante la Administración española.",
+        "b": "La aplicación móvil que permite llevar el DNI en el teléfono.",
+        "c": "Un sistema común de identificación, autenticación y firma del Sector Público Estatal, basado en claves concertadas y en certificados centralizados en la nube.",
+        "d": "Un certificado electrónico cualificado expedido por la FNMT para personas jurídicas y entidades sin personalidad jurídica, almacenado en una tarjeta criptográfica."
+      },
+      "respuesta": "c",
+      "explicacion": "Cl@ve: claves concertadas y firma con certificados custodiados por la Administración. MiDNI es el DNI en el móvil y el nodo eIDAS es otra pieza."
+    },
+    {
+      "pregunta": "Según la Norma Técnica de Interoperabilidad de Política de Firma, el formato de firma propio de los documentos PDF, en el que la firma va incrustada en el propio documento, es:",
+      "opciones": {
+        "a": "CAdES.",
+        "b": "PAdES.",
+        "c": "XAdES.",
+        "d": "OOXML."
+      },
+      "respuesta": "b",
+      "explicacion": "PAdES: PDF; XAdES: XML (por ejemplo, Facturae); CAdES: cualquier fichero, normalmente .p7m."
+    },
+    {
+      "pregunta": "En los niveles de la firma electrónica avanzada, el nivel AdES-T añade al básico (BES):",
+      "opciones": {
+        "a": "Sellos de tiempo periódicos para su archivo.",
+        "b": "Los certificados y la información de revocación para su verificación a largo plazo.",
+        "c": "Las referencias a la cadena de certificados y su estado.",
+        "d": "Un sello de tiempo que acredita cuándo se firmó."
+      },
+      "respuesta": "d",
+      "explicacion": "Secuencia: BES (básica) → T (tiempo) → C (cadena) → X (extendida) → XL (extendida largo plazo) → A (archivo)."
+    },
+    {
+      "pregunta": "El Reglamento eIDAS (UE) 910/2014, de 23 de julio:",
+      "opciones": {
+        "a": "Solo se aplica a los servicios de confianza de las Administraciones Públicas y fue modificado por la Ley 6/2020.",
+        "b": "Fue derogado íntegramente por el Reglamento (UE) 2024/1183, que introduce la cartera europea de identidad digital.",
+        "c": "Fue sustituido en España por la Ley 6/2020.",
+        "d": "Sigue vigente, aunque el Reglamento (UE) 2024/1183 lo modificó para introducir la cartera europea de identidad digital."
+      },
+      "respuesta": "d",
+      "explicacion": "eIDAS1 sigue vigente; eIDAS2 (2024/1183, en vigor el 20-5-2024) lo modifica."
+    },
+    {
+      "pregunta": "Según el Reglamento eIDAS, el sello electrónico:",
+      "opciones": {
+        "a": "Lo crea una persona física y tiene un efecto equivalente al de la firma manuscrita.",
+        "b": "Vincula unos datos con un instante concreto y prueba que existían en ese momento.",
+        "c": "Lo crea una persona jurídica y garantiza el origen y la integridad de los datos.",
+        "d": "Solo puede ser cualificado."
+      },
+      "respuesta": "c",
+      "explicacion": "Firma: persona física. Sello: persona jurídica (origen e integridad). Sello de tiempo: instante concreto."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es uno de los requisitos de la firma electrónica avanzada según el artículo 26 del Reglamento eIDAS?",
+      "opciones": {
+        "a": "Estar vinculada al firmante de manera única.",
+        "b": "Permitir la identificación del firmante.",
+        "c": "Estar basada en un certificado cualificado.",
+        "d": "Estar vinculada con los datos firmados de modo que cualquier modificación ulterior sea detectable."
+      },
+      "respuesta": "c",
+      "explicacion": "La firma avanzada no exige certificado cualificado; la cualificada sí, además de un dispositivo cualificado de creación de firma."
+    },
+    {
+      "pregunta": "Según el Reglamento eIDAS, la firma electrónica cualificada:",
+      "opciones": {
+        "a": "Es una firma avanzada creada con un dispositivo cualificado y basada en un certificado cualificado, con efecto equivalente a la firma manuscrita.",
+        "b": "Es cualquier firma basada en un certificado expedido por la FNMT o por otro prestador, que tiene un efecto jurídico equivalente al de la firma manuscrita.",
+        "c": "Es una firma avanzada con sello de tiempo.",
+        "d": "Es la firma realizada con usuario y contraseña en una sede electrónica, siempre que se añada un sello cualificado de tiempo."
+      },
+      "respuesta": "a",
+      "explicacion": "Firma cualificada = avanzada + dispositivo cualificado + certificado cualificado."
+    },
+    {
+      "pregunta": "Según el Reglamento eIDAS, el componente de interoperabilidad que conecta los sistemas de identificación nacionales con los de otros Estados miembros, cuyo antecedente fue el proyecto STORK, se denomina:",
+      "opciones": {
+        "a": "Etiqueta de confianza «UE».",
+        "b": "Nodo eIDAS.",
+        "c": "Cartera europea de identidad digital.",
+        "d": "Lista de confianza."
+      },
+      "respuesta": "b",
+      "explicacion": "El nodo eIDAS actúa como un «traductor» seguro entre identidades nacionales."
+    },
+    {
+      "pregunta": "El marco normativo vigente del Documento Nacional de Identidad es:",
+      "opciones": {
+        "a": "El Real Decreto 869/2013, de 8 de noviembre.",
+        "b": "La Ley 6/2020, de 11 de noviembre.",
+        "c": "El Real Decreto 1553/2005, de 23 de diciembre.",
+        "d": "El Real Decreto 255/2025, de 1 de abril."
+      },
+      "respuesta": "d",
+      "explicacion": "El RD 255/2025 regula el DNI, incluido por primera vez su formato digital (MiDNI)."
+    },
+    {
+      "pregunta": "Según el RD 255/2025, el DNI expedido a una persona de 25 años tendrá una validez de:",
+      "opciones": {
+        "a": "Cinco años.",
+        "b": "Diez años.",
+        "c": "Siete años.",
+        "d": "Dos años."
+      },
+      "respuesta": "a",
+      "explicacion": "Menos de 5 años: 2 años; de 5 a 29: 5 años; de 30 a 69: 10 años; 70 o más: más de 10 años."
+    },
+    {
+      "pregunta": "Según el artículo 11.3 del RD 255/2025, los certificados electrónicos incorporados al DNI tienen una validez de:",
+      "opciones": {
+        "a": "Treinta meses.",
+        "b": "Dos años.",
+        "c": "Cinco años.",
+        "d": "La misma que la de la tarjeta."
+      },
+      "respuesta": "b",
+      "explicacion": "Certificados del chip: 2 años (antes eran 5). Cuidado con los test antiguos."
+    },
+    {
+      "pregunta": "El chip del DNIe 3.0 tiene, según el temario:",
+      "opciones": {
+        "a": "400 KB de Flash, 8 KB de RAM, criptolibrería RSA, interfaz dual y certificación CC EAL5+.",
+        "b": "1 MB de memoria Flash, 32 KB de RAM y solo interfaz con contactos.",
+        "c": "400 KB de memoria Flash, 8 KB de RAM, criptolibrería RSA y solo interfaz sin contactos.",
+        "d": "64 KB de memoria EEPROM, criptolibrería ECC, interfaz dual y certificación CC EAL4+."
+      },
+      "respuesta": "a",
+      "explicacion": "Chip con sistema operativo DNIe v4.0, dual interface (con contactos y NFC)."
+    },
+    {
+      "pregunta": "En el chip del DNI electrónico, los certificados de Autenticación y de Firma (No Repudio) se encuentran en:",
+      "opciones": {
+        "a": "La zona de seguridad, accesible solo en los Puntos de Actualización del DNIe.",
+        "b": "La zona de datos de gestión.",
+        "c": "Un servidor de la Dirección General de la Policía, no en el chip.",
+        "d": "La zona pública, de lectura sin restricciones."
+      },
+      "respuesta": "d",
+      "explicacion": "En la zona de seguridad están los datos de filiación, la imagen de la fotografía y la de la firma manuscrita."
+    },
+    {
+      "pregunta": "En la infraestructura de clave pública del DNI electrónico, la Autoridad de Validación de carácter universal (ciudadanos, empresas y Administraciones) es:",
+      "opciones": {
+        "a": "La FNMT-Real Casa de la Moneda.",
+        "b": "El Centro Criptológico Nacional.",
+        "c": "La Dirección General de la Policía.",
+        "d": "La Secretaría de Estado de Digitalización e IA."
+      },
+      "respuesta": "a",
+      "explicacion": "Autoridad de Certificación: Dirección General de la Policía. Validación: FNMT (universal) y el ministerio de Función Pública (solo AAPP)."
+    },
+    {
+      "pregunta": "El DNIe 4.0, presentado el 2 de junio de 2021, tiene su origen en:",
+      "opciones": {
+        "a": "El Reglamento (UE) 910/2014 (eIDAS), sobre identificación electrónica y servicios de confianza.",
+        "b": "El Reglamento (UE) 2024/1183 sobre la cartera europea de identidad digital.",
+        "c": "El Reglamento (UE) 2019/1157, sobre la seguridad de los documentos de identidad.",
+        "d": "La Directiva (UE) 2016/2102 sobre accesibilidad de los sitios web."
+      },
+      "respuesta": "c",
+      "explicacion": "El DNIe 4.0 añade la bandera de la UE con las siglas del país emisor y el título del documento en al menos otra lengua oficial de la UE."
+    }
+  ]
+}

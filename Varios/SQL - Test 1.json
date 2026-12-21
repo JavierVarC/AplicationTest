@@ -1,0 +1,335 @@
+{
+  "titulo": "SQL - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "¿A qué sublenguaje de SQL pertenecen las sentencias GRANT y REVOKE?",
+      "opciones": {
+        "a": "DML (lenguaje de manipulación de datos).",
+        "b": "DDL (lenguaje de definición de datos).",
+        "c": "DCL (lenguaje de control de datos).",
+        "d": "TCL (lenguaje de control de transacciones)."
+      },
+      "respuesta": "c",
+      "explicacion": "DDL incluye CREATE, ALTER y DROP; DML, SELECT, INSERT, UPDATE y DELETE; TCL, COMMIT y ROLLBACK."
+    },
+    {
+      "pregunta": "La diferencia entre WHERE y HAVING es que:",
+      "opciones": {
+        "a": "WHERE solo admite funciones de agregado y HAVING solo admite columnas sin agregar.",
+        "b": "HAVING filtra filas antes de agrupar y WHERE filtra grupos después de GROUP BY.",
+        "c": "Son sinónimos y la elección entre ambas depende solo del gestor de base de datos.",
+        "d": "WHERE filtra filas antes de agrupar y HAVING filtra grupos después de GROUP BY."
+      },
+      "respuesta": "d",
+      "explicacion": "Por eso una condición como SUM(importe) > 100 debe ir en HAVING."
+    },
+    {
+      "pregunta": "El orden lógico de evaluación de una consulta SELECT es:",
+      "opciones": {
+        "a": "WHERE, FROM, SELECT, GROUP BY, ORDER BY y HAVING.",
+        "b": "FROM, WHERE, GROUP BY, HAVING, SELECT y ORDER BY.",
+        "c": "FROM, GROUP BY, WHERE, SELECT, HAVING y ORDER BY.",
+        "d": "SELECT, FROM, WHERE, GROUP BY, HAVING y ORDER BY."
+      },
+      "respuesta": "b",
+      "explicacion": "Por eso un alias definido en SELECT puede usarse en ORDER BY, pero no en WHERE."
+    },
+    {
+      "pregunta": "En una tabla con 10 filas, de las que 3 tienen NULL en la columna email, ¿qué devuelven COUNT(*) y COUNT(email)?",
+      "opciones": {
+        "a": "7 y 10.",
+        "b": "10 y 7.",
+        "c": "7 y 7.",
+        "d": "10 y 10."
+      },
+      "respuesta": "b",
+      "explicacion": "COUNT(*) cuenta filas; COUNT(columna) ignora los valores nulos."
+    },
+    {
+      "pregunta": "La condición WHERE telefono = NULL:",
+      "opciones": {
+        "a": "Devuelve todas las filas de la tabla, porque NULL se considera igual a cualquier otro valor almacenado.",
+        "b": "Devuelve las filas cuyo teléfono es nulo, igual que la condición IS NULL del estándar.",
+        "c": "Produce un error de sintaxis en todos los gestores, porque NULL no es un valor válido.",
+        "d": "No devuelve ninguna fila, porque la comparación con NULL da desconocido; hay que usar IS NULL."
+      },
+      "respuesta": "d",
+      "explicacion": "SQL usa lógica de tres valores; cualquier comparación con NULL mediante = o <> da UNKNOWN."
+    },
+    {
+      "pregunta": "La diferencia entre INNER JOIN y LEFT JOIN es que:",
+      "opciones": {
+        "a": "LEFT JOIN incluye también las filas de la tabla izquierda sin correspondencia, con NULL en la derecha.",
+        "b": "LEFT JOIN devuelve solo las filas de la tabla izquierda que no tienen ninguna correspondencia.",
+        "c": "INNER JOIN combina todas las filas de ambas tablas sin condición, como un producto cartesiano.",
+        "d": "INNER JOIN incluye también las filas de la tabla izquierda sin correspondencia, con NULL en la derecha."
+      },
+      "respuesta": "a",
+      "explicacion": "INNER JOIN devuelve solo las filas que cumplen la condición de unión en ambas tablas."
+    },
+    {
+      "pregunta": "Un CROSS JOIN entre una tabla de 10 filas y otra de 5 filas devuelve:",
+      "opciones": {
+        "a": "10 filas.",
+        "b": "5 filas.",
+        "c": "50 filas.",
+        "d": "15 filas."
+      },
+      "respuesta": "c",
+      "explicacion": "El producto cartesiano combina cada fila de una tabla con todas las de la otra."
+    },
+    {
+      "pregunta": "La diferencia entre UNION y UNION ALL es que:",
+      "opciones": {
+        "a": "UNION elimina las filas duplicadas y UNION ALL las conserva.",
+        "b": "UNION ALL ordena el resultado y UNION lo devuelve sin ningún orden.",
+        "c": "UNION ALL elimina las filas duplicadas y UNION las conserva todas.",
+        "d": "UNION exige el mismo número de columnas y UNION ALL no lo exige."
+      },
+      "respuesta": "a",
+      "explicacion": "Ambos exigen el mismo número de columnas con tipos compatibles; UNION ALL es más rápido al no buscar duplicados."
+    },
+    {
+      "pregunta": "Frente a DELETE sin WHERE, la sentencia TRUNCATE TABLE:",
+      "opciones": {
+        "a": "Vacía la tabla rápidamente sin borrar fila a fila y, en general, sin disparar triggers.",
+        "b": "Borra las filas una a una y permite deshacer siempre la operación con un ROLLBACK.",
+        "c": "Solo borra las filas que tienen valores nulos en la clave primaria de la tabla.",
+        "d": "Elimina la tabla y su estructura del diccionario de datos, igual que la sentencia DROP."
+      },
+      "respuesta": "a",
+      "explicacion": "TRUNCATE es una operación DDL en muchos gestores (como Oracle) y reinicia el espacio de la tabla; DROP elimina además la estructura."
+    },
+    {
+      "pregunta": "Una clave primaria (PRIMARY KEY):",
+      "opciones": {
+        "a": "Debe ser siempre una única columna numérica autoincrementada.",
+        "b": "Puede repetirse en varias filas de la tabla siempre que no tenga ningún valor nulo.",
+        "c": "Identifica cada fila: es única, no admite nulos y solo hay una por tabla.",
+        "d": "Admite un valor nulo por tabla y puede haber varias claves en la tabla."
+      },
+      "respuesta": "c",
+      "explicacion": "Puede ser compuesta por varias columnas; UNIQUE permite varias por tabla y, en general, admite nulos."
+    },
+    {
+      "pregunta": "Con FOREIGN KEY (id_cliente) REFERENCES clientes(id) ON DELETE CASCADE, al borrar un cliente:",
+      "opciones": {
+        "a": "Se borran también automáticamente sus filas relacionadas en la tabla hija.",
+        "b": "Se borra el cliente y las filas hijas quedan huérfanas con su valor anterior.",
+        "c": "Se impide el borrado del cliente mientras existan filas relacionadas en la tabla.",
+        "d": "Se ponen a NULL las columnas id_cliente de las filas relacionadas de la tabla."
+      },
+      "respuesta": "a",
+      "explicacion": "ON DELETE SET NULL pondría a nulo la clave ajena; RESTRICT o NO ACTION impedirían el borrado."
+    },
+    {
+      "pregunta": "Una tabla está en segunda forma normal (2FN) si está en 1FN y:",
+      "opciones": {
+        "a": "Todo determinante de la tabla es una clave candidata de la propia tabla.",
+        "b": "Todos sus atributos son atómicos y no existen grupos repetitivos en ella.",
+        "c": "Ningún atributo no clave depende de otro atributo no clave de la misma tabla relacional.",
+        "d": "Ningún atributo no clave depende solo de una parte de la clave primaria compuesta."
+      },
+      "respuesta": "d",
+      "explicacion": "La dependencia transitiva corresponde a la 3FN, la atomicidad a la 1FN y la condición de los determinantes a la FNBC."
+    },
+    {
+      "pregunta": "La tercera forma normal (3FN) elimina:",
+      "opciones": {
+        "a": "Las dependencias transitivas de atributos no clave respecto de la clave.",
+        "b": "Los grupos repetitivos y los atributos que no son atómicos de la tabla.",
+        "c": "Las dependencias multivaluadas entre atributos independientes.",
+        "d": "Las dependencias parciales de los atributos respecto de la clave compuesta."
+      },
+      "respuesta": "a",
+      "explicacion": "Por ejemplo, si código postal determina población, población no debe estar en la tabla de clientes."
+    },
+    {
+      "pregunta": "Una vista (VIEW) en SQL es:",
+      "opciones": {
+        "a": "Un usuario de solo lectura que puede consultar todas las tablas del esquema.",
+        "b": "Una copia física de los datos de una tabla que se actualiza cada noche.",
+        "c": "Un índice especial que acelera las consultas sobre varias tablas a la vez.",
+        "d": "Una consulta almacenada con nombre que se usa como una tabla virtual."
+      },
+      "respuesta": "d",
+      "explicacion": "Una vista materializada sí almacena físicamente el resultado."
+    },
+    {
+      "pregunta": "Crear un índice sobre una columna:",
+      "opciones": {
+        "a": "Acelera las inserciones y actualizaciones, pero ralentiza las búsquedas por esa columna.",
+        "b": "Acelera las búsquedas por esa columna, pero ralentiza las inserciones y actualizaciones.",
+        "c": "Ordena físicamente la tabla y elimina las filas duplicadas que hubiera en ella.",
+        "d": "No afecta al rendimiento y solo sirve para garantizar que los valores sean únicos."
+      },
+      "respuesta": "b",
+      "explicacion": "El índice debe mantenerse en cada modificación, lo que tiene un coste en escritura y espacio."
+    },
+    {
+      "pregunta": "El nivel de aislamiento SERIALIZABLE, a diferencia de READ COMMITTED, evita además:",
+      "opciones": {
+        "a": "Las lecturas no repetibles y las filas fantasma.",
+        "b": "Los bloqueos de filas y los interbloqueos (deadlocks).",
+        "c": "Las lecturas sucias de datos no confirmados.",
+        "d": "La necesidad de usar COMMIT y ROLLBACK."
+      },
+      "respuesta": "a",
+      "explicacion": "READ COMMITTED ya evita las lecturas sucias; REPEATABLE READ evita las no repetibles y SERIALIZABLE, también los fantasmas."
+    },
+    {
+      "pregunta": "En ACID, la propiedad de aislamiento (isolation) garantiza que:",
+      "opciones": {
+        "a": "Las transacciones concurrentes no vean los resultados intermedios de las demás.",
+        "b": "Los cambios confirmados se conserven aunque se produzca una caída del sistema.",
+        "c": "La base de datos pase de un estado que cumple las restricciones a otro igual de válido.",
+        "d": "Se apliquen todos los cambios de la transacción o no se aplique ninguno de ellos."
+      },
+      "respuesta": "a",
+      "explicacion": "Las otras descripciones corresponden a durabilidad, atomicidad y consistencia, respectivamente."
+    },
+    {
+      "pregunta": "Una subconsulta correlacionada es aquella que:",
+      "opciones": {
+        "a": "Aparece en la cláusula FROM y se trata como una tabla derivada con un alias.",
+        "b": "Combina dos tablas mediante JOIN dentro de la cláusula WHERE de la consulta.",
+        "c": "Se ejecuta una única vez antes de la consulta externa y devuelve siempre un valor fijo.",
+        "d": "Hace referencia a columnas de la consulta externa y se evalúa por cada fila de esta."
+      },
+      "respuesta": "d",
+      "explicacion": "Es típica en condiciones con EXISTS, por ejemplo para buscar clientes con algún pedido."
+    },
+    {
+      "pregunta": "Si la subconsulta devuelve algún valor NULL, la condición x NOT IN (subconsulta):",
+      "opciones": {
+        "a": "Es siempre verdadera para todos los valores de x.",
+        "b": "Ignora los valores nulos y compara x solo con los demás valores.",
+        "c": "Nunca es verdadera, por lo que la consulta no devuelve filas.",
+        "d": "Produce un error de ejecución en todos los gestores."
+      },
+      "respuesta": "c",
+      "explicacion": "x <> NULL es desconocido, de modo que la conjunción entera no puede ser verdadera; NOT EXISTS evita el problema."
+    },
+    {
+      "pregunta": "La condición nombre LIKE 'A_%' selecciona los nombres que:",
+      "opciones": {
+        "a": "Contienen la letra A en cualquier posición del texto.",
+        "b": "Empiezan por A y tienen exactamente dos caracteres.",
+        "c": "Empiezan por A seguida de un guion bajo literal.",
+        "d": "Empiezan por A y tienen al menos dos caracteres."
+      },
+      "respuesta": "d",
+      "explicacion": "_ representa exactamente un carácter y % cualquier secuencia, incluida la vacía."
+    },
+    {
+      "pregunta": "La condición precio BETWEEN 10 AND 20:",
+      "opciones": {
+        "a": "Excluye los valores 10 y 20.",
+        "b": "Incluye los valores 10 y 20.",
+        "c": "Incluye el 20 pero no el 10.",
+        "d": "Incluye el 10 pero no el 20."
+      },
+      "respuesta": "b",
+      "explicacion": "BETWEEN equivale a precio >= 10 AND precio <= 20."
+    },
+    {
+      "pregunta": "En SELECT depto, nombre, SUM(sueldo) FROM emp GROUP BY depto; el problema es que:",
+      "opciones": {
+        "a": "depto debería aparecer dentro de una función de agregado como COUNT.",
+        "b": "SUM no puede usarse junto con la cláusula GROUP BY en una consulta.",
+        "c": "nombre no está en GROUP BY ni dentro de una función de agregado.",
+        "d": "Falta una cláusula HAVING, que es obligatoria cuando hay un GROUP BY."
+      },
+      "respuesta": "c",
+      "explicacion": "Cada columna de la lista SELECT debe estar agrupada o agregada para tener un único valor por grupo."
+    },
+    {
+      "pregunta": "La función ROW_NUMBER() OVER (PARTITION BY depto ORDER BY sueldo DESC):",
+      "opciones": {
+        "a": "Devuelve el número de departamento de cada empleado ordenado por el sueldo de mayor a menor.",
+        "b": "Numera las filas de cada departamento por sueldo descendente, empezando en 1 en cada uno.",
+        "c": "Cuenta cuántas filas hay en cada departamento y devuelve una única fila por departamento.",
+        "d": "Ordena toda la tabla por sueldo y numera las filas de 1 a N sin tener en cuenta el departamento."
+      },
+      "respuesta": "b",
+      "explicacion": "Las funciones de ventana no agrupan filas: calculan un valor por fila sobre su partición."
+    },
+    {
+      "pregunta": "Una restricción CHECK (edad >= 18):",
+      "opciones": {
+        "a": "Crea un índice sobre la columna edad para acelerar las consultas por edad.",
+        "b": "Avisa con un mensaje al usuario, pero permite guardar la fila de todos modos.",
+        "c": "Rechaza las inserciones o actualizaciones que no cumplan la condición.",
+        "d": "Corrige automáticamente las edades menores de 18 al valor mínimo de 18."
+      },
+      "respuesta": "c",
+      "explicacion": "Si la condición evalúa a UNKNOWN (por ejemplo, edad nula) la fila se acepta."
+    },
+    {
+      "pregunta": "Un trigger BEFORE INSERT se diferencia de uno AFTER INSERT en que:",
+      "opciones": {
+        "a": "Se ejecuta antes de la inserción y puede modificar o validar los valores que se van a guardar.",
+        "b": "Se ejecuta una vez por cada sesión de usuario, antes de cualquier inserción en la base de datos.",
+        "c": "Se ejecuta después de la inserción y solo puede leer los valores ya guardados en la tabla.",
+        "d": "Se ejecuta antes de la inserción, pero no puede impedir nunca que esta se lleve a cabo."
+      },
+      "respuesta": "a",
+      "explicacion": "Los triggers AFTER se usan típicamente para auditoría o para actualizar otras tablas."
+    },
+    {
+      "pregunta": "La norma internacional que define el lenguaje SQL es:",
+      "opciones": {
+        "a": "ISO/IEC 27001.",
+        "b": "ISO/IEC 14882.",
+        "c": "ISO/IEC 9899.",
+        "d": "ISO/IEC 9075."
+      },
+      "respuesta": "d",
+      "explicacion": "ISO/IEC 9899 es el estándar de C, 14882 el de C++ y 27001 el de gestión de la seguridad de la información."
+    },
+    {
+      "pregunta": "La función COALESCE(telefono, movil, 'sin datos') devuelve:",
+      "opciones": {
+        "a": "NULL si alguno de sus argumentos es NULL.",
+        "b": "La concatenación de todos sus argumentos con texto.",
+        "c": "El primero de sus argumentos que no sea NULL.",
+        "d": "El último de sus argumentos que no sea NULL."
+      },
+      "respuesta": "c",
+      "explicacion": "Es una función estándar; NVL en Oracle o ISNULL en SQL Server hacen algo parecido con dos argumentos."
+    },
+    {
+      "pregunta": "La forma más eficaz de prevenir la inyección SQL en una aplicación es:",
+      "opciones": {
+        "a": "Concatenar los valores del usuario entre comillas simples dentro de la consulta.",
+        "b": "Usar consultas parametrizadas (sentencias preparadas) en lugar de concatenar cadenas.",
+        "c": "Ocultar los mensajes de error de la base de datos para que el atacante no los vea.",
+        "d": "Cifrar las tablas de la base de datos para que el atacante no pueda leer los datos robados."
+      },
+      "respuesta": "b",
+      "explicacion": "Con parámetros, el gestor trata la entrada como datos y nunca como parte del código SQL."
+    },
+    {
+      "pregunta": "La diferencia entre un procedimiento almacenado y una función almacenada es, en general, que:",
+      "opciones": {
+        "a": "La función se ejecuta siempre en el cliente y el procedimiento, siempre en el servidor de base de datos.",
+        "b": "La función devuelve un valor y se usa en expresiones; el procedimiento se invoca con CALL o EXECUTE.",
+        "c": "El procedimiento solo puede consultar datos y la función solo puede modificarlos en las tablas.",
+        "d": "El procedimiento devuelve siempre un valor y la función nunca puede devolver ningún resultado."
+      },
+      "respuesta": "b",
+      "explicacion": "Por eso una función puede aparecer, por ejemplo, en la lista SELECT o en una condición WHERE."
+    },
+    {
+      "pregunta": "Si no se indica ASC ni DESC en ORDER BY, el orden es:",
+      "opciones": {
+        "a": "Descendente.",
+        "b": "Ascendente.",
+        "c": "El de inserción.",
+        "d": "Aleatorio en cada ejecución."
+      },
+      "respuesta": "b",
+      "explicacion": "Sin ORDER BY, en cambio, el orden de las filas no está garantizado."
+    }
+  ]
+}

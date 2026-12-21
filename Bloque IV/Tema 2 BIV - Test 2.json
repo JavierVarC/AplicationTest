@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 2 BIV - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "La sentencia REVOKE pertenece al lenguaje:",
+      "opciones": {
+        "a": "DDL.",
+        "b": "DML.",
+        "c": "TCL.",
+        "d": "DCL."
+      },
+      "respuesta": "d",
+      "explicacion": "GRANT y REVOKE conceden y retiran privilegios."
+    },
+    {
+      "pregunta": "QBE (Query By Example) es un ejemplo de lenguaje:",
+      "opciones": {
+        "a": "DML.",
+        "b": "4GL de informes exclusivamente.",
+        "c": "DDL.",
+        "d": "DCL."
+      },
+      "respuesta": "a",
+      "explicacion": "SQL también es DML."
+    },
+    {
+      "pregunta": "Según el temario, el DBA:",
+      "opciones": {
+        "a": "Debe ser un usuario de cada departamento, para que haya uno por cada área de la organización.",
+        "b": "Tiene el máximo nivel de privilegios, por lo que conviene que haya uno o muy pocos.",
+        "c": "Solo puede consultar datos y necesita permiso del propietario para modificar cualquier objeto.",
+        "d": "No puede crear bases de datos."
+      },
+      "respuesta": "b",
+      "explicacion": "Instala el SGBD, crea las BD y mantiene el esquema y las cuentas."
+    },
+    {
+      "pregunta": "El diccionario de datos de un SGBD contiene:",
+      "opciones": {
+        "a": "Los datos introducidos por los usuarios en las tablas de cada esquema.",
+        "b": "Los metadatos de la BD: estructura, objetos, restricciones y privilegios.",
+        "c": "Las copias de seguridad completas e incrementales de la base de datos.",
+        "d": "El código del SGBD."
+      },
+      "respuesta": "b",
+      "explicacion": "Son los metadatos."
+    },
+    {
+      "pregunta": "La propiedad ACID de atomicidad garantiza que:",
+      "opciones": {
+        "a": "Los cambios confirmados son permanentes aunque se produzcan fallos del sistema.",
+        "b": "O se completan todos los cambios de la transacción o se deshacen todos.",
+        "c": "Las transacciones no ven resultados intermedios.",
+        "d": "La BD pasa siempre de un estado íntegro a otro, cumpliendo las restricciones."
+      },
+      "respuesta": "b",
+      "explicacion": "COMMIT confirma y ROLLBACK deshace."
+    },
+    {
+      "pregunta": "El puerto por defecto de Microsoft SQL Server es:",
+      "opciones": {
+        "a": "50000.",
+        "b": "3306.",
+        "c": "1433.",
+        "d": "1521."
+      },
+      "respuesta": "c",
+      "explicacion": "Usa Transact-SQL."
+    },
+    {
+      "pregunta": "PostgreSQL es un SGBD:",
+      "opciones": {
+        "a": "NoSQL documental con licencia SSPL, desarrollado por la comunidad Apache, en el puerto 27017.",
+        "b": "De IBM con el puerto 50000.",
+        "c": "De código abierto con licencia BSD, desarrollado por la comunidad PGDG, en el puerto 5432.",
+        "d": "Propietario de Oracle con licencia comercial, desarrollado como fork de MySQL, en el puerto 3306."
+      },
+      "respuesta": "c",
+      "explicacion": "MySQL es de Oracle; DB2, de IBM; MongoDB, documental."
+    },
+    {
+      "pregunta": "MariaDB es:",
+      "opciones": {
+        "a": "Una base de datos en grafo derivada de Neo4j y MySQL.",
+        "b": "Un SGBD de Microsoft.",
+        "c": "Un fork de MySQL que usa también el puerto 3306.",
+        "d": "Un fork de PostgreSQL que usa también el puerto 5432."
+      },
+      "respuesta": "c",
+      "explicacion": "Lo creó Monty Widenius tras la compra de MySQL por Oracle."
+    },
+    {
+      "pregunta": "El puerto por defecto de Redis es:",
+      "opciones": {
+        "a": "27017.",
+        "b": "6379.",
+        "c": "8098.",
+        "d": "9000."
+      },
+      "respuesta": "b",
+      "explicacion": "8098: Riak; 9000: HBase."
+    },
+    {
+      "pregunta": "Zope Object Database es un SGBD orientado a objetos para:",
+      "opciones": {
+        "a": "Python.",
+        "b": ".NET.",
+        "c": "Java.",
+        "d": "Smalltalk."
+      },
+      "respuesta": "a",
+      "explicacion": "ObjectDB es para Java; DB4O, para .NET y Java."
+    },
+    {
+      "pregunta": "En Oracle, un tablespace:",
+      "opciones": {
+        "a": "La unidad mínima de E/S de Oracle, formada por varios bloques del sistema.",
+        "b": "Un fichero físico .dbf que contiene los bloques de datos de un único segmento.",
+        "c": "Es un proceso en segundo plano.",
+        "d": "Una unidad lógica que agrupa la información y ocupa uno o más datafiles."
+      },
+      "respuesta": "d",
+      "explicacion": "El bloque es la unidad mínima."
+    },
+    {
+      "pregunta": "El número máximo de datafiles de una base de datos Oracle lo fija el parámetro:",
+      "opciones": {
+        "a": "DB_BLOCK_SIZE.",
+        "b": "SGA_TARGET.",
+        "c": "MAXDATAFILES.",
+        "d": "PROCESSES."
+      },
+      "respuesta": "c",
+      "explicacion": "Los datafiles tienen extensión .dbf."
+    },
+    {
+      "pregunta": "El objeto de esquema de Oracle que genera números únicos, por ejemplo para claves, es:",
+      "opciones": {
+        "a": "El índice.",
+        "b": "El sinónimo.",
+        "c": "La secuencia.",
+        "d": "El trigger."
+      },
+      "respuesta": "c",
+      "explicacion": "Un cluster agrupa físicamente tablas que comparten una columna."
+    },
+    {
+      "pregunta": "El proceso de Oracle que archiva los redo log llenos cuando la base de datos está en modo ARCHIVELOG es:",
+      "opciones": {
+        "a": "CKPT (Checkpoint).",
+        "b": "PMON (Process Monitor).",
+        "c": "LGWR (Log Writer).",
+        "d": "ARCH (Archiver)."
+      },
+      "respuesta": "d",
+      "explicacion": "CKPT registra los checkpoints."
+    },
+    {
+      "pregunta": "En Oracle, la SGA y la PGA son, respectivamente:",
+      "opciones": {
+        "a": "Dos tipos de datafile: el de sistema y el de datos de usuario de la base de datos.",
+        "b": "La memoria de cada proceso servidor y la memoria compartida de toda la instancia.",
+        "c": "Dos tipos de datafile.",
+        "d": "La memoria compartida de la instancia y la memoria de cada proceso servidor."
+      },
+      "respuesta": "d",
+      "explicacion": "La instancia = SGA + procesos en segundo plano."
+    },
+    {
+      "pregunta": "El fichero de parámetros binario de Oracle es:",
+      "opciones": {
+        "a": "control01.ctl.",
+        "b": "init$ORACLE_SID.ora.",
+        "c": "spfile$ORACLE_SID.ora.",
+        "d": "tnsnames.ora."
+      },
+      "respuesta": "c",
+      "explicacion": "init.ora es de texto editable; alert.log es el log principal."
+    },
+    {
+      "pregunta": "Oracle RAC (Real Application Clusters) permite:",
+      "opciones": {
+        "a": "Varias instancias sobre la misma base de datos en discos compartidos (alta disponibilidad).",
+        "b": "Crear la base de datos.",
+        "c": "Migrar de forma automática las bases de datos Oracle a SQL Server en clúster de alta disponibilidad.",
+        "d": "Una única instancia replicada en varias bases de datos remotas para hacer copias de seguridad."
+      },
+      "respuesta": "a",
+      "explicacion": "RMAN hace copias; DBCA crea la BD."
+    },
+    {
+      "pregunta": "La herramienta de Oracle para actualizar la base de datos a una nueva versión es:",
+      "opciones": {
+        "a": "EM Database Express.",
+        "b": "RMAN (Recovery Manager) con UPGRADE.",
+        "c": "DBCA (Database Configuration Assistant).",
+        "d": "DBUA (Database Upgrade Assistant)."
+      },
+      "respuesta": "d",
+      "explicacion": "DBCA = Database Configuration Assistant."
+    },
+    {
+      "pregunta": "Las herramientas de copia de seguridad de PostgreSQL son:",
+      "opciones": {
+        "a": "mysqldump y mysqlpump.",
+        "b": "pg_dump y pg_dumpall.",
+        "c": "RMAN.",
+        "d": "expdp e impdp (Data Pump)."
+      },
+      "respuesta": "b",
+      "explicacion": "El cliente de consola de PostgreSQL es psql."
+    },
+    {
+      "pregunta": "La edición de SQL Server destinada solo a entornos de desarrollo, no de producción, es:",
+      "opciones": {
+        "a": "Developer.",
+        "b": "Express.",
+        "c": "Standard.",
+        "d": "Enterprise."
+      },
+      "respuesta": "a",
+      "explicacion": "Enterprise incluye todas las características."
+    },
+    {
+      "pregunta": "La base de datos de sistema de SQL Server que se recrea cada vez que se reinicia el servicio es:",
+      "opciones": {
+        "a": "msdb.",
+        "b": "tempdb.",
+        "c": "master.",
+        "d": "model."
+      },
+      "respuesta": "b",
+      "explicacion": "Es la base de datos temporal."
+    },
+    {
+      "pregunta": "El servicio de SQL Server que ejecuta las tareas programadas (jobs) y las alertas es:",
+      "opciones": {
+        "a": "Full-Text Filter Daemon Launcher.",
+        "b": "SQL Agent.",
+        "c": "SSIS.",
+        "d": "SQL Browser."
+      },
+      "respuesta": "b",
+      "explicacion": "SQL Browser ayuda a localizar las instancias."
+    },
+    {
+      "pregunta": "La herramienta multiplataforma (Windows, macOS y Linux) de Microsoft para administrar Azure SQL y SQL Server es:",
+      "opciones": {
+        "a": "Azure Data Studio.",
+        "b": "Data Migration Assistant.",
+        "c": "SSMS.",
+        "d": "SSDT."
+      },
+      "respuesta": "a",
+      "explicacion": "SSMS solo funciona en Windows."
+    },
+    {
+      "pregunta": "SSMA for Oracle es una herramienta para:",
+      "opciones": {
+        "a": "Migrar de Oracle a SQL Server o Azure SQL.",
+        "b": "Migrar de SQL Server o Azure SQL a Oracle.",
+        "c": "Monitorizar Oracle RAC.",
+        "d": "Hacer copias de seguridad de Oracle en Azure."
+      },
+      "respuesta": "a",
+      "explicacion": "SSMA = SQL Server Migration Assistant."
+    },
+    {
+      "pregunta": "Entre las ventajas de la virtualización figuran:",
+      "opciones": {
+        "a": "Eficiencia, ahorro energético, aislamiento entre VM y portabilidad.",
+        "b": "Dependencia total del hardware físico, aunque con ahorro energético.",
+        "c": "Imposibilidad de migrar máquinas.",
+        "d": "Mayor consumo de hardware, más espacio físico y aislamiento entre VM."
+      },
+      "respuesta": "a",
+      "explicacion": "Permite consolidar servidores."
+    },
+    {
+      "pregunta": "En virtualización, el invitado (guest) es:",
+      "opciones": {
+        "a": "El administrador del sistema.",
+        "b": "El SO virtualizado que usa los recursos lógicos como si fueran físicos.",
+        "c": "El hipervisor que reparte los recursos físicos entre las máquinas virtuales.",
+        "d": "El hardware físico que presta sus recursos a las máquinas virtuales."
+      },
+      "respuesta": "b",
+      "explicacion": "El anfitrión (host) gestiona el acceso a los recursos físicos."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes es un hipervisor de tipo 1?",
+      "opciones": {
+        "a": "QEMU sin aceleración.",
+        "b": "Parallels Desktop.",
+        "c": "VMware Workstation Player.",
+        "d": "KVM."
+      },
+      "respuesta": "d",
+      "explicacion": "Otros tipo 1: ESXi, Hyper-V, Xen, Proxmox, Oracle VM."
+    },
+    {
+      "pregunta": "Red Hat OpenShift Virtualization se basa en:",
+      "opciones": {
+        "a": "VirtualBox, para ejecutar máquinas virtuales de escritorio en Linux.",
+        "b": "Hyper-V, para ejecutar contenedores dentro de máquinas Windows.",
+        "c": "Citrix XenApp.",
+        "d": "KubeVirt, para ejecutar VM junto a contenedores en Kubernetes."
+      },
+      "respuesta": "d",
+      "explicacion": "Es el sucesor de RHV."
+    },
+    {
+      "pregunta": "Amazon WorkSpaces ofrece:",
+      "opciones": {
+        "a": "Un hipervisor de tipo 2 para ejecutar Windows y Linux en el escritorio.",
+        "b": "Un motor de contenedores gestionado para aplicaciones Windows y Linux.",
+        "c": "Escritorios virtuales persistentes Windows y Linux en la nube (DaaS).",
+        "d": "Un SGBD relacional."
+      },
+      "respuesta": "c",
+      "explicacion": "Amazon AppStream 2.0 sirve aplicaciones en streaming."
+    },
+    {
+      "pregunta": "El formato de disco virtual de VMware, hoy abierto y uno de los formatos de OVF, es:",
+      "opciones": {
+        "a": "VMDK.",
+        "b": "VHD.",
+        "c": "VDI.",
+        "d": "VHDX."
+      },
+      "respuesta": "a",
+      "explicacion": "VHD lo creó Connectix."
+    }
+  ]
+}

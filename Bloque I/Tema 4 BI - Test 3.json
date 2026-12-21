@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 4 BI - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Para el seguimiento de la Agenda 2030 en España se elabora:",
+      "opciones": {
+        "a": "Un informe bienal del Consejo de Estado remitido a las Cortes Generales.",
+        "b": "Un informe quinquenal del Tribunal de Cuentas con indicadores del INE.",
+        "c": "Un Informe de Progreso anual, con 232 indicadores basados en datos del INE.",
+        "d": "Una memoria anual del Consejo de Transparencia y Buen Gobierno."
+      },
+      "respuesta": "c",
+      "explicacion": "Seguimiento con datos del INE (232 indicadores) e Informe de Progreso anual."
+    },
+    {
+      "pregunta": "En la gobernanza de la Agenda 2030 en España, el órgano de cooperación entre el Estado, las Comunidades Autónomas y las entidades locales (a través de la FEMP) es:",
+      "opciones": {
+        "a": "La Conferencia Sectorial para la Agenda 2030.",
+        "b": "La Comisión Delegada del Gobierno para la Agenda 2030.",
+        "c": "La Comisión Mixta Congreso-Senado para los ODS.",
+        "d": "El Consejo de Desarrollo Sostenible."
+      },
+      "respuesta": "a",
+      "explicacion": "Comisión Delegada: coordinación ministerial; Conferencia Sectorial: cooperación territorial; Consejo de Desarrollo Sostenible: órgano asesor de la sociedad civil."
+    },
+    {
+      "pregunta": "En el V Plan de Gobierno Abierto participan:",
+      "opciones": {
+        "a": "La AGE y el llamado Estado Abierto (Comunidades Autónomas, Melilla y la FEMP).",
+        "b": "La AGE y las Cortes Generales, exclusivamente.",
+        "c": "Únicamente los Ministerios de la AGE y sus organismos públicos vinculados.",
+        "d": "Las Comunidades Autónomas y la FEMP, sin participación de la AGE ni de Melilla."
+      },
+      "respuesta": "a",
+      "explicacion": "Estructura del V Plan: AGE y Estado Abierto, con sinergias con otros planes como el I Plan de Parlamento Abierto del Congreso."
+    },
+    {
+      "pregunta": "Según el artículo 70 del RD 364/1995, el grado personal se adquiere por el desempeño de uno o más puestos del nivel correspondiente durante:",
+      "opciones": {
+        "a": "Un año continuado o dos con interrupción.",
+        "b": "Tres años continuados o cuatro con interrupción.",
+        "c": "Dos años continuados o tres con interrupción.",
+        "d": "Dos años continuados, sin que se compute el tiempo con interrupción."
+      },
+      "respuesta": "c",
+      "explicacion": "Si se obtiene un puesto superior en más de dos niveles, se consolidan dos niveles cada dos años, sin superar el del puesto ni el intervalo del cuerpo."
+    },
+    {
+      "pregunta": "Las mutuas colaboradoras con la Seguridad Social, a efectos de la Ley 19/2013:",
+      "opciones": {
+        "a": "Están incluidas en el artículo 2.1.b), junto a las entidades gestoras y servicios comunes de la Seguridad Social.",
+        "b": "Solo están sujetas a la Ley en sus actividades sujetas a Derecho Administrativo, como las corporaciones de Derecho Público.",
+        "c": "Están excluidas por ser entidades de Derecho privado.",
+        "d": "Solo están sujetas a la publicidad activa como entidades privadas que perciben ayudas y subvenciones públicas."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 2.1.b Ley 19/2013."
+    },
+    {
+      "pregunta": "En el caso de las asociaciones constituidas por Administraciones, incluidos los órganos de cooperación, las obligaciones de la Ley 19/2013 las cumple:",
+      "opciones": {
+        "a": "La Administración que aporte mayor financiación.",
+        "b": "El Consejo de Transparencia y Buen Gobierno.",
+        "c": "Cada una de las Administraciones que lo integren, de forma solidaria.",
+        "d": "La Administración que ostente la Secretaría del órgano de cooperación."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 2.1.i Ley 19/2013."
+    },
+    {
+      "pregunta": "Según el artículo 5.4 de la Ley 19/2013, las entidades sin ánimo de lucro que persigan exclusivamente fines de interés social o cultural y cuyo presupuesto sea inferior a 50.000 euros:",
+      "opciones": {
+        "a": "Quedan exentas de las obligaciones de publicidad activa, aunque deben atender las solicitudes de acceso a la información.",
+        "b": "Deben crear un portal web propio.",
+        "c": "Podrán cumplir la publicidad activa con los medios electrónicos de la Administración de la que provenga la mayor parte de sus ayudas.",
+        "d": "Deben publicar su información en el Portal de la Transparencia de la AGE en todo caso, con independencia de quién las financie."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 5.4 in fine Ley 19/2013."
+    },
+    {
+      "pregunta": "La información sobre contratos, convenios, subvenciones y presupuestos que deben publicar los sujetos obligados se encuadra en:",
+      "opciones": {
+        "a": "La información económica, presupuestaria y estadística del artículo 8 de la Ley 19/2013.",
+        "b": "El registro de actividades de tratamiento del artículo 6 bis.",
+        "c": "La información de relevancia jurídica del artículo 7, junto a los proyectos normativos.",
+        "d": "La información institucional, organizativa y de planificación del artículo 6."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 6: institucional y organizativa; art. 7: relevancia jurídica (directrices, anteproyectos, memorias…); art. 8: económica, presupuestaria y estadística."
+    },
+    {
+      "pregunta": "Según el artículo 14.2 de la Ley 19/2013, la aplicación de los límites al derecho de acceso:",
+      "opciones": {
+        "a": "Solo podrá acordarla el Consejo de Ministros.",
+        "b": "Será justificada y proporcionada a su objeto y finalidad, atendiendo al caso concreto y a si existe un interés público o privado superior que justifique el acceso.",
+        "c": "Será automática cuando la información afecte a cualquiera de las materias del artículo 14.1, sin necesidad de ponderar el interés público o privado concurrente.",
+        "d": "Requerirá en todo caso el informe previo y vinculante del Consejo de Transparencia y Buen Gobierno, que ponderará el interés público o privado del acceso."
+      },
+      "respuesta": "b",
+      "explicacion": "Los límites no operan automáticamente: exigen ponderación (test del daño y del interés público)."
+    },
+    {
+      "pregunta": "Cuando una solicitud de acceso se dirige a un órgano que no tiene la información y se desconoce el competente, el artículo 18 de la Ley 19/2013 prevé:",
+      "opciones": {
+        "a": "Su remisión obligatoria al Consejo de Transparencia y Buen Gobierno para que identifique al órgano competente.",
+        "b": "Inadmitirla, indicando en la resolución el órgano que, a juicio de quien resuelve, puede tener la información.",
+        "c": "Su archivo sin necesidad de resolución.",
+        "d": "Su desestimación por silencio administrativo, que el solicitante podrá recurrir ante el Consejo de Transparencia."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 18.1.d y 18.2. Si el órgano conoce al competente, se la remite e informa al solicitante (art. 19.1)."
+    },
+    {
+      "pregunta": "Según el artículo 18.1.e) de la Ley 19/2013, se inadmitirán las solicitudes:",
+      "opciones": {
+        "a": "Que no indiquen la modalidad preferida de acceso.",
+        "b": "Que se presenten en una lengua cooficial distinta del castellano ante un órgano de la Administración del Estado.",
+        "c": "Que afecten a los intereses económicos y comerciales de la Administración o de terceros identificados.",
+        "d": "Que sean manifiestamente repetitivas o tengan un carácter abusivo no justificado con la finalidad de la Ley."
+      },
+      "respuesta": "d",
+      "explicacion": "Las cinco causas de inadmisión: información en elaboración o publicación general, auxiliar o de apoyo, que requiera reelaboración, órgano sin la información y solicitudes repetitivas o abusivas."
+    },
+    {
+      "pregunta": "Cuando una solicitud de acceso no identifica de forma suficiente la información, el artículo 19.2 de la Ley 19/2013 prevé:",
+      "opciones": {
+        "a": "Pedir que la concrete en un plazo de quince días, con suspensión del plazo para resolver.",
+        "b": "Inadmitirla directamente por la causa del artículo 18 y notificarlo al solicitante en el plazo de diez días.",
+        "c": "Pedir que la concrete en diez días, advirtiendo de que, si no lo hace, se le tendrá por desistido.",
+        "d": "Resolver con la información que se considere más próxima a lo solicitado y notificarlo al solicitante en un mes."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 19.2: 10 días para concretar; si no, desistimiento (y se suspende el plazo para resolver)."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes resoluciones sobre el derecho de acceso NO tiene que ser motivada según el artículo 20.2 de la Ley 19/2013?",
+      "opciones": {
+        "a": "La que concede el acceso parcial a la información solicitada.",
+        "b": "La que concede el acceso total a la información sin oposición de terceros.",
+        "c": "La que concede el acceso cuando ha habido oposición expresa de un tercero afectado.",
+        "d": "La que deniega total o parcialmente el acceso a la información."
+      },
+      "respuesta": "b",
+      "explicacion": "Deben motivarse las que deniegan, las de acceso parcial o por modalidad distinta y las que conceden con oposición de tercero."
+    },
+    {
+      "pregunta": "Las resoluciones del Consejo de Transparencia y Buen Gobierno sobre las reclamaciones del artículo 24 de la Ley 19/2013:",
+      "opciones": {
+        "a": "Se publican íntegramente, incluidos los datos personales.",
+        "b": "Son confidenciales y solo se notifican a las partes y al órgano que denegó el acceso.",
+        "c": "Se remiten al Tribunal de Cuentas para su fiscalización y se publican en el BOE íntegramente.",
+        "d": "Se publican, previa disociación de los datos personales, y se comunican al Defensor del Pueblo."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 24.5 Ley 19/2013. Las CC. AA. pueden atribuir la resolución de estas reclamaciones a un órgano propio."
+    },
+    {
+      "pregunta": "En relación con la publicidad activa de la AGE, el artículo 9 de la Ley 19/2013 atribuye al Consejo de Transparencia y Buen Gobierno:",
+      "opciones": {
+        "a": "La suspensión cautelar de los altos cargos responsables del incumplimiento y la publicación de su nombre en el Portal.",
+        "b": "El control de su cumplimiento, con resoluciones para el cese del incumplimiento y el inicio de actuaciones disciplinarias.",
+        "c": "La imposición directa de sanciones económicas a los Ministerios y organismos que incumplan sus obligaciones.",
+        "d": "La publicación sustitutoria de la información en el Portal de la Transparencia a costa del órgano incumplidor."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 9.1 y 9.2 Ley 19/2013."
+    },
+    {
+      "pregunta": "La memoria anual del Consejo de Transparencia y Buen Gobierno sobre su funcionamiento y la evaluación de la Ley:",
+      "opciones": {
+        "a": "La aprueba la Comisión de Transparencia y Buen Gobierno y se remite a las Cortes, ante cuya Comisión comparece el Presidente.",
+        "b": "La aprueba el Presidente del Consejo y se publica en el BOE, sin remisión a las Cortes ni comparecencia posterior.",
+        "c": "La aprueba el Defensor del Pueblo como parte de su informe anual.",
+        "d": "La aprueba el Consejo de Ministros a propuesta del Presidente del Consejo y se remite al Tribunal de Cuentas y a las Cortes."
+      },
+      "respuesta": "a",
+      "explicacion": "Funciones de la Comisión: entre ellas, aprobar la memoria anual (art. 9 del Estatuto)."
+    },
+    {
+      "pregunta": "El TREBEP (RDL 5/2015) se estructura en:",
+      "opciones": {
+        "a": "10 Títulos, 100 artículos, 12 disposiciones adicionales, 9 transitorias y 4 finales.",
+        "b": "7 Títulos, 100 artículos, 17 disposiciones adicionales y 4 finales.",
+        "c": "8 Títulos, 100 artículos, 17 adicionales, 9 transitorias, 1 derogatoria y 4 finales.",
+        "d": "8 Títulos, 120 artículos, 4 disposiciones adicionales, 9 transitorias y 1 derogatoria."
+      },
+      "respuesta": "c",
+      "explicacion": "Estructura del TREBEP según el temario."
+    },
+    {
+      "pregunta": "Según el artículo 11 del TREBEP, el personal laboral es el que:",
+      "opciones": {
+        "a": "Es nombrado con carácter no permanente para funciones de confianza.",
+        "b": "En virtud de contrato de trabajo escrito, en cualquier modalidad laboral, presta servicios retribuidos por las Administraciones, como fijo, indefinido o temporal.",
+        "c": "Está vinculado a la Administración por una relación estatutaria regulada por el Derecho Administrativo, y puede ser fijo, por tiempo indefinido o temporal.",
+        "d": "Es nombrado por razones justificadas de necesidad y urgencia para el desempeño de funciones propias de funcionarios de carrera, con contrato escrito."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 11.1 TREBEP. La relación estatutaria es la del funcionario de carrera (art. 9)."
+    },
+    {
+      "pregunta": "El cese de un funcionario interino, según el artículo 10 del TREBEP:",
+      "opciones": {
+        "a": "Le convierte automáticamente en funcionario de carrera si supera los tres años de servicio sin que se haya convocado la plaza.",
+        "b": "Se produce de oficio, sin compensación económica, entre otras causas por la cobertura reglada del puesto o el fin de la causa del nombramiento.",
+        "c": "Solo puede acordarse previo expediente disciplinario.",
+        "d": "Da derecho a una indemnización de veinte días por año trabajado, y se produce por la cobertura reglada del puesto por funcionario de carrera."
+      },
+      "respuesta": "b",
+      "explicacion": "El nombramiento interino nunca da la condición de funcionario de carrera; el cese es de oficio y sin compensación."
+    },
+    {
+      "pregunta": "Un funcionario del Cuerpo de Técnicos Auxiliares de Informática (Subgrupo C1) aprueba el proceso selectivo del Cuerpo de Gestión de Sistemas e Informática (Subgrupo A2) por el turno de promoción interna. Se trata de:",
+      "opciones": {
+        "a": "Carrera vertical.",
+        "b": "Carrera horizontal.",
+        "c": "Promoción interna horizontal.",
+        "d": "Promoción interna vertical."
+      },
+      "respuesta": "d",
+      "explicacion": "Promoción interna vertical: ascenso desde un cuerpo de un Subgrupo a otro superior (art. 16.3.c TREBEP)."
+    },
+    {
+      "pregunta": "El Cuerpo de Técnicos Auxiliares de Informática pertenece al Subgrupo C1, para cuyo acceso se exige:",
+      "opciones": {
+        "a": "El título de Técnico Superior, con un intervalo de niveles de puestos de 18 a 24.",
+        "b": "El título de Graduado en ESO, con un intervalo de niveles de 14 a 18.",
+        "c": "El título de Bachiller o Técnico, con un intervalo de niveles de puestos de 14 a 20.",
+        "d": "El título de Bachiller o Técnico, con un intervalo de niveles de puestos de 16 a 22."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 76 TREBEP y DT 6.ª RDL 6/2023: C1 (Bachiller o Técnico, niveles 16-22); B (Técnico Superior, 18-24); C2 (ESO, 14-18)."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es uno de los requisitos para adquirir la condición de funcionario de carrera según el artículo 62 del TREBEP?",
+      "opciones": {
+        "a": "La inscripción previa en el Registro Central de Personal.",
+        "b": "El acto de acatamiento de la Constitución y, en su caso, del Estatuto de Autonomía.",
+        "c": "La superación del proceso selectivo.",
+        "d": "La toma de posesión dentro del plazo establecido."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 62: superación del proceso selectivo, nombramiento publicado en el Diario Oficial, acatamiento de la Constitución y toma de posesión."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes NO es causa de pérdida de la condición de funcionario de carrera según el artículo 63 del TREBEP?",
+      "opciones": {
+        "a": "La pena principal o accesoria de inhabilitación absoluta o especial para cargo público que tuviere carácter firme.",
+        "b": "La jubilación total del funcionario.",
+        "c": "La renuncia a la condición de funcionario.",
+        "d": "La excedencia voluntaria por interés particular."
+      },
+      "respuesta": "d",
+      "explicacion": "La excedencia es una situación administrativa, no una causa de pérdida. Causas: renuncia, pérdida de la nacionalidad, jubilación total, separación firme e inhabilitación firme."
+    },
+    {
+      "pregunta": "Según el artículo 57 del TREBEP, los nacionales de otros Estados miembros de la Unión Europea:",
+      "opciones": {
+        "a": "Pueden acceder a cualquier empleo público sin excepción, en igualdad de condiciones que los españoles, por aplicación del Derecho de la Unión.",
+        "b": "Acceden como funcionarios igual que los españoles, salvo a los empleos que impliquen ejercicio del poder público o salvaguardia de los intereses del Estado.",
+        "c": "Solo pueden acceder como funcionarios interinos.",
+        "d": "Solo pueden acceder como personal laboral, salvo a los empleos que impliquen participación en el ejercicio del poder público o en la defensa nacional."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 57 TREBEP. Los extranjeros con residencia legal pueden acceder como personal laboral."
+    },
+    {
+      "pregunta": "En una unidad electoral con 80 funcionarios, la representación del personal funcionario corresponde a:",
+      "opciones": {
+        "a": "Una Junta de Personal de 9 miembros.",
+        "b": "Un Delegado de Personal.",
+        "c": "Una Junta de Personal de 5 miembros.",
+        "d": "Tres Delegados de Personal que actúan mancomunadamente."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 39 TREBEP: 6-30, un Delegado; 31-49, tres Delegados; 50-100, Junta de 5; 101-250, Junta de 9."
+    },
+    {
+      "pregunta": "Según el artículo 48 del TREBEP, los funcionarios tienen derecho, por matrimonio o registro de pareja de hecho, a un permiso de:",
+      "opciones": {
+        "a": "Veintidós días hábiles.",
+        "b": "Quince días.",
+        "c": "Diez días hábiles.",
+        "d": "Seis días."
+      },
+      "respuesta": "b",
+      "explicacion": "Matrimonio: 15 días. Asuntos particulares: 6 días al año. Vacaciones: 22 días hábiles."
+    },
+    {
+      "pregunta": "Según el artículo 47 bis del TREBEP, el teletrabajo:",
+      "opciones": {
+        "a": "Es obligatorio cuando lo acuerde la Administración, implica la renuncia a la modalidad presencial y la Administración aporta los medios necesarios.",
+        "b": "Es un derecho del funcionario que puede ejercer sin autorización previa, siempre que aporte sus propios medios tecnológicos y lo comunique a su unidad.",
+        "c": "Es voluntario y reversible, salvo casos excepcionales justificados, requiere autorización expresa y la Administración aporta los medios tecnológicos.",
+        "d": "Implica la pérdida de los derechos de los que disfruta el personal presencial."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 47 bis: compatible con la modalidad presencial, mismos derechos y deberes, salvo los inherentes a la presencialidad."
+    },
+    {
+      "pregunta": "La excedencia por cuidado de familiares del artículo 89.4 del TREBEP:",
+      "opciones": {
+        "a": "Dura como máximo tres años por cada hijo o familiar, computa para trienios, carrera y Seguridad Social y reserva el puesto dos años.",
+        "b": "Requiere cinco años de servicios previos y conlleva la reserva del puesto durante todo el período.",
+        "c": "Tiene una duración máxima de dos años por cada hijo o familiar, no computa a efectos de trienios y conlleva la reserva del puesto un año.",
+        "d": "Tiene una duración máxima de tres años, conlleva la percepción de las retribuciones básicas y la reserva del puesto durante todo el período."
+      },
+      "respuesta": "a",
+      "explicacion": "Tras los dos años de reserva, la reserva es de un puesto en la misma localidad y de igual retribución."
+    },
+    {
+      "pregunta": "La excedencia por razón de violencia de género o violencia sexual, según el artículo 89.5 del TREBEP:",
+      "opciones": {
+        "a": "No exige tiempo mínimo de servicios, conlleva la reserva del puesto durante dieciocho meses y las retribuciones íntegras durante los seis primeros meses.",
+        "b": "Conlleva la reserva del puesto durante tres meses y no da derecho a retribución alguna.",
+        "c": "Exige un año de servicios previos, conlleva la reserva del puesto durante dos años y da derecho a las retribuciones básicas durante los tres primeros meses.",
+        "d": "No exige tiempo mínimo de servicios, reserva el puesto seis meses (prorrogables hasta dieciocho) y da derecho a retribuciones íntegras los dos primeros meses."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 89.5 TREBEP. La excedencia por violencia terrorista sigue el mismo régimen."
+    },
+    {
+      "pregunta": "Un funcionario de la AGE resulta elegido Diputado al Congreso. Según el artículo 87 del TREBEP, pasará a la situación de:",
+      "opciones": {
+        "a": "Servicios especiales, con las retribuciones del cargo y cómputo del tiempo para ascensos, trienios y derechos pasivos.",
+        "b": "Excedencia voluntaria por interés particular, sin retribución ni cómputo del tiempo a efectos de trienios ni de ascensos.",
+        "c": "Suspensión de funciones durante el mandato.",
+        "d": "Servicio en otras Administraciones Públicas, con las retribuciones del cargo y cómputo del tiempo a efectos de trienios."
+      },
+      "respuesta": "a",
+      "explicacion": "Servicios especiales: incluye a Diputados, Senadores y miembros de asambleas autonómicas retribuidos; tienen derecho a reingresar en la misma localidad con su grado y nivel."
+    }
+  ]
+}

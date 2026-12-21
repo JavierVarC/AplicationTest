@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 9 BI - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Según el artículo 38 de la Ley 40/2015, la sede electrónica es:",
+      "opciones": {
+        "a": "El área personalizada del interesado en el Punto de Acceso General, donde puede consultar sus expedientes, notificaciones y datos en poder de las Administraciones Públicas.",
+        "b": "El punto de acceso electrónico que permite acceder a través de internet a la información publicada por una Administración y, en su caso, a la sede electrónica de la que depende orgánicamente.",
+        "c": "El sistema de notificación electrónica de las Administraciones.",
+        "d": "La dirección electrónica disponible para los ciudadanos por redes de telecomunicaciones, cuya titularidad corresponde a una Administración u organismos públicos en el ejercicio de sus competencias."
+      },
+      "respuesta": "d",
+      "explicacion": "La información publicada es propia del portal de internet (art. 39 L40); el área personalizada es la Carpeta Ciudadana."
+    },
+    {
+      "pregunta": "El establecimiento de una sede electrónica conlleva la responsabilidad del titular respecto de:",
+      "opciones": {
+        "a": "Los contenidos de cualquier página web enlazada desde la sede, aunque no tenga la condición de sede electrónica.",
+        "b": "La seguridad de los dispositivos de los usuarios y la disponibilidad de sus conexiones de telecomunicaciones.",
+        "c": "La integridad, veracidad y actualización de la información y los servicios accesibles a través de ella.",
+        "d": "La disponibilidad de los sistemas de los ciudadanos."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 38.2 L40. Si la sede enlaza con otra, responde el titular de la sede enlazada (art. 12 RD 203)."
+    },
+    {
+      "pregunta": "Según el artículo 18 del RD 203/2021, las sedes electrónicas se identifican mediante:",
+      "opciones": {
+        "a": "Un código seguro de verificación publicado en el BOE y el dominio «.es» del organismo titular.",
+        "b": "La firma electrónica del Ministro.",
+        "c": "Un sello electrónico de órgano basado en certificado cualificado y el dominio «.gob.es».",
+        "d": "Certificados cualificados de autenticación de sitio web o equivalente, con el dominio «.gob.es»."
+      },
+      "respuesta": "d",
+      "explicacion": "Deben indicar de forma visible su condición de sede y seguir la imagen institucional."
+    },
+    {
+      "pregunta": "La creación de una sede electrónica de una Entidad Local se publica en:",
+      "opciones": {
+        "a": "El Diario Oficial de la Unión Europea.",
+        "b": "El tablón de anuncios físico del Ayuntamiento exclusivamente, sin otra publicación.",
+        "c": "El BOE exclusivamente, y además en el directorio de la sede del Ministerio.",
+        "d": "El boletín oficial de la provincia, y además figura en el directorio del PAGe."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 10 RD 203/2021: la creación o supresión se publica en el boletín que corresponda (en las EE. LL., el de la provincia)."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO forma parte del contenido mínimo de las sedes electrónicas según el artículo 11.1 del RD 203/2021?",
+      "opciones": {
+        "a": "El currículum de los responsables técnicos de la sede.",
+        "b": "La relación actualizada de actuaciones administrativas automatizadas.",
+        "c": "La fecha y hora oficial y el calendario de días inhábiles.",
+        "d": "La relación de sistemas de identificación y firma electrónica admitidos."
+      },
+      "respuesta": "a",
+      "explicacion": "Contenido mínimo: identificación de la sede y su titular, acto de creación, información de uso, sistemas de identificación y firma, normativa del registro, fecha y hora oficial, incidencias técnicas, servicios y trámites y actuaciones automatizadas."
+    },
+    {
+      "pregunta": "Entre los servicios mínimos que debe ofrecer una sede electrónica (art. 11.2 RD 203/2021) figura:",
+      "opciones": {
+        "a": "La emisión de certificados de firma electrónica cualificados a los ciudadanos que accedan a la sede.",
+        "b": "Comprobar la autenticidad e integridad de los documentos emitidos firmados con sistemas de código seguro de verificación.",
+        "c": "La resolución automática de recursos administrativos.",
+        "d": "El pago de las nóminas de los empleados públicos y la consulta del estado de los expedientes de personal de cada Ministerio."
+      },
+      "respuesta": "b",
+      "explicacion": "Otros servicios: trámites y plazos, sugerencias y quejas, reclamaciones de accesibilidad, verificación de certificados y sellos, presentación masiva, modelos normalizados y directorio de oficinas."
+    },
+    {
+      "pregunta": "Según el artículo 39 de la Ley 40/2015, el portal de internet es:",
+      "opciones": {
+        "a": "El punto de acceso electrónico de una Administración que da acceso por internet a la información publicada y, en su caso, a su sede electrónica.",
+        "b": "El registro electrónico general de una Administración, accesible por internet, en el que se presentan solicitudes, escritos y comunicaciones.",
+        "c": "La dirección electrónica donde se realizan trámites con identificación del interesado y cuya titularidad corresponde a una Administración.",
+        "d": "La red de comunicaciones de las Administraciones Públicas."
+      },
+      "respuesta": "a",
+      "explicacion": "Los portales informan; las sedes tramitan."
+    },
+    {
+      "pregunta": "En el ámbito estatal, la creación de un portal de internet requiere, según el artículo 6 del RD 203/2021:",
+      "opciones": {
+        "a": "Real decreto del Consejo de Ministros, a propuesta del Ministerio para la Transformación Digital, con memoria económica y justificativa.",
+        "b": "Orden ministerial o resolución del titular del organismo, con informe favorable de la Comisión Ministerial de Administración Digital y memoria justificativa.",
+        "c": "Ley de las Cortes Generales.",
+        "d": "Autorización previa del Centro Criptológico Nacional y resolución de la Secretaría General de Administración Digital publicada en el BOE y en el PAGe."
+      },
+      "respuesta": "b",
+      "explicacion": "Su supresión solo requiere comunicación previa al Ministerio."
+    },
+    {
+      "pregunta": "La Carpeta Ciudadana, según el artículo 8 del RD 203/2021, es:",
+      "opciones": {
+        "a": "El área personalizada de los interesados en el PAGe de la AGE.",
+        "b": "La sede electrónica de la Agencia Tributaria para personas físicas.",
+        "c": "El registro electrónico de apoderamientos de la AGE y sus organismos.",
+        "d": "El sistema de mensajería SMS de la AGE."
+      },
+      "respuesta": "a",
+      "explicacion": "Permite seguir el estado de los procedimientos, acceder a notificaciones, conocer los datos que tiene el sector público estatal y obtener certificaciones."
+    },
+    {
+      "pregunta": "Según el artículo 40 de la Ley 40/2015, las Administraciones Públicas podrán identificarse mediante:",
+      "opciones": {
+        "a": "El código DIR3 del órgano.",
+        "b": "Un sello electrónico basado en un certificado electrónico cualificado.",
+        "c": "Un usuario y una contraseña de acceso a la Red SARA asignados por la AEAD.",
+        "d": "La firma electrónica personal del Ministro o del titular del órgano."
+      },
+      "respuesta": "b",
+      "explicacion": "El certificado incluye el NIF y la denominación; la relación de sellos de cada Administración es pública."
+    },
+    {
+      "pregunta": "Según el artículo 41 de la Ley 40/2015, la actuación administrativa automatizada es:",
+      "opciones": {
+        "a": "La actuación de un empleado público con firma electrónica.",
+        "b": "Cualquier actuación administrativa en la que se utilice un ordenador o un sistema de información, aunque intervenga directamente un empleado público.",
+        "c": "Cualquier acto o actuación hecha íntegramente por medios electrónicos por una Administración en un procedimiento, sin intervención directa de un empleado público.",
+        "d": "La tramitación íntegra de un procedimiento a través de la sede electrónica, con firma del empleado público responsable mediante su certificado cualificado."
+      },
+      "respuesta": "c",
+      "explicacion": "Debe fijarse previamente el órgano responsable de las especificaciones, la auditoría del código fuente y la impugnación."
+    },
+    {
+      "pregunta": "Según el artículo 42 de la Ley 40/2015, en la actuación administrativa automatizada cada Administración puede determinar como sistemas de firma:",
+      "opciones": {
+        "a": "La clave concertada Cl@ve PIN.",
+        "b": "La firma manuscrita escaneada del titular del órgano, incorporada automáticamente a cada documento generado por el sistema.",
+        "c": "El sello electrónico de la Administración u órgano, basado en certificado cualificado, o el código seguro de verificación.",
+        "d": "El certificado personal del empleado público que programó el sistema, o la clave concertada Cl@ve PIN del titular del órgano."
+      },
+      "respuesta": "c",
+      "explicacion": "Sello o CSV."
+    },
+    {
+      "pregunta": "Según el artículo 21 del RD 203/2021, el código seguro de verificación debe garantizar, entre otros aspectos:",
+      "opciones": {
+        "a": "El carácter único del código de cada documento y su vinculación con el documento y con el firmante.",
+        "b": "Que cualquier persona pueda acceder al documento sin conocer el código, mediante el buscador de la sede.",
+        "c": "Que el documento pueda modificarse posteriormente manteniendo el mismo código de verificación.",
+        "d": "Que el documento se conserve en papel."
+      },
+      "respuesta": "a",
+      "explicacion": "También el origen e integridad, la verificación en la sede y un acceso restringido a quien tenga el código. Cualquier modificación genera un nuevo CSV."
+    },
+    {
+      "pregunta": "En el ámbito estatal, la aplicación de un sistema de CSV requiere resolución de la Subsecretaría o del presidente o director del organismo, previo informe de:",
+      "opciones": {
+        "a": "La Agencia Española de Protección de Datos y la Abogacía General del Estado.",
+        "b": "El Centro Criptológico Nacional y la Agencia Estatal de Administración Digital.",
+        "c": "La Intervención General de la Administración del Estado y la AEAD.",
+        "d": "El Consejo de Estado."
+      },
+      "respuesta": "b",
+      "explicacion": "La resolución fija, entre otros extremos, el plazo de disponibilidad del sistema de verificación, que es de al menos 5 años."
+    },
+    {
+      "pregunta": "Según el artículo 43 de la Ley 40/2015 y el 22 del RD 203/2021, por razones de seguridad pública los certificados electrónicos de empleado público:",
+      "opciones": {
+        "a": "Podrán referirse solo al número de identificación profesional (NIP), con seudónimo.",
+        "b": "Podrán emitirse sin vinculación alguna con el empleado público, de forma anónima.",
+        "c": "Deberán incluir el domicilio del empleado.",
+        "d": "Serán siempre certificados no cualificados, sin validez para firmar actos administrativos."
+      },
+      "respuesta": "a",
+      "explicacion": "La Administración custodia la identidad real, que jueces y autoridades pueden pedir que se revele."
+    },
+    {
+      "pregunta": "La plataforma de la AGE que verifica de forma libre y gratuita para el sector público el estado de vigencia y el contenido de los certificados cualificados, de la que es responsable la AEAD, es:",
+      "opciones": {
+        "a": "GEISER.",
+        "b": "Notific@.",
+        "c": "@firma.",
+        "d": "Cl@ve."
+      },
+      "respuesta": "c",
+      "explicacion": "@firma es la plataforma multi-PKI de generación y validación; VALIDe es su servicio online de validación."
+    },
+    {
+      "pregunta": "Según el artículo 9.2 de la Ley 39/2015, ¿cuál de los siguientes sistemas sirve para la identificación electrónica de los interesados?",
+      "opciones": {
+        "a": "El número de teléfono móvil del interesado.",
+        "b": "Una fotocopia escaneada del DNI enviada por correo electrónico a la dirección de la oficina de registro.",
+        "c": "Los basados en certificados cualificados de sello electrónico de prestadores de la Lista de confianza.",
+        "d": "La firma manuscrita digitalizada en una tableta y verificada por un funcionario habilitado."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 9.2: certificados cualificados de firma, certificados cualificados de sello u otros sistemas válidos con registro previo y comunicación a la AEAD."
+    },
+    {
+      "pregunta": "Cuando una Administración quiera admitir un sistema de identificación de los previstos en el artículo 9.2.c) de la Ley 39/2015 (por ejemplo, claves concertadas), este:",
+      "opciones": {
+        "a": "Tendrá eficacia inmediata desde su aprobación y publicación en la sede electrónica de la Administración.",
+        "b": "Tendrá eficacia cuando pasen dos meses desde su comunicación a la AEAD con declaración responsable.",
+        "c": "Solo será válido ante la Administración que lo creó.",
+        "d": "Requiere autorización previa del Consejo de Ministros en todo caso, a propuesta de la Comisión Sectorial."
+      },
+      "respuesta": "b",
+      "explicacion": "En ese plazo, por seguridad pública, el Estado puede acudir a los tribunales previo informe vinculante de la Secretaría de Estado de Seguridad (emitido en 10 días)."
+    },
+    {
+      "pregunta": "Según el artículo 11.2 de la Ley 39/2015, las Administraciones solo requerirán a los interesados el uso obligatorio de firma para, entre otros supuestos:",
+      "opciones": {
+        "a": "Solicitar información general sobre un procedimiento.",
+        "b": "Acceder a una notificación electrónica.",
+        "c": "Interponer recursos.",
+        "d": "Consultar el estado de tramitación de un expediente."
+      },
+      "respuesta": "c",
+      "explicacion": "Supuestos: formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos. Para lo demás basta con identificarse."
+    },
+    {
+      "pregunta": "¿Qué diferencia hay entre identificación y firma electrónica según el temario?",
+      "opciones": {
+        "a": "La firma solo la usan las Administraciones Públicas, mientras que la identificación solo la utilizan los ciudadanos y empresas.",
+        "b": "La identificación acredita la identidad; la firma acredita además la voluntad y consentimiento y la integridad del documento.",
+        "c": "Son conceptos idénticos.",
+        "d": "La identificación requiere siempre un certificado cualificado, mientras que la firma puede realizarse con claves concertadas."
+      },
+      "respuesta": "b",
+      "explicacion": "Quien firma queda identificado por el propio acto de firma."
+    },
+    {
+      "pregunta": "La herramienta del CCN que funciona como centro de vacunación contra el ransomware es:",
+      "opciones": {
+        "a": "CLAUDIA (agente EDR).",
+        "b": "CARMEN.",
+        "c": "OLVIDO.",
+        "d": "microCLAUDIA."
+      },
+      "respuesta": "d",
+      "explicacion": "CLAUDIA detecta amenazas complejas en el puesto de usuario; CARMEN, APT; OLVIDO, borrado seguro."
+    },
+    {
+      "pregunta": "La herramienta del CCN para la gestión federada de tickets de ciberincidentes (Listado Unificado de Coordinación de Incidentes y Amenazas) es:",
+      "opciones": {
+        "a": "LUCIA.",
+        "b": "GLORIA.",
+        "c": "LORETO.",
+        "d": "REYES."
+      },
+      "respuesta": "a",
+      "explicacion": "LORETO: nube para intercambiar ficheros; REYES: IoC; GLORIA: SIEM."
+    },
+    {
+      "pregunta": "La herramienta del CCN que permite el intercambio de indicadores de compromiso (IoC) e inteligencia de amenazas es:",
+      "opciones": {
+        "a": "REYES.",
+        "b": "ELSA.",
+        "c": "ANA.",
+        "d": "MÓNICA."
+      },
+      "respuesta": "a",
+      "explicacion": "ELSA: superficie de exposición; ANA: auditorías; MÓNICA: SIEM."
+    },
+    {
+      "pregunta": "Según el temario, el Real Decreto 1125/2024, de 5 de noviembre, establece que los servicios antes «declarados compartidos» pasan a denominarse:",
+      "opciones": {
+        "a": "Servicios comunes.",
+        "b": "Servicios esenciales.",
+        "c": "Servicios corporativos.",
+        "d": "Servicios transversales."
+      },
+      "respuesta": "d",
+      "explicacion": "Son de uso obligatorio y sustitutivo de los medios propios; los provee la AEAD (salvo excepciones). Son 14."
+    },
+    {
+      "pregunta": "La Red SARA es:",
+      "opciones": {
+        "a": "La plataforma de nube pública de la AGE para los ciudadanos, que aloja las sedes electrónicas ministeriales y se conecta con la red europea TESTA-ng.",
+        "b": "La infraestructura de comunicaciones y servicios básicos (DNS, NAT, NTP) que une las Administraciones estatal, autonómica y local, con enlace a TESTA-ng.",
+        "c": "La red privada del Ministerio de Defensa y de las Fuerzas Armadas, con servicios básicos de DNS y NTP y enlace a la red de la OTAN.",
+        "d": "El sistema de interconexión de registros."
+      },
+      "respuesta": "b",
+      "explicacion": "SARA = Sistema de Aplicaciones y Redes para las Administraciones."
+    },
+    {
+      "pregunta": "La solución integral de registro en la nube, certificada SICRES y de uso obligatorio en la AGE y sus organismos salvo excepciones, es:",
+      "opciones": {
+        "a": "SIR.",
+        "b": "GEISER.",
+        "c": "ORVE.",
+        "d": "REG-AGE."
+      },
+      "respuesta": "b",
+      "explicacion": "GEISER es un servicio transversal. ORVE es la oficina de registro virtual; SIR, la interconexión; REG-AGE, el registro de escritos no normalizados."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es uno de los 14 servicios transversales según el temario?",
+      "opciones": {
+        "a": "Archive, el archivo electrónico definitivo.",
+        "b": "NubeSARA, la nube híbrida.",
+        "c": "Notific@, el servicio de notificaciones.",
+        "d": "PAE (Punto de Atención al Emprendimiento)."
+      },
+      "respuesta": "d",
+      "explicacion": "Transversales: SUT, COCS, alojamiento en CPD, NubeSARA, correo gob.es, Red 060, GEISER, Notific@, NEDAES, SIGP, Sorolla2, @firma, InSiDe y Archive. El PAE electrónico ni siquiera es un servicio común."
+    },
+    {
+      "pregunta": "El servicio común que constituye el punto único de notificaciones para todas las Administraciones, accesible desde la Carpeta Ciudadana, es:",
+      "opciones": {
+        "a": "SIM, el Sistema Integrado de Mensajería.",
+        "b": "InSiDe.",
+        "c": "La DEHú (Dirección Electrónica Habilitada única).",
+        "d": "Notific@, el servicio de notificaciones de la AGE."
+      },
+      "respuesta": "c",
+      "explicacion": "Notific@ gestiona el envío para los emisores; la DEHú es el punto de acceso del destinatario."
+    },
+    {
+      "pregunta": "La Plataforma de Intermediación de Datos (PID o SVD) hace efectivo:",
+      "opciones": {
+        "a": "El derecho de acceso a la información pública.",
+        "b": "El derecho a elegir y cambiar en cualquier momento el medio de notificación.",
+        "c": "El derecho a obtener copias auténticas en papel de los documentos electrónicos.",
+        "d": "El derecho a no aportar documentos que ya estén en poder de las Administraciones."
+      },
+      "respuesta": "d",
+      "explicacion": "Una Administración cedente pone sus datos a disposición de otra cesionaria, con los datos estrictamente necesarios."
+    },
+    {
+      "pregunta": "El servicio común InSiDe:",
+      "opciones": {
+        "a": "Gestiona documentos y expedientes ENI durante su vida activa, como capa sobre un gestor documental existente.",
+        "b": "Es la plataforma de inscripción en pruebas selectivas.",
+        "c": "Es el archivo electrónico definitivo de los expedientes finalizados de todos los Ministerios y organismos de la AGE.",
+        "d": "Es un gestor documental completo que sustituye a los existentes en los Ministerios y organismos."
+      },
+      "respuesta": "a",
+      "explicacion": "El archivo definitivo corresponde a Archive; la inscripción en pruebas selectivas, a IPS."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 8 BIV - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "ARPANET nació en 1969 como:",
+      "opciones": {
+        "a": "Una red de conmutación de paquetes financiada por la ARPA del Departamento de Defensa.",
+        "b": "Una red académica del CERN.",
+        "c": "Una red de conmutación de circuitos de AT&T financiada por el Departamento de Defensa de EE. UU.",
+        "d": "La primera red troncal de la NSF para unir los centros de supercomputación de EE. UU."
+      },
+      "respuesta": "a",
+      "explicacion": "Sus nodos eran los IMP, unidos por líneas de 56 kbps."
+    },
+    {
+      "pregunta": "La primera WAN basada en TCP/IP fue:",
+      "opciones": {
+        "a": "ARPANET.",
+        "b": "CSNET.",
+        "c": "EuropaNET.",
+        "d": "NSFNET."
+      },
+      "respuesta": "d",
+      "explicacion": "Unía los centros de supercomputación de la NSF."
+    },
+    {
+      "pregunta": "La World Wide Web la propuso Tim Berners-Lee en:",
+      "opciones": {
+        "a": "El MIT, en 1994.",
+        "b": "El CERN, en 1989.",
+        "c": "Xerox PARC, en 1973.",
+        "d": "La ARPA, en 1969."
+      },
+      "respuesta": "b",
+      "explicacion": "En 1994 se creó el W3C entre el CERN y el MIT."
+    },
+    {
+      "pregunta": "Un IXP (Internet eXchange Point) es:",
+      "opciones": {
+        "a": "El punto donde los paquetes del cliente entran en la red del ISP de acceso.",
+        "b": "Un registro regional que asigna direcciones IP y números de sistema autónomo.",
+        "c": "Un ISP de nivel 1.",
+        "d": "Una instalación neutral donde los ISP intercambian tráfico por una LAN común."
+      },
+      "respuesta": "d",
+      "explicacion": "El punto de entrada del cliente es el POP."
+    },
+    {
+      "pregunta": "Los ISP de nivel 1 se caracterizan por:",
+      "opciones": {
+        "a": "No pagar tránsito y formar la red troncal de Internet.",
+        "b": "Dar solo acceso doméstico a los usuarios finales de su país.",
+        "c": "Ser registros regionales.",
+        "d": "Pagar tránsito a los demás ISP para llegar a toda Internet."
+      },
+      "respuesta": "a",
+      "explicacion": "El tránsito lo paga un ISP pequeño a uno grande."
+    },
+    {
+      "pregunta": "Un estándar de facto es:",
+      "opciones": {
+        "a": "Un estándar obligatorio por ley.",
+        "b": "El que se crea por tratado internacional entre gobiernos, como la ITU.",
+        "c": "El que se impone por el uso, sin plan formal, como HTTP en sus orígenes.",
+        "d": "El que adopta formalmente un organismo de normalización tras una votación."
+      },
+      "respuesta": "c",
+      "explicacion": "Los de jure los adopta formalmente un organismo."
+    },
+    {
+      "pregunta": "La ITU es:",
+      "opciones": {
+        "a": "Una sociedad profesional de ingenieros eléctricos que publica las normas de redes locales.",
+        "b": "Una agencia de la ONU desde 1947, cuya predecesora nació en 1865 para la telegrafía.",
+        "c": "Un organismo voluntario fundado en 1946 cuyos miembros son los organismos nacionales.",
+        "d": "Un consorcio de la web."
+      },
+      "respuesta": "b",
+      "explicacion": "La ISO, voluntaria, se fundó en 1946."
+    },
+    {
+      "pregunta": "El principal creador de los RFC y de los estándares de Internet es:",
+      "opciones": {
+        "a": "El IETF.",
+        "b": "La ISO.",
+        "c": "El IRTF.",
+        "d": "El W3C."
+      },
+      "respuesta": "a",
+      "explicacion": "El IRTF se ocupa de la investigación a largo plazo."
+    },
+    {
+      "pregunta": "Los miembros del IAB los designa:",
+      "opciones": {
+        "a": "La ISOC (Internet Society).",
+        "b": "El IETF (en sus plenarios).",
+        "c": "La ICANN (su junta directiva).",
+        "d": "La ITU-T (Ginebra)."
+      },
+      "respuesta": "a",
+      "explicacion": "El IAB supervisa al IETF y al IRTF."
+    },
+    {
+      "pregunta": "La ICANN se fundó en:",
+      "opciones": {
+        "a": "1983, a partir de la Internet Activities Board.",
+        "b": "1998, para asumir las funciones de la IANA.",
+        "c": "1865, en París.",
+        "d": "1994, en el CERN junto con el W3C del MIT."
+      },
+      "respuesta": "b",
+      "explicacion": "Los RIR reciben de ella los bloques de direcciones."
+    },
+    {
+      "pregunta": "Una URN identifica un recurso:",
+      "opciones": {
+        "a": "Por su dirección IP y el puerto del servidor que lo aloja.",
+        "b": "Por su nombre, de forma persistente aunque cambie de ubicación.",
+        "c": "Por su puerto.",
+        "d": "Por su ubicación, con el protocolo y la ruta para acceder a él."
+      },
+      "respuesta": "b",
+      "explicacion": "La URL indica la ubicación; URI es el término general."
+    },
+    {
+      "pregunta": "HTML y XML derivan de:",
+      "opciones": {
+        "a": "XHTML.",
+        "b": "JSON.",
+        "c": "CSS.",
+        "d": "SGML."
+      },
+      "respuesta": "d",
+      "explicacion": "XHTML es HTML redefinido con XML."
+    },
+    {
+      "pregunta": "NNTP, el protocolo de Usenet, usa el puerto:",
+      "opciones": {
+        "a": "TCP 119.",
+        "b": "TCP 110.",
+        "c": "UDP 123.",
+        "d": "TCP 143."
+      },
+      "respuesta": "a",
+      "explicacion": "NNTPS usa el 563."
+    },
+    {
+      "pregunta": "Según el artículo 15 del ENI, las Administraciones sincronizan la fecha y la hora con:",
+      "opciones": {
+        "a": "El Centro Criptológico Nacional (CCN-CERT) del CNI.",
+        "b": "El NIST de los Estados Unidos (UTC).",
+        "c": "El Real Instituto y Observatorio de la Armada.",
+        "d": "Red.es."
+      },
+      "respuesta": "c",
+      "explicacion": "Su servidor NTP es hora.roa.es."
+    },
+    {
+      "pregunta": "FTP usa los puertos TCP:",
+      "opciones": {
+        "a": "21 para el control y 20 para los datos.",
+        "b": "69 para el control y 68 para los datos.",
+        "c": "22 para el control y los datos, cifrados.",
+        "d": "990 para el control y 989 para los datos."
+      },
+      "respuesta": "a",
+      "explicacion": "Las credenciales viajan en texto plano."
+    },
+    {
+      "pregunta": "SFTP es:",
+      "opciones": {
+        "a": "Una versión de Telnet.",
+        "b": "Un subsistema de SSH con una sola conexión cifrada en el puerto 22.",
+        "c": "FTP sobre TLS, con canales separados de control y datos en el 990.",
+        "d": "FTP trivial sobre UDP 69, sin autenticación, con cifrado opcional."
+      },
+      "respuesta": "b",
+      "explicacion": "FTP sobre TLS es FTPS."
+    },
+    {
+      "pregunta": "TFTP se caracteriza por:",
+      "opciones": {
+        "a": "Permitir navegar por directorios remotos con una sesión autenticada.",
+        "b": "Usar TLS con certificados para cifrar la transferencia sobre TCP 990.",
+        "c": "Funcionar sobre TCP 22.",
+        "d": "Funcionar sobre UDP 69 sin autenticación ni cifrado; se usa en PXE."
+      },
+      "respuesta": "d",
+      "explicacion": "Transfiere en bloques con ACK."
+    },
+    {
+      "pregunta": "Telnet usa el puerto:",
+      "opciones": {
+        "a": "UDP 23, y cifra solo la contraseña.",
+        "b": "TCP 25, y envía todo en texto plano.",
+        "c": "TCP 23, y envía todo en texto plano.",
+        "d": "TCP 22, y cifra toda la sesión."
+      },
+      "respuesta": "c",
+      "explicacion": "Lo sustituye SSH."
+    },
+    {
+      "pregunta": "El registro DNS que asocia un nombre con una dirección IPv6 es:",
+      "opciones": {
+        "a": "CNAME.",
+        "b": "PTR.",
+        "c": "AAAA.",
+        "d": "A."
+      },
+      "respuesta": "c",
+      "explicacion": "A asocia IPv4; PTR hace la resolución inversa; CNAME es un alias."
+    },
+    {
+      "pregunta": "El registro DNS que indica los servidores de correo de un dominio es:",
+      "opciones": {
+        "a": "MX.",
+        "b": "SOA.",
+        "c": "TXT.",
+        "d": "NS."
+      },
+      "respuesta": "a",
+      "explicacion": "NS indica los servidores de nombres."
+    },
+    {
+      "pregunta": "DNS usa TCP 53, en lugar de UDP, para:",
+      "opciones": {
+        "a": "Las consultas a los servidores raíz y a los de dominio de primer nivel.",
+        "b": "Las transferencias de zona y las respuestas de más de 512 bytes.",
+        "c": "Solo la resolución inversa.",
+        "d": "Todas las consultas simples de resolución directa de nombres."
+      },
+      "respuesta": "b",
+      "explicacion": "Las consultas simples usan UDP 53."
+    },
+    {
+      "pregunta": "DNS over HTTPS (DoH) usa el puerto:",
+      "opciones": {
+        "a": "UDP 53.",
+        "b": "TCP 853.",
+        "c": "UDP 5353.",
+        "d": "TCP 443."
+      },
+      "respuesta": "d",
+      "explicacion": "DoT usa 853; mDNS, 5353."
+    },
+    {
+      "pregunta": "HTTP es un protocolo sin estado, lo que significa que:",
+      "opciones": {
+        "a": "No admite cabeceras, de modo que el servidor no puede saber qué navegador lo usa.",
+        "b": "Solo admite el método GET, porque los demás métodos necesitan guardar el estado.",
+        "c": "No usa TCP.",
+        "d": "Cada petición es independiente; el estado se mantiene con cookies, sesiones o tokens."
+      },
+      "respuesta": "d",
+      "explicacion": "Es un protocolo de solicitud-respuesta."
+    },
+    {
+      "pregunta": "El método HTTP que es como GET, pero sin el cuerpo de la respuesta, es:",
+      "opciones": {
+        "a": "TRACE.",
+        "b": "PATCH.",
+        "c": "HEAD.",
+        "d": "OPTIONS."
+      },
+      "respuesta": "c",
+      "explicacion": "OPTIONS consulta los métodos admitidos."
+    },
+    {
+      "pregunta": "El código HTTP 403 significa:",
+      "opciones": {
+        "a": "Unauthorized: falta autenticarse o las credenciales no son válidas.",
+        "b": "Not Found: el recurso solicitado no existe en el servidor.",
+        "c": "Bad Request.",
+        "d": "Forbidden: acceso denegado aunque el cliente esté autenticado."
+      },
+      "respuesta": "d",
+      "explicacion": "401 indica que falta autenticarse."
+    },
+    {
+      "pregunta": "El código HTTP 301 indica:",
+      "opciones": {
+        "a": "Que hay varias opciones.",
+        "b": "Una redirección permanente.",
+        "c": "Una redirección temporal.",
+        "d": "Que el recurso no ha cambiado."
+      },
+      "respuesta": "b",
+      "explicacion": "302 es temporal; 304, no modificado; 300, varias opciones."
+    },
+    {
+      "pregunta": "HTTP/2 se caracteriza por:",
+      "opciones": {
+        "a": "Binario, con multiplexación sobre una sola conexión TCP y compresión HPACK.",
+        "b": "Funcionar sobre QUIC y UDP, con TLS 1.3 obligatorio y compresión QPACK.",
+        "c": "Ser de texto sin multiplexación, con una conexión TCP por cada petición.",
+        "d": "Usar QPACK."
+      },
+      "respuesta": "a",
+      "explicacion": "HTTP/3 va sobre QUIC y usa QPACK."
+    },
+    {
+      "pregunta": "HTTP/3 funciona sobre:",
+      "opciones": {
+        "a": "TCP sin cifrado, con compresión HPACK.",
+        "b": "SCTP, con varios flujos y TLS opcional.",
+        "c": "QUIC, que va sobre UDP, con TLS 1.3 obligatorio.",
+        "d": "TCP con TLS 1.2 opcional y multiplexación de flujos."
+      },
+      "respuesta": "c",
+      "explicacion": "Elimina el bloqueo de cabeza de línea ante la pérdida de paquetes."
+    },
+    {
+      "pregunta": "HSTS protege frente a:",
+      "opciones": {
+        "a": "La denegación de servicio distribuida, limitando el número de conexiones por cada cliente.",
+        "b": "El phishing por SMS.",
+        "c": "Ataques de degradación como el SSL stripping, obligando al navegador a usar solo HTTPS.",
+        "d": "La inyección SQL en los formularios, obligando al servidor a validar todos los parámetros."
+      },
+      "respuesta": "c",
+      "explicacion": "Se activa con la cabecera Strict-Transport-Security."
+    },
+    {
+      "pregunta": "MQTT es un protocolo de IoT:",
+      "opciones": {
+        "a": "De LPWAN propietario de largo alcance y bajo consumo.",
+        "b": "De mensajería ligera de publicación-suscripción.",
+        "c": "REST sobre UDP con mensajes confirmables (CoAP).",
+        "d": "De encaminamiento."
+      },
+      "respuesta": "b",
+      "explicacion": "CoAP es REST sobre UDP."
+    }
+  ]
+}

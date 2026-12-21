@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 1 BII - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, los tres componentes básicos de la estructura de un sistema informático son:",
+      "opciones": {
+        "a": "Hardware, software y humanware.",
+        "b": "Datos, programas y redes.",
+        "c": "CPU, memoria y periféricos exclusivamente.",
+        "d": "Hardware, firmware y middleware."
+      },
+      "respuesta": "a",
+      "explicacion": "Hardware (componente físico), software (componente lógico) y humanware (componente humano)."
+    },
+    {
+      "pregunta": "La tecnología característica de la segunda generación de ordenadores (1956-1963) fue:",
+      "opciones": {
+        "a": "El transistor.",
+        "b": "El circuito integrado SSI/MSI.",
+        "c": "La válvula de vacío.",
+        "d": "El microprocesador LSI."
+      },
+      "respuesta": "a",
+      "explicacion": "1.ª válvulas, 2.ª transistores, 3.ª circuitos integrados, 4.ª LSI y microprocesador, 5.ª VLSI, 6.ª ULSI/GLSI."
+    },
+    {
+      "pregunta": "¿Cuántos bits tiene un nibble?",
+      "opciones": {
+        "a": "8 bits.",
+        "b": "4 bits.",
+        "c": "2 bits.",
+        "d": "16 bits."
+      },
+      "respuesta": "b",
+      "explicacion": "Un nibble es medio byte y equivale a un dígito hexadecimal."
+    },
+    {
+      "pregunta": "Según la norma ISO/IEC 80000-13, un mebibyte (MiB) equivale a:",
+      "opciones": {
+        "a": "10⁶ bytes (1.000.000 bytes).",
+        "b": "2²⁰ bytes (1.048.576 bytes).",
+        "c": "2¹⁰ bytes (1.024 bytes).",
+        "d": "2³⁰ bytes."
+      },
+      "respuesta": "b",
+      "explicacion": "Los prefijos binarios (kibi, mebi, gibi…) son potencias de 2¹⁰; los decimales (kilo, mega…), potencias de 10³."
+    },
+    {
+      "pregunta": "¿Cuál es el orden correcto de las unidades de información de menor a mayor?",
+      "opciones": {
+        "a": "Terabyte, exabyte, petabyte, yottabyte, zettabyte.",
+        "b": "Petabyte, terabyte, exabyte, zettabyte, yottabyte.",
+        "c": "Terabyte, petabyte, exabyte, zettabyte, yottabyte.",
+        "d": "Terabyte, petabyte, zettabyte, exabyte, yottabyte."
+      },
+      "respuesta": "c",
+      "explicacion": "K → M → G → T → P → E → Z → Y → R → Q."
+    },
+    {
+      "pregunta": "Una conexión de 1 Gbps permite transferir como máximo, sin considerar sobrecargas:",
+      "opciones": {
+        "a": "8 GB por segundo.",
+        "b": "125 MB por segundo.",
+        "c": "1.000 MB por segundo.",
+        "d": "1 GB por segundo."
+      },
+      "respuesta": "b",
+      "explicacion": "Las velocidades se expresan en bits: 1.000 Mbit/s ÷ 8 = 125 MB/s."
+    },
+    {
+      "pregunta": "El código ASCII estándar utiliza:",
+      "opciones": {
+        "a": "8 bits, que permiten representar 256 caracteres, 32 de ellos de control.",
+        "b": "16 bits, que permiten representar 65.536 caracteres de todos los alfabetos.",
+        "c": "4 bits por dígito decimal.",
+        "d": "7 bits, que permiten representar 128 caracteres, 32 de ellos de control."
+      },
+      "respuesta": "d",
+      "explicacion": "El ASCII extendido usa 8 bits; BCD, 4 bits por dígito; EBCDIC, 8 bits."
+    },
+    {
+      "pregunta": "El código EBCDIC:",
+      "opciones": {
+        "a": "Es un código de 8 bits utilizado en los mainframes de IBM.",
+        "b": "Es un código de longitud variable de 1 a 4 bytes compatible con ASCII.",
+        "c": "Es el estándar IEEE para la coma flotante.",
+        "d": "Codifica cada dígito decimal con 4 bits."
+      },
+      "respuesta": "a",
+      "explicacion": "UTF-8 es de longitud variable; IEEE 754, coma flotante; BCD, 4 bits por dígito."
+    },
+    {
+      "pregunta": "El número binario 10110110₂ expresado en hexadecimal es:",
+      "opciones": {
+        "a": "D6.",
+        "b": "B3.",
+        "c": "B6.",
+        "d": "6B."
+      },
+      "respuesta": "c",
+      "explicacion": "Grupos de 4 bits desde la derecha: 1011 = B y 0110 = 6."
+    },
+    {
+      "pregunta": "El número 255₁₀ expresado en octal es:",
+      "opciones": {
+        "a": "337₈.",
+        "b": "FF₈.",
+        "c": "777₈.",
+        "d": "377₈."
+      },
+      "respuesta": "d",
+      "explicacion": "255 = 11111111₂; en grupos de 3 bits: 011 111 111 = 3 7 7."
+    },
+    {
+      "pregunta": "El número hexadecimal 1A3₁₆ expresado en decimal es:",
+      "opciones": {
+        "a": "413.",
+        "b": "1.163.",
+        "c": "419.",
+        "d": "263."
+      },
+      "respuesta": "c",
+      "explicacion": "1·256 + 10·16 + 3 = 256 + 160 + 3 = 419."
+    },
+    {
+      "pregunta": "Para convertir un número decimal entero a binario se emplea el método de:",
+      "opciones": {
+        "a": "Suma de potencias de 10.",
+        "b": "Divisiones sucesivas entre 2, tomando el último cociente y los restos en orden inverso.",
+        "c": "Multiplicaciones sucesivas por 2 de la parte entera, tomando los acarreos en el orden obtenido.",
+        "d": "Agrupación de las cifras de 3 en 3 y sustitución de cada grupo por su equivalente binario."
+      },
+      "respuesta": "b",
+      "explicacion": "Las multiplicaciones sucesivas se usan para la parte fraccionaria; la suma de potencias, para pasar de base b a decimal."
+    },
+    {
+      "pregunta": "La tabla de particiones GPT, asociada a UEFI, permite en Windows:",
+      "opciones": {
+        "a": "Solo 4 particiones primarias y discos de hasta 2,2 TB.",
+        "b": "Una única partición por disco.",
+        "c": "Hasta 16 particiones y discos de hasta 8 TB.",
+        "d": "Hasta 128 particiones y discos de más de 2,2 TB."
+      },
+      "respuesta": "d",
+      "explicacion": "MBR: 4 primarias y 2,2 TB; GPT: 128 particiones, ~9,4 ZB, tabla duplicada con CRC."
+    },
+    {
+      "pregunta": "En la arquitectura clásica del chipset, el North Bridge controla:",
+      "opciones": {
+        "a": "La BIOS, el reloj de tiempo real y los puertos serie y paralelo.",
+        "b": "Los puertos serie y paralelo.",
+        "c": "Los discos IDE/SATA, los puertos USB, el audio integrado y la red.",
+        "d": "Los componentes rápidos, como la RAM y el bus gráfico AGP o PCIe."
+      },
+      "respuesta": "d",
+      "explicacion": "El South Bridge controla los componentes lentos de E/S. Hoy el North Bridge está integrado en la CPU y queda el PCH."
+    },
+    {
+      "pregunta": "El formato de placa base ATX, creado por Intel en 1995, mide:",
+      "opciones": {
+        "a": "170 × 170 mm.",
+        "b": "305 × 244 mm.",
+        "c": "305 × 305 mm.",
+        "d": "244 × 244 mm."
+      },
+      "respuesta": "b",
+      "explicacion": "AT: 305 × 305; microATX: 244 × 244; Mini-ITX: 170 × 170."
+    },
+    {
+      "pregunta": "El «paquete mágico» que enciende un equipo mediante Wake On LAN está formado por:",
+      "opciones": {
+        "a": "6 bytes FF seguidos de la MAC del equipo repetida 16 veces.",
+        "b": "16 bytes 00 seguidos de la dirección MAC del equipo una sola vez.",
+        "c": "La dirección IP del equipo repetida 6 veces y un byte de control.",
+        "d": "Un mensaje ICMP de tipo echo request."
+      },
+      "respuesta": "a",
+      "explicacion": "Wake On Ring enciende el equipo al recibir una llamada por módem."
+    },
+    {
+      "pregunta": "El estándar de gestión de energía en el que el control lo ejerce el sistema operativo, y no la BIOS, es:",
+      "opciones": {
+        "a": "ACPI.",
+        "b": "DMI.",
+        "c": "APM.",
+        "d": "Energy Star."
+      },
+      "respuesta": "a",
+      "explicacion": "APM es controlado por la BIOS; DMI es un marco de gestión de componentes; Energy Star es un programa de eficiencia de la EPA."
+    },
+    {
+      "pregunta": "La CPU está formada por:",
+      "opciones": {
+        "a": "La Unidad de Control, la ALU y la memoria principal.",
+        "b": "La Unidad de Control, la memoria secundaria y el chipset de la placa.",
+        "c": "La Unidad de Control, la Unidad Aritmético-Lógica y los registros.",
+        "d": "La ALU, la memoria principal, los registros y los buses de expansión."
+      },
+      "respuesta": "c",
+      "explicacion": "La memoria principal forma parte del subsistema central, pero no de la CPU."
+    },
+    {
+      "pregunta": "La métrica de rendimiento que mide millones de operaciones en coma flotante por segundo es:",
+      "opciones": {
+        "a": "MFLOPS.",
+        "b": "IPC.",
+        "c": "SPECint.",
+        "d": "MIPS."
+      },
+      "respuesta": "a",
+      "explicacion": "MIPS: instrucciones; SPECint: benchmark de enteros; IPC: instrucciones por ciclo."
+    },
+    {
+      "pregunta": "En una Unidad de Control microprogramada:",
+      "opciones": {
+        "a": "Las instrucciones se ejecutan siempre en un único ciclo de reloj, sin necesidad de microórdenes ni de memoria de control.",
+        "b": "Las señales de control se generan con circuitos lógicos fijos y una memoria de control, lo que la hace más rápida pero menos flexible.",
+        "c": "No existen microórdenes.",
+        "d": "Cada instrucción se ejecuta mediante un microprograma de una memoria de control, lo que la hace más flexible pero más lenta."
+      },
+      "respuesta": "d",
+      "explicacion": "La UC cableada usa circuitos fijos (típica de RISC); la microprogramada es típica de CISC."
+    },
+    {
+      "pregunta": "El registro de la CPU que contiene la dirección de la siguiente instrucción que se va a ejecutar es:",
+      "opciones": {
+        "a": "El registro de estado.",
+        "b": "El registro de instrucción (RI).",
+        "c": "El acumulador.",
+        "d": "El contador de programa (PC)."
+      },
+      "respuesta": "d",
+      "explicacion": "El RI contiene la instrucción en ejecución; el acumulador, el resultado de la ALU; el registro de estado, los flags."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes características corresponde a la arquitectura RISC?",
+      "opciones": {
+        "a": "Pocos registros de propósito general y un repertorio amplio y flexible de instrucciones complejas.",
+        "b": "Instrucciones de longitud fija, pocos modos de direccionamiento y muchos registros generales.",
+        "c": "Unidad de control microprogramada.",
+        "d": "Instrucciones de longitud variable, muchos modos de direccionamiento y unidad microprogramada."
+      },
+      "respuesta": "b",
+      "explicacion": "RISC: repertorio reducido, UC cableada, una instrucción por ciclo, arquitectura load/store. Ejemplo: ARM."
+    },
+    {
+      "pregunta": "Las vulnerabilidades Meltdown y Spectre, publicadas en enero de 2018, se basan en el abuso de:",
+      "opciones": {
+        "a": "Un desbordamiento de búfer en la BIOS que permite ejecutar código en el arranque.",
+        "b": "Un fallo del protocolo USB Power Delivery.",
+        "c": "La falta de cifrado en el bus PCI Express entre la CPU y la tarjeta gráfica.",
+        "d": "La ejecución especulativa y un canal lateral basado en los tiempos de la caché."
+      },
+      "respuesta": "d",
+      "explicacion": "Permiten leer memoria protegida midiendo qué lecturas son más rápidas por estar en caché."
+    },
+    {
+      "pregunta": "En la jerarquía de memoria, al descender de nivel (de registros hacia la memoria secundaria):",
+      "opciones": {
+        "a": "Disminuye la capacidad y aumenta la velocidad, manteniéndose el coste por bit.",
+        "b": "Bajan el coste por bit y la velocidad, y suben la capacidad y el tiempo de acceso.",
+        "c": "Aumentan el coste por bit y la velocidad, y disminuye la capacidad de almacenamiento.",
+        "d": "Se mantiene constante el tiempo de acceso."
+      },
+      "respuesta": "b",
+      "explicacion": "Si la CPU no encuentra un dato en un nivel, lo busca en el inmediatamente inferior."
+    },
+    {
+      "pregunta": "La memoria caché se fabrica normalmente con:",
+      "opciones": {
+        "a": "SRAM, que no necesita refresco y es más rápida y cara que la DRAM.",
+        "b": "Memoria flash NAND.",
+        "c": "EEPROM, que se borra eléctricamente byte a byte y conserva los datos sin energía.",
+        "d": "DRAM, que necesita refresco periódico pero es más barata y densa que la SRAM."
+      },
+      "respuesta": "a",
+      "explicacion": "La DRAM se usa para la memoria principal."
+    },
+    {
+      "pregunta": "La memoria que se borra exponiéndola a luz ultravioleta es la:",
+      "opciones": {
+        "a": "EPROM.",
+        "b": "PROM.",
+        "c": "EEPROM.",
+        "d": "Flash."
+      },
+      "respuesta": "a",
+      "explicacion": "La EEPROM se borra eléctricamente byte a byte; la flash, por bloques; la PROM solo se programa una vez."
+    },
+    {
+      "pregunta": "La arquitectura Harvard se caracteriza por:",
+      "opciones": {
+        "a": "Carecer de unidad de control.",
+        "b": "Tener memorias y buses separados para instrucciones y datos, accesibles a la vez.",
+        "c": "Ser la arquitectura de los primeros ordenadores de programa almacenado, como el EDVAC.",
+        "d": "Usar una sola memoria y un único bus compartido para las instrucciones y los datos."
+      },
+      "respuesta": "b",
+      "explicacion": "El EDVAC sigue el modelo de Von Neumann. Hoy, ARM y x86 usan Harvard modificada (L1 dividida)."
+    },
+    {
+      "pregunta": "El bus de direcciones es:",
+      "opciones": {
+        "a": "Unidireccional, de la memoria hacia la CPU.",
+        "b": "Bidireccional, y transporta las microórdenes que genera la Unidad de Control.",
+        "c": "Unidireccional, y su ancho determina la cantidad de memoria direccionable.",
+        "d": "Bidireccional, y transporta los datos entre la memoria, la CPU y la E/S."
+      },
+      "respuesta": "c",
+      "explicacion": "Va de la UC a la memoria o periféricos; n bits → 2ⁿ posiciones."
+    },
+    {
+      "pregunta": "¿Cuál es la velocidad máxima de USB 3.2 Gen 2x2?",
+      "opciones": {
+        "a": "5 Gbps.",
+        "b": "40 Gbps.",
+        "c": "20 Gbps.",
+        "d": "10 Gbps."
+      },
+      "respuesta": "c",
+      "explicacion": "Gen 1 = 5 Gbps por carril; Gen 2 = 10 Gbps por carril; x2 = dos carriles. Solo con conector USB-C."
+    },
+    {
+      "pregunta": "En el modelo de servicio PaaS de la computación en la nube:",
+      "opciones": {
+        "a": "El usuario alquila servidores virtuales, almacenamiento y redes y gestiona el sistema operativo.",
+        "b": "El usuario adquiere el hardware físico del proveedor.",
+        "c": "El usuario desarrolla y controla sus aplicaciones, pero no gestiona la infraestructura subyacente.",
+        "d": "El usuario utiliza una aplicación completa a través del navegador sin controlarla."
+      },
+      "respuesta": "c",
+      "explicacion": "Ejemplos de PaaS: Google App Engine, Microsoft Azure App Service."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "titulo": "Java - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "El código fuente Java se compila a:",
+      "opciones": {
+        "a": "JavaScript, que interpreta el navegador del usuario.",
+        "b": "Código C que después compila el compilador del sistema.",
+        "c": "Código máquina nativo específico del procesador del equipo.",
+        "d": "Bytecode, que ejecuta la máquina virtual de Java (JVM)."
+      },
+      "respuesta": "d",
+      "explicacion": "La JVM interpreta el bytecode y compila en tiempo de ejecución (JIT) las partes más usadas."
+    },
+    {
+      "pregunta": "La diferencia entre el JDK y el JRE es que:",
+      "opciones": {
+        "a": "El JDK solo sirve para ejecutar programas y el JRE solo para compilarlos a bytecode.",
+        "b": "Son sinónimos y la diferencia es solo el nombre comercial que les da cada fabricante.",
+        "c": "El JDK incluye el JRE más las herramientas de desarrollo, como el compilador javac.",
+        "d": "El JRE incluye el JDK más las herramientas de desarrollo, como el compilador javac."
+      },
+      "respuesta": "c",
+      "explicacion": "Desde Java 11 Oracle no distribuye un JRE independiente, aunque el concepto se mantiene."
+    },
+    {
+      "pregunta": "El tipo primitivo char de Java ocupa:",
+      "opciones": {
+        "a": "16 bits (una unidad de código UTF-16).",
+        "b": "32 bits (un punto de código Unicode).",
+        "c": "8 bits (un carácter ASCII extendido o Latin-1).",
+        "d": "Depende del sistema operativo usado."
+      },
+      "respuesta": "a",
+      "explicacion": "Los caracteres fuera del plano básico de Unicode necesitan dos char (un par sustituto)."
+    },
+    {
+      "pregunta": "Con String a = new String(\"hola\"); String b = new String(\"hola\");, las expresiones a == b y a.equals(b) valen:",
+      "opciones": {
+        "a": "false y true.",
+        "b": "false y false.",
+        "c": "true y true.",
+        "d": "true y false."
+      },
+      "respuesta": "a",
+      "explicacion": "== compara referencias y equals compara el contenido de las cadenas."
+    },
+    {
+      "pregunta": "Con Integer x = 127, y = 127; Integer p = 128, q = 128;, las comparaciones x == y y p == q valen normalmente:",
+      "opciones": {
+        "a": "false y true, porque los valores pequeños no se cachean.",
+        "b": "true y false, por la caché de Integer entre -128 y 127.",
+        "c": "false y false, porque == compara siempre referencias.",
+        "d": "true y true, porque los dos pares tienen el mismo valor."
+      },
+      "respuesta": "b",
+      "explicacion": "Para comparar el valor de objetos Integer hay que usar equals o desenvolverlos."
+    },
+    {
+      "pregunta": "En Java, el paso de argumentos a los métodos es:",
+      "opciones": {
+        "a": "Siempre por valor; con objetos se copia el valor de la referencia.",
+        "b": "Por valor para objetos y por referencia para tipos primitivos.",
+        "c": "Por referencia si el parámetro se declara con la palabra final.",
+        "d": "Siempre por referencia, tanto para los primitivos como para los objetos."
+      },
+      "respuesta": "a",
+      "explicacion": "Un método puede modificar el estado del objeto recibido, pero no hacer que la variable del llamador apunte a otro objeto."
+    },
+    {
+      "pregunta": "Desde Java 8, una interfaz puede contener:",
+      "opciones": {
+        "a": "Constructores que se ejecutan al crear un objeto de la clase implementadora.",
+        "b": "Métodos default y static con implementación, además de métodos abstractos.",
+        "c": "Solo métodos abstractos, sin ninguna implementación, como en Java 1.0.",
+        "d": "Atributos de instancia no constantes que cada clase implementadora hereda."
+      },
+      "respuesta": "b",
+      "explicacion": "Desde Java 9 también admite métodos privados; los atributos de una interfaz son siempre constantes públicas."
+    },
+    {
+      "pregunta": "Una clase declarada final:",
+      "opciones": {
+        "a": "No puede tener atributos.",
+        "b": "No puede tener subclases.",
+        "c": "No puede instanciarse.",
+        "d": "Solo tiene métodos estáticos."
+      },
+      "respuesta": "b",
+      "explicacion": "String es un ejemplo de clase final; un método final no puede redefinirse y una variable final no puede reasignarse."
+    },
+    {
+      "pregunta": "La diferencia entre excepciones comprobadas (checked) y no comprobadas (unchecked) es que:",
+      "opciones": {
+        "a": "Las comprobadas solo pueden lanzarse desde la JVM y nunca desde el código del usuario.",
+        "b": "Las no comprobadas deben capturarse o declararse con throws; las de Exception no.",
+        "c": "Las comprobadas deben capturarse o declararse con throws; las de RuntimeException no.",
+        "d": "Las no comprobadas detienen siempre el programa aunque se capturen con try-catch."
+      },
+      "respuesta": "c",
+      "explicacion": "IOException es comprobada; NullPointerException o IllegalArgumentException derivan de RuntimeException."
+    },
+    {
+      "pregunta": "La sentencia try-with-resources (try (BufferedReader r = ...) { ... }):",
+      "opciones": {
+        "a": "Captura todas las excepciones del bloque sin necesidad de escribir ninguna cláusula catch.",
+        "b": "Cierra automáticamente los recursos que implementan AutoCloseable al salir del bloque.",
+        "c": "Abre los recursos en un hilo separado para no bloquear la ejecución del programa principal.",
+        "d": "Reintenta automáticamente la operación si se produce una excepción de entrada y salida."
+      },
+      "respuesta": "b",
+      "explicacion": "Introducida en Java 7, evita tener que cerrar los recursos manualmente en un bloque finally."
+    },
+    {
+      "pregunta": "El bloque finally de una sentencia try:",
+      "opciones": {
+        "a": "Se ejecuta solo si se ha lanzado una excepción y ninguna cláusula catch la ha capturado.",
+        "b": "Se ejecuta solo si no se ha lanzado ninguna excepción dentro del bloque try correspondiente.",
+        "c": "Se ejecuta antes que el bloque try, para preparar los recursos que este va a utilizar.",
+        "d": "Se ejecuta siempre, se lance o no una excepción, salvo casos como System.exit()."
+      },
+      "respuesta": "d",
+      "explicacion": "Incluso si el bloque try ejecuta un return, el finally se ejecuta antes de salir del método."
+    },
+    {
+      "pregunta": "Si se redefine equals() en una clase, también hay que redefinir:",
+      "opciones": {
+        "a": "hashCode(), para que objetos iguales tengan el mismo código hash.",
+        "b": "clone(), para que la copia de un objeto sea igual al original.",
+        "c": "compareTo(), para que objetos iguales se ordenen de la misma forma.",
+        "d": "toString(), para que objetos iguales se muestren igual en pantalla."
+      },
+      "respuesta": "a",
+      "explicacion": "Si no se respeta el contrato, colecciones como HashMap y HashSet funcionan de forma incorrecta."
+    },
+    {
+      "pregunta": "¿Qué colección de Java mantiene sus claves ordenadas?",
+      "opciones": {
+        "a": "TreeMap.",
+        "b": "HashSet.",
+        "c": "ArrayList.",
+        "d": "HashMap."
+      },
+      "respuesta": "a",
+      "explicacion": "TreeMap usa un árbol rojo-negro; HashMap no garantiza ningún orden y LinkedHashMap conserva el de inserción."
+    },
+    {
+      "pregunta": "La diferencia entre ArrayList y LinkedList es que:",
+      "opciones": {
+        "a": "ArrayList usa un array y accede por índice en tiempo constante; LinkedList es una lista doblemente enlazada.",
+        "b": "ArrayList está sincronizada y es segura entre hilos, mientras que LinkedList no está sincronizada.",
+        "c": "LinkedList solo admite tipos primitivos y ArrayList solo admite objetos de la clase String.",
+        "d": "LinkedList usa un array y accede por índice en tiempo constante; ArrayList es una lista doblemente enlazada."
+      },
+      "respuesta": "a",
+      "explicacion": "LinkedList es eficiente para insertar y borrar en los extremos; ninguna de las dos está sincronizada."
+    },
+    {
+      "pregunta": "El borrado de tipos (type erasure) de los genéricos de Java significa que:",
+      "opciones": {
+        "a": "La información de tipo genérico se elimina al compilar y no está disponible en tiempo de ejecución.",
+        "b": "Los objetos genéricos se eliminan de la memoria en cuanto termina el método que los creó.",
+        "c": "El compilador genera una clase distinta para cada tipo con el que se usa el genérico.",
+        "d": "Los tipos genéricos se borran del código fuente si no se usan en ninguna parte del programa compilado."
+      },
+      "respuesta": "a",
+      "explicacion": "Por eso no se puede escribir new T() ni comprobar instanceof List<String>."
+    },
+    {
+      "pregunta": "En Java, la memoria de los objetos que ya no son accesibles se libera:",
+      "opciones": {
+        "a": "Al terminar el método que creó el objeto, como en la pila de C.",
+        "b": "Solo al cerrar la aplicación, porque Java no libera memoria antes.",
+        "c": "Manualmente, llamando al método delete() sobre cada uno de los objetos creados.",
+        "d": "Automáticamente, mediante el recolector de basura (garbage collector)."
+      },
+      "respuesta": "d",
+      "explicacion": "System.gc() solo sugiere a la JVM que ejecute la recolección; no la garantiza."
+    },
+    {
+      "pregunta": "La palabra clave volatile en un atributo garantiza que:",
+      "opciones": {
+        "a": "Los cambios hechos por un hilo sean visibles para los demás hilos.",
+        "b": "Las operaciones compuestas como contador++ sean atómicas entre varios hilos.",
+        "c": "Solo un hilo a la vez pueda ejecutar los métodos de la clase.",
+        "d": "El atributo no se guarde nunca al serializar el objeto en disco."
+      },
+      "respuesta": "a",
+      "explicacion": "volatile no hace atómicas las operaciones compuestas; para eso se usa synchronized o AtomicInteger. transient evita la serialización."
+    },
+    {
+      "pregunta": "En la API de streams, ¿cuándo se ejecutan las operaciones intermedias como filter o map?",
+      "opciones": {
+        "a": "Inmediatamente, en el momento en que se escribe cada operación.",
+        "b": "En un hilo aparte, en paralelo con el resto del programa.",
+        "c": "Cuando se invoca una operación terminal, como collect o count.",
+        "d": "Solo si el stream se ha creado con el método parallelStream."
+      },
+      "respuesta": "c",
+      "explicacion": "Los streams son perezosos: sin operación terminal no se procesa ningún elemento."
+    },
+    {
+      "pregunta": "La clase Optional<T> se introdujo para:",
+      "opciones": {
+        "a": "Marcar los atributos de una clase que no es obligatorio guardar al serializar el objeto.",
+        "b": "Indicar al compilador que un método puede omitirse al implementar una interfaz.",
+        "c": "Declarar parámetros opcionales en los métodos, como los argumentos por defecto de otros lenguajes como C++.",
+        "d": "Representar de forma explícita un valor que puede estar ausente y reducir los NullPointerException."
+      },
+      "respuesta": "d",
+      "explicacion": "Métodos como orElse, map o ifPresent permiten tratar la ausencia sin comprobar null."
+    },
+    {
+      "pregunta": "Un miembro sin modificador de acceso (acceso por defecto o package-private) es accesible:",
+      "opciones": {
+        "a": "Solo desde la propia clase.",
+        "b": "Desde las clases del mismo paquete.",
+        "c": "Desde cualquier clase del proyecto.",
+        "d": "Desde las subclases de cualquier paquete."
+      },
+      "respuesta": "b",
+      "explicacion": "protected añade el acceso desde subclases de otros paquetes; private lo limita a la propia clase."
+    },
+    {
+      "pregunta": "¿Cuál de estas versiones de Java es de soporte a largo plazo (LTS)?",
+      "opciones": {
+        "a": "Java 19.",
+        "b": "Java 13.",
+        "c": "Java 15.",
+        "d": "Java 21."
+      },
+      "respuesta": "d",
+      "explicacion": "Las versiones LTS recientes son 8, 11, 17, 21 y 25; las intermedias tienen soporte de seis meses."
+    },
+    {
+      "pregunta": "Un record de Java (desde Java 16), como record Punto(int x, int y) { }:",
+      "opciones": {
+        "a": "Es una estructura de datos que se almacena siempre en la pila en lugar del montículo.",
+        "b": "Es una clase mutable con métodos set generados automáticamente para todos y cada uno de sus componentes.",
+        "c": "Es una clase inmutable de datos con constructor, accesores, equals, hashCode y toString generados.",
+        "d": "Es una interfaz funcional que solo puede contener un método abstracto con dos parámetros."
+      },
+      "respuesta": "c",
+      "explicacion": "Los accesores se llaman como los componentes: p.x(), no p.getX()."
+    },
+    {
+      "pregunta": "La palabra var de Java 10 en var lista = new ArrayList<String>();:",
+      "opciones": {
+        "a": "Declara una variable cuyo tipo puede cambiar en cada asignación.",
+        "b": "Declara una variable que se inicializa de forma perezosa.",
+        "c": "Declara una variable global accesible desde todas las clases.",
+        "d": "Hace que el compilador infiera el tipo de la variable local."
+      },
+      "respuesta": "d",
+      "explicacion": "Solo puede usarse en variables locales con inicializador; el tipo sigue siendo estático."
+    },
+    {
+      "pregunta": "Para concatenar muchas cadenas dentro de un bucle en un solo hilo conviene usar:",
+      "opciones": {
+        "a": "String con el operador +, porque el compilador lo optimiza en todos los casos posibles.",
+        "b": "StringBuffer, porque es la única clase que permite modificar el contenido de una cadena.",
+        "c": "Un array de char de tamaño fijo, porque StringBuilder no admite cadenas largas.",
+        "d": "StringBuilder, porque String es inmutable y cada concatenación crearía un objeto nuevo."
+      },
+      "respuesta": "d",
+      "explicacion": "StringBuffer también es mutable, pero está sincronizado y es más lento en un solo hilo."
+    },
+    {
+      "pregunta": "¿Qué valor tiene la expresión (double) 7 / 2 en Java?",
+      "opciones": {
+        "a": "4.0",
+        "b": "3.5",
+        "c": "3.0",
+        "d": "3"
+      },
+      "respuesta": "b",
+      "explicacion": "El molde se aplica a 7 antes de dividir, así que la división es en coma flotante; (double) (7 / 2) daría 3.0."
+    },
+    {
+      "pregunta": "Para ejecutar consultas SQL con parámetros de forma segura en JDBC se usa:",
+      "opciones": {
+        "a": "Statement con la consulta construida concatenando los parámetros.",
+        "b": "ResultSet con el método executeQuery y los valores en la URL.",
+        "c": "PreparedStatement con marcadores ? y métodos como setString.",
+        "d": "DriverManager con los parámetros indicados en la cadena de conexión."
+      },
+      "respuesta": "c",
+      "explicacion": "Las sentencias preparadas evitan la inyección SQL y pueden reutilizarse con distintos valores."
+    },
+    {
+      "pregunta": "Si una clase no declara ningún constructor:",
+      "opciones": {
+        "a": "No se pueden crear objetos de esa clase con el operador new.",
+        "b": "El compilador da un error y obliga a declarar uno explícito.",
+        "c": "El compilador genera un constructor por defecto sin parámetros.",
+        "d": "Se hereda el constructor de la clase String."
+      },
+      "respuesta": "c",
+      "explicacion": "Si se declara cualquier constructor, el compilador deja de generar el constructor por defecto."
+    },
+    {
+      "pregunta": "Una interfaz funcional, como Runnable o Comparator, es aquella que:",
+      "opciones": {
+        "a": "Tiene al menos dos métodos abstractos que deben implementarse juntos en una misma clase.",
+        "b": "Tiene exactamente un método abstracto y puede implementarse con una expresión lambda.",
+        "c": "Tiene solo métodos estáticos y no puede ser implementada por ninguna otra clase.",
+        "d": "Solo puede usarse dentro de la API de streams y no en el resto del código."
+      },
+      "respuesta": "b",
+      "explicacion": "La anotación @FunctionalInterface es opcional y hace que el compilador compruebe la regla."
+    },
+    {
+      "pregunta": "Las clases selladas (sealed), estándar desde Java 17, permiten:",
+      "opciones": {
+        "a": "Impedir que la clase se cargue desde otros módulos distintos del que la contiene.",
+        "b": "Cifrar el bytecode de la clase para que no pueda descompilarse desde el fichero .class.",
+        "c": "Restringir qué clases pueden heredar de una clase o implementar una interfaz, con permits.",
+        "d": "Impedir que los objetos de la clase se puedan modificar una vez creados, como los records."
+      },
+      "respuesta": "c",
+      "explicacion": "Combinadas con el pattern matching de switch, el compilador puede comprobar que se tratan todos los casos."
+    },
+    {
+      "pregunta": "El sistema de módulos de Java (JPMS), introducido en Java 9, se configura mediante:",
+      "opciones": {
+        "a": "Un fichero web.xml que declara los servlets y los filtros de cada módulo de la aplicación.",
+        "b": "Un fichero module-info.java que declara las dependencias (requires) y los paquetes exportados (exports).",
+        "c": "Un fichero MANIFEST.MF con la lista de clases públicas que pueden usar los demás programas.",
+        "d": "Un fichero pom.xml que declara los módulos de Maven y las versiones exactas de cada una de las dependencias."
+      },
+      "respuesta": "b",
+      "explicacion": "Mejora la encapsulación fuerte: un paquete no exportado no es accesible desde otros módulos."
+    }
+  ]
+}

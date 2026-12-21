@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 7 BIII - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "HTTP es un protocolo de la capa de aplicación que:",
+      "opciones": {
+        "a": "Funciona obligatoriamente sobre UDP.",
+        "b": "Fue estandarizado por el W3C y funciona obligatoriamente sobre conexiones cifradas.",
+        "c": "No tiene estado, por lo que este se mantiene con mecanismos como las cookies.",
+        "d": "Mantiene el estado de cada sesión de forma nativa mediante la conexión TCP abierta."
+      },
+      "respuesta": "c",
+      "explicacion": "HTTP lo estandariza el IETF y normalmente funciona sobre TCP/IP."
+    },
+    {
+      "pregunta": "La versión HTTP/1.1 introdujo, entre otras mejoras:",
+      "opciones": {
+        "a": "El cifrado SSL/TLS obligatorio en todas las conexiones y el funcionamiento sobre QUIC.",
+        "b": "El funcionamiento sobre QUIC.",
+        "c": "Las conexiones persistentes, la caché y los servidores virtuales por nombre (cabecera Host).",
+        "d": "El protocolo binario con compresión de cabeceras HPACK y la multiplexación de flujos."
+      },
+      "respuesta": "c",
+      "explicacion": "HTTP/2 (2015) es binario con HPACK; HTTP/3 funciona sobre QUIC."
+    },
+    {
+      "pregunta": "En una respuesta HTTP, la línea inicial contiene:",
+      "opciones": {
+        "a": "El método, la URI del recurso y la versión del protocolo HTTP.",
+        "b": "La versión de HTTP, el código de estado y una frase explicativa.",
+        "c": "Las cookies del cliente y la fecha de la última modificación del recurso.",
+        "d": "Solo el cuerpo del documento."
+      },
+      "respuesta": "b",
+      "explicacion": "La línea de petición contiene método, URI y versión."
+    },
+    {
+      "pregunta": "La relación entre URI y URL es que:",
+      "opciones": {
+        "a": "Son conceptos sin relación.",
+        "b": "La URI es el concepto general de identificador y la URL, un tipo de URI que indica la ubicación.",
+        "c": "La URI solo se usa en los documentos XML y la URL, en las páginas HTML y en los navegadores.",
+        "d": "La URL es más general que la URI e incluye cualquier identificador de un recurso en la red."
+      },
+      "respuesta": "b",
+      "explicacion": "URL = Uniform Resource Locator."
+    },
+    {
+      "pregunta": "HTML 2.0, la primera versión estandarizada de HTML, la publicó en 1995:",
+      "opciones": {
+        "a": "El WHATWG.",
+        "b": "El IETF.",
+        "c": "El W3C.",
+        "d": "ECMA International."
+      },
+      "respuesta": "b",
+      "explicacion": "Desde 1996 lo mantiene el W3C; desde 2019 es el «HTML Living Standard» del WHATWG."
+    },
+    {
+      "pregunta": "El WHATWG, que impulsó HTML5, lo crearon en 2004:",
+      "opciones": {
+        "a": "El IETF y la ISO.",
+        "b": "Apple, Mozilla y Opera.",
+        "c": "Microsoft, IBM y Sun Microsystems.",
+        "d": "Google, Facebook y Amazon."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo hicieron ante el poco éxito de XHTML."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes etiquetas se eliminó en HTML5?",
+      "opciones": {
+        "a": "<nav>.",
+        "b": "<canvas>.",
+        "c": "<article>.",
+        "d": "<font>."
+      },
+      "respuesta": "d",
+      "explicacion": "También se eliminaron center, big, strike, frame, frameset, applet y dir: la presentación pasa a CSS."
+    },
+    {
+      "pregunta": "La API de HTML5 que permite ejecutar JavaScript en segundo plano sin bloquear la página es:",
+      "opciones": {
+        "a": "Server-Sent Events.",
+        "b": "Geolocation.",
+        "c": "Web Workers.",
+        "d": "Local Storage."
+      },
+      "respuesta": "c",
+      "explicacion": "Con SSE, el servidor envía actualizaciones a la página."
+    },
+    {
+      "pregunta": "El DOM es:",
+      "opciones": {
+        "a": "Un protocolo de transporte que envía los documentos HTML y XML como un árbol de nodos.",
+        "b": "Un motor de renderizado.",
+        "c": "Un lenguaje de estilos que define la presentación de los documentos HTML y XML en árbol.",
+        "d": "Una API del W3C que representa los documentos HTML y XML como un árbol de objetos modificable."
+      },
+      "respuesta": "d",
+      "explicacion": "DOM = Document Object Model."
+    },
+    {
+      "pregunta": "De menor a mayor separación entre información y formato, los estilos CSS son:",
+      "opciones": {
+        "a": "De documento (<style>), inline y externos (.css).",
+        "b": "Inline, de documento (<style>) y externos (.css).",
+        "c": "Inline, externos (.css) y de documento (<style>).",
+        "d": "Externos (.css), de documento (<style>) e inline."
+      },
+      "respuesta": "b",
+      "explicacion": "En la cascada, la prioridad va al revés: el estilo inline gana."
+    },
+    {
+      "pregunta": "El preprocesador CSS que tiene la sintaxis más popular de Sass, parecida a CSS con llaves y punto y coma, es:",
+      "opciones": {
+        "a": "SCSS.",
+        "b": "Stylus.",
+        "c": "PostCSS.",
+        "d": "LESS."
+      },
+      "respuesta": "a",
+      "explicacion": "Bootstrap pasó de LESS a Sass en su versión 4."
+    },
+    {
+      "pregunta": "Los tres conceptos en los que se apoya el diseño web responsive son:",
+      "opciones": {
+        "a": "Cookies, sesiones y caché del navegador.",
+        "b": "Viewport fijo, tablas anidadas y frames de ancho fijo.",
+        "c": "DTD, XSD y XSL.",
+        "d": "Media queries, diseño fluido y elementos fluidos."
+      },
+      "respuesta": "d",
+      "explicacion": "El diseño adaptive define rangos de resolución con saltos."
+    },
+    {
+      "pregunta": "AJAX es:",
+      "opciones": {
+        "a": "Un estándar de hojas de estilo.",
+        "b": "Un lenguaje de programación de servidor que genera páginas dinámicas combinando XML, JSON y JavaScript en cada petición.",
+        "c": "Una técnica que combina JavaScript, XMLHttpRequest, DOM y XML/JSON para comunicarse de forma asíncrona sin recargar la página.",
+        "d": "Un motor JavaScript de Google que compila el código a nativo y permite actualizar la página sin recargarla."
+      },
+      "respuesta": "c",
+      "explicacion": "Hoy se usa sobre todo con JSON y fetch()."
+    },
+    {
+      "pregunta": "En JavaScript, la expresión parseInt(\"FF\", 16) devuelve:",
+      "opciones": {
+        "a": "\"FF\".",
+        "b": "15.",
+        "c": "255.",
+        "d": "NaN."
+      },
+      "respuesta": "c",
+      "explicacion": "F = 15: 15·16 + 15 = 255."
+    },
+    {
+      "pregunta": "En JavaScript, typeof null devuelve:",
+      "opciones": {
+        "a": "\"null\", porque es su propio tipo.",
+        "b": "\"object\", por un error histórico.",
+        "c": "\"boolean\".",
+        "d": "\"undefined\", como una variable sin valor."
+      },
+      "respuesta": "b",
+      "explicacion": "Es una pregunta clásica."
+    },
+    {
+      "pregunta": "En la generación de páginas dinámicas en el servidor, la diferencia entre CGI y los servlets es que:",
+      "opciones": {
+        "a": "CGI solo funciona con Java.",
+        "b": "Los servlets se ejecutan en el navegador del cliente y CGI en el servidor web de la organización.",
+        "c": "Los servlets crean un proceso nuevo por petición y CGI atiende cada una con un hilo compartido.",
+        "d": "CGI crea un proceso por petición y el servlet atiende cada una con un hilo de una sola instancia."
+      },
+      "respuesta": "d",
+      "explicacion": "Por eso los servlets son más eficientes."
+    },
+    {
+      "pregunta": "Una página JSP:",
+      "opciones": {
+        "a": "Se ejecuta directamente en el navegador del cliente, como JavaScript.",
+        "b": "Es un fichero CSS.",
+        "c": "Solo funciona en el servidor IIS de Microsoft con el framework .NET.",
+        "d": "Se traduce a un servlet y se compila la primera vez que se pide."
+      },
+      "respuesta": "d",
+      "explicacion": "ASP es la tecnología de Microsoft sobre IIS."
+    },
+    {
+      "pregunta": "El término Web 2.0, popularizado por Tim O'Reilly en 2004, se refiere a:",
+      "opciones": {
+        "a": "La web con metadatos semánticos comprensibles por las máquinas y los agentes.",
+        "b": "Las páginas dinámicas de CMS sin participación del usuario.",
+        "c": "La web como plataforma en la que el usuario participa y crea contenido.",
+        "d": "Las páginas estáticas en HTML."
+      },
+      "respuesta": "c",
+      "explicacion": "Web 1.0: estática; Web 1.5: dinámica; Web 3.0: semántica."
+    },
+    {
+      "pregunta": "Respecto a HTML, XML:",
+      "opciones": {
+        "a": "Es un metalenguaje con etiquetas definidas por el usuario, distingue mayúsculas y obliga a cerrarlas.",
+        "b": "Mezcla contenido y formato.",
+        "c": "Tiene etiquetas predefinidas y fijas como HTML, aunque distingue mayúsculas y obliga a cerrarlas.",
+        "d": "Es tolerante con las etiquetas sin cerrar y con las mayúsculas, porque su objetivo es la presentación."
+      },
+      "respuesta": "a",
+      "explicacion": "XML es una simplificación de SGML."
+    },
+    {
+      "pregunta": "Un documento XML válido:",
+      "opciones": {
+        "a": "Está bien formado y además cumple una DTD o un XML Schema.",
+        "b": "No necesita un elemento raíz.",
+        "c": "Solo respeta las reglas de sintaxis XML, sin necesidad de DTD.",
+        "d": "Puede tener etiquetas solapadas si cumple una DTD o un XML Schema."
+      },
+      "respuesta": "a",
+      "explicacion": "Todo documento válido está bien formado, pero no al revés."
+    },
+    {
+      "pregunta": "A diferencia de la DTD, el XML Schema (XSD):",
+      "opciones": {
+        "a": "Usa sintaxis XML, tiene tipos de datos y admite espacios de nombres y herencia de tipos.",
+        "b": "No permite definir la cardinalidad de los elementos ni sus tipos de datos derivados.",
+        "c": "Tiene una sintaxis propia no XML y no admite espacios de nombres ni tipos de datos.",
+        "d": "Solo admite texto (#PCDATA)."
+      },
+      "respuesta": "a",
+      "explicacion": "Su principal desventaja es la mayor complejidad."
+    },
+    {
+      "pregunta": "El parser XML que procesa el documento mediante eventos secuenciales, es rápido y ligero pero no permite modificar los datos es:",
+      "opciones": {
+        "a": "XPath.",
+        "b": "SAX.",
+        "c": "XSLT.",
+        "d": "DOM."
+      },
+      "respuesta": "b",
+      "explicacion": "DOM carga un árbol en memoria y permite modificarlo."
+    },
+    {
+      "pregunta": "Según el temario, «XSL es a XML lo que…»:",
+      "opciones": {
+        "a": "SQL es a las bases de datos.",
+        "b": "SOAP es a REST.",
+        "c": "JavaScript es a HTML.",
+        "d": "CSS es a HTML."
+      },
+      "respuesta": "d",
+      "explicacion": "XSL = XSLT + XPath + XSL-FO."
+    },
+    {
+      "pregunta": "El componente de la familia XSL que transforma un documento XML en otro documento (XML, HTML, texto…) es:",
+      "opciones": {
+        "a": "XSLT.",
+        "b": "XLink.",
+        "c": "XPath.",
+        "d": "XSL-FO."
+      },
+      "respuesta": "a",
+      "explicacion": "XPath selecciona partes; XSL-FO formatea la presentación, por ejemplo para PDF."
+    },
+    {
+      "pregunta": "Las expresiones FLWOR de XQuery corresponden a las cláusulas:",
+      "opciones": {
+        "a": "For, Loop, While, Other y Repeat.",
+        "b": "Find, List, Write, Order by y Read.",
+        "c": "From, Limit, Where, Or y Return.",
+        "d": "For, Let, Where, Order by y Return."
+      },
+      "respuesta": "d",
+      "explicacion": "XQuery es el «SQL de XML»."
+    },
+    {
+      "pregunta": "El lenguaje basado en XML para representar datos geográficos en tres dimensiones, estándar del OGC desde 2008, es:",
+      "opciones": {
+        "a": "RSS.",
+        "b": "XBRL.",
+        "c": "KML.",
+        "d": "WSDL."
+      },
+      "respuesta": "c",
+      "explicacion": "XBRL es para información financiera; RSS, para sindicación."
+    },
+    {
+      "pregunta": "La versión 2.0 de RSS significa:",
+      "opciones": {
+        "a": "Really Simple Syndication.",
+        "b": "Remote Syndication Service.",
+        "c": "RDF Site Summary.",
+        "d": "Rich Site Summary."
+      },
+      "respuesta": "a",
+      "explicacion": "0.9 y 1.0: RDF Site Summary; 0.91: Rich Site Summary."
+    },
+    {
+      "pregunta": "La pareja motor de renderizado / motor JavaScript de Google Chrome es:",
+      "opciones": {
+        "a": "Trident y Chakra.",
+        "b": "Blink y V8.",
+        "c": "Gecko y SpiderMonkey.",
+        "d": "WebKit y JavaScriptCore."
+      },
+      "respuesta": "b",
+      "explicacion": "Safari usa WebKit y JavaScriptCore; Firefox, Gecko y SpiderMonkey."
+    },
+    {
+      "pregunta": "El test Acid2 del WaSP:",
+      "opciones": {
+        "a": "Evalúa HTML, CSS2, PNG y data URIs y, si se cumple, muestra una cara sonriente.",
+        "b": "Evalúa solo el soporte básico de CSS1 y muestra una cara sonriente si se cumple.",
+        "c": "Puntúa las características HTML5 sobre 555 puntos.",
+        "d": "Evalúa sobre todo DOM2 y ECMAScript con 100 subtests agrupados en seis grupos."
+      },
+      "respuesta": "a",
+      "explicacion": "Acid1: CSS1; Acid3: DOM2 + ECMAScript; HTML5 Test: 555 puntos."
+    },
+    {
+      "pregunta": "La navegación privada (incógnito):",
+      "opciones": {
+        "a": "No deja rastro en el equipo, pero no oculta la IP ni cifra la conexión.",
+        "b": "Cifra toda la conexión.",
+        "c": "Impide que el administrador de la red o el proveedor supervisen la navegación.",
+        "d": "Oculta la dirección IP mediante proxies encadenados, como la red TOR."
+      },
+      "respuesta": "a",
+      "explicacion": "Para ocultar la IP se usa la navegación anónima, por ejemplo con TOR."
+    }
+  ]
+}

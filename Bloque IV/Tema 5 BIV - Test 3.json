@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 5 BIV - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Según la terminología de seguridad, un activo es:",
+      "opciones": {
+        "a": "Una medida o mecanismo de seguridad que reduce el riesgo sobre la información y los servicios.",
+        "b": "Una debilidad del diseño o de la operación de un sistema que facilita que una amenaza se materialice.",
+        "c": "Un incidente.",
+        "d": "Un componente o funcionalidad de un sistema susceptible de ser atacado (información, servicios…)."
+      },
+      "respuesta": "d",
+      "explicacion": "Las amenazas causan daño en los activos."
+    },
+    {
+      "pregunta": "En el ENS, la categoría de seguridad de un sistema puede ser:",
+      "opciones": {
+        "a": "Uno, dos o tres.",
+        "b": "Básica, media o alta.",
+        "c": "Pública, interna o secreta.",
+        "d": "Baja, normal o crítica."
+      },
+      "respuesta": "b",
+      "explicacion": "Determina las medidas que necesita el sistema."
+    },
+    {
+      "pregunta": "Los distintivos de conformidad con el ENS son:",
+      "opciones": {
+        "a": "Documentos PDF-A firmados.",
+        "b": "Ficheros XML sin firmar.",
+        "c": "Certificados X.509.",
+        "d": "Sellos físicos de cada CPD."
+      },
+      "respuesta": "a",
+      "explicacion": "El de certificación lo firma la entidad de certificación."
+    },
+    {
+      "pregunta": "TEMPEST se refiere a:",
+      "opciones": {
+        "a": "El estudio de las emanaciones electromagnéticas no intencionadas que revelan información y su protección.",
+        "b": "Un protocolo de correo seguro de la OTAN que cifra los mensajes con claves de un solo uso electromagnéticas.",
+        "c": "Un tipo de SAI.",
+        "d": "Un SIEM del CCN que analiza en tiempo real los eventos de seguridad de los organismos públicos."
+      },
+      "respuesta": "a",
+      "explicacion": "Se protege con jaulas de Faraday y zoning."
+    },
+    {
+      "pregunta": "Un IoC (indicador de compromiso) es:",
+      "opciones": {
+        "a": "Inteligencia obtenida de fuentes abiertas (OSINT) sobre los actores de una amenaza.",
+        "b": "Una evidencia, como una IP, un hash o una URL, que indica un posible compromiso.",
+        "c": "Un tipo de firma electrónica.",
+        "d": "Un servidor de mando y control (C2) que dirige los equipos infectados de una botnet."
+      },
+      "respuesta": "b",
+      "explicacion": "C&C es el servidor de mando y control; OSINT, la inteligencia de fuentes abiertas."
+    },
+    {
+      "pregunta": "Según la ISO/IEC 27001, la seguridad de la información preserva fundamentalmente:",
+      "opciones": {
+        "a": "Solo la trazabilidad.",
+        "b": "La confidencialidad, la integridad y la disponibilidad.",
+        "c": "La autenticación, la autorización y la contabilidad.",
+        "d": "El rendimiento y la escalabilidad."
+      },
+      "respuesta": "b",
+      "explicacion": "Es la tríada CIA."
+    },
+    {
+      "pregunta": "La medida de seguridad del ENS «plan de continuidad» protege principalmente la:",
+      "opciones": {
+        "a": "Autenticidad.",
+        "b": "Confidencialidad.",
+        "c": "Disponibilidad.",
+        "d": "Trazabilidad."
+      },
+      "respuesta": "c",
+      "explicacion": "También el análisis de impacto y los medios alternativos."
+    },
+    {
+      "pregunta": "La herramienta del CCN para la gestión de incidentes es:",
+      "opciones": {
+        "a": "GLORIA.",
+        "b": "MONICA.",
+        "c": "INES.",
+        "d": "LUCIA."
+      },
+      "respuesta": "d",
+      "explicacion": "MONICA y GLORIA son SIEM."
+    },
+    {
+      "pregunta": "La seguridad física, a diferencia de la lógica, incluye medidas como:",
+      "opciones": {
+        "a": "Gestión de identidades, autenticación multifactor, registro de actividad y antimalware.",
+        "b": "Firewalls, cifrado de discos, control de acceso por contraseña y copias de seguridad.",
+        "c": "Antimalware y parches.",
+        "d": "Control de acceso con tarjetas, CCTV, protección contra incendios e inundaciones y SAI."
+      },
+      "respuesta": "d",
+      "explicacion": "La seguridad lógica protege el software y los datos."
+    },
+    {
+      "pregunta": "El ransomware Ryuk es conocido en España por:",
+      "opciones": {
+        "a": "El ataque al SEPE en marzo de 2021.",
+        "b": "La primera botnet de IoT.",
+        "c": "El ataque a instalaciones nucleares iraníes.",
+        "d": "Ser un falso antivirus."
+      },
+      "respuesta": "a",
+      "explicacion": "Afecta a la disponibilidad porque cifra los datos."
+    },
+    {
+      "pregunta": "El ataque Fraggle es similar a Smurf pero usa:",
+      "opciones": {
+        "a": "DNS en lugar de HTTP.",
+        "b": "ARP en lugar de ICMP.",
+        "c": "TCP en lugar de UDP.",
+        "d": "UDP en lugar de ICMP."
+      },
+      "respuesta": "d",
+      "explicacion": "Ambos amplifican el tráfico mediante el broadcast."
+    },
+    {
+      "pregunta": "Según la clasificación de amenazas, el spoofing y el hijacking pertenecen al tipo de:",
+      "opciones": {
+        "a": "Modificación.",
+        "b": "Fabricación.",
+        "c": "Intercepción.",
+        "d": "Interrupción."
+      },
+      "respuesta": "b",
+      "explicacion": "La fabricación inserta datos falsos o suplanta identidades."
+    },
+    {
+      "pregunta": "El watering hole consiste en:",
+      "opciones": {
+        "a": "Llamar por teléfono a los empleados suplantando al banco de la organización objetivo.",
+        "b": "Enviar SMS fraudulentos.",
+        "c": "Infectar las webs de confianza que visitan los empleados de la organización objetivo.",
+        "d": "Crear una historia falsa (pretexto) para que los empleados revelen sus credenciales."
+      },
+      "respuesta": "c",
+      "explicacion": "Es muy difícil de detectar."
+    },
+    {
+      "pregunta": "El vishing es un fraude por:",
+      "opciones": {
+        "a": "Código QR.",
+        "b": "Teléfono.",
+        "c": "Correo electrónico.",
+        "d": "SMS."
+      },
+      "respuesta": "b",
+      "explicacion": "Smishing: SMS; quishing: QR."
+    },
+    {
+      "pregunta": "Una bomba lógica es:",
+      "opciones": {
+        "a": "Un malware que se ejecuta solo en memoria, sin dejar ficheros en el disco.",
+        "b": "Una red de equipos zombis controlados por un servidor de mando y control.",
+        "c": "Un registrador de pulsaciones.",
+        "d": "Un código malicioso latente hasta que ocurre un evento, como una fecha."
+      },
+      "respuesta": "d",
+      "explicacion": "El malware que se ejecuta en memoria es el fileless."
+    },
+    {
+      "pregunta": "La herramienta de OWASP ZAP es:",
+      "opciones": {
+        "a": "Un escáner web de código abierto para pruebas de penetración.",
+        "b": "Un estándar de verificación de la seguridad de las aplicaciones.",
+        "c": "Un SIEM.",
+        "d": "Un modelo de madurez del ciclo de vida seguro del software."
+      },
+      "respuesta": "a",
+      "explicacion": "SAMM es el modelo de madurez; ASVS, el estándar de verificación."
+    },
+    {
+      "pregunta": "Al-Kindi es considerado:",
+      "opciones": {
+        "a": "El padre de la criptología, por el análisis de frecuencias.",
+        "b": "El inventor del cifrado polialfabético con su disco cifrador.",
+        "c": "El autor de RSA.",
+        "d": "El creador de la máquina Enigma y del cifrado por rotores."
+      },
+      "respuesta": "a",
+      "explicacion": "Vigenère es un cifrado polialfabético del Renacimiento."
+    },
+    {
+      "pregunta": "El cifrado de flujo:",
+      "opciones": {
+        "a": "Necesita un par de claves, pública y privada, para cifrar cada byte.",
+        "b": "Produce un resumen de longitud fija.",
+        "c": "Cifra bloques de 128 bits encadenados con un vector de inicialización.",
+        "d": "Cifra bit a bit o byte a byte con un flujo pseudoaleatorio (keystream)."
+      },
+      "respuesta": "d",
+      "explicacion": "Es útil en streaming y redes inalámbricas."
+    },
+    {
+      "pregunta": "SHA-3 se basa en el algoritmo:",
+      "opciones": {
+        "a": "Twofish.",
+        "b": "Keccak.",
+        "c": "Whirlpool.",
+        "d": "Rijndael."
+      },
+      "respuesta": "b",
+      "explicacion": "Tiene una estructura interna distinta de SHA-2."
+    },
+    {
+      "pregunta": "La criptografía híbrida consiste en:",
+      "opciones": {
+        "a": "Usar la asimétrica para intercambiar la clave y la simétrica para cifrar los datos.",
+        "b": "Usar solo curvas elípticas.",
+        "c": "Cifrar los datos con una función hash y descifrarlos después con la clave privada RSA.",
+        "d": "Usar la simétrica para intercambiar la clave y la asimétrica para cifrar los datos."
+      },
+      "respuesta": "a",
+      "explicacion": "La usan HTTPS, las VPN y PGP."
+    },
+    {
+      "pregunta": "La guía CCN-STIC 807 trata de:",
+      "opciones": {
+        "a": "La seguridad física de los CPD.",
+        "b": "El análisis y la gestión de riesgos (MAGERIT).",
+        "c": "La gestión de ciberincidentes en el ENS.",
+        "d": "La criptología de empleo en el ENS."
+      },
+      "respuesta": "d",
+      "explicacion": "Recoge los mecanismos criptográficos autorizados."
+    },
+    {
+      "pregunta": "El puerto de LDAPS es el:",
+      "opciones": {
+        "a": "993.",
+        "b": "389.",
+        "c": "636.",
+        "d": "465."
+      },
+      "respuesta": "c",
+      "explicacion": "993 es IMAPS; 465, SMTPS."
+    },
+    {
+      "pregunta": "En TLS, el subprotocolo Record se encarga de:",
+      "opciones": {
+        "a": "Negociar los parámetros de la sesión y autenticar al servidor con su certificado.",
+        "b": "Pasar la conexión al estado cifrado tras negociar los algoritmos de la sesión.",
+        "c": "Fragmentar, aplicar MAC o AEAD y cifrar los datos de la aplicación.",
+        "d": "Notificar los errores."
+      },
+      "respuesta": "c",
+      "explicacion": "Handshake negocia; Alert notifica; Change Cipher Spec cambia de estado."
+    },
+    {
+      "pregunta": "TLS 1.3 se define en la:",
+      "opciones": {
+        "a": "RFC 4346, de 2006.",
+        "b": "RFC 2246, de 1999.",
+        "c": "RFC 8446, de 2018.",
+        "d": "RFC 5246, de 2008."
+      },
+      "respuesta": "c",
+      "explicacion": "La RFC 5246 es TLS 1.2."
+    },
+    {
+      "pregunta": "Perfect Forward Secrecy (PFS) garantiza que:",
+      "opciones": {
+        "a": "El certificado del servidor no pueda revocarse durante la sesión TLS.",
+        "b": "Descubrir las claves actuales no comprometa las comunicaciones pasadas.",
+        "c": "No haga falta handshake.",
+        "d": "Se use siempre RSA para el intercambio de las claves de cada sesión."
+      },
+      "respuesta": "b",
+      "explicacion": "En TLS 1.3 está activado por defecto."
+    },
+    {
+      "pregunta": "NAT Traversal (NAT-T) en IPsec encapsula ESP en:",
+      "opciones": {
+        "a": "UDP, puerto 4500.",
+        "b": "TCP, puerto 49.",
+        "c": "TCP, puerto 443.",
+        "d": "UDP, puerto 500."
+      },
+      "respuesta": "a",
+      "explicacion": "UDP 500 es el puerto de IKE."
+    },
+    {
+      "pregunta": "En el modo túnel de IPsec:",
+      "opciones": {
+        "a": "Se protege el paquete IP completo; es el modo típico de las VPN.",
+        "b": "Solo se protege la carga útil y se mantiene la cabecera IP original.",
+        "c": "No se cifra nada.",
+        "d": "Solo funciona entre dos hosts finales, sin pasarelas de seguridad."
+      },
+      "respuesta": "a",
+      "explicacion": "El modo transporte protege solo la carga útil."
+    },
+    {
+      "pregunta": "Para firmar un documento se usa:",
+      "opciones": {
+        "a": "La clave pública del destinatario; para verificarlo, su clave privada.",
+        "b": "La clave privada del firmante; para verificarlo, su clave pública.",
+        "c": "Una clave simétrica compartida.",
+        "d": "La clave privada del destinatario; para verificarlo, la del firmante."
+      },
+      "respuesta": "b",
+      "explicacion": "Para cifrar se usa la clave pública del destinatario."
+    },
+    {
+      "pregunta": "OCSP Stapling consiste en que:",
+      "opciones": {
+        "a": "El cliente descarga la CRL completa de la CA en cada handshake TLS con el servidor.",
+        "b": "La CA firma la solicitud del cliente y la envía al servidor antes del handshake.",
+        "c": "El servidor web adjunta en el handshake TLS una respuesta OCSP prefirmada.",
+        "d": "El certificado no caduca nunca."
+      },
+      "respuesta": "c",
+      "explicacion": "Es más rápido y más privado."
+    },
+    {
+      "pregunta": "Un SAI on-line se caracteriza por:",
+      "opciones": {
+        "a": "Tener solo filtros activos y un autotransformador para regular la tensión.",
+        "b": "No tener filtro y conmutar a batería solo cuando falla la red eléctrica.",
+        "c": "Usar doble conversión de alterna a continua y de nuevo a alterna.",
+        "d": "No llevar baterías."
+      },
+      "respuesta": "c",
+      "explicacion": "Off-line: sin filtro; line interactive: filtros activos."
+    }
+  ]
+}

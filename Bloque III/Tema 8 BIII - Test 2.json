@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 8 BIII - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, una página web es accesible cuando:",
+      "opciones": {
+        "a": "Sus contenidos y servicios están disponibles para cualquier persona, sean cuales sean sus capacidades y su tecnología.",
+        "b": "Tiene versión en varios idiomas.",
+        "c": "Está escrita en HTML5 válido y su contenido se muestra igual en todos los navegadores y tecnologías.",
+        "d": "Carga en menos de dos segundos en cualquier dispositivo y su contenido está disponible para cualquier persona."
+      },
+      "respuesta": "a",
+      "explicacion": "Las limitaciones pueden ser visuales, auditivas, motrices o cognitivas."
+    },
+    {
+      "pregunta": "La Ley 51/2003 (LIONDAU), que definía la accesibilidad universal, está hoy:",
+      "opciones": {
+        "a": "Plenamente vigente sin cambios desde su aprobación en 2003.",
+        "b": "Sustituida por el RGPD.",
+        "c": "Sustituida por la Ley 40/2015 de Régimen Jurídico del Sector Público.",
+        "d": "Derogada; la definición está en el Real Decreto Legislativo 1/2013."
+      },
+      "respuesta": "d",
+      "explicacion": "El RDL 1/2013 es el Texto Refundido de la Ley General de derechos de las personas con discapacidad."
+    },
+    {
+      "pregunta": "El diseño universal se diferencia del ajuste razonable en que:",
+      "opciones": {
+        "a": "El diseño universal solo se aplica a edificios.",
+        "b": "El diseño universal diseña para todos desde el origen; el ajuste razonable adapta en concreto cuando aquel no basta.",
+        "c": "Son sinónimos que designan la adaptación de un entorno a las necesidades concretas de una persona con discapacidad.",
+        "d": "El ajuste razonable se aplica siempre antes del diseño universal, que solo se usa cuando aquel no basta."
+      },
+      "respuesta": "b",
+      "explicacion": "Busca que lo use el mayor número de personas sin adaptaciones."
+    },
+    {
+      "pregunta": "Las WCAG 1.0 se organizaban en:",
+      "opciones": {
+        "a": "7 pautas y 30 puntos.",
+        "b": "14 pautas y 65 puntos de verificación.",
+        "c": "4 principios y 13 pautas.",
+        "d": "78 criterios de conformidad A, AA y AAA."
+      },
+      "respuesta": "b",
+      "explicacion": "Las WCAG 2.1 tienen 78 criterios y las 2.2, 86."
+    },
+    {
+      "pregunta": "La norma EN 301 549 (UNE-EN 301 549):",
+      "opciones": {
+        "a": "Es la norma de calidad del software.",
+        "b": "Es la norma europea de seguridad de la información en la contratación pública; su versión 3.2.1 se basa en la ISO 27001.",
+        "c": "Regula la usabilidad de las aplicaciones de escritorio y de los sitios web; su versión 3.2.1 se basa en la ISO 9241-11.",
+        "d": "Regula la accesibilidad de los productos y servicios TIC en la contratación pública; su versión 3.2.1 se basa en las WCAG 2.1."
+      },
+      "respuesta": "d",
+      "explicacion": "Es la norma armonizada que exige el RD 1112/2018."
+    },
+    {
+      "pregunta": "Las pautas ATAG de la WAI se dirigen a:",
+      "opciones": {
+        "a": "El contenido web.",
+        "b": "Los navegadores y reproductores multimedia.",
+        "c": "Los lectores de pantalla y productos de apoyo exclusivamente.",
+        "d": "Las herramientas de autor que se usan para crear contenido web."
+      },
+      "respuesta": "d",
+      "explicacion": "Las UAAG se dirigen a los agentes de usuario."
+    },
+    {
+      "pregunta": "WAI-ARIA proporciona:",
+      "opciones": {
+        "a": "Una metodología de evaluación de la usabilidad basada en heurísticos y en pruebas con usuarios.",
+        "b": "Atributos role y aria-* para hacer accesibles las aplicaciones web dinámicas.",
+        "c": "Una norma de calidad del software para aplicaciones dinámicas.",
+        "d": "Un lector de pantalla."
+      },
+      "respuesta": "b",
+      "explicacion": "WCAG-EM es la metodología de evaluación de la WAI."
+    },
+    {
+      "pregunta": "La pauta 1.1 de las WCAG exige:",
+      "opciones": {
+        "a": "Indicar el idioma principal de la página con lang.",
+        "b": "Que toda la funcionalidad sea accesible por teclado.",
+        "c": "Evitar los destellos.",
+        "d": "Dar texto alternativo a todo el contenido no textual."
+      },
+      "respuesta": "d",
+      "explicacion": "Por ejemplo, con un atributo alt descriptivo."
+    },
+    {
+      "pregunta": "La pauta 3.1 «Legible» de las WCAG incluye, por ejemplo:",
+      "opciones": {
+        "a": "Que el foco no quede oculto.",
+        "b": "Indicar el idioma de la página con el atributo lang.",
+        "c": "Que el contenido no provoque convulsiones ni destellos.",
+        "d": "Usar subtítulos y audiodescripción en los vídeos."
+      },
+      "respuesta": "b",
+      "explicacion": "Pertenece al principio comprensible."
+    },
+    {
+      "pregunta": "El criterio de las WCAG 2.1 que exige anunciar los mensajes de estado a los productos de apoyo sin que reciban el foco es el:",
+      "opciones": {
+        "a": "3.3.1 Identificación de errores (A).",
+        "b": "1.4.13 Contenido con hover o foco (AA).",
+        "c": "4.1.3 Mensajes de estado (AA).",
+        "d": "2.4.7 Foco visible (AA)."
+      },
+      "respuesta": "c",
+      "explicacion": "Pertenece al principio robusto."
+    },
+    {
+      "pregunta": "El criterio 3.3.8 de las WCAG 2.2 «Autenticación accesible (mínimo)» exige que:",
+      "opciones": {
+        "a": "La autenticación no exija pruebas cognitivas (recordar, resolver puzles) sin alternativa.",
+        "b": "Se use siempre doble factor de autenticación con un dispositivo físico.",
+        "c": "La contraseña tenga al menos 12 caracteres y combine letras, números y símbolos especiales.",
+        "d": "La sesión no caduque nunca."
+      },
+      "respuesta": "a",
+      "explicacion": "Es de nivel AA; el 3.3.9 es su versión mejorada (AAA)."
+    },
+    {
+      "pregunta": "Las WCAG 2.2 tienen 86 criterios porque:",
+      "opciones": {
+        "a": "Mantienen los 78 de la versión anterior.",
+        "b": "Eliminan todos los criterios de nivel AAA y añaden 9 nuevos de nivel A y AA.",
+        "c": "Añaden 9 criterios a los 78 de las WCAG 2.1 y eliminan el 4.1.1 Procesamiento.",
+        "d": "Añaden 8 criterios a los 78 de las WCAG 2.1 sin eliminar ninguno de ellos."
+      },
+      "respuesta": "c",
+      "explicacion": "78 + 9 − 1 = 86."
+    },
+    {
+      "pregunta": "Según el temario, las Administraciones Públicas deben cumplir como mínimo el nivel de conformidad:",
+      "opciones": {
+        "a": "A.",
+        "b": "AA.",
+        "c": "AAA.",
+        "d": "Ninguno: es voluntario."
+      },
+      "respuesta": "b",
+      "explicacion": "Antes: prioridades 1 y 2 de la UNE 139803:2004."
+    },
+    {
+      "pregunta": "Las técnicas suficientes y los fallos habituales documentados por el W3C para las WCAG son:",
+      "opciones": {
+        "a": "Informativos, no normativos, aunque sirven de referencia.",
+        "b": "Normativos y obligatorios para alcanzar el nivel AA.",
+        "c": "Una lista de herramientas automáticas de validación.",
+        "d": "Exclusivos de las WCAG 1.0."
+      },
+      "respuesta": "a",
+      "explicacion": "Si se aplica una técnica suficiente, se presume que se cumple el criterio."
+    },
+    {
+      "pregunta": "La herramienta de Microsoft para evaluar la accesibilidad, con modos FastPass y Assessment, es:",
+      "opciones": {
+        "a": "Accessibility Insights.",
+        "b": "Tenon.io de Level Access.",
+        "c": "Lighthouse de Google.",
+        "d": "Siteimprove Accessibility."
+      },
+      "respuesta": "a",
+      "explicacion": "Sirve para web y aplicaciones Windows."
+    },
+    {
+      "pregunta": "Según el temario, la usabilidad es una medida empírica porque:",
+      "opciones": {
+        "a": "Se obtiene de las WCAG.",
+        "b": "Se basa en pruebas de usabilidad, de laboratorio o de campo, no en opiniones.",
+        "c": "Se basa en la opinión del diseñador y en la experiencia del equipo de desarrollo.",
+        "d": "Se calcula con una fórmula matemática fija a partir del número de clics."
+      },
+      "respuesta": "b",
+      "explicacion": "Además es relativa: depende de las metas planteadas."
+    },
+    {
+      "pregunta": "Según la ISO/IEC 9126 y la ISO/IEC 25010, la usabilidad es:",
+      "opciones": {
+        "a": "La capacidad de un software de ser comprendido, aprendido, usado y atractivo en condiciones específicas.",
+        "b": "La rapidez de respuesta.",
+        "c": "La eficacia, eficiencia y satisfacción con que un producto permite alcanzar objetivos en un contexto de uso.",
+        "d": "El número de errores que comete el usuario y el tiempo que tarda en recuperarse de ellos."
+      },
+      "respuesta": "a",
+      "explicacion": "La definición de eficacia, eficiencia y satisfacción es de la ISO 9241-11."
+    },
+    {
+      "pregunta": "Respecto a usabilidad y accesibilidad, el temario señala que:",
+      "opciones": {
+        "a": "La usabilidad es más fácil de medir, porque hay normas que cumplir.",
+        "b": "La accesibilidad es más fácil de medir, porque hay normas que cumplir.",
+        "c": "La accesibilidad depende solo de las opiniones de los usuarios.",
+        "d": "Son conceptos sin ninguna relación."
+      },
+      "respuesta": "b",
+      "explicacion": "Cada una mejora a la otra."
+    },
+    {
+      "pregunta": "El heurístico de Nielsen «Reconocer mejor que recordar» significa:",
+      "opciones": {
+        "a": "Evitar información irrelevante.",
+        "b": "Ofrecer atajos de teclado y aceleradores para que los usuarios expertos trabajen más rápido.",
+        "c": "Que objetos, acciones y opciones sean visibles, sin obligar a recordar información entre pantallas.",
+        "d": "Mostrar los mensajes de error en lenguaje sencillo e indicar con precisión cómo solucionarlos."
+      },
+      "respuesta": "c",
+      "explicacion": "Atajos: flexibilidad y eficiencia; información irrelevante: diseño minimalista."
+    },
+    {
+      "pregunta": "El heurístico de Nielsen «Prevención de errores» sostiene que:",
+      "opciones": {
+        "a": "Es mejor un diseño que evite el error que un buen mensaje de error.",
+        "b": "Los errores son inevitables y no hay que prevenirlos, sino explicarlos bien.",
+        "c": "Hay que mostrar siempre el código de error técnico para que el usuario lo comunique.",
+        "d": "Los errores deben ocultarse al usuario."
+      },
+      "respuesta": "a",
+      "explicacion": "Por ejemplo, confirmar antes de acciones delicadas."
+    },
+    {
+      "pregunta": "En el proceso de diseño centrado en el usuario, si la evaluación de la usabilidad detecta divergencias con los requisitos:",
+      "opciones": {
+        "a": "Se publica igualmente.",
+        "b": "Se da por terminado el proceso y se entrega el producto.",
+        "c": "Se elimina el prototipo sin más y se empieza de cero.",
+        "d": "Se vuelve a la fase de análisis del contexto de uso."
+      },
+      "respuesta": "d",
+      "explicacion": "Es un proceso iterativo."
+    },
+    {
+      "pregunta": "La ISO/IEC 25010 se revisó en 2023 y la «usabilidad» pasó a llamarse:",
+      "opciones": {
+        "a": "«Accesibilidad».",
+        "b": "«Experiencia de usuario».",
+        "c": "«Capacidad de interacción».",
+        "d": "«Satisfacción»."
+      },
+      "respuesta": "c",
+      "explicacion": "La ISO 9241-210 se revisó en 2019 y la ISO 9241-11 en 2018."
+    },
+    {
+      "pregunta": "Los cinco requisitos de seguridad de los servicios web son:",
+      "opciones": {
+        "a": "Perceptible, operable, comprensible, robusto y seguro frente a ataques.",
+        "b": "Disponibilidad, escalabilidad, rendimiento, coste y usabilidad del servicio.",
+        "c": "Cifrado, compresión, caché, balanceo y replicación.",
+        "d": "Autenticación, autorización, integridad, confidencialidad y no repudio."
+      },
+      "respuesta": "d",
+      "explicacion": "El no repudio se consigue con WS-Addressing, WS-Security y almacenamiento de mensajes."
+    },
+    {
+      "pregunta": "La especificación WS-* que permite a un servicio anunciar sus políticas de seguridad y calidad de servicio es:",
+      "opciones": {
+        "a": "WS-Federation.",
+        "b": "WS-SecureConversation.",
+        "c": "WS-Trust.",
+        "d": "WS-Policy."
+      },
+      "respuesta": "d",
+      "explicacion": "WS-Trust emite e intercambia tokens; WS-SecureConversation crea contextos de seguridad compartidos."
+    },
+    {
+      "pregunta": "XKMS es:",
+      "opciones": {
+        "a": "Un lenguaje de control de acceso basado en XML para definir políticas de autorización.",
+        "b": "Un protocolo de transporte.",
+        "c": "Una interfaz estándar de gestión de claves que facilita usar PKI en servicios web.",
+        "d": "Un formato de firma electrónica avanzada para documentos XML con sello de tiempo."
+      },
+      "respuesta": "c",
+      "explicacion": "XACML: control de acceso; XAdES: firma avanzada."
+    },
+    {
+      "pregunta": "La subcategoría de antifraude que filtra el correo no deseado es:",
+      "opciones": {
+        "a": "Antispyware.",
+        "b": "Antispam.",
+        "c": "Antiphishing.",
+        "d": "Navegación segura."
+      },
+      "respuesta": "b",
+      "explicacion": "Antiphishing protege del fraude con correos que suplantan a fuentes legítimas."
+    },
+    {
+      "pregunta": "Las soluciones EDR/XDR de protección del puesto de usuario:",
+      "opciones": {
+        "a": "Sustituyen al sistema operativo del puesto y a su cortafuegos por un entorno aislado.",
+        "b": "Solo filtran el correo basura y el phishing que llega a los buzones de los usuarios.",
+        "c": "Además de detectar por firmas, analizan el comportamiento y permiten responder a incidentes.",
+        "d": "Son lectores de pantalla."
+      },
+      "respuesta": "c",
+      "explicacion": "EDR = Endpoint Detection and Response."
+    },
+    {
+      "pregunta": "UX y UI se diferencian en que:",
+      "opciones": {
+        "a": "UX abarca toda la experiencia (investigación, arquitectura de la información, flujo) y UI, la capa visual.",
+        "b": "UI abarca toda la experiencia (investigación, arquitectura de la información, flujo) y UX solo los colores.",
+        "c": "UX es la publicidad pagada en buscadores y UI es el posicionamiento orgánico de la interfaz.",
+        "d": "Son sinónimos."
+      },
+      "respuesta": "a",
+      "explicacion": "UX = cómo funciona; UI = cómo se ve y se siente."
+    },
+    {
+      "pregunta": "La diferencia entre SEO y SEM es que:",
+      "opciones": {
+        "a": "El SEM optimiza el posicionamiento orgánico en buscadores y el SEO usa publicidad pagada.",
+        "b": "El SEO solo se aplica a aplicaciones móviles y el SEM a los sitios web de escritorio.",
+        "c": "El SEO optimiza el posicionamiento orgánico en buscadores y el SEM usa publicidad pagada.",
+        "d": "Son sinónimos."
+      },
+      "respuesta": "c",
+      "explicacion": "Las SPA dificultan el SEO al generar el contenido con JavaScript; se recurre a SSR."
+    },
+    {
+      "pregunta": "La vulnerabilidad en la que los datos del usuario llegan a un intérprete como parte de un comando o consulta es:",
+      "opciones": {
+        "a": "La inyección (por ejemplo, inyección SQL).",
+        "b": "Fallo al restringir el acceso a URLs protegidas.",
+        "c": "CSRF (falsificación de peticiones).",
+        "d": "Comunicaciones inseguras."
+      },
+      "respuesta": "a",
+      "explicacion": "Se defiende con consultas parametrizadas."
+    }
+  ]
+}

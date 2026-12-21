@@ -1,0 +1,335 @@
+{
+  "titulo": "HTML - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "La declaración de tipo de documento correcta en HTML5 es:",
+      "opciones": {
+        "a": "<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 5.0//EN\">",
+        "b": "<!DOCTYPE html>",
+        "c": "<!DOCTYPE html5 SYSTEM \"html5.dtd\">",
+        "d": "<?xml version=\"1.0\" doctype=\"html5\"?>"
+      },
+      "respuesta": "b",
+      "explicacion": "HTML5 simplificó el DOCTYPE porque ya no se basa en SGML ni hace referencia a una DTD."
+    },
+    {
+      "pregunta": "El elemento semántico pensado para un contenido autónomo que tiene sentido por sí mismo, como una entrada de blog, es:",
+      "opciones": {
+        "a": "<section>",
+        "b": "<aside>",
+        "c": "<div>",
+        "d": "<article>"
+      },
+      "respuesta": "d",
+      "explicacion": "<section> agrupa contenido temático dentro de un documento y <aside> contiene información tangencial."
+    },
+    {
+      "pregunta": "Sobre el elemento <main> es cierto que:",
+      "opciones": {
+        "a": "Solo debe haber uno visible por documento y contiene el contenido principal.",
+        "b": "Sustituye a <body> en HTML5 y debe contener las etiquetas <head>.",
+        "c": "Es obligatorio dentro de <header> para indicar la zona principal.",
+        "d": "Puede repetirse dentro de cada <article> para marcar la parte central de cada uno."
+      },
+      "respuesta": "a",
+      "explicacion": "<main> no debe ser descendiente de <article>, <aside>, <header>, <footer> ni <nav>."
+    },
+    {
+      "pregunta": "¿Cuál de estos elementos es un elemento vacío (void element), sin etiqueta de cierre?",
+      "opciones": {
+        "a": "<span>",
+        "b": "<li>",
+        "c": "<p>",
+        "d": "<img>"
+      },
+      "respuesta": "d",
+      "explicacion": "También son vacíos <br>, <hr>, <input>, <meta> y <link>, entre otros."
+    },
+    {
+      "pregunta": "El atributo alt de una imagen sirve para:",
+      "opciones": {
+        "a": "Definir el título de la imagen que usan los buscadores para indexarla.",
+        "b": "Indicar la ruta de una imagen alternativa que se carga si falla la ruta del atributo src.",
+        "c": "Mostrar un texto emergente al pasar el ratón, que es su único uso real.",
+        "d": "Ofrecer un texto alternativo para lectores de pantalla o si la imagen no carga."
+      },
+      "respuesta": "d",
+      "explicacion": "Es clave para la accesibilidad (WCAG); en imágenes decorativas se usa alt vacío. El texto emergente lo da el atributo title."
+    },
+    {
+      "pregunta": "En un formulario, la diferencia entre method=\"get\" y method=\"post\" es que:",
+      "opciones": {
+        "a": "GET envía los datos en la URL como query string y POST, en el cuerpo de la petición.",
+        "b": "POST solo admite campos de texto y GET permite además adjuntar ficheros.",
+        "c": "GET cifra los datos del formulario y POST los envía siempre en texto plano.",
+        "d": "POST envía los datos en la URL como query string y GET, en el cuerpo de la petición."
+      },
+      "respuesta": "a",
+      "explicacion": "Por eso GET no es adecuado para datos sensibles ni grandes volúmenes, y sus URL pueden guardarse en el historial."
+    },
+    {
+      "pregunta": "Para que un formulario pueda enviar ficheros con <input type=\"file\"> hay que indicar:",
+      "opciones": {
+        "a": "method=\"post\" y enctype=\"application/json\".",
+        "b": "method=\"post\" y enctype=\"multipart/form-data\".",
+        "c": "method=\"put\" y enctype=\"application/octet-stream\".",
+        "d": "method=\"get\" y enctype=\"text/plain\"."
+      },
+      "respuesta": "b",
+      "explicacion": "El valor por defecto de enctype es application/x-www-form-urlencoded, que no transmite el contenido de los ficheros."
+    },
+    {
+      "pregunta": "¿Cuál de estos NO es un valor válido del atributo type de <input> en HTML5?",
+      "opciones": {
+        "a": "email",
+        "b": "datetime-local",
+        "c": "currency",
+        "d": "range"
+      },
+      "respuesta": "c",
+      "explicacion": "Otros tipos válidos de HTML5 son date, color, number, search, tel y url."
+    },
+    {
+      "pregunta": "El atributo pattern de un <input>:",
+      "opciones": {
+        "a": "Indica una expresión regular que debe cumplir el valor para validar el campo.",
+        "b": "Define la plantilla de texto que se muestra en gris cuando el campo está vacío.",
+        "c": "Aplica un patrón de estilo CSS al campo según el tipo de dato introducido.",
+        "d": "Limita el número máximo de caracteres que el usuario puede escribir en él."
+      },
+      "respuesta": "a",
+      "explicacion": "El texto de ayuda lo da placeholder y la longitud máxima, maxlength."
+    },
+    {
+      "pregunta": "La forma correcta de asociar una etiqueta a un campo de formulario es:",
+      "opciones": {
+        "a": "<label name=\"email\"> con un <input name=\"email\">.",
+        "b": "<label value=\"email\"> con un <input title=\"email\">.",
+        "c": "<label ref=\"email\"> con un <input class=\"email\">.",
+        "d": "<label for=\"email\"> con un <input id=\"email\">."
+      },
+      "respuesta": "d",
+      "explicacion": "for enlaza con el id del control; también se puede anidar el control dentro del <label>."
+    },
+    {
+      "pregunta": "La metaetiqueta <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">:",
+      "opciones": {
+        "a": "Indica a los buscadores que la página está optimizada para pantallas grandes de escritorio.",
+        "b": "Hace que la página use el ancho real del dispositivo, base del diseño adaptable.",
+        "c": "Define la codificación de caracteres del documento como UTF-8 sin BOM.",
+        "d": "Fija el ancho de la página en 1 píxel y desactiva el zoom en móviles."
+      },
+      "respuesta": "b",
+      "explicacion": "Sin ella, los navegadores móviles simulan una pantalla ancha y reducen la página. La codificación se indica con <meta charset>."
+    },
+    {
+      "pregunta": "La diferencia entre los atributos defer y async de <script> es que:",
+      "opciones": {
+        "a": "defer ejecuta los scripts en orden tras analizar el HTML; async, en cuanto se descargan.",
+        "b": "async solo funciona con scripts en línea y defer solo con scripts externos.",
+        "c": "defer bloquea el análisis del HTML hasta que el script termina de ejecutarse.",
+        "d": "async ejecuta los scripts en orden tras analizar el HTML; defer, en cuanto se descargan."
+      },
+      "respuesta": "a",
+      "explicacion": "Ambos descargan sin bloquear el análisis; async no garantiza el orden de ejecución entre scripts."
+    },
+    {
+      "pregunta": "En un enlace con target=\"_blank\", el atributo rel=\"noopener\":",
+      "opciones": {
+        "a": "Impide que la nueva página acceda a window.opener de la página original.",
+        "b": "Obliga al navegador a abrir el enlace en una ventana de incógnito.",
+        "c": "Evita que los buscadores sigan el enlace y le transmitan relevancia (PageRank).",
+        "d": "Abre el enlace en la misma pestaña aunque se haya indicado _blank."
+      },
+      "respuesta": "a",
+      "explicacion": "Protege frente al tabnabbing inverso. Para que los buscadores no sigan el enlace se usa rel=\"nofollow\"."
+    },
+    {
+      "pregunta": "En una tabla, para que una celda ocupe tres columnas se usa:",
+      "opciones": {
+        "a": "colspan=\"3\"",
+        "b": "cols=\"3\"",
+        "c": "rowspan=\"3\"",
+        "d": "span=\"3\""
+      },
+      "respuesta": "a",
+      "explicacion": "rowspan hace que una celda ocupe varias filas; span se usa en <col> y <colgroup>."
+    },
+    {
+      "pregunta": "El atributo sandbox de un <iframe>, sin valores:",
+      "opciones": {
+        "a": "Concede todos los permisos al contenido, igual que si no se hubiera indicado el atributo.",
+        "b": "Aplica todas las restricciones: bloquea scripts, formularios y ventanas emergentes.",
+        "c": "Oculta el iframe hasta que el usuario hace clic sobre su área visible.",
+        "d": "Solo impide que el iframe cargue contenido de otro dominio distinto."
+      },
+      "respuesta": "b",
+      "explicacion": "Las restricciones se relajan una a una con valores como allow-scripts o allow-forms."
+    },
+    {
+      "pregunta": "Un atributo data-precio=\"10\" en un elemento se lee en JavaScript con:",
+      "opciones": {
+        "a": "elemento.attributes.precio",
+        "b": "elemento.dataset.precio",
+        "c": "elemento.getData(\"precio\")",
+        "d": "elemento.data.precio"
+      },
+      "respuesta": "b",
+      "explicacion": "Los atributos data-* son atributos personalizados válidos y se exponen en la propiedad dataset."
+    },
+    {
+      "pregunta": "La diferencia entre <canvas> y <svg> es que:",
+      "opciones": {
+        "a": "<canvas> solo muestra imágenes estáticas y <svg> solo puede mostrar vídeo y animación.",
+        "b": "<svg> dibuja mapas de bits por JavaScript y <canvas> describe gráficos vectoriales en el DOM.",
+        "c": "<canvas> dibuja mapas de bits por JavaScript y <svg> describe gráficos vectoriales en el DOM.",
+        "d": "Ambos son vectoriales, pero <canvas> requiere un complemento como Flash para verse."
+      },
+      "respuesta": "c",
+      "explicacion": "Los elementos SVG pueden recibir eventos y estilos CSS; en canvas se pinta píxel a píxel con su API."
+    },
+    {
+      "pregunta": "Para ofrecer un vídeo en varios formatos y que el navegador elija el que soporta se usa:",
+      "opciones": {
+        "a": "Un <object> con un <embed> por formato.",
+        "b": "Varios atributos src en el mismo <video>.",
+        "c": "Varios elementos <source> dentro de <video>.",
+        "d": "El atributo formats con una lista separada por comas."
+      },
+      "respuesta": "c",
+      "explicacion": "El navegador usa el primer <source> cuyo tipo puede reproducir; el contenido restante sirve de alternativa."
+    },
+    {
+      "pregunta": "El elemento <picture> con varios <source> permite:",
+      "opciones": {
+        "a": "Incrustar imágenes vectoriales SVG directamente en el DOM sin usar la etiqueta <img>.",
+        "b": "Mostrar varias imágenes a la vez en forma de galería o carrusel automático sin JavaScript.",
+        "c": "Elegir la imagen según condiciones de medios o formato, como una versión WebP o una más estrecha.",
+        "d": "Recortar y redimensionar la imagen en el servidor web antes de enviarla al navegador del cliente final."
+      },
+      "respuesta": "c",
+      "explicacion": "Junto con los atributos srcset y sizes de <img>, es la base de las imágenes adaptables."
+    },
+    {
+      "pregunta": "Respecto a los atributos globales id y class:",
+      "opciones": {
+        "a": "Ambos deben ser únicos y solo pueden usarse una vez en cada página.",
+        "b": "id solo puede usarse en elementos de bloque y class en elementos en línea.",
+        "c": "id debe ser único en el documento y class puede repetirse y tener varios valores.",
+        "d": "class debe ser único en el documento e id puede repetirse y tener varios valores separados."
+      },
+      "respuesta": "c",
+      "explicacion": "Un elemento puede tener varias clases separadas por espacios, como class=\"btn activo\"."
+    },
+    {
+      "pregunta": "Hoy, la especificación de referencia de HTML es:",
+      "opciones": {
+        "a": "La norma ISO/IEC 15445, que sustituyó a todas las versiones de HTML5 en 2014.",
+        "b": "La recomendación HTML 4.01 del W3C, actualizada cada año con nuevas etiquetas.",
+        "c": "La especificación XHTML 2.0 del W3C, que unificó HTML y XML en 2010.",
+        "d": "El HTML Living Standard del WHATWG, adoptado también por el W3C desde 2019."
+      },
+      "respuesta": "d",
+      "explicacion": "En 2019 el W3C y el WHATWG acordaron mantener una única versión viva de HTML y el DOM."
+    },
+    {
+      "pregunta": "Para mostrar literalmente el texto <b> en una página se escribe:",
+      "opciones": {
+        "a": "&b;&slash;",
+        "b": "&tag-b;",
+        "c": "\\<b\\>",
+        "d": "&lt;b&gt;"
+      },
+      "respuesta": "d",
+      "explicacion": "Las entidades &lt;, &gt; y &amp; evitan que el navegador interprete esos caracteres como marcado."
+    },
+    {
+      "pregunta": "La diferencia entre <em> e <i> es que:",
+      "opciones": {
+        "a": "<i> indica énfasis con significado y <em> solo pone el texto en cursiva.",
+        "b": "<em> indica énfasis con significado y <i> marca texto en otra voz sin énfasis.",
+        "c": "Son sinónimos exactos y los lectores de pantalla los tratan siempre de la misma forma.",
+        "d": "<em> es obsoleto en HTML5 y debe sustituirse siempre por la etiqueta <i>."
+      },
+      "respuesta": "b",
+      "explicacion": "<i> se usa, por ejemplo, para términos técnicos o palabras en otro idioma; ambos se muestran en cursiva por defecto."
+    },
+    {
+      "pregunta": "La primera regla del uso de ARIA según el W3C es:",
+      "opciones": {
+        "a": "Añadir siempre role=\"button\" a cualquier elemento clicable, incluidos los <button>.",
+        "b": "Sustituir los atributos alt de las imágenes por aria-label en todos los casos.",
+        "c": "Usar un elemento HTML nativo con la semántica necesaria antes que añadir roles ARIA.",
+        "d": "Usar aria-hidden=\"true\" en todos los elementos decorativos y en los enlaces."
+      },
+      "respuesta": "c",
+      "explicacion": "Un <button> ya es accesible por teclado y anuncia su rol; recrearlo con <div> y ARIA exige más trabajo y es más frágil."
+    },
+    {
+      "pregunta": "El contenido de un elemento <template>:",
+      "opciones": {
+        "a": "No se muestra ni ejecuta al cargar la página; se clona con JavaScript cuando se necesita.",
+        "b": "Se interpreta como plantilla del servidor, igual que las de PHP o JSP.",
+        "c": "Se envía al servidor junto con el formulario más cercano como un campo oculto.",
+        "d": "Se muestra al cargar la página y se oculta cuando termina de ejecutarse el JavaScript."
+      },
+      "respuesta": "a",
+      "explicacion": "Se accede a él con template.content y se suele combinar con los Web Components."
+    },
+    {
+      "pregunta": "Los elementos <details> y <summary> permiten:",
+      "opciones": {
+        "a": "Definir los metadatos del documento para los buscadores web.",
+        "b": "Agrupar campos de un formulario con un título descriptivo.",
+        "c": "Crear un bloque desplegable que se abre y cierra sin JavaScript.",
+        "d": "Mostrar un resumen emergente al pasar el ratón sobre un enlace."
+      },
+      "respuesta": "c",
+      "explicacion": "<summary> es el texto visible siempre; el resto se muestra al abrirlo. Para agrupar campos se usan <fieldset> y <legend>."
+    },
+    {
+      "pregunta": "Al enviar un formulario, la diferencia entre un campo disabled y uno readonly es que:",
+      "opciones": {
+        "a": "Ambos se envían, pero el disabled va siempre con valor vacío.",
+        "b": "El campo disabled no se envía y el readonly sí se envía.",
+        "c": "El campo readonly no se envía y el disabled sí se envía.",
+        "d": "Ninguno de los dos se envía al servidor con el formulario."
+      },
+      "respuesta": "b",
+      "explicacion": "readonly impide editar pero mantiene el campo en el formulario; disabled lo excluye y no recibe el foco."
+    },
+    {
+      "pregunta": "La codificación de caracteres de un documento HTML5 se declara con:",
+      "opciones": {
+        "a": "<html charset=\"utf-8\"> en la etiqueta raíz.",
+        "b": "<meta charset=\"utf-8\"> al principio de <head>.",
+        "c": "<meta encoding=\"utf-8\"> al final de <body>.",
+        "d": "<link rel=\"charset\" href=\"utf-8\"> en <head>."
+      },
+      "respuesta": "b",
+      "explicacion": "Debe aparecer en los primeros 1024 bytes del documento para que el navegador la detecte a tiempo."
+    },
+    {
+      "pregunta": "Un <link rel=\"preload\" href=\"fuente.woff2\" as=\"font\" crossorigin>:",
+      "opciones": {
+        "a": "Impide que la fuente se guarde en la caché del navegador del usuario.",
+        "b": "Carga la fuente solo cuando el usuario se desplaza hasta el texto que la usa.",
+        "c": "Inserta la fuente directamente en el HTML codificada en Base64.",
+        "d": "Indica al navegador que descargue pronto un recurso que la página necesitará."
+      },
+      "respuesta": "d",
+      "explicacion": "preload adelanta la descarga de recursos críticos sin ejecutarlos ni aplicarlos todavía."
+    },
+    {
+      "pregunta": "Las etiquetas <thead>, <tbody> y <tfoot> sirven para:",
+      "opciones": {
+        "a": "Agrupar las filas de la cabecera, el cuerpo y el pie de la tabla.",
+        "b": "Definir el título, el resumen y la nota al pie de la tabla.",
+        "c": "Crear tres tablas independientes dentro de una misma <table>.",
+        "d": "Indicar el ancho de las columnas de cabecera, cuerpo y pie."
+      },
+      "respuesta": "a",
+      "explicacion": "El título de la tabla se indica con <caption> y el ancho o estilo de columnas, con <colgroup> y <col>."
+    }
+  ]
+}

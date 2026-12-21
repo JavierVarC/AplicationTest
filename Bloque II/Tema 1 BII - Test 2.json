@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 1 BII - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, un sistema informático es un conjunto de dispositivos que incluye, como mínimo:",
+      "opciones": {
+        "a": "Una CPU.",
+        "b": "Una conexión a Internet.",
+        "c": "Dos procesadores.",
+        "d": "Un servidor y un cliente."
+      },
+      "respuesta": "a",
+      "explicacion": "Dispositivos con al menos una CPU, conectados en modo local o remoto, con software y agentes externos."
+    },
+    {
+      "pregunta": "La aparición del microprocesador se produjo en la:",
+      "opciones": {
+        "a": "Segunda generación, con los transistores.",
+        "b": "Cuarta generación, con la tecnología LSI.",
+        "c": "Quinta generación, con la tecnología VLSI.",
+        "d": "Tercera generación, con los circuitos integrados SSI."
+      },
+      "respuesta": "b",
+      "explicacion": "El primer microprocesador comercial fue el Intel 4004 (1971)."
+    },
+    {
+      "pregunta": "El primer microprocesador comercial, lanzado por Intel en noviembre de 1971, fue el:",
+      "opciones": {
+        "a": "Intel 4004, de 4 bits.",
+        "b": "Intel 80386, de 32 bits.",
+        "c": "Intel 8086, de 16 bits.",
+        "d": "Intel 8080, de 8 bits."
+      },
+      "respuesta": "a",
+      "explicacion": "Sus diseñadores fueron Ted Hoff, Federico Faggin y Masatoshi Shima."
+    },
+    {
+      "pregunta": "¿Cuántos bytes tiene un kibibyte (KiB)?",
+      "opciones": {
+        "a": "8.192 bytes.",
+        "b": "1.024 bytes.",
+        "c": "1.000 bytes.",
+        "d": "1.048.576 bytes."
+      },
+      "respuesta": "b",
+      "explicacion": "KiB = 2¹⁰ bytes; kB = 10³ bytes."
+    },
+    {
+      "pregunta": "Los prefijos ronna (R) y quetta (Q) del Sistema Internacional, aprobados en 2022, equivalen respectivamente a:",
+      "opciones": {
+        "a": "10²⁷ y 10³⁰.",
+        "b": "10²⁴ y 10²⁷.",
+        "c": "10²¹ y 10²⁴.",
+        "d": "2⁹⁰ y 2¹⁰⁰."
+      },
+      "respuesta": "a",
+      "explicacion": "Zetta = 10²¹, yotta = 10²⁴, ronna = 10²⁷, quetta = 10³⁰. Robi y quebi son 2⁹⁰ y 2¹⁰⁰."
+    },
+    {
+      "pregunta": "UTF-8 se caracteriza por:",
+      "opciones": {
+        "a": "Usar siempre 2 bytes por carácter.",
+        "b": "Ser un código de 8 bits exclusivo de los mainframes de IBM, como EBCDIC.",
+        "c": "Codificar Unicode con 1 a 4 bytes por carácter y ser compatible con ASCII.",
+        "d": "Usar siempre 4 bytes por carácter, lo que lo hace incompatible con ASCII."
+      },
+      "respuesta": "c",
+      "explicacion": "UTF-32 usa siempre 4 bytes; UTF-16, 2 o 4 bytes."
+    },
+    {
+      "pregunta": "El estándar para la representación de números reales en coma flotante es el:",
+      "opciones": {
+        "a": "IEEE 1394.",
+        "b": "IEEE 802.3.",
+        "c": "IEEE 754.",
+        "d": "ISO 8859."
+      },
+      "respuesta": "c",
+      "explicacion": "IEEE 802.3 es Ethernet; IEEE 1394, FireWire; ISO 8859, codificaciones de caracteres de 8 bits."
+    },
+    {
+      "pregunta": "El número 345₈ expresado en decimal es:",
+      "opciones": {
+        "a": "229.",
+        "b": "237.",
+        "c": "345.",
+        "d": "197."
+      },
+      "respuesta": "a",
+      "explicacion": "3·64 + 4·8 + 5 = 192 + 32 + 5 = 229."
+    },
+    {
+      "pregunta": "El número 0,625₁₀ expresado en binario es:",
+      "opciones": {
+        "a": "0,110₂.",
+        "b": "0,101₂.",
+        "c": "0,011₂.",
+        "d": "0,1001₂."
+      },
+      "respuesta": "b",
+      "explicacion": "0,625 × 2 = 1,25 → 1; 0,25 × 2 = 0,5 → 0; 0,5 × 2 = 1,0 → 1."
+    },
+    {
+      "pregunta": "El número binario 110110₂ expresado en octal es:",
+      "opciones": {
+        "a": "36₈.",
+        "b": "54₈.",
+        "c": "66₈.",
+        "d": "D6₈."
+      },
+      "respuesta": "c",
+      "explicacion": "Grupos de 3 bits: 110 110 = 6 6. En decimal es 54."
+    },
+    {
+      "pregunta": "¿Cuántas posiciones de memoria puede direccionar un bus de direcciones de 32 bits?",
+      "opciones": {
+        "a": "2³² posiciones, es decir, 4 Gi posiciones.",
+        "b": "2⁶⁴ posiciones, es decir, 16 Ei posiciones.",
+        "c": "2¹⁶ posiciones.",
+        "d": "32 × 1.024 posiciones, es decir, 32 Ki posiciones."
+      },
+      "respuesta": "a",
+      "explicacion": "Por eso un sistema de 32 bits solo «ve» unos 4 GB de RAM."
+    },
+    {
+      "pregunta": "La BIOS trabaja en modo real de 16 bits, mientras que UEFI:",
+      "opciones": {
+        "a": "Trabaja en 8 bits, solo admite discos con MBR y no permite el uso del ratón.",
+        "b": "Almacena su configuración en la memoria RAM principal.",
+        "c": "No permite arrancar sistemas operativos de 64 bits ni discos de más de 2 TB.",
+        "d": "Trabaja en 32 o 64 bits, admite interfaz gráfica y ratón y ofrece Secure Boot."
+      },
+      "respuesta": "d",
+      "explicacion": "UEFI usa GPT e incluye soporte de ACPI y SMBIOS."
+    },
+    {
+      "pregunta": "La CMOS de la placa base:",
+      "opciones": {
+        "a": "Es el chip que realiza el POST y que se alimenta con la fuente incluso apagado el equipo.",
+        "b": "Guarda la configuración de la BIOS y, junto al reloj de tiempo real, se alimenta con una pila.",
+        "c": "Es la memoria caché L3.",
+        "d": "Es el programa de arranque del equipo, que realiza el POST y carga el sistema operativo."
+      },
+      "respuesta": "b",
+      "explicacion": "La BIOS es el programa; la CMOS, la memoria de configuración."
+    },
+    {
+      "pregunta": "En un zócalo de tipo LGA:",
+      "opciones": {
+        "a": "El procesador se inserta en una ranura vertical (slot).",
+        "b": "Los pines están en el procesador.",
+        "c": "No existe palanca de sujeción.",
+        "d": "Los pines están en la placa base y no en el procesador."
+      },
+      "respuesta": "d",
+      "explicacion": "PGA: pines en la CPU; ZIF: sin fuerza de inserción, con palanca."
+    },
+    {
+      "pregunta": "Las ranuras de memoria DDR4 y DDR5 para equipos de sobremesa son DIMM de:",
+      "opciones": {
+        "a": "184 contactos.",
+        "b": "240 contactos.",
+        "c": "288 contactos.",
+        "d": "168 contactos."
+      },
+      "respuesta": "c",
+      "explicacion": "168: SDRAM; 184: DDR; 240: DDR2/DDR3; 288: DDR4/DDR5 (con muescas distintas)."
+    },
+    {
+      "pregunta": "La IRQ que clásicamente se asignaba al teclado era la:",
+      "opciones": {
+        "a": "IRQ 1.",
+        "b": "IRQ 14.",
+        "c": "IRQ 12.",
+        "d": "IRQ 0."
+      },
+      "respuesta": "a",
+      "explicacion": "IRQ 0: temporizador; IRQ 12: ratón PS/2; IRQ 14: interfaz primaria de discos."
+    },
+    {
+      "pregunta": "El conector VGA transmite:",
+      "opciones": {
+        "a": "Vídeo y audio digitales en un mismo cable con conector de 19 pines.",
+        "b": "Vídeo analógico mediante un conector DE-15 de 15 pines en tres filas.",
+        "c": "Vídeo digital exclusivamente, con un conector DVI-D de 24 pines.",
+        "d": "Datos de red Ethernet."
+      },
+      "respuesta": "b",
+      "explicacion": "HDMI transmite vídeo y audio digitales; DVI, vídeo digital (y analógico en DVI-I)."
+    },
+    {
+      "pregunta": "La métrica de rendimiento que mide el comportamiento del procesador con benchmarks reales de operaciones con enteros es:",
+      "opciones": {
+        "a": "MIPS.",
+        "b": "MFLOPS.",
+        "c": "SPECfp.",
+        "d": "SPECint."
+      },
+      "respuesta": "d",
+      "explicacion": "SPECfp mide coma flotante; MIPS no sirve para comparar arquitecturas distintas."
+    },
+    {
+      "pregunta": "¿Por qué la métrica MIPS no sirve para comparar procesadores de arquitecturas distintas?",
+      "opciones": {
+        "a": "Porque mide la capacidad de la memoria caché.",
+        "b": "Porque depende del juego de instrucciones: una instrucción CISC puede hacer más trabajo que una RISC.",
+        "c": "Porque solo mide operaciones en coma flotante y no tiene en cuenta las operaciones con enteros.",
+        "d": "Porque solo se aplica a procesadores multinúcleo y no a los de un único núcleo de ejecución."
+      },
+      "respuesta": "b",
+      "explicacion": "Para comparar se usan benchmarks reales como SPEC."
+    },
+    {
+      "pregunta": "Los campos del registro de instrucción de la Unidad de Control son:",
+      "opciones": {
+        "a": "Etiqueta, índice y desplazamiento, como en las direcciones de la caché.",
+        "b": "Código de operación (CO), modo de direccionamiento (MD) y dirección efectiva (CDE).",
+        "c": "Acumulador, registro de estado (flags), puntero de pila y contador de programa.",
+        "d": "MAR, MDR y PC."
+      },
+      "respuesta": "b",
+      "explicacion": "El controlador y decodificador extrae el código de operación y el secuenciador genera las microórdenes."
+    },
+    {
+      "pregunta": "La técnica de segmentación (pipelining):",
+      "opciones": {
+        "a": "Ejecuta varios programas a la vez en distintos procesadores físicos que comparten una misma memoria.",
+        "b": "Divide cada instrucción en etapas solapadas, aumentando la productividad aunque puede subir la latencia de cada una.",
+        "c": "Elimina la necesidad de memoria caché.",
+        "d": "Reduce el número de instrucciones del programa al combinar varias en una sola instrucción compleja."
+      },
+      "respuesta": "b",
+      "explicacion": "Es paralelismo a nivel de instrucción en un único procesador."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes procesadores es un ejemplo de arquitectura CISC?",
+      "opciones": {
+        "a": "SPARC de Sun.",
+        "b": "ARM Cortex.",
+        "c": "x86 de Intel y AMD.",
+        "d": "RISC-V de 64 bits."
+      },
+      "respuesta": "c",
+      "explicacion": "ARM, RISC-V, SPARC, MIPS y PowerPC son RISC. Internamente, los x86 traducen a microoperaciones de tipo RISC."
+    },
+    {
+      "pregunta": "La diferencia entre Meltdown y Spectre es que:",
+      "opciones": {
+        "a": "Meltdown se basa en la BIOS y Spectre en el USB.",
+        "b": "Meltdown afecta solo a los procesadores ARM y Spectre solo a los de Intel, y ambas se corrigen únicamente sustituyendo el procesador.",
+        "c": "No hay diferencia: son dos nombres para la misma vulnerabilidad, que rompe el aislamiento entre los programas y el sistema operativo.",
+        "d": "Meltdown rompe la barrera entre los programas de usuario y la memoria del sistema operativo; Spectre, el aislamiento entre programas."
+      },
+      "respuesta": "d",
+      "explicacion": "Ambas abusan de la ejecución especulativa; Spectre afecta a casi todos los fabricantes."
+    },
+    {
+      "pregunta": "La memoria caché L1:",
+      "opciones": {
+        "a": "Está en el núcleo, funciona a su velocidad y suele dividirse en caché de instrucciones y de datos.",
+        "b": "Es la más grande y lenta de las cachés, y suele ser compartida por todos los núcleos.",
+        "c": "Está en la placa base, fuera del procesador, y es compartida por todos los núcleos del sistema.",
+        "d": "Se fabrica con DRAM."
+      },
+      "respuesta": "a",
+      "explicacion": "La L2 no está dividida; la L3 actual está en el chip y es compartida por los núcleos."
+    },
+    {
+      "pregunta": "En la política de ubicación directa de la caché, el bloque i de memoria se coloca en:",
+      "opciones": {
+        "a": "Cualquier posición dentro del conjunto asignado según su etiqueta.",
+        "b": "Cualquier posición libre de la caché, según la política de reemplazo.",
+        "c": "La posición i módulo n, siendo n el número de bloques de la caché.",
+        "d": "La posición menos utilizada recientemente."
+      },
+      "respuesta": "c",
+      "explicacion": "En la asociativa va a cualquier posición; en la asociativa por conjuntos, a cualquier posición de su conjunto."
+    },
+    {
+      "pregunta": "La política de escritura en caché en la que se marca el bloque con un bit de «sucio» y solo se escribe en memoria principal al reemplazarlo es:",
+      "opciones": {
+        "a": "Prebúsqueda.",
+        "b": "Escritura inmediata (write-through).",
+        "c": "Postescritura (write-back).",
+        "d": "Asignación en escritura."
+      },
+      "respuesta": "c",
+      "explicacion": "En write-through se escribe a la vez en caché y en memoria principal."
+    },
+    {
+      "pregunta": "En los métodos de E/S, el acceso directo a memoria (DMA) consiste en:",
+      "opciones": {
+        "a": "Un controlador que transfiere datos entre el periférico y la memoria sin intervención de la CPU.",
+        "b": "La CPU consulta periódicamente el estado de los periféricos.",
+        "c": "Tratar los puertos de E/S como direcciones de memoria.",
+        "d": "El periférico avisa a la CPU mediante una línea IRQ para que esta realice la transferencia de datos."
+      },
+      "respuesta": "a",
+      "explicacion": "El sondeo es polling; el aviso por IRQ, interrupciones; los puertos como memoria, E/S mapeada en memoria."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes buses es serie e interno?",
+      "opciones": {
+        "a": "AGP 8x.",
+        "b": "ISA de 16 bits.",
+        "c": "PCI convencional.",
+        "d": "PCI Express."
+      },
+      "respuesta": "d",
+      "explicacion": "PCI, AGP e ISA son paralelos internos. Otros serie internos: I²C e HyperTransport."
+    },
+    {
+      "pregunta": "Thunderbolt 5 ofrece una velocidad de:",
+      "opciones": {
+        "a": "40 Gbps con carga de hasta 100 W y conector USB-C.",
+        "b": "10 Gbps con conector Mini DisplayPort y carga de 15 W.",
+        "c": "20 Gbps sin carga.",
+        "d": "80 Gbps, o 120 Gbps con Bandwidth Boost, y carga de hasta 240 W."
+      },
+      "respuesta": "d",
+      "explicacion": "TB1 10, TB2 20, TB3 40, TB4 40, TB5 80 (120)."
+    },
+    {
+      "pregunta": "Según el NIST (SP 800-145), ¿cuál de los siguientes NO es un modelo de despliegue de la nube?",
+      "opciones": {
+        "a": "Nube privada.",
+        "b": "Nube híbrida (pública y privada).",
+        "c": "Nube comunitaria compartida.",
+        "d": "Nube distribuida federal."
+      },
+      "respuesta": "d",
+      "explicacion": "Modelos de despliegue: privada, comunitaria, pública e híbrida."
+    }
+  ]
+}

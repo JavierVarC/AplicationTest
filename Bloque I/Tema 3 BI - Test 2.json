@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 3 BI - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "El Título IV de la Constitución se desarrolla principalmente por:",
+      "opciones": {
+        "a": "La Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la AGE.",
+        "b": "La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.",
+        "c": "La Ley Orgánica 3/1980, de 22 de abril.",
+        "d": "La Ley 50/1997, de 27 de noviembre, del Gobierno."
+      },
+      "respuesta": "d",
+      "explicacion": "La Ley 50/1997, del Gobierno, desarrolla el Título IV. La LO 3/1980 regula el Consejo de Estado."
+    },
+    {
+      "pregunta": "Según el artículo 100 de la Constitución, los Vicepresidentes y Ministros:",
+      "opciones": {
+        "a": "Serán elegidos por el Congreso de los Diputados a propuesta del Presidente del Gobierno.",
+        "b": "Serán nombrados por el Presidente del Gobierno mediante Real Decreto.",
+        "c": "Serán nombrados y separados por el Rey, a propuesta del Presidente del Gobierno.",
+        "d": "Serán nombrados por el Rey, previa consulta con los Grupos políticos."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 100 CE. El Real Decreto de nombramiento de los Ministros lo refrenda el Presidente del Gobierno."
+    },
+    {
+      "pregunta": "Según el artículo 101.2 de la Constitución, el Gobierno cesante:",
+      "opciones": {
+        "a": "Cesará inmediatamente y será sustituido por la Diputación Permanente.",
+        "b": "Continuará en funciones hasta la celebración de las nuevas elecciones.",
+        "c": "Continuará en funciones durante un plazo máximo de dos meses.",
+        "d": "Continuará en funciones hasta la toma de posesión del nuevo Gobierno."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 101.2 CE literal."
+    },
+    {
+      "pregunta": "La responsabilidad criminal del Presidente y los demás miembros del Gobierno será exigible, según el artículo 102.1 de la Constitución, ante:",
+      "opciones": {
+        "a": "El Congreso de los Diputados, constituido en tribunal.",
+        "b": "La Sala de lo Penal del Tribunal Supremo.",
+        "c": "El Tribunal Constitucional.",
+        "d": "La Sala de lo Penal de la Audiencia Nacional."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 102.1 CE. Si la acusación es por traición o delito contra la seguridad del Estado, se requiere además iniciativa de 1/4 del Congreso y aprobación por mayoría absoluta."
+    },
+    {
+      "pregunta": "Según el artículo 103.3 de la Constitución, la ley regulará el acceso a la función pública de acuerdo con los principios de:",
+      "opciones": {
+        "a": "Objetividad e imparcialidad.",
+        "b": "Mérito y capacidad.",
+        "c": "Igualdad y publicidad.",
+        "d": "Igualdad, mérito y capacidad."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 103.3 CE: mérito y capacidad. La igualdad en el acceso a funciones y cargos públicos está en el art. 23.2."
+    },
+    {
+      "pregunta": "Según el artículo 104 de la Constitución, las Fuerzas y Cuerpos de Seguridad:",
+      "opciones": {
+        "a": "Bajo la dependencia de las Cortes, tienen como misión garantizar el orden constitucional.",
+        "b": "Bajo la dependencia del Rey, tienen como misión garantizar la soberanía e independencia de España y defender el orden constitucional.",
+        "c": "Bajo la dependencia del Ministerio del Interior, tienen como misión defender la integridad territorial y la unidad de la Nación.",
+        "d": "Bajo la dependencia del Gobierno, protegen el libre ejercicio de los derechos y libertades y garantizan la seguridad ciudadana."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 104.1 CE; sus funciones y estatutos los regula una ley orgánica. La soberanía, la independencia y la integridad territorial son la misión de las Fuerzas Armadas (art. 8)."
+    },
+    {
+      "pregunta": "Según el artículo 105.b) de la Constitución, el acceso de los ciudadanos a los archivos y registros administrativos se exceptúa en lo que afecte a:",
+      "opciones": {
+        "a": "La seguridad del Estado, los secretos oficiales y los datos económicos de la Administración.",
+        "b": "La seguridad y defensa del Estado, la averiguación de los delitos y la intimidad de las personas.",
+        "c": "La intimidad de las personas, los procedimientos administrativos en curso y los informes internos.",
+        "d": "La defensa nacional y las relaciones exteriores, exclusivamente."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 105.b CE literal."
+    },
+    {
+      "pregunta": "Según el artículo 106.2 de la Constitución, los particulares tendrán derecho a ser indemnizados por toda lesión consecuencia del funcionamiento de los servicios públicos:",
+      "opciones": {
+        "a": "Salvo en los casos de caso fortuito o fuerza mayor.",
+        "b": "Salvo en los casos de fuerza mayor.",
+        "c": "Siempre que la lesión haya sido declarada por sentencia judicial firme.",
+        "d": "Solo cuando medie culpa o negligencia de la Administración."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 106.2 CE: la única excepción constitucional es la fuerza mayor."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes funciones corresponde al Consejo de Ministros y NO al Presidente del Gobierno, según la Ley 50/1997?",
+      "opciones": {
+        "a": "Aprobar los Reales Decretos-leyes y los Reales Decretos legislativos.",
+        "b": "Plantear ante el Congreso de los Diputados la cuestión de confianza.",
+        "c": "Interponer el recurso de inconstitucionalidad.",
+        "d": "Resolver los conflictos de atribuciones que surjan entre los Ministerios."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 5 Ley 50/1997 (Consejo de Ministros). La cuestión de confianza, el recurso de inconstitucionalidad y los conflictos de atribuciones son funciones del Presidente (art. 2.2)."
+    },
+    {
+      "pregunta": "Respecto a la presencia del Rey en el Consejo de Ministros, es correcto que:",
+      "opciones": {
+        "a": "Lo preside cuando asiste a petición del Presidente del Gobierno, pero no es miembro ni vota.",
+        "b": "Es miembro nato del Consejo de Ministros, con voz pero sin voto, y lo preside cuando asiste.",
+        "c": "Asiste con voz y voto cuando se aprueban decretos-leyes.",
+        "d": "Lo preside siempre que lo estime oportuno, sin necesidad de petición del Presidente del Gobierno."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 62.g CE y Ley 50/1997: el Rey preside a petición del Presidente, a efectos de ser informado, sin ser miembro ni votar."
+    },
+    {
+      "pregunta": "Respecto a los Vicepresidentes del Gobierno, es correcto que:",
+      "opciones": {
+        "a": "No pueden ser titulares de un Departamento ministerial.",
+        "b": "Son obligatorios y la Constitución les atribuye la suplencia del Presidente.",
+        "c": "Son elegidos por el Congreso a propuesta del Presidente.",
+        "d": "Son potestativos y ejercen las funciones que les encomiende el Presidente."
+      },
+      "respuesta": "d",
+      "explicacion": "La CE los prevé «en su caso» y no les asigna funciones. El Vicepresidente que sea titular de un Departamento tiene también la condición de Ministro."
+    },
+    {
+      "pregunta": "La Ley 50/1997 permite la existencia de Ministros sin cartera, que son:",
+      "opciones": {
+        "a": "Ministros en funciones que han perdido la titularidad de su cartera por una crisis o remodelación de Gobierno.",
+        "b": "Ministros que no son Diputados ni Senadores.",
+        "c": "Miembros del Gobierno a los que se encomiendan determinadas funciones, sin ser titulares de un Departamento.",
+        "d": "Secretarios de Estado a los que se reconoce rango de Ministro sin formar parte del Consejo de Ministros."
+      },
+      "respuesta": "c",
+      "explicacion": "Los Ministros sin cartera son miembros del Gobierno con funciones gubernamentales concretas, no titulares de Departamento."
+    },
+    {
+      "pregunta": "Los Ministros, como titulares de sus Departamentos, ejercen según la Ley 50/1997:",
+      "opciones": {
+        "a": "La potestad legislativa delegada en las materias de su Departamento.",
+        "b": "La potestad de nombrar a los Secretarios de Estado de su Departamento.",
+        "c": "La potestad reglamentaria en las materias propias de su Departamento.",
+        "d": "La potestad de crear Secretarías de Estado en su Departamento."
+      },
+      "respuesta": "c",
+      "explicacion": "Los Ministros tienen potestad reglamentaria en su Departamento. Las Secretarías de Estado las crea el Presidente y a los Secretarios de Estado los nombra el Consejo de Ministros."
+    },
+    {
+      "pregunta": "Cuando un Juez requiere la declaración del Presidente o de un miembro del Gobierno sobre hechos que conoce por razón de su cargo:",
+      "opciones": {
+        "a": "Está exento de acudir al llamamiento del Juez, pero no de declarar, y puede informar por escrito.",
+        "b": "Debe comparecer personalmente ante el Juez como cualquier ciudadano, sin poder informar por escrito.",
+        "c": "Solo puede declarar con autorización previa del Congreso, mediante informe escrito remitido al Juez.",
+        "d": "Está exento de declarar en todo caso."
+      },
+      "respuesta": "a",
+      "explicacion": "Están exentos de comparecer, no de declarar: informan por escrito. Si no conocen los hechos por razón de su cargo, se les toma declaración en su domicilio o despacho oficial."
+    },
+    {
+      "pregunta": "En el juramento o promesa de los Vicepresidentes y Ministros (RD 707/1979), se incluye, además de lo que jura el Presidente:",
+      "opciones": {
+        "a": "La fidelidad a las Cortes Generales y a los Estatutos de Autonomía.",
+        "b": "Mantener el secreto de las deliberaciones del Consejo de Ministros.",
+        "c": "La defensa de los intereses generales de su Departamento ministerial.",
+        "d": "La obediencia al Presidente del Gobierno."
+      },
+      "respuesta": "b",
+      "explicacion": "El Presidente jura cumplir fielmente sus obligaciones con lealtad al Rey y guardar y hacer guardar la Constitución; Vicepresidentes y Ministros añaden el secreto de las deliberaciones."
+    },
+    {
+      "pregunta": "Respecto al funcionamiento del Consejo de Ministros, es correcto que:",
+      "opciones": {
+        "a": "Sus deliberaciones son secretas y no se levanta acta.",
+        "b": "Sus deliberaciones son secretas y de sus sesiones se levanta acta.",
+        "c": "Sus deliberaciones son públicas, salvo acuerdo en contrario por mayoría absoluta.",
+        "d": "Sus sesiones son convocadas por el Ministro de la Presidencia."
+      },
+      "respuesta": "b",
+      "explicacion": "Deliberaciones secretas y acta. La convocatoria corresponde al Presidente del Gobierno."
+    },
+    {
+      "pregunta": "En el procedimiento de elaboración de los proyectos de ley por el Gobierno, es preceptivo en todo caso:",
+      "opciones": {
+        "a": "El informe previo de las Comisiones Legislativas de las Cortes.",
+        "b": "La autorización previa de la Comisión General de Secretarios de Estado y Subsecretarios.",
+        "c": "El dictamen del Consejo de Estado.",
+        "d": "El informe de la Secretaría General Técnica del Ministerio proponente."
+      },
+      "respuesta": "d",
+      "explicacion": "El anteproyecto va con memoria e informes y siempre con el informe de la Secretaría General Técnica; en primera vuelta, el Consejo de Ministros decide los trámites y dictámenes."
+    },
+    {
+      "pregunta": "Un texto elaborado por un Ministerio que aún no ha sido aprobado por el Consejo de Ministros recibe el nombre de:",
+      "opciones": {
+        "a": "Decreto legislativo.",
+        "b": "Anteproyecto de ley.",
+        "c": "Proposición de ley.",
+        "d": "Proyecto de ley."
+      },
+      "respuesta": "b",
+      "explicacion": "Anteproyecto (en el Ministerio) → proyecto de ley (aprobado por el Consejo de Ministros) → ley (aprobada por las Cortes). La proposición de ley es de origen parlamentario."
+    },
+    {
+      "pregunta": "Entre las atribuciones de los Secretarios de Estado figura:",
+      "opciones": {
+        "a": "Ejercer la potestad reglamentaria en las materias de su sector.",
+        "b": "Refrendar los actos del Rey en materia de su competencia.",
+        "c": "Nombrar y separar a los Subdirectores Generales de la Secretaría de Estado.",
+        "d": "Nombrar y separar a los Directores Generales de su Departamento ministerial."
+      },
+      "respuesta": "c",
+      "explicacion": "Los Secretarios de Estado nombran y separan a los Subdirectores Generales de su Secretaría. La potestad reglamentaria y el refrendo corresponden a los Ministros."
+    },
+    {
+      "pregunta": "Respecto a la Comisión General de Secretarios de Estado y Subsecretarios, es correcto que:",
+      "opciones": {
+        "a": "Puede resolver por delegación del Consejo de Ministros los asuntos que afecten a varios Departamentos.",
+        "b": "Es un órgano colegiado del Gobierno, formado por Ministros, que resuelve los asuntos de varios Departamentos.",
+        "c": "Su única función es preparar las sesiones del Consejo de Ministros, sin decidir nunca por delegación.",
+        "d": "Sus resoluciones ponen fin a la vía administrativa y adoptan la forma de orden del Ministro de la Presidencia."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 8 Ley 50/1997. Las que resuelven y agotan la vía administrativa son las Comisiones Delegadas."
+    },
+    {
+      "pregunta": "El Secretariado del Gobierno:",
+      "opciones": {
+        "a": "Es un órgano colegiado formado por los Secretarios de Estado y Subsecretarios que prepara las sesiones del Consejo de Ministros por delegación.",
+        "b": "Es el órgano que prepara el orden del día del Consejo de Ministros por delegación del Presidente.",
+        "c": "Está integrado en la Presidencia del Gobierno, lo dirige un Vicepresidente y resuelve los asuntos que le delegan las Comisiones Delegadas.",
+        "d": "Es un órgano de apoyo del Ministerio de la Presidencia que, entre otras funciones, vela por la publicación en el BOE de las disposiciones del Gobierno."
+      },
+      "respuesta": "d",
+      "explicacion": "Funciones: asistir al Ministro-Secretario, remitir convocatorias, colaborar con las Secretarías Técnicas de las Comisiones Delegadas, archivar actas y velar por la publicación en el BOE."
+    },
+    {
+      "pregunta": "Respecto a la duración del Gobierno, es correcto que:",
+      "opciones": {
+        "a": "El cese del Presidente arrastra el de todo el Gobierno; los cambios parciales de Ministros no lo ponen fin.",
+        "b": "El Gobierno solo cesa por la celebración de elecciones generales.",
+        "c": "El cese de cualquier Vicepresidente o Ministro provoca el cese de todo el Gobierno, que continúa en funciones.",
+        "d": "Cada Ministro tiene un mandato de cuatro años, independiente del Presidente, que solo termina con elecciones."
+      },
+      "respuesta": "a",
+      "explicacion": "El Gobierno dura lo que dura su Presidente. Los Vicepresidentes y Ministros cesan por separación o cuando cesa el Presidente."
+    },
+    {
+      "pregunta": "En caso de fallecimiento del Presidente del Gobierno:",
+      "opciones": {
+        "a": "El Gobierno cesa, pero sigue en funciones, y el Vicepresidente asume las funciones del Presidente hasta el nuevo Gobierno.",
+        "b": "El Gobierno continúa en plenitud de funciones hasta las siguientes elecciones.",
+        "c": "El Vicepresidente pasa a ser Presidente del Gobierno sin necesidad de investidura, hasta las siguientes elecciones.",
+        "d": "El Presidente del Congreso asume interinamente la Presidencia del Gobierno hasta que se celebre una nueva investidura."
+      },
+      "respuesta": "a",
+      "explicacion": "El fallecimiento es causa de cese (art. 101.1); el Gobierno sigue en funciones con el Vicepresidente al frente y se abre el procedimiento del art. 99."
+    },
+    {
+      "pregunta": "Mientras el Gobierno esté en funciones por la celebración de elecciones generales, las delegaciones legislativas otorgadas por las Cortes Generales:",
+      "opciones": {
+        "a": "Quedarán derogadas automáticamente.",
+        "b": "Quedarán en suspenso.",
+        "c": "Se mantienen plenamente vigentes.",
+        "d": "Solo podrán ejercerse con autorización de la Diputación Permanente."
+      },
+      "respuesta": "b",
+      "explicacion": "Ley 50/1997: las delegaciones legislativas quedan en suspenso durante todo el tiempo que el Gobierno esté en funciones como consecuencia de la celebración de elecciones generales."
+    },
+    {
+      "pregunta": "La suplencia de los Ministros para el despacho ordinario de los asuntos de su competencia:",
+      "opciones": {
+        "a": "Se determina por Real Decreto del Presidente, recae en otro miembro del Gobierno y expresa la causa y el carácter de la suplencia.",
+        "b": "Corresponde al Subsecretario del Departamento, mediante Orden ministerial que expresa la causa y el carácter de la suplencia.",
+        "c": "Corresponde automáticamente al Secretario de Estado de mayor rango del Departamento, sin necesidad de Real Decreto del Presidente.",
+        "d": "Se determina por Orden del Ministro de la Presidencia."
+      },
+      "respuesta": "a",
+      "explicacion": "Ley 50/1997: la suplencia de un Ministro recae siempre en otro miembro del Gobierno, mediante Real Decreto del Presidente."
+    },
+    {
+      "pregunta": "En el sistema constitucional español, la reprobación de un Ministro aprobada por el Congreso:",
+      "opciones": {
+        "a": "Obliga al Presidente del Gobierno a plantear una cuestión de confianza en el plazo de un mes.",
+        "b": "Produce el cese automático del Ministro reprobado.",
+        "c": "No tiene efectos jurídicos de cese, al no existir una responsabilidad política individual exigible.",
+        "d": "Obliga al Ministro a presentar su dimisión al Presidente del Gobierno en el plazo de cinco días."
+      },
+      "respuesta": "c",
+      "explicacion": "La responsabilidad política es solidaria (art. 108) y recae sobre el Presidente; en nuestro sistema no existe la reprobación individual con efectos de cese."
+    },
+    {
+      "pregunta": "Según el artículo 109 de la Constitución, las Cámaras y sus Comisiones podrán recabar información y ayuda del Gobierno y de cualesquiera autoridades del Estado y de las Comunidades Autónomas:",
+      "opciones": {
+        "a": "A través de la Mesa de cada Comisión, directamente.",
+        "b": "A través del Ministro de la Presidencia.",
+        "c": "A través de los Presidentes de las Cámaras.",
+        "d": "A través de la Diputación Permanente."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 109 CE literal."
+    },
+    {
+      "pregunta": "Según el artículo 110.2 de la Constitución, los miembros del Gobierno:",
+      "opciones": {
+        "a": "Tienen acceso a las sesiones de las Cámaras y sus Comisiones, pueden hacerse oír y solicitar que informen funcionarios de sus Departamentos.",
+        "b": "Tienen acceso a las sesiones de las Cámaras y derecho a voto en las Comisiones de su ámbito, aunque no sean Diputados ni Senadores.",
+        "c": "Tienen acceso a las sesiones del Congreso, pero no a las del Senado.",
+        "d": "Solo pueden acceder a las sesiones de las Cámaras cuando sean requeridos, y en ese caso pueden hacerse acompañar de funcionarios de su Departamento."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 110 CE: las Cámaras pueden reclamar su presencia (110.1) y ellos tienen acceso y voz (110.2)."
+    },
+    {
+      "pregunta": "Si una moción de censura no es aprobada por el Congreso, según el artículo 113.4 de la Constitución:",
+      "opciones": {
+        "a": "Sus signatarios no podrán presentar otra durante el mismo período de sesiones.",
+        "b": "Ningún Diputado podrá presentar otra durante la legislatura.",
+        "c": "Sus signatarios no podrán presentar otra durante el plazo de un año.",
+        "d": "El Presidente del Gobierno podrá proponer de inmediato la disolución de las Cortes."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 113.4 CE: la limitación afecta a los signatarios y dura el mismo período de sesiones."
+    },
+    {
+      "pregunta": "La Alianza para el Gobierno Abierto (OGP):",
+      "opciones": {
+        "a": "Se fundó en 2015 en la Cumbre de la ONU que aprobó la Agenda 2030, y sus planes de acción los evalúa la OCDE cada dos años.",
+        "b": "Se fundó en 2011 con ocho países, España se incorporó en 2013 tras aprobar la Ley 19/2013 y la evalúa el Consejo de Transparencia.",
+        "c": "Es un órgano de la OCDE del que España forma parte desde 2017.",
+        "d": "Se fundó en septiembre de 2011 con ocho países; España se unió ese año y el Mecanismo de Revisión Independiente evalúa sus planes."
+      },
+      "respuesta": "d",
+      "explicacion": "OGP: septiembre de 2011, 8 fundadores, España desde 2011, planes de acción evaluados por el MRI."
+    }
+  ]
+}

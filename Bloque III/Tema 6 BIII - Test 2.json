@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 6 BIII - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "El procesamiento cooperativo es aquel en que:",
+      "opciones": {
+        "a": "Un host ejecuta toda la lógica y los terminales solo presentan.",
+        "b": "Un único programa se ejecuta en varios procesadores de la misma máquina.",
+        "c": "Dos o más elementos lógicos distintos interactúan para una tarea común.",
+        "d": "Varios usuarios comparten un terminal."
+      },
+      "respuesta": "c",
+      "explicacion": "Surge para resolver las debilidades del modelo centralizado."
+    },
+    {
+      "pregunta": "Según el temario, entre las ventajas del diseño por capas figura que:",
+      "opciones": {
+        "a": "Reduce siempre el número de líneas de código.",
+        "b": "Obliga a distribuir cada capa en un servidor distinto, lo que mejora el rendimiento.",
+        "c": "Es cambiable y portátil: una capa se sustituye por otra equivalente si la interfaz no cambia.",
+        "d": "Elimina la necesidad de definir interfaces entre las capas, lo que simplifica el diseño."
+      },
+      "respuesta": "c",
+      "explicacion": "Además, soporta el desarrollo incremental."
+    },
+    {
+      "pregunta": "Con la arquitectura de 2 capas aparece el concepto de:",
+      "opciones": {
+        "a": "Microservicio desplegado de forma independiente en un contenedor.",
+        "b": "ESB (Enterprise Service Bus) para integrar los sistemas de la empresa.",
+        "c": "P2P.",
+        "d": "API (Application Program Interface) para invocar el sistema desde fuera."
+      },
+      "respuesta": "d",
+      "explicacion": "Los clientes son independientes y se aprovecha la potencia del cliente."
+    },
+    {
+      "pregunta": "Un inconveniente de añadir muchas capas («cajas») a una arquitectura es:",
+      "opciones": {
+        "a": "Menor modularidad y mayor acoplamiento entre los componentes del sistema.",
+        "b": "Imposibilidad de distribución.",
+        "c": "Menor posibilidad de reutilización de las capas en otros sistemas distintos.",
+        "d": "Más sesiones y coordinación y más decisiones de control, con más complejidad."
+      },
+      "respuesta": "d",
+      "explicacion": "Más cajas dan más modularidad y distribución, pero también más complejidad."
+    },
+    {
+      "pregunta": "En la arquitectura cliente/servidor, la unidad básica de diseño es:",
+      "opciones": {
+        "a": "El terminal.",
+        "b": "El servicio.",
+        "c": "El paquete de red.",
+        "d": "La tabla."
+      },
+      "respuesta": "b",
+      "explicacion": "El servidor proporciona el servicio y el cliente lo usa."
+    },
+    {
+      "pregunta": "La escalabilidad de una arquitectura cliente/servidor puede ser:",
+      "opciones": {
+        "a": "Horizontal (añadir clientes) y vertical (ampliar los servidores).",
+        "b": "Diagonal, mezclando clientes y servidores en los mismos equipos.",
+        "c": "Solo vertical.",
+        "d": "Solo horizontal, añadiendo más clientes a la red."
+      },
+      "respuesta": "a",
+      "explicacion": "Es una de las características de la arquitectura."
+    },
+    {
+      "pregunta": "Según el temario, el middleware se estructura en tres niveles:",
+      "opciones": {
+        "a": "Protocolo de transporte, sistema operativo de red (NOS) y protocolo del servicio.",
+        "b": "Cliente, servidor y navegador web, con sus respectivos protocolos de comunicación y seguridad.",
+        "c": "Físico, enlace y red.",
+        "d": "Presentación, lógica de negocio y gestión de datos de la aplicación."
+      },
+      "respuesta": "a",
+      "explicacion": "Es el intermediario entre cliente y servidor."
+    },
+    {
+      "pregunta": "En una arquitectura fat server (thin client):",
+      "opciones": {
+        "a": "No hay servidor.",
+        "b": "El cliente se limita a la presentación y el peso de la aplicación corre en el servidor.",
+        "c": "El cliente ejecuta toda la lógica de la aplicación y el servidor solo almacena los datos.",
+        "d": "El servidor solo gestiona la base de datos y la lógica se reparte entre los clientes."
+      },
+      "respuesta": "b",
+      "explicacion": "Incluye sistemas de misión crítica."
+    },
+    {
+      "pregunta": "Según Gartner, el tipo de cliente/servidor en el que el cliente realiza la presentación y el proceso y el servidor mantiene los datos en una BD centralizada, típico de los lenguajes 4GL como Oracle Forms, es el:",
+      "opciones": {
+        "a": "Presentación distribuida.",
+        "b": "Bases de datos distribuidas.",
+        "c": "Acceso a datos remoto.",
+        "d": "Presentación remota."
+      },
+      "respuesta": "c",
+      "explicacion": "En BD distribuidas, el propio gestor reparte los componentes."
+    },
+    {
+      "pregunta": "En la evolución del middleware de integración, los motores de integración añaden a las estaciones de mensajería:",
+      "opciones": {
+        "a": "Funciones basadas en el contenido del mensaje, como la traducción y el enrutamiento.",
+        "b": "La gestión de bases de datos.",
+        "c": "La comunicación P2P entre todas las aplicaciones sin necesidad de un nodo central.",
+        "d": "La virtualización de los servidores de mensajería y su despliegue en la nube."
+      },
+      "respuesta": "a",
+      "explicacion": "Después llegó el ESB."
+    },
+    {
+      "pregunta": "Apache Kafka es un middleware de:",
+      "opciones": {
+        "a": "Proxy inverso y balanceo de carga entre servidores web de la organización.",
+        "b": "Gestión de APIs.",
+        "c": "RPC sobre HTTP/2 con Protocol Buffers para la comunicación entre microservicios.",
+        "d": "Mensajería para procesar de forma distribuida flujos de datos en tiempo real."
+      },
+      "respuesta": "d",
+      "explicacion": "Nginx: proxy inverso; Kong: API Gateway; gRPC: RPC sobre HTTP/2."
+    },
+    {
+      "pregunta": "RabbitMQ es un broker de mensajes que implementa el protocolo:",
+      "opciones": {
+        "a": "LDAP.",
+        "b": "AMQP.",
+        "c": "SOAP.",
+        "d": "SMTP."
+      },
+      "respuesta": "b",
+      "explicacion": "Ofrece comunicación asíncrona y fiable."
+    },
+    {
+      "pregunta": "Según OASIS, SOA es:",
+      "opciones": {
+        "a": "Un lenguaje de marcado.",
+        "b": "Un paradigma para organizar y usar capacidades distribuidas bajo el control de distintos dominios.",
+        "c": "Una base de datos distribuida que reparte la información entre los distintos dominios.",
+        "d": "Un protocolo de transporte para servicios distribuidos que están bajo el control de un único dominio."
+      },
+      "respuesta": "b",
+      "explicacion": "The Open Group la define como un estilo arquitectural."
+    },
+    {
+      "pregunta": "Entre los beneficios de SOA figura que:",
+      "opciones": {
+        "a": "Garantiza una migración sin riesgos desde los sistemas heredados, sin necesidad de planificación previa.",
+        "b": "Facilita la integración, porque el punto de integración es la especificación del servicio y no su implementación.",
+        "c": "Hace innecesaria la gestión de la seguridad, porque cada servicio se protege a sí mismo mediante su propio contrato.",
+        "d": "Elimina la necesidad de redes."
+      },
+      "respuesta": "b",
+      "explicacion": "La migración a SOA es compleja; conviene hacerla de forma paulatina."
+    },
+    {
+      "pregunta": "En SOA, una operación es:",
+      "opciones": {
+        "a": "Una tabla de la base de datos a la que se accede mediante un servicio y un contrato de datos.",
+        "b": "Un mensaje de error que devuelve un servicio cuando la petición no cumple su contrato.",
+        "c": "La unidad mínima de lógica invocable que hace algo útil; un servicio agrupa operaciones coherentes.",
+        "d": "Un servidor físico."
+      },
+      "respuesta": "c",
+      "explicacion": "Para invocar un servicio hace falta un mecanismo de comunicación."
+    },
+    {
+      "pregunta": "Un riesgo del diseño orientado a servicios es la explosión de dependencias, que consiste en que:",
+      "opciones": {
+        "a": "Solo exista un servicio.",
+        "b": "Un servicio llame a varios, que llaman a otros, multiplicando las dependencias.",
+        "c": "Los servicios no puedan comunicarse entre sí por falta de un bus común.",
+        "d": "Los servicios compartan la misma base de datos y se bloqueen entre ellos al actualizarla."
+      },
+      "respuesta": "b",
+      "explicacion": "Hay que decidir entre servicios de grano fino o uno que centralice."
+    },
+    {
+      "pregunta": "En WSDL, la parte abstracta (el «qué») incluye los elementos:",
+      "opciones": {
+        "a": "Binding, port y service.",
+        "b": "Envelope, header y body.",
+        "c": "Blancas, amarillas y verdes.",
+        "d": "Types, message y portType."
+      },
+      "respuesta": "d",
+      "explicacion": "La parte concreta (cómo y dónde) incluye binding, port y service."
+    },
+    {
+      "pregunta": "En WSDL, el tipo de operación de portType en el que el cliente envía un mensaje y no espera respuesta es:",
+      "opciones": {
+        "a": "Solicit-response.",
+        "b": "Request-response.",
+        "c": "Notification.",
+        "d": "One-way."
+      },
+      "respuesta": "d",
+      "explicacion": "En notification es el servicio el que envía un mensaje sin esperar respuesta."
+    },
+    {
+      "pregunta": "En UDDI, las páginas verdes contienen:",
+      "opciones": {
+        "a": "La información técnica sobre cómo invocar los servicios.",
+        "b": "Los datos de contacto de la empresa proveedora del servicio.",
+        "c": "Las tarifas y condiciones comerciales de los servicios publicados.",
+        "d": "La clasificación por sectores."
+      },
+      "respuesta": "a",
+      "explicacion": "Blancas: empresa; amarillas: categorías."
+    },
+    {
+      "pregunta": "En el ciclo de los servicios web, el proveedor publica la descripción del servicio en el registro y el solicitante:",
+      "opciones": {
+        "a": "Lo descarga como un fichero JAR y lo ejecuta en su propio servidor.",
+        "b": "Lo invoca directamente sin consultar la descripción publicada en el registro.",
+        "c": "Busca el servicio en el registro (UDDI) y lo invoca mediante SOAP.",
+        "d": "Publica a su vez otra descripción."
+      },
+      "respuesta": "c",
+      "explicacion": "Publicar (WSDL en UDDI) → buscar → invocar (SOAP)."
+    },
+    {
+      "pregunta": "SOAP, frente a REST:",
+      "opciones": {
+        "a": "Se documenta con OpenAPI.",
+        "b": "Es más ligero y cacheable, usa los métodos HTTP estándar sobre URL y se documenta habitualmente con OpenAPI.",
+        "c": "Es independiente del transporte, valida estrictamente con XSD y admite transacciones (WS-AtomicTransaction).",
+        "d": "Admite JSON de forma nativa, no necesita WSDL y mantiene el estado de la sesión en el servidor."
+      },
+      "respuesta": "c",
+      "explicacion": "Se usa en sistemas empresariales con transacciones complejas."
+    },
+    {
+      "pregunta": "XKMS se utiliza en los servicios web para:",
+      "opciones": {
+        "a": "Enviar los mensajes.",
+        "b": "Gestionar claves públicas mediante servicios web.",
+        "c": "Describir la interfaz del servicio y sus operaciones.",
+        "d": "Registrar y clasificar los servicios en UDDI."
+      },
+      "respuesta": "b",
+      "explicacion": "Forma parte de la seguridad de los servicios web junto a XML Encryption y XML Signature (W3C)."
+    },
+    {
+      "pregunta": "Según el temario, en los microservicios, el principio «extremos inteligentes, tuberías bobas» significa que:",
+      "opciones": {
+        "a": "La lógica está en los servicios y la comunicación es simple, como HTTP/REST o mensajería ligera.",
+        "b": "La lógica de integración está en el ESB y los servicios son simples consumidores de mensajes.",
+        "c": "Los servicios no tienen lógica.",
+        "d": "Las tuberías realizan las transformaciones complejas y el enrutamiento inteligente de los mensajes."
+      },
+      "respuesta": "a",
+      "explicacion": "Se oponen al enfoque de ESB inteligente."
+    },
+    {
+      "pregunta": "En los microservicios, el principio «productos, no proyectos» implica que:",
+      "opciones": {
+        "a": "Un equipo se ocupa del servicio en todo su ciclo de vida («you build it, you run it»).",
+        "b": "No hay equipos de desarrollo.",
+        "c": "Cada servicio se desarrolla una sola vez como un proyecto y después se entrega a operaciones.",
+        "d": "Todos los servicios los mantiene un único equipo central de operaciones y soporte."
+      },
+      "respuesta": "a",
+      "explicacion": "Cada servicio se organiza en torno a una capacidad de negocio."
+    },
+    {
+      "pregunta": "Según el temario, una ventaja de la arquitectura web es que:",
+      "opciones": {
+        "a": "No depende de la red.",
+        "b": "Requiere instalar un software especial en cada cliente para acceder a la aplicación.",
+        "c": "No tiene punto único de fallo aunque no se configure ninguna redundancia en el servidor.",
+        "d": "Actualizar es sencillo: basta el servidor y todos los usuarios tienen la última versión."
+      },
+      "respuesta": "d",
+      "explicacion": "Su inconveniente es la dependencia de la red y del servidor."
+    },
+    {
+      "pregunta": "La arquitectura web P+L / L+D:",
+      "opciones": {
+        "a": "Reparte la lógica: una parte con la interfaz y otra con los datos, por ejemplo en procedimientos almacenados.",
+        "b": "No tiene capa de datos.",
+        "c": "Lleva toda la lógica al cliente y deja en el servidor únicamente la gestión de los datos.",
+        "d": "Tiene tres capas separadas en servidores distintos para la presentación, la lógica de negocio y la gestión de los datos."
+      },
+      "respuesta": "a",
+      "explicacion": "Es una de las variantes de 2 capas."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes es un ejemplo de uso de las redes P2P citado en el temario?",
+      "opciones": {
+        "a": "Un servidor web Apache con varios sitios virtuales.",
+        "b": "Un mainframe con terminales tontos conectados.",
+        "c": "Compartir ficheros con BitTorrent o eMule.",
+        "d": "Una base de datos Oracle centralizada."
+      },
+      "respuesta": "c",
+      "explicacion": "También sistemas de ficheros distribuidos (Freenet) o telefonía (Skype)."
+    },
+    {
+      "pregunta": "Un control ActiveX, frente a un applet de Java:",
+      "opciones": {
+        "a": "Solo funciona en Linux con el navegador Firefox, mientras que el applet funciona en cualquier sistema.",
+        "b": "Es un componente de Microsoft que, si se acepta, accede a los recursos del equipo; el applet va en un sandbox.",
+        "c": "Se ejecuta siempre en un sandbox restringido, mientras que el applet de Java accede libremente a los recursos.",
+        "d": "Es un lenguaje de estilos."
+      },
+      "respuesta": "b",
+      "explicacion": "Ambos están obsoletos."
+    },
+    {
+      "pregunta": "Twig es un motor de plantillas de:",
+      "opciones": {
+        "a": "PHP, creado por Symfony.",
+        "b": "Python, con Django y Flask.",
+        "c": "Java, con Spring.",
+        "d": "C#, con ASP.NET."
+      },
+      "respuesta": "a",
+      "explicacion": "Laravel usa Blade; Python usa Jinja2."
+    },
+    {
+      "pregunta": "Según el temario, una diferencia entre AngularJS y Angular es que:",
+      "opciones": {
+        "a": "Son exactamente el mismo framework, aunque Angular cambió de nombre al pasar de la versión 1.x a la 2.",
+        "b": "AngularJS es posterior a Angular.",
+        "c": "Angular es de Facebook y AngularJS de Google, y ambos se escriben en JavaScript puro.",
+        "d": "Son distintos: AngularJS (1.x) acabó su soporte en 2021 y Angular (2+) se reescribió en TypeScript."
+      },
+      "respuesta": "d",
+      "explicacion": "React es de Facebook (Meta); Angular, de Google."
+    }
+  ]
+}

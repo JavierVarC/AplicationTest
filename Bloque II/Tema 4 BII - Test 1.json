@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 4 BII - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, las cuatro funciones principales (subsistemas) del sistema operativo son:",
+      "opciones": {
+        "a": "Compilación, enlazado, depuración y ejecución de los programas de usuario.",
+        "b": "Gestión de procesos, de memoria, sistema de archivos y gestión de la E/S.",
+        "c": "Gestión de redes, de bases de datos, de usuarios y de impresión en red.",
+        "d": "Ofimática, navegación, correo y multimedia."
+      },
+      "respuesta": "b",
+      "explicacion": "El kernel se ejecuta en modo privilegiado y ofrece sus servicios mediante llamadas al sistema."
+    },
+    {
+      "pregunta": "El planificador de nivel bajo (dispatcher):",
+      "opciones": {
+        "a": "Gestiona la cola de impresión y los trabajos por lotes pendientes.",
+        "b": "Elige, entre los procesos listos, el que pasa a ejecutarse en la CPU.",
+        "c": "Decide qué procesos se suspenden en disco o se reanudan en memoria.",
+        "d": "Decide qué trabajos pasan a ser procesos (control de admisión)."
+      },
+      "respuesta": "b",
+      "explicacion": "Alto = scheduler (admisión); medio = suspender/reanudar; bajo = dispatcher."
+    },
+    {
+      "pregunta": "En la planificación no apropiativa:",
+      "opciones": {
+        "a": "Cuando un proceso obtiene la CPU, no se le quita hasta que termina o la cede.",
+        "b": "Un reloj lanza interrupciones periódicas para cambiar de proceso en ejecución.",
+        "c": "Se asigna a cada proceso un quantum de tiempo tras el cual cede la CPU al siguiente.",
+        "d": "Siempre se ejecuta el proceso con menos tiempo restante."
+      },
+      "respuesta": "a",
+      "explicacion": "FCFS/FIFO es el ejemplo típico de algoritmo no apropiativo."
+    },
+    {
+      "pregunta": "El algoritmo Round Robin se caracteriza por:",
+      "opciones": {
+        "a": "Dar a cada proceso un quantum de tiempo, tras el cual pasa el turno al siguiente de una cola circular.",
+        "b": "Repartir boletos y sortear el recurso.",
+        "c": "Atender los procesos estrictamente por orden de llegada, sin interrumpirlos hasta que terminen o se bloqueen.",
+        "d": "Ejecutar primero el trabajo que necesita menos tiempo de CPU, sin interrumpirlo hasta que termine."
+      },
+      "respuesta": "a",
+      "explicacion": "SJF ejecuta el más corto; FCFS, por orden de llegada; la lotería, por sorteo."
+    },
+    {
+      "pregunta": "Tres procesos llegan a la vez con tiempos de CPU A = 6, B = 3 y C = 1. Con el algoritmo SJF, el tiempo medio de espera es:",
+      "opciones": {
+        "a": "3 unidades de tiempo.",
+        "b": "1,67 unidades.",
+        "c": "5 unidades de tiempo.",
+        "d": "0 unidades de tiempo."
+      },
+      "respuesta": "b",
+      "explicacion": "Orden C, B, A: esperas 0, 1 y 4 → media 5/3. Con FCFS (A, B, C) la media sería 5."
+    },
+    {
+      "pregunta": "El algoritmo de planificación HRRN (tasa de respuesta más alta) da el turno al proceso con mayor valor de:",
+      "opciones": {
+        "a": "Número de boletos asignados.",
+        "b": "Prioridad estática asignada por el usuario o el administrador.",
+        "c": "Tiempo de servicio / (tiempo de espera + tiempo de servicio).",
+        "d": "(Tiempo de espera + tiempo de servicio) / tiempo de servicio."
+      },
+      "respuesta": "d",
+      "explicacion": "Corrige las deficiencias de SJF favoreciendo a los procesos que llevan tiempo esperando."
+    },
+    {
+      "pregunta": "Las cuatro condiciones necesarias de Coffman para que se produzca un interbloqueo son:",
+      "opciones": {
+        "a": "Exclusión mutua, ocupar y esperar, no apropiación y espera circular.",
+        "b": "Condición de carrera, inanición, espera ocupada y exclusión mutua.",
+        "c": "Semáforos, monitores, candados y algoritmo de Peterson.",
+        "d": "Paginación, segmentación, swapping y overlays."
+      },
+      "respuesta": "a",
+      "explicacion": "Si se rompe cualquiera de ellas, se previene el interbloqueo."
+    },
+    {
+      "pregunta": "Las técnicas para garantizar la exclusión mutua en una sección crítica incluyen:",
+      "opciones": {
+        "a": "Semáforos, monitores, algoritmos de Dekker y Peterson y candados.",
+        "b": "DMA y spooling.",
+        "c": "Paginación, segmentación y memoria virtual con TLB.",
+        "d": "Round Robin, SJF y colas multinivel con realimentación."
+      },
+      "respuesta": "a",
+      "explicacion": "Solo un proceso a la vez puede estar en la región crítica."
+    },
+    {
+      "pregunta": "En la gestión de memoria real con particiones variables, el algoritmo de asignación que elige el hueco que excede en la menor cantidad al tamaño pedido es:",
+      "opciones": {
+        "a": "Primer ajuste.",
+        "b": "Siguiente ajuste.",
+        "c": "Mejor ajuste.",
+        "d": "Peor ajuste."
+      },
+      "respuesta": "c",
+      "explicacion": "Primer ajuste: el primer hueco suficiente; peor ajuste: el que excede en mayor cantidad."
+    },
+    {
+      "pregunta": "La paginación de la memoria virtual consiste en:",
+      "opciones": {
+        "a": "Asignar a cada programa una partición fija creada al encender.",
+        "b": "Dividir los programas en partes lógicas de tamaño variable (código, datos, pila) que se cargan en RAM.",
+        "c": "Que el programador divida el programa en secciones que se cargan por turnos mediante llamadas al sistema.",
+        "d": "Dividir los programas en unidades de tamaño fijo (páginas) que se intercambian entre RAM y disco."
+      },
+      "respuesta": "d",
+      "explicacion": "La segmentación usa partes lógicas variables; los overlays los gestiona el programador."
+    },
+    {
+      "pregunta": "La fragmentación interna es:",
+      "opciones": {
+        "a": "El espacio desaprovechado dentro de una partición o página asignada.",
+        "b": "Los huecos libres entre zonas ocupadas demasiado pequeños para usarse.",
+        "c": "La división del disco en particiones.",
+        "d": "La división de un fichero en bloques no contiguos."
+      },
+      "respuesta": "a",
+      "explicacion": "La externa son los huecos entre zonas ocupadas, que se resuelven con compactación."
+    },
+    {
+      "pregunta": "Los dispositivos de E/S orientados a carácter:",
+      "opciones": {
+        "a": "Solo se encuentran en los mainframes.",
+        "b": "Trabajan con secuencias de bytes y no son direccionables, como el teclado o la impresora.",
+        "c": "Usan siempre el buffer-cache del núcleo y son direccionables por bloques de tamaño fijo.",
+        "d": "Permiten leer o escribir cualquier bloque tras posicionarse en él, como los discos duros o los SSD."
+      },
+      "respuesta": "b",
+      "explicacion": "Los de bloque (discos, cintas) son direccionables."
+    },
+    {
+      "pregunta": "En la asignación de espacio en disco indexada:",
+      "opciones": {
+        "a": "Cada bloque del archivo contiene la dirección del siguiente, lo que dificulta el acceso directo a un bloque.",
+        "b": "El directorio guarda el bloque inicial y el tamaño de cada archivo, y se produce fragmentación externa.",
+        "c": "Cada archivo tiene un bloque de índices con punteros a todos sus bloques, lo que facilita el acceso directo.",
+        "d": "Los archivos se almacenan siempre en cinta."
+      },
+      "respuesta": "c",
+      "explicacion": "Contigua: bloque inicial y tamaño; encadenada: lista enlazada en disco."
+    },
+    {
+      "pregunta": "Un sistema operativo multiprocesador simétrico (SMP) se caracteriza por:",
+      "opciones": {
+        "a": "Tener un procesador maestro que ejecuta el núcleo y reparte la carga entre los procesadores esclavos.",
+        "b": "Permitir que procesos e hilos se ejecuten en cualquier procesador, con mejor reparto de carga.",
+        "c": "Usar un único procesador con varios núcleos lógicos mediante Hyper-Threading.",
+        "d": "Ejecutar una sola tarea a la vez."
+      },
+      "respuesta": "b",
+      "explicacion": "El asimétrico tiene maestro y esclavos."
+    },
+    {
+      "pregunta": "El primer sistema operativo con estructura jerárquica o por capas fue:",
+      "opciones": {
+        "a": "MULTICS, del MIT, Bell Labs y General Electric.",
+        "b": "VM/370, de IBM, con máquinas virtuales.",
+        "c": "MS-DOS, de Microsoft.",
+        "d": "THE, de Dijkstra, con fines didácticos."
+      },
+      "respuesta": "d",
+      "explicacion": "VM/370 es el ejemplo de estructura de máquina virtual."
+    },
+    {
+      "pregunta": "En un sistema operativo distribuido, a diferencia de uno de red:",
+      "opciones": {
+        "a": "Varias máquinas aparecen ante el usuario como un único sistema (transparencia).",
+        "b": "Cada máquina tiene su propio SO y el usuario sabe que accede a recursos remotos.",
+        "c": "Solo puede haber un usuario.",
+        "d": "No existe comunicación entre las máquinas."
+      },
+      "respuesta": "a",
+      "explicacion": "En el SO de red el usuario es consciente de acceder a recursos remotos."
+    },
+    {
+      "pregunta": "El núcleo de Android es:",
+      "opciones": {
+        "a": "Darwin, de tipo híbrido XNU.",
+        "b": "Un microkernel propietario de Google.",
+        "c": "Windows NT.",
+        "d": "Linux, de tipo monolítico."
+      },
+      "respuesta": "d",
+      "explicacion": "Darwin/XNU es el núcleo de iOS."
+    },
+    {
+      "pregunta": "¿Cuál es el orden correcto de los nombres de postres de las versiones de Android?",
+      "opciones": {
+        "a": "Cupcake, Eclair, Donut, Gingerbread, Froyo.",
+        "b": "Cupcake, Donut, Eclair, Froyo, Gingerbread.",
+        "c": "Donut, Cupcake, Froyo, Eclair, Gingerbread.",
+        "d": "Eclair, Froyo, Cupcake, Donut, Gingerbread."
+      },
+      "respuesta": "b",
+      "explicacion": "Los nombres seguían el orden alfabético: 1.5 Cupcake, 1.6 Donut, 2.0 Eclair, 2.2 Froyo, 2.3 Gingerbread."
+    },
+    {
+      "pregunta": "Los lenguajes de programación principales para iOS son:",
+      "opciones": {
+        "a": "Kotlin y Java.",
+        "b": "Swift y Objective-C.",
+        "c": "C#, Visual Basic y XAML.",
+        "d": "Dart y Go con Flutter."
+      },
+      "respuesta": "b",
+      "explicacion": "Kotlin y Java son los de Android."
+    },
+    {
+      "pregunta": "Unix fue creado en los Bell Labs de AT&T por:",
+      "opciones": {
+        "a": "Bill Gates y Paul Allen.",
+        "b": "Andrew Tanenbaum y Edsger Dijkstra.",
+        "c": "Ken Thompson y Dennis Ritchie.",
+        "d": "Linus Torvalds y Richard Stallman."
+      },
+      "respuesta": "c",
+      "explicacion": "Se basó en MULTICS y se reescribió en C. Torvalds creó Linux en 1991."
+    },
+    {
+      "pregunta": "El estándar POSIX IEEE 1003.2 define:",
+      "opciones": {
+        "a": "Las extensiones de seguridad.",
+        "b": "Las extensiones de tiempo real y de hilos (pthreads).",
+        "c": "Los procedimientos de la biblioteca estándar de C.",
+        "d": "El intérprete de órdenes (shell) y las utilidades."
+      },
+      "respuesta": "d",
+      "explicacion": "1003.1: biblioteca; 1003.4: tiempo real; 1003.6: seguridad."
+    },
+    {
+      "pregunta": "En Unix, un proceso que ha ejecutado la llamada exit pero cuyo padre aún no ha recogido su código de salida está en estado:",
+      "opciones": {
+        "a": "Listo (ready to run).",
+        "b": "Durmiendo (sleeping).",
+        "c": "Zombie (fantasma).",
+        "d": "Expulsado (preempted)."
+      },
+      "respuesta": "c",
+      "explicacion": "Deja un código de salida para el padre."
+    },
+    {
+      "pregunta": "En Unix, el i-nodo de un fichero contiene:",
+      "opciones": {
+        "a": "El nombre del fichero, su ruta completa y el contenido de los primeros bloques de datos del fichero.",
+        "b": "La contraseña cifrada del propietario, el nombre del fichero y la lista de procesos que lo tienen abierto.",
+        "c": "Solo el nombre del fichero.",
+        "d": "Los punteros a sus bloques y sus propiedades (propietario, grupo, permisos, fechas, tamaño), pero no su nombre."
+      },
+      "respuesta": "d",
+      "explicacion": "El nombre se guarda en la entrada del directorio."
+    },
+    {
+      "pregunta": "El directorio de Linux que contiene los ficheros de configuración del sistema es:",
+      "opciones": {
+        "a": "/bin.",
+        "b": "/etc.",
+        "c": "/opt.",
+        "d": "/var."
+      },
+      "respuesta": "b",
+      "explicacion": "/bin: binarios esenciales; /var: datos variables y logs; /opt: aplicaciones opcionales."
+    },
+    {
+      "pregunta": "En Linux, el fichero que contiene las contraseñas cifradas y solo es legible por root es:",
+      "opciones": {
+        "a": "/etc/shadow.",
+        "b": "/etc/fstab.",
+        "c": "/etc/passwd.",
+        "d": "/etc/group."
+      },
+      "respuesta": "a",
+      "explicacion": "/etc/passwd es legible por todos; /etc/fstab lista los sistemas de ficheros que se montan al arrancar."
+    },
+    {
+      "pregunta": "El nivel de ejecución (runlevel) 5 en Linux corresponde a:",
+      "opciones": {
+        "a": "Multiusuario en modo texto con servicios de red.",
+        "b": "Reinicio.",
+        "c": "Multiusuario con entorno gráfico (X Window).",
+        "d": "Monousuario para tareas de mantenimiento."
+      },
+      "respuesta": "c",
+      "explicacion": "0 parada, 1 monousuario, 2 multiusuario sin red, 3 multiusuario texto, 5 gráfico, 6 reinicio."
+    },
+    {
+      "pregunta": "El comando chmod 754 fichero asigna los permisos:",
+      "opciones": {
+        "a": "rwxrwxr--.",
+        "b": "rw-r-xr--.",
+        "c": "rwxr-xr--.",
+        "d": "rwxr--r-x."
+      },
+      "respuesta": "c",
+      "explicacion": "7 = rwx (propietario), 5 = r-x (grupo), 4 = r-- (otros)."
+    },
+    {
+      "pregunta": "Con umask 027, un directorio se crea con los permisos:",
+      "opciones": {
+        "a": "027.",
+        "b": "777.",
+        "c": "750.",
+        "d": "755."
+      },
+      "respuesta": "c",
+      "explicacion": "La máscara se resta de 777: 777 − 027 = 750."
+    },
+    {
+      "pregunta": "La línea de crontab «30 2 * * 1 /usr/bin/backup.sh» ejecuta el script:",
+      "opciones": {
+        "a": "Todos los días a las 30:02.",
+        "b": "El día 1 de cada mes a las 2:30.",
+        "c": "Cada 30 minutos los lunes.",
+        "d": "Todos los lunes a las 2:30."
+      },
+      "respuesta": "d",
+      "explicacion": "Columnas: minuto, hora, día del mes, mes, día de la semana (1 = lunes)."
+    },
+    {
+      "pregunta": "En Active Directory, un bosque es:",
+      "opciones": {
+        "a": "Un conjunto de árboles con jerarquías DNS distintas.",
+        "b": "Una división de un dominio para delegar su administración.",
+        "c": "Un lugar físico donde reside un controlador de dominio.",
+        "d": "Un conjunto de dominios que comparten una misma jerarquía DNS."
+      },
+      "respuesta": "a",
+      "explicacion": "Árbol: misma jerarquía DNS; sitio: lugar físico; OU: delegación."
+    }
+  ]
+}

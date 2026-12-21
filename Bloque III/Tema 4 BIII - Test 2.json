@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 4 BIII - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, el paso intermedio entre la programación estructurada y la orientada a objetos fueron:",
+      "opciones": {
+        "a": "Los lenguajes funcionales puros.",
+        "b": "Las bases de datos relacionales y el modelo de Codd.",
+        "c": "Los lenguajes de cuarta generación y los generadores de código.",
+        "d": "Los tipos abstractos de datos (TAD), de Guttag (1974)."
+      },
+      "respuesta": "d",
+      "explicacion": "El objeto es un TAD con estado y comportamiento propios."
+    },
+    {
+      "pregunta": "La definición clásica de programación orientada a objetos citada en el temario corresponde a:",
+      "opciones": {
+        "a": "Alan Kay (1972).",
+        "b": "Grady Booch, en «Object-Oriented Analysis and Design» (1994).",
+        "c": "Erich Gamma y el GoF, en «Design Patterns» (1994).",
+        "d": "Edgar F. Codd, en su artículo sobre el modelo relacional (1970)."
+      },
+      "respuesta": "b",
+      "explicacion": "El tema la atribuye a Greiff, pero es de Booch."
+    },
+    {
+      "pregunta": "En la orientación a objetos, según el temario:",
+      "opciones": {
+        "a": "Los programas son apéndices de los datos, y no los datos se usan en programas.",
+        "b": "La programación es lineal e imperativa, con funciones que reciben datos.",
+        "c": "Los datos se separan totalmente de las operaciones que se realizan sobre ellos.",
+        "d": "No existen las jerarquías de tipos."
+      },
+      "respuesta": "a",
+      "explicacion": "Aparece el objeto como TAD con estado y comportamiento."
+    },
+    {
+      "pregunta": "Según la tabla del temario, ¿cuál de los siguientes lenguajes se considera «puro OOP»?",
+      "opciones": {
+        "a": "Go.",
+        "b": "C++.",
+        "c": "Ruby.",
+        "d": "Python."
+      },
+      "respuesta": "c",
+      "explicacion": "Java, C# y Ruby aparecen como puros; Python, C++ y Go, como multiparadigma."
+    },
+    {
+      "pregunta": "A una variable de clase se accede:",
+      "opciones": {
+        "a": "Mediante un destructor.",
+        "b": "Mediante NombreClase.variable, sin crear ningún objeto.",
+        "c": "Solo desde los métodos privados de la propia clase.",
+        "d": "Solo a través del identificador de un objeto ya creado."
+      },
+      "respuesta": "b",
+      "explicacion": "A las de instancia se accede a través del objeto."
+    },
+    {
+      "pregunta": "En UML, el símbolo ~ delante de un atributo indica visibilidad:",
+      "opciones": {
+        "a": "De paquete.",
+        "b": "Pública.",
+        "c": "Protegida.",
+        "d": "Privada."
+      },
+      "respuesta": "a",
+      "explicacion": "Solo accesible desde el mismo paquete."
+    },
+    {
+      "pregunta": "En C++, la «amistad» entre clases permite:",
+      "opciones": {
+        "a": "Ocultar todos los métodos.",
+        "b": "Heredar de varias clases a la vez sin problemas de ambigüedad entre sus métodos.",
+        "c": "Crear clases abstractas que no pueden instanciarse ni tener miembros privados.",
+        "d": "Declarar una función o clase externa como amiga para acceder a los miembros privados."
+      },
+      "respuesta": "d",
+      "explicacion": "Es un comportamiento intermedio entre público y privado."
+    },
+    {
+      "pregunta": "Con herencia múltiple, la jerarquía de clases forma:",
+      "opciones": {
+        "a": "Un grafo.",
+        "b": "Una pila.",
+        "c": "Una lista lineal.",
+        "d": "Un árbol estricto."
+      },
+      "respuesta": "a",
+      "explicacion": "Con herencia simple forma un árbol con una clase raíz (Object en Java)."
+    },
+    {
+      "pregunta": "Un componente, según el temario, es:",
+      "opciones": {
+        "a": "Un objeto reutilizable que interactúa con otros, generado como clase que implementa una interfaz genérica y publica su protocolo.",
+        "b": "Un método estático.",
+        "c": "Un diagrama UML de estructura que muestra las clases de un sistema, sus atributos, sus métodos y sus relaciones.",
+        "d": "Un conjunto de clases desarrollado para un sistema concreto, que no puede reutilizarse fuera de él sin modificar su código."
+      },
+      "respuesta": "a",
+      "explicacion": "La biblioteca de componentes es una extensión de la de clases."
+    },
+    {
+      "pregunta": "En UML, la relación de realización (una clase implementa una interfaz) se representa con:",
+      "opciones": {
+        "a": "Línea continua y triángulo hueco.",
+        "b": "Rombo relleno.",
+        "c": "Línea discontinua y triángulo hueco.",
+        "d": "Línea discontinua y flecha abierta."
+      },
+      "respuesta": "c",
+      "explicacion": "Línea continua y triángulo hueco es herencia; discontinua con flecha abierta, dependencia."
+    },
+    {
+      "pregunta": "Un método selector (get):",
+      "opciones": {
+        "a": "Modifica una parte del estado del objeto a partir de los parámetros recibidos.",
+        "b": "Recorre una estructura de datos y devuelve cada uno de sus elementos en orden.",
+        "c": "Destruye la instancia.",
+        "d": "Devuelve parte del estado del objeto o una propiedad calculada de sus atributos."
+      },
+      "respuesta": "d",
+      "explicacion": "El modificador es set; el destructor libera; el iterador recorre."
+    },
+    {
+      "pregunta": "El método toString() de Java es un ejemplo de método:",
+      "opciones": {
+        "a": "Copiador (clone).",
+        "b": "Visualizador.",
+        "c": "Constructor.",
+        "d": "Iterador (next)."
+      },
+      "respuesta": "b",
+      "explicacion": "Muestra el estado del objeto de forma elaborada. clone() es un copiador."
+    },
+    {
+      "pregunta": "En el ejemplo del temario de Taxi y Autobús, la herencia permite:",
+      "opciones": {
+        "a": "Eliminar los atributos propios de cada clase y dejar solo los comunes en ambas.",
+        "b": "Agrupar los campos y métodos comunes en una superclase Vehículo y no duplicar código.",
+        "c": "Que Taxi herede de Autobús.",
+        "d": "Crear una única clase con todos los atributos de Taxi y Autobús juntos."
+      },
+      "respuesta": "b",
+      "explicacion": "numeroDeLicencia solo existe en Taxi."
+    },
+    {
+      "pregunta": "El problema de ambigüedad de la herencia múltiple (por ejemplo, Omnívoro que hereda come() de Herbívoro y de Carnívoro) consiste en que:",
+      "opciones": {
+        "a": "La clase hija no hereda ningún método de sus padres y debe implementarlos todos de nuevo.",
+        "b": "Los atributos se borran.",
+        "c": "Solo se puede crear un objeto de la clase hija, porque comparte memoria con ambos padres.",
+        "d": "La clase hija recibe dos versiones del mismo método y hay que fijar el orden de precedencia."
+      },
+      "respuesta": "d",
+      "explicacion": "Es la razón por la que Java no permite herencia múltiple de clases."
+    },
+    {
+      "pregunta": "La ligadura es el mecanismo que:",
+      "opciones": {
+        "a": "Asigna memoria a un objeto.",
+        "b": "Une dos clases mediante composición para que una dependa de la otra.",
+        "c": "Relaciona la llamada a un método con el cuerpo del método que se ejecuta.",
+        "d": "Convierte un objeto en un flujo de bytes para almacenarlo o transmitirlo."
+      },
+      "respuesta": "c",
+      "explicacion": "Puede ser estática (compilación) o dinámica (ejecución)."
+    },
+    {
+      "pregunta": "El polimorfismo de subtipado (de inclusión) consiste en que:",
+      "opciones": {
+        "a": "Una función que acepta un tipo acepta también sus subtipos: un método que recibe Animal acepta un Perro.",
+        "b": "Se declaran explícitamente los tipos uno por uno antes de usarlos, sin admitir sus subtipos.",
+        "c": "Un método tiene varias versiones con distintos parámetros.",
+        "d": "Se escribe código genérico independiente del tipo, como List<T>, que maneja valores uniformemente."
+      },
+      "respuesta": "a",
+      "explicacion": "Lo segundo es el ad hoc; lo tercero, el paramétrico; lo cuarto, la sobrecarga."
+    },
+    {
+      "pregunta": "La abstracción en orientación a objetos consiste en:",
+      "opciones": {
+        "a": "Compartir automáticamente el código entre clases.",
+        "b": "Simplificar la realidad centrándose en lo esencial.",
+        "c": "Ocultar los datos detrás de métodos.",
+        "d": "Responder al mismo mensaje de forma distinta."
+      },
+      "respuesta": "b",
+      "explicacion": "Ejemplo: la clase Vehículo abstrae lo común de coches y motos."
+    },
+    {
+      "pregunta": "Según Booch, los elementos fundamentales del modelo de objetos son:",
+      "opciones": {
+        "a": "Abstracción, encapsulamiento, modularidad y jerarquía.",
+        "b": "Identidad, estado, comportamiento y mensajes.",
+        "c": "Acoplamiento y cohesión.",
+        "d": "Tipificado, concurrencia, persistencia y polimorfismo."
+      },
+      "respuesta": "a",
+      "explicacion": "Los secundarios son tipificado, concurrencia y persistencia."
+    },
+    {
+      "pregunta": "Las propiedades de un objeto son:",
+      "opciones": {
+        "a": "Herencia, polimorfismo y sobrecarga.",
+        "b": "Clase, método y mensaje.",
+        "c": "Público, privado y protegido.",
+        "d": "Identidad, estado y comportamiento."
+      },
+      "respuesta": "d",
+      "explicacion": "La identidad lo distingue de los demás objetos."
+    },
+    {
+      "pregunta": "Según el temario, los patrones de diseño se clasifican por su escala o nivel de abstracción en:",
+      "opciones": {
+        "a": "Creacionales, estructurales y de comportamiento, según su propósito.",
+        "b": "Patrones de arquitectura, de diseño y dialectos (idioms).",
+        "c": "Patrones y antipatrones, según la calidad de la solución.",
+        "d": "De clase y de objeto."
+      },
+      "respuesta": "b",
+      "explicacion": "Creacional/estructural/comportamiento es la clasificación del GoF por propósito."
+    },
+    {
+      "pregunta": "El patrón creacional que crea nuevos objetos clonando una instancia existente es:",
+      "opciones": {
+        "a": "Prototype.",
+        "b": "Singleton.",
+        "c": "Builder.",
+        "d": "Abstract Factory."
+      },
+      "respuesta": "a",
+      "explicacion": "Builder construye objetos complejos paso a paso; Abstract Factory trabaja con familias."
+    },
+    {
+      "pregunta": "El patrón que permite trabajar con objetos de distintas familias sin que se mezclen, como en interfaces gráficas multiplataforma, es:",
+      "opciones": {
+        "a": "Mediator.",
+        "b": "Factory Method (método).",
+        "c": "Abstract Factory.",
+        "d": "Bridge."
+      },
+      "respuesta": "c",
+      "explicacion": "Factory Method centraliza la creación de un subtipo."
+    },
+    {
+      "pregunta": "El patrón que reduce la redundancia compartiendo la información idéntica de muchos objetos, como los caracteres de un editor de texto, es:",
+      "opciones": {
+        "a": "Proxy.",
+        "b": "Composite.",
+        "c": "Memento.",
+        "d": "Flyweight."
+      },
+      "respuesta": "d",
+      "explicacion": "Composite trata objetos compuestos como simples."
+    },
+    {
+      "pregunta": "El patrón que encapsula una operación en un objeto, útil para implementar deshacer/rehacer, es:",
+      "opciones": {
+        "a": "Iterator.",
+        "b": "State.",
+        "c": "Command.",
+        "d": "Strategy."
+      },
+      "respuesta": "c",
+      "explicacion": "Strategy elige algoritmos en ejecución; State cambia el comportamiento según el estado."
+    },
+    {
+      "pregunta": "El patrón que permite volver a estados anteriores de un objeto, como los puntos de guardado de un juego, es:",
+      "opciones": {
+        "a": "Interpreter.",
+        "b": "Memento.",
+        "c": "Observer.",
+        "d": "Visitor."
+      },
+      "respuesta": "b",
+      "explicacion": "Visitor añade operaciones sin modificar las clases; Interpreter define una gramática."
+    },
+    {
+      "pregunta": "El antipatrón «martillo de oro» consiste en:",
+      "opciones": {
+        "a": "Usar siempre la misma tecnología para todo, como si todo fueran clavos.",
+        "b": "Una clase que lo sabe y lo hace todo, con cohesión nula y mucho acoplamiento.",
+        "c": "Volver a crear algo que ya existe.",
+        "d": "Código sin estructura, difícil de seguir, con saltos y dependencias ocultas."
+      },
+      "respuesta": "a",
+      "explicacion": "Lo demás describe el objeto todopoderoso, el código espagueti y reinventar la rueda."
+    },
+    {
+      "pregunta": "La versión más reciente y final de UML es la:",
+      "opciones": {
+        "a": "2.0.",
+        "b": "3.0.",
+        "c": "1.4.2.",
+        "d": "2.5.1."
+      },
+      "respuesta": "d",
+      "explicacion": "UML 2.5 añadió el diagrama de perfiles."
+    },
+    {
+      "pregunta": "El diagrama UML que muestra cómo y dónde se desplegará el sistema, con máquinas y procesadores como nodos, es el de:",
+      "opciones": {
+        "a": "Estructura compuesta.",
+        "b": "Despliegue.",
+        "c": "Paquetes.",
+        "d": "Componentes."
+      },
+      "respuesta": "b",
+      "explicacion": "Suele usarse junto con el de componentes: este dice qué hay y el de despliegue dónde."
+    },
+    {
+      "pregunta": "En un diagrama de casos de uso, un actor es:",
+      "opciones": {
+        "a": "Una clase interna del sistema que inicia los casos de uso al recibir un evento.",
+        "b": "Un nodo físico de la red.",
+        "c": "Algo o alguien externo que interactúa con el sistema; es un perfil, no una persona.",
+        "d": "Una funcionalidad del sistema que proporciona un resultado observable al usuario."
+      },
+      "respuesta": "c",
+      "explicacion": "El caso de uso es la funcionalidad."
+    },
+    {
+      "pregunta": "En la arquitectura de vistas 4+1, la vista «+1», que sirve de base para las demás, es la de:",
+      "opciones": {
+        "a": "Despliegue.",
+        "b": "Procesos.",
+        "c": "Casos de uso.",
+        "d": "Implementación."
+      },
+      "respuesta": "c",
+      "explicacion": "Las otras cuatro son la lógica, la de procesos, la de implementación y la de despliegue."
+    }
+  ]
+}

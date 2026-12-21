@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 6 BIV - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "La distorsión de una señal es:",
+      "opciones": {
+        "a": "La alteración de su forma cuando el sistema trata distinto a sus componentes.",
+        "b": "Cualquier amplificación uniforme de todas sus componentes de frecuencia.",
+        "c": "Un retardo constante.",
+        "d": "La pérdida de potencia uniforme de la señal a medida que aumenta la distancia."
+      },
+      "respuesta": "a",
+      "explicacion": "La amplificación, la atenuación o el retardo uniformes no son distorsión."
+    },
+    {
+      "pregunta": "El desfase de una señal se debe a que:",
+      "opciones": {
+        "a": "El ruido es aleatorio.",
+        "b": "Hay acoplamiento entre pares vecinos del mismo cable trenzado.",
+        "c": "La velocidad de propagación no es igual en todas las frecuencias.",
+        "d": "El cable no está apantallado y recibe interferencias externas."
+      },
+      "respuesta": "c",
+      "explicacion": "Crece con la distancia y afecta más a mayor velocidad."
+    },
+    {
+      "pregunta": "Los conectores habituales del cable coaxial son:",
+      "opciones": {
+        "a": "F, BNC y TNC.",
+        "b": "GG45 y TERA.",
+        "c": "RJ-45 y RJ-11.",
+        "d": "LC y SC."
+      },
+      "respuesta": "a",
+      "explicacion": "LC y SC son de fibra; GG45 y TERA, de Cat 7."
+    },
+    {
+      "pregunta": "La longitud máxima de un segmento de par trenzado es de:",
+      "opciones": {
+        "a": "2 kilómetros.",
+        "b": "500 metros.",
+        "c": "185 metros.",
+        "d": "100 metros."
+      },
+      "respuesta": "d",
+      "explicacion": "185 m es el límite de 10BASE2."
+    },
+    {
+      "pregunta": "La clase ISO 11801 equivalente a la categoría 6 es la:",
+      "opciones": {
+        "a": "F (600 MHz).",
+        "b": "E (250 MHz).",
+        "c": "D (100 MHz).",
+        "d": "C (16 MHz)."
+      },
+      "respuesta": "b",
+      "explicacion": "La clase D equivale a Cat 5e."
+    },
+    {
+      "pregunta": "El conector de fibra óptica de pequeño tamaño muy usado en transceptores es el:",
+      "opciones": {
+        "a": "LC.",
+        "b": "FC.",
+        "c": "ST.",
+        "d": "SMA."
+      },
+      "respuesta": "a",
+      "explicacion": "ST es de bayoneta y FC, de rosca."
+    },
+    {
+      "pregunta": "El pulido APC de los conectores de fibra:",
+      "opciones": {
+        "a": "Es plano (0°) y se identifica con el color azul (UPC).",
+        "b": "Tiene un ángulo de 8° y se identifica con el color verde.",
+        "c": "Solo se usa en multimodo y se identifica con el color beis.",
+        "d": "No existe."
+      },
+      "respuesta": "b",
+      "explicacion": "UPC se identifica con el color azul."
+    },
+    {
+      "pregunta": "La norma IEEE de 10G-EPON es la:",
+      "opciones": {
+        "a": "802.3av.",
+        "b": "802.3ah.",
+        "c": "802.3ae.",
+        "d": "802.3an."
+      },
+      "respuesta": "a",
+      "explicacion": "802.3ah es EPON a 1 Gbit/s."
+    },
+    {
+      "pregunta": "La norma internacional de cableado que define las clases es la:",
+      "opciones": {
+        "a": "ANSI/TIA-568-D.",
+        "b": "EN 50174.",
+        "c": "TIA-942.",
+        "d": "ISO/IEC 11801."
+      },
+      "respuesta": "d",
+      "explicacion": "TIA-568 define las categorías."
+    },
+    {
+      "pregunta": "Las microondas terrestres se caracterizan por:",
+      "opciones": {
+        "a": "No verse afectadas por la lluvia.",
+        "b": "Ser omnidireccionales y atravesar obstáculos.",
+        "c": "Usar fibra óptica.",
+        "d": "Ser direccionales y necesitar línea de visión."
+      },
+      "respuesta": "d",
+      "explicacion": "Las ondas de radio son omnidireccionales."
+    },
+    {
+      "pregunta": "Los satélites de navegación GPS, Glonass y Galileo están en órbita:",
+      "opciones": {
+        "a": "Media (MEO).",
+        "b": "Altamente elíptica (HEO).",
+        "c": "Baja (LEO).",
+        "d": "Geoestacionaria (GEO)."
+      },
+      "respuesta": "a",
+      "explicacion": "Su periodo es de unas 12 horas."
+    },
+    {
+      "pregunta": "Un bridge (puente):",
+      "opciones": {
+        "a": "Encamina por dirección IP.",
+        "b": "Traduce entre protocolos de aplicación distintos de dos redes.",
+        "c": "Une dos segmentos y filtra por dirección MAC, propagando el broadcast.",
+        "d": "Separa los dominios de broadcast y encamina los paquetes por la dirección IP."
+      },
+      "respuesta": "c",
+      "explicacion": "Trabaja en el nivel de enlace."
+    },
+    {
+      "pregunta": "El modo fragment-free de un switch:",
+      "opciones": {
+        "a": "Recibe la trama completa y comprueba el CRC antes de reenviarla, para descartar errores.",
+        "b": "Reenvía sin leer nada.",
+        "c": "Reenvía la trama tras leer los 6 bytes de la MAC de destino, sin comprobar fragmentos.",
+        "d": "Reenvía la trama tras recibir los primeros 64 bytes para descartar fragmentos de colisión."
+      },
+      "respuesta": "d",
+      "explicacion": "Store-and-forward comprueba el CRC completo."
+    },
+    {
+      "pregunta": "En el ámbito de los DCE y DTE, un módem es un:",
+      "opciones": {
+        "a": "DTE, equipo terminal de datos que genera y recibe la información.",
+        "b": "Gateway.",
+        "c": "Hub, equipo de nivel físico que repite la señal a todos sus puertos.",
+        "d": "DCE, equipo de terminación del circuito de datos conectado al medio."
+      },
+      "respuesta": "d",
+      "explicacion": "El DTE no se conecta directamente al medio."
+    },
+    {
+      "pregunta": "En la conmutación con circuito virtual:",
+      "opciones": {
+        "a": "No hay fase de establecimiento y cada paquete elige su ruta.",
+        "b": "Todos los paquetes siguen la ruta establecida y llegan en orden.",
+        "c": "La subred no guarda estado.",
+        "d": "Cada paquete lleva origen y destino completos y se encamina solo."
+      },
+      "respuesta": "b",
+      "explicacion": "ATM y Frame Relay usan PVC o SVC."
+    },
+    {
+      "pregunta": "La recomendación ITU de VDSL2 es la:",
+      "opciones": {
+        "a": "G.992.1, con hasta 8 Mbps.",
+        "b": "G.993.2, con hasta 100 Mbps.",
+        "c": "G.984, con hasta 2,5 Gbps (GPON).",
+        "d": "G.992.5, con hasta 24 Mbps."
+      },
+      "respuesta": "b",
+      "explicacion": "G.992.1 es ADSL; G.984, GPON."
+    },
+    {
+      "pregunta": "SHDSL es una tecnología:",
+      "opciones": {
+        "a": "Asimétrica, de unos 24 Mbps hasta 1,5 km.",
+        "b": "Inalámbrica, de 70 Mbps hasta 50 km.",
+        "c": "Sobre fibra, de 1 Gbps hasta 20 km.",
+        "d": "Simétrica, de unos 2,3 Mbps hasta 3 km."
+      },
+      "respuesta": "d",
+      "explicacion": "HDSL y SDSL también son simétricas."
+    },
+    {
+      "pregunta": "CWDM, según la ITU-T G.694.2, define:",
+      "opciones": {
+        "a": "Canales de 100 GHz.",
+        "b": "Una única longitud de onda de 1550 nm con amplificación EDFA.",
+        "c": "18 longitudes de onda entre 1271 y 1611 nm separadas 20 nm.",
+        "d": "128 longitudes de onda en la banda C separadas 0,8 nm (100 GHz)."
+      },
+      "respuesta": "c",
+      "explicacion": "DWDM se define por frecuencias y es más densa."
+    },
+    {
+      "pregunta": "La etiqueta MPLS tiene:",
+      "opciones": {
+        "a": "16 bits: Label (10), TC (2), S (1) y TTL (3).",
+        "b": "32 bits: Label (20), TC (3), S (1) y TTL (8).",
+        "c": "20 bits: solo el valor de la etiqueta.",
+        "d": "48 bits: Label (32), TC (3), S (1) y TTL (12)."
+      },
+      "respuesta": "b",
+      "explicacion": "MPLS se define en la RFC 3031."
+    },
+    {
+      "pregunta": "LDP de MPLS usa el puerto:",
+      "opciones": {
+        "a": "646 (UDP para descubrimiento y TCP para la sesión).",
+        "b": "179 (TCP, como BGP para distribuir las rutas y etiquetas MPLS).",
+        "c": "4500 (UDP, como NAT-T de IPsec).",
+        "d": "520 (UDP, como RIP para los vecinos)."
+      },
+      "respuesta": "a",
+      "explicacion": "179 es BGP; 520, RIP."
+    },
+    {
+      "pregunta": "Una piconet de Bluetooth la forman:",
+      "opciones": {
+        "a": "Un AP y sus clientes.",
+        "b": "Un maestro y hasta 7 esclavos activos.",
+        "c": "Un maestro y hasta 255 esclavos activos.",
+        "d": "Dos maestros."
+      },
+      "respuesta": "b",
+      "explicacion": "Varias piconets enlazadas forman una scatternet."
+    },
+    {
+      "pregunta": "Bluetooth usa la banda de 2,4 GHz dividida en:",
+      "opciones": {
+        "a": "128 canales de 100 GHz.",
+        "b": "13 canales de 22 MHz, con hasta 100 saltos por segundo.",
+        "c": "3 canales de 20 MHz sin solapamiento y sin saltos.",
+        "d": "79 canales de 1 MHz, con hasta 1600 saltos por segundo."
+      },
+      "respuesta": "d",
+      "explicacion": "Usa espectro ensanchado por salto de frecuencia (FHSS)."
+    },
+    {
+      "pregunta": "El estándar Wi-Fi 4 (802.11n) introdujo:",
+      "opciones": {
+        "a": "MIMO y la agregación de canales.",
+        "b": "MU-MIMO de bajada y 256-QAM.",
+        "c": "La banda de 6 GHz y la modulación 4096-QAM.",
+        "d": "OFDMA y el color de BSS."
+      },
+      "respuesta": "a",
+      "explicacion": "MU-MIMO llegó con Wi-Fi 5 y OFDMA, con Wi-Fi 6."
+    },
+    {
+      "pregunta": "El cifrado de WEP se basa en:",
+      "opciones": {
+        "a": "SAE, y lo ha sustituido WPA3.",
+        "b": "ChaCha20, y está en desuso.",
+        "c": "RC4, y está totalmente desaconsejado.",
+        "d": "AES-CCMP, y sigue siendo seguro hoy en día."
+      },
+      "respuesta": "c",
+      "explicacion": "WPA2 (802.11i) usa AES."
+    },
+    {
+      "pregunta": "La norma IEEE 802.22 (WRAN) se caracteriza por:",
+      "opciones": {
+        "a": "Usar los espacios blancos de TV mediante radio cognitiva.",
+        "b": "Ser la banda ancha móvil (MBWA) para vehículos en movimiento.",
+        "c": "Ser la red de área corporal (WBAN) para dispositivos médicos.",
+        "d": "Ser la comunicación por luz visible."
+      },
+      "respuesta": "a",
+      "explicacion": "La luz visible (VLC) es 802.15.7."
+    },
+    {
+      "pregunta": "El handover en telefonía móvil es:",
+      "opciones": {
+        "a": "La asignación dinámica de frecuencias a grupos cerrados.",
+        "b": "La transmisión unidireccional de mensajes a un grupo de usuarios (paging).",
+        "c": "El traspaso de una conexión en curso a otra celda de la misma central.",
+        "d": "El paso de un usuario a la red de otra central u operador (roaming)."
+      },
+      "respuesta": "c",
+      "explicacion": "El paso a otra central es el roaming; los mensajes unidireccionales, el paging."
+    },
+    {
+      "pregunta": "GPRS, la generación 2.5G, añadió a GSM:",
+      "opciones": {
+        "a": "La modulación 8PSK (EDGE) y más velocidad.",
+        "b": "Un dominio de conmutación de paquetes.",
+        "c": "El acceso radio W-CDMA de UMTS.",
+        "d": "La red todo IP."
+      },
+      "respuesta": "b",
+      "explicacion": "EDGE (2.75G) introdujo la modulación 8PSK."
+    },
+    {
+      "pregunta": "En 5G, el rango de frecuencias FR2 corresponde a:",
+      "opciones": {
+        "a": "Las frecuencias bajas y medias, entre 410 y 7125 MHz.",
+        "b": "La banda de 900 MHz.",
+        "c": "Las ondas milimétricas, entre 24 250 y 71 000 MHz.",
+        "d": "La banda de 2,4 GHz compartida con Wi-Fi y Bluetooth."
+      },
+      "respuesta": "c",
+      "explicacion": "FR1 va de 410 a 7125 MHz."
+    },
+    {
+      "pregunta": "La subcapa LLC del nivel de enlace se define en la norma:",
+      "opciones": {
+        "a": "IEEE 802.5.",
+        "b": "IEEE 802.3.",
+        "c": "IEEE 802.2.",
+        "d": "IEEE 802.1."
+      },
+      "respuesta": "c",
+      "explicacion": "Es la subcapa superior; la MAC es la inferior."
+    },
+    {
+      "pregunta": "La norma de PoE+ (Power over Ethernet plus) es la:",
+      "opciones": {
+        "a": "IEEE 802.3af, con 12,95 W.",
+        "b": "IEEE 802.3at, con 25,5 W.",
+        "c": "IEEE 802.3ab.",
+        "d": "IEEE 802.3bt, con 100 W."
+      },
+      "respuesta": "b",
+      "explicacion": "802.3ab es 1000BASE-T sobre UTP."
+    }
+  ]
+}

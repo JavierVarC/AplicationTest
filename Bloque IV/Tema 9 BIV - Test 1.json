@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 9 BIV - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "La diferencia principal entre un IDS y un IPS es que:",
+      "opciones": {
+        "a": "El IPS solo analiza los logs.",
+        "b": "El IDS solo detecta y alerta, fuera de banda; el IPS detecta y bloquea, en línea.",
+        "c": "El IDS detecta y bloquea, en línea; el IPS solo detecta y alerta, fuera de banda.",
+        "d": "Ambos funcionan siempre en línea, pero el IDS analiza la red y el IPS solo los logs."
+      },
+      "respuesta": "b",
+      "explicacion": "El IPS puede añadir latencia al tráfico."
+    },
+    {
+      "pregunta": "La herramienta de un SOC que automatiza y orquesta la respuesta a incidentes es:",
+      "opciones": {
+        "a": "CSPM.",
+        "b": "UEBA.",
+        "c": "SIEM.",
+        "d": "SOAR."
+      },
+      "respuesta": "d",
+      "explicacion": "El SIEM recoge y correlaciona logs."
+    },
+    {
+      "pregunta": "La herramienta que recoge, normaliza y correlaciona los logs de muchos sistemas es:",
+      "opciones": {
+        "a": "El SOAR.",
+        "b": "La DLP.",
+        "c": "El EDR.",
+        "d": "El SIEM."
+      },
+      "respuesta": "d",
+      "explicacion": "En el CCN, GLORIA y MÓNICA son SIEM."
+    },
+    {
+      "pregunta": "El EDR (Endpoint Detection and Response):",
+      "opciones": {
+        "a": "Revisa la configuración de seguridad de la nube y corrige los fallos de forma automática.",
+        "b": "Monitoriza los equipos finales en tiempo real y responde a comportamientos sospechosos.",
+        "c": "Analiza solo el tráfico de red entre los equipos y bloquea las conexiones sospechosas.",
+        "d": "Gestiona las identidades."
+      },
+      "respuesta": "b",
+      "explicacion": "Es más que un antivirus."
+    },
+    {
+      "pregunta": "UEBA se basa en:",
+      "opciones": {
+        "a": "El análisis del comportamiento habitual de usuarios y entidades para detectar anomalías.",
+        "b": "El cifrado de los datos.",
+        "c": "Las firmas de malware conocidas que se actualizan desde la base de datos del fabricante.",
+        "d": "La revisión automática de la configuración de los servicios en la nube de la organización."
+      },
+      "respuesta": "a",
+      "explicacion": "Por ejemplo, un usuario que descarga mucho más de lo normal."
+    },
+    {
+      "pregunta": "En la AGE, el SOC que presta servicios horizontales de ciberseguridad es:",
+      "opciones": {
+        "a": "El INCIBE-CERT.",
+        "b": "El ESPDEF-CERT.",
+        "c": "El COCS.",
+        "d": "RedIRIS."
+      },
+      "respuesta": "c",
+      "explicacion": "Lo desarrolla la SGAD con la colaboración del CCN."
+    },
+    {
+      "pregunta": "El COCS lo creó un Acuerdo de Consejo de Ministros de:",
+      "opciones": {
+        "a": "3 de mayo de 2022.",
+        "b": "15 de febrero de 2019.",
+        "c": "5 de diciembre de 2013.",
+        "d": "8 de enero de 2010."
+      },
+      "respuesta": "b",
+      "explicacion": "Se apoya en la Red SARA y en NubeSARA."
+    },
+    {
+      "pregunta": "La herramienta del CCN-CERT para la gestión federada de incidentes mediante tickets es:",
+      "opciones": {
+        "a": "GLORIA.",
+        "b": "PILAR.",
+        "c": "LUCIA.",
+        "d": "REYES."
+      },
+      "respuesta": "c",
+      "explicacion": "GLORIA es SIEM; REYES, intercambio de IoC; PILAR, análisis de riesgos."
+    },
+    {
+      "pregunta": "La herramienta del CCN-CERT para el intercambio de indicadores de compromiso es:",
+      "opciones": {
+        "a": "ANA.",
+        "b": "ROCIO.",
+        "c": "CARMEN.",
+        "d": "REYES."
+      },
+      "respuesta": "d",
+      "explicacion": "Es una plataforma de inteligencia de amenazas (TIP)."
+    },
+    {
+      "pregunta": "PILAR es la herramienta del CCN para:",
+      "opciones": {
+        "a": "La vacuna contra el ransomware en los equipos.",
+        "b": "El análisis y la gestión de riesgos según MAGERIT v3.",
+        "c": "El borrado seguro.",
+        "d": "La detección de APT en el tráfico de red de la AGE."
+      },
+      "respuesta": "b",
+      "explicacion": "OLVIDO hace el borrado seguro; CARMEN detecta APT."
+    },
+    {
+      "pregunta": "microCLAUDIA es:",
+      "opciones": {
+        "a": "Un centro de vacunación contra el ransomware.",
+        "b": "Un simulador de incidentes para formación.",
+        "c": "Un SIEM.",
+        "d": "Una plataforma de retos de seguridad del CCN."
+      },
+      "respuesta": "a",
+      "explicacion": "CLAUDIA detecta amenazas complejas en el puesto de usuario."
+    },
+    {
+      "pregunta": "La herramienta del CCN que genera el Informe del Estado de Seguridad en el ENS es:",
+      "opciones": {
+        "a": "INÉS.",
+        "b": "CLARA.",
+        "c": "AMPARO.",
+        "d": "IRIS."
+      },
+      "respuesta": "a",
+      "explicacion": "IRIS muestra el estado de la ciberseguridad en tiempo real."
+    },
+    {
+      "pregunta": "En una arquitectura de seguridad perimetral, la DMZ:",
+      "opciones": {
+        "a": "Una zona interna que contiene las bases de datos y los servidores de ficheros de la organización.",
+        "b": "Una zona intermedia que aloja los servicios públicos, como la web, el correo o el DNS.",
+        "c": "Es una red inalámbrica.",
+        "d": "La red de los usuarios internos, separada de Internet por un único cortafuegos perimetral."
+      },
+      "respuesta": "b",
+      "explicacion": "Los datos internos nunca van en la DMZ."
+    },
+    {
+      "pregunta": "El modelo Zero Trust se resume en:",
+      "opciones": {
+        "a": "Usar solo contraseñas.",
+        "b": "«Elimina el perímetro»: se suprimen los cortafuegos y se confía solo en las contraseñas de usuario.",
+        "c": "«Nunca confíes, verifica siempre»: cada acceso se valida por identidad, contexto y dispositivo.",
+        "d": "«Confía en lo interno, verifica lo externo»: todo lo que está dentro de la red se considera seguro."
+      },
+      "respuesta": "c",
+      "explicacion": "Un ejemplo es ZTNA."
+    },
+    {
+      "pregunta": "Un IDS basado en firmas:",
+      "opciones": {
+        "a": "Detecta siempre los zero-day.",
+        "b": "No detecta las amenazas nuevas (zero-day).",
+        "c": "Genera muchos falsos positivos por diseño.",
+        "d": "Aprende el comportamiento normal."
+      },
+      "respuesta": "b",
+      "explicacion": "Los basados en anomalías pueden detectarlas, pero dan falsos positivos."
+    },
+    {
+      "pregunta": "Snort y Suricata son ejemplos de:",
+      "opciones": {
+        "a": "NIDS (IDS de red).",
+        "b": "HIDS (IDS de host).",
+        "c": "SIEM (correlación de logs).",
+        "d": "WAF (de aplicación web)."
+      },
+      "respuesta": "a",
+      "explicacion": "OSSEC y Wazuh son HIDS."
+    },
+    {
+      "pregunta": "Un WIPS protege contra:",
+      "opciones": {
+        "a": "La fuga de datos sensibles por correo electrónico y dispositivos USB extraíbles.",
+        "b": "Los errores de configuración de seguridad de los servicios desplegados en la nube.",
+        "c": "Puntos de acceso falsos, spoofing de MAC y ataques de desautenticación Wi-Fi.",
+        "d": "La inyección SQL."
+      },
+      "respuesta": "c",
+      "explicacion": "Es un IPS para redes inalámbricas."
+    },
+    {
+      "pregunta": "La arquitectura de cortafuegos en la que un bastion host es el único equipo visible desde el exterior es:",
+      "opciones": {
+        "a": "Screened Subnet.",
+        "b": "SOHO.",
+        "c": "Screened Host.",
+        "d": "Dual-Homed Host."
+      },
+      "respuesta": "c",
+      "explicacion": "Screened Subnet usa dos firewalls y una DMZ."
+    },
+    {
+      "pregunta": "Un cortafuegos de filtrado de paquetes (packet filtering):",
+      "opciones": {
+        "a": "Examina solo las cabeceras y no mantiene el estado de las conexiones.",
+        "b": "Analiza el contenido completo del paquete hasta la capa de aplicación.",
+        "c": "Guarda una tabla de estado y solo admite paquetes de sesiones abiertas.",
+        "d": "Trabaja solo en la capa 7."
+      },
+      "respuesta": "a",
+      "explicacion": "El stateful guarda el estado; DPI analiza el contenido."
+    },
+    {
+      "pregunta": "En iptables, la cadena FORWARD procesa:",
+      "opciones": {
+        "a": "Los paquetes generados por los procesos del propio equipo.",
+        "b": "Los paquetes destinados a los procesos del propio equipo.",
+        "c": "Los paquetes que el equipo reenvía entre interfaces.",
+        "d": "Solo el tráfico NAT."
+      },
+      "respuesta": "c",
+      "explicacion": "INPUT: destinados al equipo; OUTPUT: generados por él."
+    },
+    {
+      "pregunta": "En iptables, DNAT:",
+      "opciones": {
+        "a": "Bloquea todo el tráfico.",
+        "b": "Es la variante de SNAT para las interfaces con IP dinámica.",
+        "c": "Cambia la IP de origen y es la base de la salida a Internet de la LAN.",
+        "d": "Cambia la IP de destino y es la base del port forwarding."
+      },
+      "respuesta": "d",
+      "explicacion": "SNAT cambia el origen; MASQUERADE es su variante para IP dinámica."
+    },
+    {
+      "pregunta": "Un WAF protege principalmente frente a:",
+      "opciones": {
+        "a": "Interferencias inalámbricas y puntos de acceso falsos en la red Wi-Fi.",
+        "b": "Fallos de alimentación.",
+        "c": "Ataques a la capa física, como el corte de cables o las interferencias.",
+        "d": "Ataques a aplicaciones web en la capa 7, como inyección SQL y XSS."
+      },
+      "respuesta": "d",
+      "explicacion": "ModSecurity es el WAF de código abierto de referencia."
+    },
+    {
+      "pregunta": "L2TP:",
+      "opciones": {
+        "a": "Encapsula PPP en capa 2 y no cifra, por lo que se combina con IPsec.",
+        "b": "Cifra con AES de forma nativa y no necesita IPsec para proteger el tráfico.",
+        "c": "Es un protocolo de capa 7.",
+        "d": "Es propiedad de Cisco, usa GRE en la capa 3 y cifra con MPPE."
+      },
+      "respuesta": "a",
+      "explicacion": "PPTP es de Microsoft y se considera inseguro."
+    },
+    {
+      "pregunta": "WireGuard es un protocolo VPN que:",
+      "opciones": {
+        "a": "Es un protocolo propietario de Microsoft integrado en Windows que funciona en la capa 2.",
+        "b": "Funciona sobre UDP con ChaCha20 y Curve25519, y aún no está estandarizado formalmente.",
+        "c": "Funciona sobre TCP con TLS 1.3 y certificados X.509, y es un estándar del IETF desde 2020.",
+        "d": "Trabaja en la capa 2."
+      },
+      "respuesta": "b",
+      "explicacion": "Opera en la capa de red."
+    },
+    {
+      "pregunta": "SSTP es un protocolo VPN de Microsoft que:",
+      "opciones": {
+        "a": "Trabaja solo en capa 2 sin cifrado.",
+        "b": "Usa UDP 4500 con IKEv2 para atravesar NAT.",
+        "c": "Usa GRE sin cifrar sobre el puerto TCP 1723 para el control.",
+        "d": "Usa HTTPS en el puerto 443 para evitar bloqueos."
+      },
+      "respuesta": "d",
+      "explicacion": "Combina las capas de transporte y aplicación."
+    },
+    {
+      "pregunta": "DMVPN de Cisco combina:",
+      "opciones": {
+        "a": "GRE e IPsec para crear conexiones en malla dinámicas entre sedes.",
+        "b": "L2TP y PPTP para crear conexiones de acceso remoto de usuarios.",
+        "c": "MACsec y VxLAN.",
+        "d": "TLS y SSH para crear túneles de administración entre servidores."
+      },
+      "respuesta": "a",
+      "explicacion": "GRE por sí solo no cifra."
+    },
+    {
+      "pregunta": "En una VPN site-to-site:",
+      "opciones": {
+        "a": "Se conecta un equipo individual a la red interna con un cliente VPN instalado.",
+        "b": "Es obligatorio usar el navegador.",
+        "c": "Se conectan dos equipos concretos de extremo a extremo, sin pasarelas.",
+        "d": "Se conectan dos redes de gateway a gateway, sin cliente en los equipos."
+      },
+      "respuesta": "d",
+      "explicacion": "El acceso remoto sí requiere cliente o navegador."
+    },
+    {
+      "pregunta": "La guía del CCN sobre seguridad en VPN en el marco del ENS es la:",
+      "opciones": {
+        "a": "CCN-STIC 817.",
+        "b": "CCN-STIC 836.",
+        "c": "CCN-STIC 807.",
+        "d": "CCN-STIC 401."
+      },
+      "respuesta": "b",
+      "explicacion": "La 807 trata la criptología de empleo en el ENS."
+    },
+    {
+      "pregunta": "Según la guía CCN-STIC 836, para el nivel Alto del ENS se recomienda:",
+      "opciones": {
+        "a": "IPsec con IKEv2.",
+        "b": "L2TP sin IPsec (solo PPP).",
+        "c": "PPTP.",
+        "d": "SSL v3."
+      },
+      "respuesta": "a",
+      "explicacion": "PPTP, L2TP sin IPsec y SSL antiguo no se recomiendan."
+    },
+    {
+      "pregunta": "Para cifrar el disco completo en Linux se usa:",
+      "opciones": {
+        "a": "FileVault.",
+        "b": "WSUS.",
+        "c": "LUKS.",
+        "d": "BitLocker."
+      },
+      "respuesta": "c",
+      "explicacion": "BitLocker es de Windows y FileVault, de macOS."
+    }
+  ]
+}

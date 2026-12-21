@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 8 BI - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "La Ley 39/2015 consta de:",
+      "opciones": {
+        "a": "133 artículos distribuidos en cinco títulos.",
+        "b": "41 artículos distribuidos en siete capítulos.",
+        "c": "158 artículos distribuidos en tres títulos.",
+        "d": "133 artículos distribuidos en siete títulos."
+      },
+      "respuesta": "d",
+      "explicacion": "Ley 39/2015: 133 artículos y 7 títulos. Ley 40/2015: 158 artículos. ENS: 41 artículos en 7 capítulos."
+    },
+    {
+      "pregunta": "A diferencia de la Ley 40/2015, el ámbito de la Ley 39/2015 menciona expresamente que se rigen por su normativa específica en el ejercicio de las funciones públicas que les hayan sido atribuidas y, supletoriamente, por esta Ley:",
+      "opciones": {
+        "a": "Las Entidades Locales.",
+        "b": "Las Corporaciones de Derecho Público.",
+        "c": "Las entidades de derecho privado vinculadas a las AAPP.",
+        "d": "Las Universidades públicas."
+      },
+      "respuesta": "b",
+      "explicacion": "Solo la Ley 39/2015 menciona las Corporaciones de Derecho Público (por ejemplo, colegios profesionales)."
+    },
+    {
+      "pregunta": "Según el artículo 13 de la Ley 39/2015, ¿cuál de los siguientes es un derecho de las personas en sus relaciones con las Administraciones Públicas?",
+      "opciones": {
+        "a": "Elegir el funcionario que tramitará su procedimiento.",
+        "b": "Exigir que todas las notificaciones se practiquen en papel aunque esté obligado a relacionarse electrónicamente.",
+        "c": "Comunicarse con las AAPP a través de un Punto de Acceso General electrónico de la Administración.",
+        "d": "Obtener la resolución en el plazo de diez días."
+      },
+      "respuesta": "c",
+      "explicacion": "Otros derechos del art. 13: ser asistido en el uso de medios electrónicos, usar las lenguas oficiales, acceder a la información pública, ser tratado con respeto, exigir responsabilidades, obtener medios de identificación y firma y la protección de datos."
+    },
+    {
+      "pregunta": "Según el artículo 98.2 de la Ley 39/2015, el pago de cantidades a la Hacienda pública se efectuará preferentemente, salvo imposibilidad justificada, mediante:",
+      "opciones": {
+        "a": "Efectivo en la caja del órgano gestor o cheque nominativo, con justificante de pago firmado por el cajero.",
+        "b": "Tarjeta de crédito o débito, transferencia, domiciliación u otros medios autorizados por el órgano de Hacienda.",
+        "c": "Giro postal exclusivamente.",
+        "d": "Cheque nominativo a favor del Tesoro Público o giro postal, salvo que el interesado solicite la domiciliación."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 98.2 Ley 39/2015."
+    },
+    {
+      "pregunta": "Según el artículo 14.3 de la Ley 39/2015, las Administraciones pueden establecer reglamentariamente la obligación de relacionarse electrónicamente para ciertos procedimientos y colectivos de personas físicas que:",
+      "opciones": {
+        "a": "Por su capacidad económica, técnica o profesional u otros motivos, tengan acreditado el acceso a los medios electrónicos.",
+        "b": "Sean mayores de 65 años y no acrediten su imposibilidad de acceder a los medios electrónicos necesarios para el trámite.",
+        "c": "Residan en municipios de más de 20.000 habitantes con cobertura de banda ancha y oficina de asistencia.",
+        "d": "Tengan una renta superior al salario mínimo."
+      },
+      "respuesta": "a",
+      "explicacion": "En el Estado, mediante real decreto del Consejo de Ministros u orden ministerial, publicándose en el PAGe y la sede."
+    },
+    {
+      "pregunta": "Según el artículo 4 del RD 203/2021, ¿cuál de los siguientes NO figura entre los canales de asistencia para el acceso a los servicios electrónicos?",
+      "opciones": {
+        "a": "El canal telefónico.",
+        "b": "El correo electrónico y los formularios de contacto.",
+        "c": "La mensajería instantánea desde los teléfonos personales de los empleados.",
+        "d": "Las redes sociales institucionales de la Administración y sus perfiles oficiales."
+      },
+      "respuesta": "c",
+      "explicacion": "Canales: presencial, portales de internet y sedes electrónicas, redes sociales, telefónico, correo electrónico y cualquier otro conforme al art. 12 L39."
+    },
+    {
+      "pregunta": "El apoderamiento apud acta consiste en:",
+      "opciones": {
+        "a": "Otorgar el poder ante notario y presentarlo después en el Registro Mercantil o en el registro de apoderamientos de la Administración.",
+        "b": "Otorgar el poder mediante un certificado cualificado de representante emitido por la FNMT, sin necesidad de comparecer ante la Administración.",
+        "c": "Otorgar el poder mediante una declaración responsable firmada por ambas partes.",
+        "d": "Otorgar el poder en un acta ante la propia Administración, por comparecencia electrónica en la sede o personal en las oficinas de registro."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 6 Ley 39/2015 y art. 32 RD 203/2021."
+    },
+    {
+      "pregunta": "Respecto del Registro Electrónico de Apoderamientos de la AGE (REA-AGE o APODERA), es correcto afirmar que:",
+      "opciones": {
+        "a": "Lo gestiona el Consejo General del Notariado.",
+        "b": "No es público: cada persona solo consulta los poderes en los que figura como poderdante o apoderado.",
+        "c": "Solo admite poderes otorgados ante notario, que se inscriben de oficio por el Consejo General del Notariado.",
+        "d": "Es un registro público que puede consultar cualquier ciudadano con certificado electrónico o Cl@ve."
+      },
+      "respuesta": "b",
+      "explicacion": "Es interoperable y lo regula la Orden PCM/1384/2021."
+    },
+    {
+      "pregunta": "El Registro Electrónico General de la AGE (REG-AGE):",
+      "opciones": {
+        "a": "Solo admite escritos dirigidos a la AGE, y sus anotaciones no surten efectos ante las Comunidades Autónomas ni las Entidades Locales adheridas.",
+        "b": "Es el registro de los funcionarios habilitados.",
+        "c": "Es el registro electrónico donde se inscriben los poderes generales y especiales otorgados apud acta por los interesados ante cualquiera de las Administraciones Públicas.",
+        "d": "Es el conjunto agregado de los asientos de las unidades de registro, las aplicaciones específicas y el servicio de escritos sin modelo, con eficacia para todas las AAPP."
+      },
+      "respuesta": "d",
+      "explicacion": "Lo regula la Orden PCM/1382/2021 y es accesible desde el PAGe."
+    },
+    {
+      "pregunta": "Cuando un interesado presenta presencialmente documentos en papel en una oficina de asistencia en materia de registros:",
+      "opciones": {
+        "a": "La oficina conserva los originales y entrega una fotocopia sellada.",
+        "b": "Los digitaliza como copias electrónicas auténticas y devuelve los originales al interesado, salvo excepciones.",
+        "c": "La oficina remite los originales en papel al órgano destinatario por valija interna y entrega un recibo.",
+        "d": "La oficina no puede admitirlos, porque desde 2016 solo se admite la presentación por medios electrónicos."
+      },
+      "respuesta": "b",
+      "explicacion": "Excepciones: custodia obligatoria o documentos que no puedan digitalizarse."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes es una función de las oficinas de asistencia en materia de registros según el artículo 40 del RD 203/2021?",
+      "opciones": {
+        "a": "Resolver los procedimientos administrativos.",
+        "b": "Expedir certificados de firma electrónica cualificados a los interesados.",
+        "c": "Imponer sanciones por la presentación de documentos con código malicioso.",
+        "d": "Comunicar al interesado el código DIR3 del órgano destinatario."
+      },
+      "respuesta": "d",
+      "explicacion": "Funciones: digitalizar, anotar asientos, emitir recibos, copias auténticas, información sobre identificación y firma, firmar por los no obligados, notificar por comparecencia espontánea, DIR3 y apoderamiento apud acta."
+    },
+    {
+      "pregunta": "Según el artículo 30 de la Ley 39/2015, los plazos expresados por horas:",
+      "opciones": {
+        "a": "No pueden superar las cuarenta y ocho horas y se computan desde la hora siguiente a la de la notificación.",
+        "b": "Solo son hábiles las horas comprendidas entre las 9 y las 14 horas de los días hábiles, sin límite máximo de duración.",
+        "c": "Se computan de día en día.",
+        "d": "Son hábiles todas las horas de un día hábil y no pueden superar veinticuatro horas, pues entonces se expresan en días."
+      },
+      "respuesta": "d",
+      "explicacion": "Se cuentan de hora en hora y de minuto en minuto desde la notificación o publicación."
+    },
+    {
+      "pregunta": "Según el artículo 41 de la Ley 39/2015, las notificaciones se practicarán:",
+      "opciones": {
+        "a": "Mediante el correo electrónico que indique el interesado, con acuse de recibo automático.",
+        "b": "Por correo certificado en todo caso.",
+        "c": "Preferentemente por medios electrónicos y, en todo caso, si el interesado está obligado.",
+        "d": "Exclusivamente en papel, salvo que el interesado solicite expresamente la vía electrónica."
+      },
+      "respuesta": "c",
+      "explicacion": "Las personas no obligadas pueden decidir en cualquier momento el medio por el que quieren recibir las notificaciones."
+    },
+    {
+      "pregunta": "Según el temario, la Dirección Electrónica Habilitada única (DEHú):",
+      "opciones": {
+        "a": "Es el sistema de interconexión de registros que permite el intercambio de asientos registrales entre todas las Administraciones.",
+        "b": "Es el sistema de notificación electrónica del Ministerio para la Transformación Digital, alojado en la sede del Punto de Acceso General.",
+        "c": "Es la dirección de correo electrónico que el interesado facilita a la Administración para recibir los avisos de las notificaciones.",
+        "d": "Es un buzón físico en las oficinas de Correos."
+      },
+      "respuesta": "b",
+      "explicacion": "La notificación se practica por comparecencia en la sede, a través de la DEHú o por ambos; cuenta lo que ocurra primero."
+    },
+    {
+      "pregunta": "Según el artículo 43 de la Ley 39/2015, la obligación de notificar dentro del plazo máximo de duración de los procedimientos se entenderá cumplida con:",
+      "opciones": {
+        "a": "La puesta a disposición de la notificación en la sede electrónica o en la DEHú.",
+        "b": "El envío del aviso de puesta a disposición al correo electrónico del interesado.",
+        "c": "El acceso efectivo del interesado al contenido de la notificación electrónica.",
+        "d": "El transcurso de diez días naturales."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 43.4 Ley 39/2015."
+    },
+    {
+      "pregunta": "Según el artículo 27 de la Ley 39/2015, la copia electrónica de un documento en papel exige:",
+      "opciones": {
+        "a": "Digitalizarlo antes, obteniendo una imagen fiel e íntegra, con los metadatos que acrediten su condición de copia.",
+        "b": "La firma manuscrita escaneada del funcionario que la realiza y el sello de la oficina de asistencia en registro.",
+        "c": "La compulsa notarial del original.",
+        "d": "Un código QR impreso en el original en papel que remita a la copia almacenada en el archivo electrónico."
+      },
+      "respuesta": "a",
+      "explicacion": "La digitalización se rige por la NTI de Digitalización de documentos."
+    },
+    {
+      "pregunta": "Según el artículo 28 de la Ley 39/2015, los informes preceptivos ya elaborados por un órgano administrativo distinto al que tramita el procedimiento deberán ser remitidos en el plazo de:",
+      "opciones": {
+        "a": "Quince días hábiles desde su solicitud.",
+        "b": "Un mes desde su solicitud.",
+        "c": "Tres días.",
+        "d": "Diez días a contar desde su solicitud."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 28.2 Ley 39/2015."
+    },
+    {
+      "pregunta": "Según el artículo 70 de la Ley 39/2015, el expediente administrativo es:",
+      "opciones": {
+        "a": "Cualquier documento firmado electrónicamente por un órgano administrativo y archivado junto con sus metadatos de forma ordenada.",
+        "b": "El conjunto ordenado de notificaciones y comunicaciones dirigidas a un interesado a lo largo de la tramitación completa del procedimiento.",
+        "c": "El conjunto ordenado de documentos y actuaciones que sirven de antecedente y fundamento a la resolución, y las diligencias para ejecutarla.",
+        "d": "La resolución que pone fin al procedimiento."
+      },
+      "respuesta": "c",
+      "explicacion": "Tiene formato electrónico y se remite con un índice numerado de sus documentos."
+    },
+    {
+      "pregunta": "Según la disposición adicional segunda de la Ley 39/2015, la no adhesión de las CC. AA. y EE. LL. a las plataformas y registros de la AGE:",
+      "opciones": {
+        "a": "Debe justificarse por eficiencia conforme al artículo 7 de la LO 2/2012, y sus plataformas deben cumplir el ENI y el ENS.",
+        "b": "No requiere justificación alguna.",
+        "c": "Está prohibida desde la entrada en vigor de la Ley, salvo para las Comunidades con régimen foral.",
+        "d": "Requiere autorización previa del Consejo de Ministros y un informe favorable del Comité Ejecutivo de la Comisión de Estrategia TIC."
+      },
+      "respuesta": "a",
+      "explicacion": "La adhesión es voluntaria, pero la no adhesión debe justificarse."
+    },
+    {
+      "pregunta": "Según el artículo 17 de la Ley 40/2015, en las sesiones de los órganos colegiados que se graben:",
+      "opciones": {
+        "a": "La grabación sustituye siempre al acta, que no es necesario redactar, siempre que el Presidente y el Secretario certifiquen su autenticidad.",
+        "b": "Las grabaciones están prohibidas.",
+        "c": "El fichero de la grabación, con la certificación de autenticidad del Secretario, puede acompañar al acta sin recoger en ella las deliberaciones.",
+        "d": "La grabación solo es válida si la firma electrónicamente cada miembro, y debe transcribirse íntegramente en el acta."
+      },
+      "respuesta": "c",
+      "explicacion": "Las convocatorias se remiten por medios electrónicos y pueden celebrarse sesiones a distancia."
+    },
+    {
+      "pregunta": "La Plataforma de Intermediación de Datos de la AGE:",
+      "opciones": {
+        "a": "Es la red de comunicaciones de las Administraciones Públicas, que conecta los registros primarios y gestiona el Ministerio de Hacienda.",
+        "b": "Da acceso homogéneo a los datos de los registros primarios, registra fecha, hora y procedimiento de cada consulta y la gestiona la AEAD.",
+        "c": "Es el sistema de interconexión de registros de entrada y salida, que registra la fecha y hora de cada asiento y gestiona el CCN.",
+        "d": "Es el directorio de aplicaciones reutilizables."
+      },
+      "respuesta": "b",
+      "explicacion": "Es interoperable con las de otras AAPP y es el punto de conexión con la UE."
+    },
+    {
+      "pregunta": "Según el artículo 16 del ENI, las licencias de fuentes abiertas deben asegurar que los programas:",
+      "opciones": {
+        "a": "Solo pueden usarse por las Administraciones Públicas.",
+        "b": "Pueden redistribuirse siempre que se elimine el código fuente y se mantenga el nombre y la licencia del desarrollador original.",
+        "c": "Pueden ejecutarse para cualquier propósito, permiten conocer su código, modificarse y redistribuirse con estas garantías.",
+        "d": "Son gratuitos para las Administraciones, pero no pueden modificarse ni redistribuirse sin autorización del autor."
+      },
+      "respuesta": "c",
+      "explicacion": "Se procurará la Licencia Pública de la Unión Europea (EUPL)."
+    },
+    {
+      "pregunta": "Según el artículo 2 del ENS, este se aplica:",
+      "opciones": {
+        "a": "Solo a las Administraciones que lo adopten voluntariamente.",
+        "b": "Solo a la Administración General del Estado y a sus organismos públicos, pero no a las Comunidades Autónomas ni a los proveedores.",
+        "c": "Solo a los sistemas que traten información clasificada, tanto del sector público como del sector privado que colabore con él.",
+        "d": "A todo el sector público y a los sistemas de las entidades privadas que presten servicios o provean soluciones al sector público."
+      },
+      "respuesta": "d",
+      "explicacion": "Los pliegos exigirán Declaraciones o Certificaciones de Conformidad también a la cadena de suministro."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es uno de los quince requisitos mínimos de seguridad del artículo 12.6 del ENS?",
+      "opciones": {
+        "a": "Externalización obligatoria de los servicios de seguridad.",
+        "b": "Análisis y gestión de los riesgos del sistema de información.",
+        "c": "Continuidad de la actividad y recuperación.",
+        "d": "Mínimo privilegio."
+      },
+      "respuesta": "a",
+      "explicacion": "Requisitos: organización, riesgos, personal, profesionalidad, accesos, instalaciones, adquisición de productos, mínimo privilegio, integridad, protección de la información, sistemas interconectados, registro de actividad, incidentes, continuidad y mejora continua."
+    },
+    {
+      "pregunta": "La herramienta del CCN para el análisis y la gestión de riesgos, basada en la metodología MAGERIT, es:",
+      "opciones": {
+        "a": "LUCIA.",
+        "b": "PILAR.",
+        "c": "INES.",
+        "d": "GLORIA."
+      },
+      "respuesta": "b",
+      "explicacion": "LUCIA: gestión de incidentes; INES: informe del estado de la seguridad; GLORIA: SIEM."
+    },
+    {
+      "pregunta": "Según el artículo 34 del ENS, las entidades del sector privado que presten servicios a las entidades públicas notificarán los incidentes de seguridad al:",
+      "opciones": {
+        "a": "ESPDEF-CERT.",
+        "b": "Ministerio del Interior en todo caso.",
+        "c": "INCIBE-CERT.",
+        "d": "CCN-CERT exclusivamente."
+      },
+      "respuesta": "c",
+      "explicacion": "El sector público notifica al CCN-CERT los incidentes de impacto significativo; los de Defensa, al ESPDEF-CERT; los operadores críticos se coordinan con Interior."
+    },
+    {
+      "pregunta": "Según el anexo I del ENS, un sistema en el que la dimensión de integridad tiene nivel MEDIO, la de disponibilidad nivel BAJO y ninguna dimensión alcanza el nivel ALTO es de categoría:",
+      "opciones": {
+        "a": "MEDIA.",
+        "b": "ALTA.",
+        "c": "BÁSICA.",
+        "d": "BAJA."
+      },
+      "respuesta": "a",
+      "explicacion": "La categoría la marca el nivel máximo: ALTA si alguna es ALTO; MEDIA si alguna es MEDIO y ninguna superior; BÁSICA (no «baja») si alguna es BAJO y ninguna superior."
+    },
+    {
+      "pregunta": "En el anexo II del ENS, las medidas de seguridad se agrupan en:",
+      "opciones": {
+        "a": "Marco legal, marco técnico y marco económico-financiero.",
+        "b": "Marco organizativo, marco operacional y medidas de protección.",
+        "c": "Medidas preventivas, detectivas, correctivas y de recuperación.",
+        "d": "Medidas físicas, lógicas y administrativas."
+      },
+      "respuesta": "b",
+      "explicacion": "[org], [op] y [mp]."
+    },
+    {
+      "pregunta": "La dimensión de la interoperabilidad que garantiza que la información intercambiada pueda ser interpretable de forma automática y reutilizable por aplicaciones que no intervinieron en su creación es la:",
+      "opciones": {
+        "a": "Semántica.",
+        "b": "Técnica.",
+        "c": "Organizativa.",
+        "d": "Temporal."
+      },
+      "respuesta": "a",
+      "explicacion": "Los modelos de datos se publican en el CISE (Centro de Interoperabilidad Semántica)."
+    },
+    {
+      "pregunta": "Según el artículo 13 del ENI, las Administraciones Públicas utilizarán preferentemente para comunicarse entre sí:",
+      "opciones": {
+        "a": "La Red de comunicaciones de las Administraciones Públicas (Red SARA).",
+        "b": "Internet sin cifrar.",
+        "c": "La red europea TESTA exclusivamente, para todo tipo de comunicaciones.",
+        "d": "Las redes privadas virtuales que establezca cada Ministerio o Consejería."
+      },
+      "respuesta": "a",
+      "explicacion": "La NTI de Requisitos de conexión a la Red de comunicaciones de las AAPP regula el acceso a la Red SARA."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 2 BI - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "La característica de las Cortes Generales por la que siguen actuando incluso en vacaciones o disueltas, a través de las Diputaciones Permanentes, se denomina:",
+      "opciones": {
+        "a": "Inviolabilidad.",
+        "b": "Permanencia.",
+        "c": "Bicameralismo.",
+        "d": "Representatividad."
+      },
+      "respuesta": "b",
+      "explicacion": "Las Cortes son permanentes: cuando no están reunidas, disueltas o con el mandato expirado actúan a través de las Diputaciones Permanentes (art. 78)."
+    },
+    {
+      "pregunta": "En relación con los artículos 66 y 67 de la Constitución, señale la afirmación INCORRECTA:",
+      "opciones": {
+        "a": "Los miembros de las Cortes Generales están ligados por el mandato imperativo de sus partidos.",
+        "b": "Las Cortes Generales son inviolables.",
+        "c": "Nadie podrá ser miembro de las dos Cámaras simultáneamente.",
+        "d": "Las reuniones de parlamentarios sin convocatoria reglamentaria no vincularán a las Cámaras."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 67.2: los miembros de las Cortes Generales no estarán ligados por mandato imperativo."
+    },
+    {
+      "pregunta": "Según el artículo 67.3 de la Constitución, las reuniones de Parlamentarios que se celebren sin convocatoria reglamentaria:",
+      "opciones": {
+        "a": "No vincularán a las Cámaras, y no podrán ejercer sus funciones ni ostentar privilegios.",
+        "b": "Solo serán válidas si las preside el Presidente de la Cámara o un Vicepresidente.",
+        "c": "Vincularán a las Cámaras si asiste a ellas la mayoría absoluta de sus miembros.",
+        "d": "Requerirán la convalidación posterior de la Mesa de la Cámara para producir efectos."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 67.3 CE literal."
+    },
+    {
+      "pregunta": "El Reglamento del Congreso de los Diputados y el Reglamento del Senado vigentes son, respectivamente:",
+      "opciones": {
+        "a": "El de 10 de febrero de 1982 y el texto refundido de 6 de abril de 1981.",
+        "b": "El de 3 de mayo de 1994 y el texto refundido de 10 de febrero de 1982.",
+        "c": "El de 10 de febrero de 1982 y el texto refundido de 3 de mayo de 1994.",
+        "d": "El de 19 de junio de 1985 y el texto refundido de 3 de mayo de 1994."
+      },
+      "respuesta": "c",
+      "explicacion": "Reglamento del Congreso: 10-2-1982; Reglamento del Senado: texto refundido de 3-5-1994. La LOREG es la LO 5/1985, de 19 de junio, y la LO del Defensor del Pueblo es de 6 de abril de 1981."
+    },
+    {
+      "pregunta": "Según el artículo 68.3 de la Constitución, la elección de los Diputados se verificará en cada circunscripción atendiendo a criterios de:",
+      "opciones": {
+        "a": "Representación mayoritaria.",
+        "b": "Representación territorial.",
+        "c": "Igualdad entre circunscripciones.",
+        "d": "Representación proporcional."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 68.3 CE. El Senado es la Cámara de representación territorial (art. 69.1)."
+    },
+    {
+      "pregunta": "De acuerdo con la LOREG, el reparto de los 350 escaños del Congreso se realiza asignando:",
+      "opciones": {
+        "a": "Un mínimo inicial de tres Diputados a cada provincia, uno a Ceuta y otro a Melilla, y distribuyendo los 198 restantes en proporción a la población.",
+        "b": "Un mínimo inicial de dos Diputados por provincia, uno a Ceuta y otro a Melilla, y los 248 restantes en proporción a la población.",
+        "c": "Un mínimo inicial de un Diputado a cada provincia, uno a Ceuta y otro a Melilla, y distribuyendo los 298 restantes en proporción a la población.",
+        "d": "Un mínimo inicial de dos Diputados a cada provincia, dos a Ceuta y dos a Melilla, y distribuyendo los 246 restantes por población."
+      },
+      "respuesta": "b",
+      "explicacion": "LOREG (art. 162): 350 diputados; 2 por provincia (100), 1 a Ceuta y 1 a Melilla, y 248 según la población."
+    },
+    {
+      "pregunta": "En la elección del Congreso, según la LOREG, los escaños se atribuyen mediante la regla D'Hondt entre las candidaturas que hayan obtenido al menos:",
+      "opciones": {
+        "a": "El 3 % de los votos válidos emitidos en la circunscripción.",
+        "b": "El 5 % de los votos válidos emitidos en la circunscripción.",
+        "c": "El 3 % de los votos válidos emitidos en el conjunto de España.",
+        "d": "El 5 % de los votos válidos emitidos en el conjunto de España."
+      },
+      "respuesta": "a",
+      "explicacion": "La barrera electoral del Congreso es del 3 % de los votos válidos de la circunscripción, con listas cerradas y bloqueadas."
+    },
+    {
+      "pregunta": "Según el artículo 68.5 de la Constitución, son electores y elegibles:",
+      "opciones": {
+        "a": "Todos los españoles inscritos en el censo electoral de una provincia.",
+        "b": "Los españoles y los ciudadanos de la Unión Europea residentes en España.",
+        "c": "Todos los españoles que estén en pleno uso de sus derechos políticos.",
+        "d": "Todos los españoles mayores de edad residentes en España."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 68.5 CE. Además, la ley reconocerá y el Estado facilitará el sufragio a los españoles que se encuentren fuera de España."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes funciones NO corresponde en exclusiva al Congreso de los Diputados?",
+      "opciones": {
+        "a": "Otorgar la confianza al candidato a Presidente del Gobierno propuesto por el Rey.",
+        "b": "Convalidar o derogar los decretos-ley dictados por el Gobierno.",
+        "c": "Autorizar la convocatoria por el Rey del referéndum consultivo del artículo 92.",
+        "d": "Aprobar las medidas del artículo 155 frente a una Comunidad Autónoma."
+      },
+      "respuesta": "d",
+      "explicacion": "Las medidas del art. 155 las aprueba el Senado por mayoría absoluta. Investidura, convalidación de decretos-ley y autorización del referéndum consultivo son exclusivas del Congreso."
+    },
+    {
+      "pregunta": "La acusación por traición o por delito contra la seguridad del Estado contra el Presidente y los miembros del Gobierno (art. 102.2) solo podrá plantearse:",
+      "opciones": {
+        "a": "Por iniciativa de la cuarta parte de los miembros de cada Cámara y con la aprobación de la mayoría absoluta de las Cortes Generales.",
+        "b": "Por iniciativa de cincuenta Diputados y con la aprobación de la mayoría de tres quintos del Congreso.",
+        "c": "Por iniciativa del Ministerio Fiscal y con la autorización del Congreso por mayoría simple.",
+        "d": "Por iniciativa de la cuarta parte de los miembros del Congreso y con la aprobación de la mayoría absoluta del mismo."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 102.2 CE: iniciativa de 1/4 de los miembros del Congreso y aprobación por su mayoría absoluta."
+    },
+    {
+      "pregunta": "El artículo 69.1 de la Constitución define el Senado como:",
+      "opciones": {
+        "a": "La Cámara que representa al pueblo español.",
+        "b": "La Cámara de segunda lectura de las leyes.",
+        "c": "La Cámara de representación territorial.",
+        "d": "La Cámara de representación de las Comunidades Autónomas."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 69.1 CE literal. Al pueblo español lo representan las Cortes Generales en su conjunto (art. 66.1)."
+    },
+    {
+      "pregunta": "Según el artículo 69.3 de la Constitución, corresponden tres Senadores a cada una de las islas mayores, que son:",
+      "opciones": {
+        "a": "Gran Canaria, Mallorca, Menorca y Tenerife.",
+        "b": "Gran Canaria, Mallorca y Tenerife.",
+        "c": "Mallorca, Tenerife y Lanzarote.",
+        "d": "Gran Canaria, Mallorca, Tenerife e Ibiza."
+      },
+      "respuesta": "b",
+      "explicacion": "Islas mayores (3 senadores): Gran Canaria, Mallorca y Tenerife. Las demás islas citadas eligen uno."
+    },
+    {
+      "pregunta": "Las poblaciones de Ceuta y Melilla eligen en el Senado:",
+      "opciones": {
+        "a": "Dos Senadores cada una.",
+        "b": "Un Senador cada una.",
+        "c": "Cuatro Senadores cada una, como las provincias.",
+        "d": "Dos Senadores conjuntamente."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 69.4 CE: dos Senadores cada una. En el Congreso, un Diputado cada una."
+    },
+    {
+      "pregunta": "La diferencia entre inelegibilidad e incompatibilidad parlamentaria consiste en que:",
+      "opciones": {
+        "a": "La inelegibilidad afecta a los Diputados del Congreso y la incompatibilidad, a los Senadores designados y electos.",
+        "b": "La inelegibilidad es temporal y se subsana renunciando al cargo, mientras que la incompatibilidad es perpetua.",
+        "c": "La inelegibilidad la declara el Tribunal Constitucional y la incompatibilidad, la Mesa de la Cámara correspondiente.",
+        "d": "La inelegibilidad impide ser candidato; la incompatibilidad impide simultanear el escaño con otro cargo y obliga a optar."
+      },
+      "respuesta": "d",
+      "explicacion": "Ambas causas las fija la ley electoral (art. 70.1). La inelegibilidad opera antes de la elección; la incompatibilidad, durante el mandato."
+    },
+    {
+      "pregunta": "Respecto a la inviolabilidad parlamentaria del artículo 71.1 de la Constitución, es correcto afirmar que:",
+      "opciones": {
+        "a": "Protege las opiniones emitidas en el ejercicio de sus funciones, incluso una vez terminado el mandato.",
+        "b": "Impide que Diputados y Senadores sean detenidos durante su mandato, salvo en caso de flagrante delito.",
+        "c": "Protege cualquier opinión de los parlamentarios, aunque no se emita en el ejercicio de sus funciones.",
+        "d": "Exige la autorización previa de la Cámara para inculpar o procesar a sus miembros por cualquier delito."
+      },
+      "respuesta": "a",
+      "explicacion": "La inviolabilidad cubre las opiniones emitidas en el ejercicio de sus funciones y es perpetua. La detención solo en flagrante delito y el suplicatorio son la inmunidad (art. 71.2), que dura lo que el mandato."
+    },
+    {
+      "pregunta": "Según el artículo 71.4 de la Constitución, la asignación de los Diputados y Senadores:",
+      "opciones": {
+        "a": "Será fijada por una ley orgánica.",
+        "b": "Será fijada por la Ley de Presupuestos Generales del Estado.",
+        "c": "Será fijada por el Gobierno mediante real decreto.",
+        "d": "Será fijada por las respectivas Cámaras."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 71.4 CE: la fijan las respectivas Cámaras, que aprueban autónomamente sus presupuestos (art. 72.1)."
+    },
+    {
+      "pregunta": "Según el artículo 72.3 de la Constitución, los poderes administrativos y las facultades de policía en el interior de las sedes de las Cámaras corresponden a:",
+      "opciones": {
+        "a": "Las Diputaciones Permanentes.",
+        "b": "Los Presidentes de las Cámaras, en nombre de las mismas.",
+        "c": "Las Mesas de las Cámaras, de forma colegiada.",
+        "d": "El Ministerio del Interior, a petición de las Mesas."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 72.3 CE literal."
+    },
+    {
+      "pregunta": "Las decisiones de las Cortes Generales sobre los acuerdos de cooperación entre Comunidades Autónomas (art. 145.2) y el Fondo de Compensación Interterritorial (art. 158.2):",
+      "opciones": {
+        "a": "Se adoptan por mayoría de cada Cámara, empezando en el Senado; si no hay acuerdo tras la Comisión Mixta, decide el Congreso por mayoría absoluta.",
+        "b": "Se adoptan por mayoría de cada Cámara, iniciándose el procedimiento en el Congreso; si no hay acuerdo, decide el Senado tras la Comisión Mixta.",
+        "c": "Se adoptan en sesión conjunta de ambas Cámaras presidida por el Presidente del Congreso, por mayoría absoluta de los parlamentarios presentes.",
+        "d": "Se adoptan por mayoría de cada Cámara y, si no hay acuerdo tras la Comisión Mixta, decide el Senado por mayoría absoluta de sus miembros."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 74.2 CE: votación separada en cada Cámara. El procedimiento del art. 94.1 lo inicia el Congreso; los de los arts. 145.2 y 158.2, el Senado. Sin acuerdo, Comisión Mixta y, en último término, el Congreso por mayoría absoluta."
+    },
+    {
+      "pregunta": "Las Cámaras se reunirán en sesión conjunta, según el artículo 74.1 de la Constitución, para ejercer:",
+      "opciones": {
+        "a": "La autorización de los tratados internacionales del artículo 94.1 de la Constitución.",
+        "b": "Las competencias no legislativas que el Título II atribuye expresamente a las Cortes Generales.",
+        "c": "La aprobación anual de los Presupuestos Generales del Estado presentados por el Gobierno.",
+        "d": "Todas las competencias legislativas que la Constitución atribuye a las Cortes Generales."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 74.1: las competencias no legislativas del Título II (la Corona), por ejemplo la proclamación del Rey o el reconocimiento de su inhabilitación."
+    },
+    {
+      "pregunta": "Según el artículo 77 de la Constitución, en relación con las peticiones a las Cámaras:",
+      "opciones": {
+        "a": "Se prohíbe presentarlas directamente mediante manifestaciones, y el Gobierno debe explicarse sobre ellas si las Cámaras lo exigen.",
+        "b": "Solo pueden presentarse de forma individual y por escrito, y el Gobierno no está obligado a explicarse sobre su contenido.",
+        "c": "Las Cámaras deben resolverlas en el plazo de tres meses mediante una resolución que será vinculante para el Gobierno.",
+        "d": "Pueden presentarse por escrito o verbalmente mediante manifestaciones ante la sede de las Cámaras, que deberán darles curso."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 77 CE: peticiones individuales y colectivas, siempre por escrito; prohibida la presentación directa por manifestaciones; el Gobierno debe explicarse si las Cámaras lo exigen."
+    },
+    {
+      "pregunta": "En caso de disolución de las Cámaras o expiración de su mandato, las Diputaciones Permanentes asumen las facultades que correspondan a las Cámaras de acuerdo con:",
+      "opciones": {
+        "a": "Los artículos 81 (leyes orgánicas) y 86 (decretos-ley del Gobierno).",
+        "b": "Los artículos 87 (iniciativa legislativa) y 134 (Presupuestos Generales).",
+        "c": "Los artículos 99 (investidura) y 113 (moción de censura al Gobierno).",
+        "d": "Los artículos 86 (decretos-ley) y 116 (estados de alarma, excepción y sitio)."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 78.2 CE. Además, pueden pedir sesiones extraordinarias (art. 73) y velan por los poderes de las Cámaras cuando no están reunidas."
+    },
+    {
+      "pregunta": "Según el artículo 80 de la Constitución, las sesiones plenarias de las Cámaras:",
+      "opciones": {
+        "a": "Serán públicas, salvo acuerdo en contrario de cada Cámara adoptado por mayoría de tres quintos.",
+        "b": "Serán secretas cuando lo solicite el Gobierno o una quinta parte de los miembros de la Cámara.",
+        "c": "Serán públicas, salvo acuerdo en contrario de la Mesa de la Cámara o de la Junta de Portavoces.",
+        "d": "Serán públicas, salvo acuerdo en contrario de cada Cámara por mayoría absoluta o según el Reglamento."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 80 CE literal."
+    },
+    {
+      "pregunta": "En el Congreso de los Diputados, compuesto por 350 miembros, la mayoría absoluta se alcanza con:",
+      "opciones": {
+        "a": "176 Diputados.",
+        "b": "210 Diputados.",
+        "c": "175 Diputados.",
+        "d": "Más votos a favor que en contra de los presentes."
+      },
+      "respuesta": "a",
+      "explicacion": "Mayoría absoluta: la mitad más uno de los miembros de derecho (176 de 350). 210 son los 3/5 y «más votos a favor que en contra» es la mayoría simple."
+    },
+    {
+      "pregunta": "Respecto al mandato de los magistrados del Tribunal Constitucional, la LOTC establece que:",
+      "opciones": {
+        "a": "Pueden ser reelegidos indefinidamente si así lo propone el mismo órgano que los designó.",
+        "b": "Pueden ser reelegidos por una sola vez para un período inmediato, a propuesta del mismo órgano.",
+        "c": "No pueden ser propuestos para un período inmediato, salvo si ocuparon el cargo tres años o menos.",
+        "d": "Su mandato es de nueve años, prorrogable por otros tres si no se ha producido la renovación."
+      },
+      "respuesta": "c",
+      "explicacion": "Los magistrados se designan por 9 años y no pueden ser propuestos para otro período inmediato salvo que hubieran ocupado el cargo 3 años o menos. Es el Presidente del TC quien es reelegible una vez."
+    },
+    {
+      "pregunta": "Según la LOTC, el Presidente del Tribunal Constitucional:",
+      "opciones": {
+        "a": "Es elegido por el Pleno en votación pública y puede ser reelegido indefinidamente.",
+        "b": "Es el magistrado de mayor antigüedad, por un período de tres años.",
+        "c": "Es elegido por el Pleno de entre sus miembros en votación secreta, y puede ser reelegido una sola vez.",
+        "d": "Es elegido por el Congreso de los Diputados por mayoría de tres quintos, sin posibilidad de reelección."
+      },
+      "respuesta": "c",
+      "explicacion": "El Pleno elige al Presidente por votación secreta y propone al Rey su nombramiento por tres años; reelegible una sola vez."
+    },
+    {
+      "pregunta": "Cuando el Gobierno impugna ante el Tribunal Constitucional disposiciones y resoluciones de las Comunidades Autónomas (art. 161.2 CE):",
+      "opciones": {
+        "a": "La suspensión debe ser acordada expresamente por el Tribunal en el plazo de tres meses desde la admisión a trámite del recurso.",
+        "b": "La impugnación no produce efectos suspensivos en ningún caso, salvo que el Tribunal lo acuerde de forma motivada en el plazo de un mes.",
+        "c": "La impugnación suspende la disposición recurrida, y el Tribunal debe ratificar o levantar la suspensión en un plazo máximo de cinco meses.",
+        "d": "La impugnación produce la suspensión, que se mantiene hasta que se dicte sentencia, sin que el Tribunal pueda levantarla antes."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 161.2 CE: suspensión automática que el TC ratifica o levanta en un máximo de cinco meses. La cuestión de inconstitucionalidad (art. 163), en cambio, nunca suspende."
+    },
+    {
+      "pregunta": "Están legitimados para interponer el recurso de amparo, según el artículo 162.1.b) de la Constitución:",
+      "opciones": {
+        "a": "Toda persona natural o jurídica que invoque un interés legítimo y los jueces y tribunales ordinarios.",
+        "b": "El Presidente del Gobierno, el Defensor del Pueblo, cincuenta Diputados o cincuenta Senadores.",
+        "c": "Toda persona natural o jurídica con interés legítimo, el Defensor del Pueblo y el Ministerio Fiscal.",
+        "d": "Solo las personas físicas españolas que invoquen un interés legítimo y el Defensor del Pueblo."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 162.1.b CE. El Defensor del Pueblo puede interponer recurso de inconstitucionalidad y de amparo; el Ministerio Fiscal, solo de amparo."
+    },
+    {
+      "pregunta": "Desde la Ley Orgánica 6/2007, los cuatro magistrados del Tribunal Constitucional que propone el Senado:",
+      "opciones": {
+        "a": "Se eligen entre los candidatos presentados por el Consejo General del Poder Judicial.",
+        "b": "Se eligen entre los candidatos presentados por las Asambleas legislativas autonómicas.",
+        "c": "Se eligen entre los candidatos presentados por los Gobiernos de las Comunidades Autónomas.",
+        "d": "Deben ser Senadores con más de quince años de ejercicio profesional como juristas."
+      },
+      "respuesta": "b",
+      "explicacion": "La LO 6/2007 reformó la LOTC: el Senado elige entre los candidatos de las Asambleas legislativas autonómicas, manteniendo la mayoría de 3/5."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes situaciones es incompatible con el cargo de Defensor del Pueblo según la LO 3/1981?",
+      "opciones": {
+        "a": "Tener la condición de jurista de reconocida competencia.",
+        "b": "La afiliación a un partido político.",
+        "c": "Ser español, mayor de edad y en pleno disfrute de sus derechos.",
+        "d": "Haber sido anteriormente Diputado o Senador de las Cortes."
+      },
+      "respuesta": "b",
+      "explicacion": "Son incompatibles, entre otros, todo mandato representativo, todo cargo político, la afiliación a un partido político, el servicio activo en cualquier Administración, las carreras judicial y fiscal y cualquier actividad profesional, mercantil o laboral."
+    },
+    {
+      "pregunta": "Las relaciones del Defensor del Pueblo con las Cortes Generales se canalizan a través de:",
+      "opciones": {
+        "a": "El Ministerio de la Presidencia, Relaciones con las Cortes y Memoria Democrática.",
+        "b": "Una Comisión Mixta Congreso-Senado, que también propone a su candidato.",
+        "c": "La Comisión Constitucional del Congreso, que también propone a su candidato.",
+        "d": "La Mesa del Senado, que eleva al Pleno sus informes anuales y extraordinarios."
+      },
+      "respuesta": "b",
+      "explicacion": "La Comisión Mixta Congreso-Senado se relaciona con el Defensor, informa a los Plenos cuando es necesario y propone los candidatos."
+    }
+  ]
+}

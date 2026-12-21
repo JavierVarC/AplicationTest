@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 3 BIV - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "El puerto 465 de SMTP se utiliza para:",
+      "opciones": {
+        "a": "La comunicación sin cifrar entre servidores (MTA).",
+        "b": "La recepción de correo con IMAP sobre TLS.",
+        "c": "El envío desde el cliente con SSL/TLS implícito.",
+        "d": "El acceso web al correo (webmail) con HTTPS."
+      },
+      "respuesta": "c",
+      "explicacion": "La RFC 8314 lo recuperó tras quedar obsoleto."
+    },
+    {
+      "pregunta": "El puerto 2525 de SMTP:",
+      "opciones": {
+        "a": "Es el puerto oficial de ESMTP según la RFC 5321 desde 2008.",
+        "b": "Lo usan algunos proveedores, pero nunca ha tenido soporte oficial.",
+        "c": "Es el puerto oficial de LMTP para la entrega local de mensajes.",
+        "d": "Es el puerto de IMAPS."
+      },
+      "respuesta": "b",
+      "explicacion": "Los oficiales son 25, 587 y 465."
+    },
+    {
+      "pregunta": "Los puertos de IMAP e IMAPS son, respectivamente:",
+      "opciones": {
+        "a": "25 y 587.",
+        "b": "110 y 995.",
+        "c": "143 y 993.",
+        "d": "389 y 636."
+      },
+      "respuesta": "c",
+      "explicacion": "389 y 636 son LDAP y LDAPS."
+    },
+    {
+      "pregunta": "En SMTP, el comando RCPT TO indica:",
+      "opciones": {
+        "a": "El fin de la sesión.",
+        "b": "El remitente del mensaje.",
+        "c": "El comienzo del cuerpo del mensaje.",
+        "d": "El destinatario del mensaje."
+      },
+      "respuesta": "d",
+      "explicacion": "MAIL FROM indica el remitente."
+    },
+    {
+      "pregunta": "El comando SMTP TURN:",
+      "opciones": {
+        "a": "Cierra la sesión y libera la conexión TCP con el servidor de correo remoto.",
+        "b": "Pide al servidor que intercambien los papeles: el cliente pasa a ser servidor.",
+        "c": "Verifica un usuario.",
+        "d": "Aborta la transacción en curso y borra los remitentes y destinatarios indicados."
+      },
+      "respuesta": "b",
+      "explicacion": "QUIT cierra; RSET aborta; VRFY verifica."
+    },
+    {
+      "pregunta": "La diferencia entre los comandos SMTP SOML y SAML es que:",
+      "opciones": {
+        "a": "SOML entrega a un buzón y SAML a una terminal.",
+        "b": "SOML entrega a una terminal o a un buzón, y SAML a una terminal y a un buzón.",
+        "c": "Son sinónimos: ambos entregan el mensaje a la terminal y al buzón del usuario.",
+        "d": "SAML es el estándar de aserciones de seguridad y no un comando SMTP."
+      },
+      "respuesta": "b",
+      "explicacion": "SEND entrega solo a una terminal."
+    },
+    {
+      "pregunta": "El código de respuesta SMTP 250 significa:",
+      "opciones": {
+        "a": "Transaction failed (fallo permanente).",
+        "b": "Start mail input; end with «.».",
+        "c": "Requested mail action okay, completed.",
+        "d": "Service ready (servicio preparado)."
+      },
+      "respuesta": "c",
+      "explicacion": "220: listo; 354: empieza el mensaje; 554: transacción fallida."
+    },
+    {
+      "pregunta": "El código SMTP 550 indica:",
+      "opciones": {
+        "a": "Mailbox unavailable: el buzón no existe o no es local (error permanente).",
+        "b": "Insufficient storage: almacenamiento insuficiente temporal en el servidor.",
+        "c": "Service not available: servicio no disponible temporalmente (transitorio).",
+        "d": "Error de sintaxis."
+      },
+      "respuesta": "a",
+      "explicacion": "421: servicio no disponible; 500: sintaxis; 452: almacenamiento insuficiente."
+    },
+    {
+      "pregunta": "En los códigos SMTP, el segundo dígito x2z se refiere a:",
+      "opciones": {
+        "a": "Las conexiones (canal de transmisión).",
+        "b": "El sistema de correo del receptor.",
+        "c": "La sintaxis de los comandos enviados.",
+        "d": "La información y la ayuda del servidor."
+      },
+      "respuesta": "a",
+      "explicacion": "x0z: sintaxis; x1z: información; x5z: sistema de correo."
+    },
+    {
+      "pregunta": "ESMTP se define en la RFC:",
+      "opciones": {
+        "a": "1869.",
+        "b": "2033.",
+        "c": "7489.",
+        "d": "6409."
+      },
+      "respuesta": "a",
+      "explicacion": "2033: LMTP; 6409: puerto 587; 7489: DMARC."
+    },
+    {
+      "pregunta": "En la arquitectura del correo, el MDA:",
+      "opciones": {
+        "a": "Entrega el mensaje al buzón del destinatario local (en Unix, procmail o maildrop).",
+        "b": "Da acceso remoto a los buzones por POP3 o IMAP a los clientes de correo del usuario.",
+        "c": "Es el cliente de correo.",
+        "d": "Recibe el correo desde el MUA por el puerto 587 y lo pasa al MTA para su envío."
+      },
+      "respuesta": "a",
+      "explicacion": "El MAA da acceso remoto a los buzones."
+    },
+    {
+      "pregunta": "En X.400, el MHS:",
+      "opciones": {
+        "a": "Es una pasarela a otros sistemas de correo, como SMTP o los sistemas propietarios.",
+        "b": "Es una parte del MTS que almacena los mensajes hasta que el usuario los lee.",
+        "c": "Engloba al MTS y procesa los mensajes para que lleguen a sus destinatarios.",
+        "d": "Es el cliente de correo."
+      },
+      "respuesta": "c",
+      "explicacion": "El MTS es el núcleo de la red, formado por los MTA."
+    },
+    {
+      "pregunta": "En X.400, el MTA encamina los mensajes mediante:",
+      "opciones": {
+        "a": "Difusión a todos los nodos.",
+        "b": "Almacenamiento y envío: guarda una copia y la encola si el siguiente MTA no está disponible.",
+        "c": "Conmutación de circuitos: reserva un camino dedicado entre el origen y el destino del mensaje.",
+        "d": "Entrega directa sin colas: si el siguiente MTA no está disponible, devuelve el mensaje al emisor."
+      },
+      "respuesta": "b",
+      "explicacion": "Es el agente de transferencia de mensajes."
+    },
+    {
+      "pregunta": "Los tres estados de una sesión POP3 son:",
+      "opciones": {
+        "a": "Login, sincronización de carpetas y logout final.",
+        "b": "Autenticación, transacción y actualización.",
+        "c": "Conexión, autenticación y envío.",
+        "d": "Inicio, datos y fin."
+      },
+      "respuesta": "b",
+      "explicacion": "USER y PASS en autenticación; LIST, RETR y DELE en transacción."
+    },
+    {
+      "pregunta": "En IMAP4, la recuperación de los mensajes permite:",
+      "opciones": {
+        "a": "Solo descargar la cabecera, sin poder acceder al cuerpo desde el cliente.",
+        "b": "Descargar partes MIME por separado, por ejemplo el texto sin adjuntos.",
+        "c": "Solo descargar el mensaje completo, con todos sus adjuntos MIME a la vez.",
+        "d": "Descargar sin conexión al servidor."
+      },
+      "respuesta": "b",
+      "explicacion": "En POP3 se usa RETR (completo) o TOP (cabecera y líneas)."
+    },
+    {
+      "pregunta": "MIME permite en el correo electrónico:",
+      "opciones": {
+        "a": "Intercambiar todo tipo de archivos y texto en juegos de caracteres distintos de ASCII.",
+        "b": "Encaminar los mensajes entre servidores de distintos dominios mediante registros MX.",
+        "c": "Cifrar los mensajes.",
+        "d": "Autenticar el dominio del remitente mediante una firma digital publicada en el DNS."
+      },
+      "respuesta": "a",
+      "explicacion": "MIME = Multipurpose Internet Mail Extensions."
+    },
+    {
+      "pregunta": "DMARC:",
+      "opciones": {
+        "a": "Es un protocolo de cifrado.",
+        "b": "Es una lista negra de IP de servidores de spam que se consulta por DNS antes de aceptar el correo.",
+        "c": "Sustituye a SPF y DKIM con una única firma del dominio publicada en el DNS, sin generar informes.",
+        "d": "Amplía SPF y DKIM con una política publicada en el DNS sobre los correos que fallan, con informes."
+      },
+      "respuesta": "d",
+      "explicacion": "Comprueba también el alineamiento con el campo «From»."
+    },
+    {
+      "pregunta": "Una DNSBL (o RBL) es:",
+      "opciones": {
+        "a": "Una lista negra consultada por DNS para saber si la IP del remitente envía spam.",
+        "b": "Una lista de destinatarios que no quieren recibir publicidad, consultada por DNS.",
+        "c": "Un registro DNS que indica qué servidores de correo pueden recibir para un dominio.",
+        "d": "Una firma digital del dominio."
+      },
+      "respuesta": "a",
+      "explicacion": "Las listas Robinson recogen a quienes no quieren publicidad."
+    },
+    {
+      "pregunta": "DANE para SMTP utiliza:",
+      "opciones": {
+        "a": "Contraseñas de un solo uso para autenticar a los servidores SMTP.",
+        "b": "Registros MX sin firmar para indicar qué servidores admiten TLS.",
+        "c": "Listas Robinson.",
+        "d": "DNSSEC para publicar un hash del certificado TLS ligado al dominio."
+      },
+      "respuesta": "d",
+      "explicacion": "Refuerza la seguridad de TLS entre servidores."
+    },
+    {
+      "pregunta": "S/MIME se basa en:",
+      "opciones": {
+        "a": "Contraseñas compartidas entre emisor y receptor para cifrar de forma simétrica.",
+        "b": "El estándar PKCS #7 (hoy CMS) para cifrar con clave pública y firmar datos MIME.",
+        "c": "Una red de confianza entre usuarios sin autoridades de certificación, como PGP.",
+        "d": "El registro SPF."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo creó RSA Data Security; hoy lo mantiene el IETF."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes es un cliente de correo y no un servidor?",
+      "opciones": {
+        "a": "Mozilla Thunderbird.",
+        "b": "Exim.",
+        "c": "Microsoft Exchange.",
+        "d": "Sendmail."
+      },
+      "respuesta": "a",
+      "explicacion": "Thunderbird y Outlook son clientes."
+    },
+    {
+      "pregunta": "Según el temario, una de las ventajas de los contenedores es que la imagen es inmutable, lo que facilita:",
+      "opciones": {
+        "a": "La mezcla de núcleos Windows y Linux dentro del mismo contenedor.",
+        "b": "El aumento del tamaño de la imagen con cada nueva versión.",
+        "c": "Los rollbacks en los procesos de integración y despliegue continuos.",
+        "d": "La eliminación de la red."
+      },
+      "respuesta": "c",
+      "explicacion": "La imagen se crea al compilar, no al desplegar."
+    },
+    {
+      "pregunta": "Una máquina virtual, frente a un contenedor:",
+      "opciones": {
+        "a": "No necesita hipervisor.",
+        "b": "Es siempre más ligera y arranca más rápido, porque no incluye una copia del sistema operativo.",
+        "c": "Empaqueta cada aplicación con una copia del SO y permite mezclar Windows y Linux en un anfitrión.",
+        "d": "Comparte el kernel del anfitrión y por eso solo puede ejecutar el mismo sistema operativo que él."
+      },
+      "respuesta": "c",
+      "explicacion": "Los contenedores comparten el kernel."
+    },
+    {
+      "pregunta": "Kubernetes deriva del sistema interno de Google llamado:",
+      "opciones": {
+        "a": "Nomad.",
+        "b": "Mesos.",
+        "c": "Swarm.",
+        "d": "Borg."
+      },
+      "respuesta": "d",
+      "explicacion": "Se escribió en Go (2014) y lo mantiene la CNCF."
+    },
+    {
+      "pregunta": "AWS Fargate, ECS, GKE y ACS son ejemplos de:",
+      "opciones": {
+        "a": "Hipervisores de tipo 1.",
+        "b": "Servidores de correo.",
+        "c": "CaaS (Container as a Service).",
+        "d": "Orquestadores ligeros on-premises."
+      },
+      "respuesta": "c",
+      "explicacion": "El CaaS se sitúa entre IaaS y PaaS."
+    },
+    {
+      "pregunta": "OpenShift es:",
+      "opciones": {
+        "a": "Una plataforma PaaS empresarial de Red Hat basada en Kubernetes.",
+        "b": "Un servidor de correo.",
+        "c": "Un motor de contenedores de Docker para entornos Windows.",
+        "d": "Un orquestador ligero de HashiCorp para cargas mixtas (Nomad)."
+      },
+      "respuesta": "a",
+      "explicacion": "OKD es su versión comunitaria."
+    },
+    {
+      "pregunta": "Docker Swarm es:",
+      "opciones": {
+        "a": "Un fichero de construcción de imágenes multietapa.",
+        "b": "Un orquestador ligero que agrupa motores Docker en un clúster.",
+        "c": "Un registro privado de imágenes para equipos de desarrollo con Docker.",
+        "d": "Un componente de Kubernetes."
+      },
+      "respuesta": "b",
+      "explicacion": "Nomad, de HashiCorp, es otro orquestador ligero."
+    },
+    {
+      "pregunta": "El demonio de Docker que gestiona los contenedores y atiende la API es:",
+      "opciones": {
+        "a": "kubelet.",
+        "b": "containerd-shim.",
+        "c": "etcd.",
+        "d": "dockerd."
+      },
+      "respuesta": "d",
+      "explicacion": "El cliente es docker (CLI)."
+    },
+    {
+      "pregunta": "En Kubernetes, el componente que elige el nodo para los pods sin asignar es:",
+      "opciones": {
+        "a": "kube-controller-manager.",
+        "b": "kube-apiserver.",
+        "c": "kube-proxy.",
+        "d": "kube-scheduler."
+      },
+      "respuesta": "d",
+      "explicacion": "Tiene en cuenta recursos, restricciones, afinidad y localización de datos."
+    },
+    {
+      "pregunta": "Según el temario, en los microservicios cada servicio:",
+      "opciones": {
+        "a": "Debe usar el mismo lenguaje, framework y versión que el resto.",
+        "b": "Se despliega junto con todos los demás.",
+        "c": "Comparte una única base de datos con los demás.",
+        "d": "Gestiona su propia base de datos (datos descentralizados)."
+      },
+      "respuesta": "d",
+      "explicacion": "Ejemplo: Redis para sesiones, MySQL para pagos, MongoDB para el catálogo."
+    }
+  ]
+}

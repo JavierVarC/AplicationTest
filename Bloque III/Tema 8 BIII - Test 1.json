@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 8 BIII - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Las pautas WCAG las publica:",
+      "opciones": {
+        "a": "El W3C, a través de su iniciativa WAI (Web Accessibility Initiative).",
+        "b": "La ISO, a través del comité técnico JTC 1 y de la norma ISO/IEC 40500.",
+        "c": "AENOR.",
+        "d": "El IETF, a través de sus grupos de trabajo y de los RFC de accesibilidad."
+      },
+      "respuesta": "a",
+      "explicacion": "La ISO/IEC 40500:2012 recoge las WCAG 2.0 como estándar internacional."
+    },
+    {
+      "pregunta": "Las WCAG 1.0 (1999) organizaban sus puntos de verificación según:",
+      "opciones": {
+        "a": "Prioridades 1, 2 y 3.",
+        "b": "Categorías básica, media y alta.",
+        "c": "Niveles A, AA y AAA.",
+        "d": "Principios POUR."
+      },
+      "respuesta": "a",
+      "explicacion": "Desde las WCAG 2.0 (2008) se usan niveles de conformidad A, AA y AAA."
+    },
+    {
+      "pregunta": "La equivalencia entre las prioridades de las WCAG 1.0 y los niveles de las WCAG 2.0 es:",
+      "opciones": {
+        "a": "Prioridad 1 = AAA, prioridad 2 = AA y prioridad 3 = A.",
+        "b": "No existe equivalencia.",
+        "c": "Prioridad 1 = A, prioridad 2 = AA y prioridad 3 = AAA.",
+        "d": "Prioridad 1 = AA, prioridad 2 = A y prioridad 3 = AAA."
+      },
+      "respuesta": "c",
+      "explicacion": "El nivel A es el de mayor importancia."
+    },
+    {
+      "pregunta": "Para conseguir el nivel de conformidad AA de las WCAG hay que cumplir:",
+      "opciones": {
+        "a": "Los criterios de nivel A y los de nivel AA.",
+        "b": "Solo los criterios de nivel AA, sin los de nivel A.",
+        "c": "Solo los criterios de nivel A.",
+        "d": "Los criterios de nivel A, AA y AAA a la vez."
+      },
+      "respuesta": "a",
+      "explicacion": "La conformidad es acumulativa."
+    },
+    {
+      "pregunta": "Los cuatro principios de las WCAG 2.x son:",
+      "opciones": {
+        "a": "Eficaz, eficiente, satisfactorio y accesible.",
+        "b": "Perceptible, operable, comprensible y robusto.",
+        "c": "Visible, legible, navegable y compatible.",
+        "d": "Aprendizaje, eficiencia, memorización y errores."
+      },
+      "respuesta": "b",
+      "explicacion": "En inglés, POUR; el «P O C R» del temario."
+    },
+    {
+      "pregunta": "En la estructura de las WCAG 2.x, las pautas:",
+      "opciones": {
+        "a": "Sustituyen a los principios y se agrupan en criterios de conformidad.",
+        "b": "Son testeables y tienen asignado un nivel de conformidad A, AA o AAA, igual que los criterios.",
+        "c": "Solo existen en las WCAG 1.0.",
+        "d": "Son objetivos generales no testeables; los criterios de conformidad sí lo son."
+      },
+      "respuesta": "d",
+      "explicacion": "Principios → pautas → criterios de conformidad."
+    },
+    {
+      "pregunta": "La pauta de las WCAG que exige que todas las funciones estén disponibles desde el teclado es la:",
+      "opciones": {
+        "a": "4.1 Compatible.",
+        "b": "3.1 Legible.",
+        "c": "2.1 Accesible por teclado.",
+        "d": "1.1 Alternativas textuales."
+      },
+      "respuesta": "c",
+      "explicacion": "Pertenece al principio operable."
+    },
+    {
+      "pregunta": "La pauta 2.5 «Modalidades de entrada» se añadió en:",
+      "opciones": {
+        "a": "Las WCAG 2.2 (octubre de 2023).",
+        "b": "Las WCAG 2.0 (diciembre de 2008).",
+        "c": "Las WCAG 1.0 (mayo de 1999).",
+        "d": "Las WCAG 2.1 (junio de 2018)."
+      },
+      "respuesta": "d",
+      "explicacion": "El texto enumera 12 pautas y omite precisamente la 2.5; son 13."
+    },
+    {
+      "pregunta": "El criterio de las WCAG 2.1 que exige que el contenido no se limite a una sola orientación (vertical u horizontal) es el:",
+      "opciones": {
+        "a": "2.5.1 Gestos del puntero (A).",
+        "b": "1.4.10 Reajuste del texto (AA).",
+        "c": "1.4.11 Contraste no textual (AA).",
+        "d": "1.3.4 Orientación (AA)."
+      },
+      "respuesta": "d",
+      "explicacion": "Es una de las novedades para móviles."
+    },
+    {
+      "pregunta": "Las WCAG 2.2 se publicaron como recomendación del W3C el:",
+      "opciones": {
+        "a": "5 de octubre de 2023.",
+        "b": "11 de diciembre de 2008.",
+        "c": "5 de junio de 2018.",
+        "d": "5 de mayo de 1999."
+      },
+      "respuesta": "a",
+      "explicacion": "Añaden 9 criterios y eliminan el 4.1.1 Procesamiento."
+    },
+    {
+      "pregunta": "El criterio 2.5.8 Tamaño del objetivo (mínimo), de nivel AA en las WCAG 2.2, exige objetivos táctiles de al menos:",
+      "opciones": {
+        "a": "44 × 44 píxeles CSS.",
+        "b": "24 × 24 píxeles CSS.",
+        "c": "48 × 48 milímetros.",
+        "d": "10 × 10 píxeles CSS."
+      },
+      "respuesta": "b",
+      "explicacion": "El 2.5.5, de nivel AAA, pide 44 × 44."
+    },
+    {
+      "pregunta": "Las pautas de la WAI destinadas a los navegadores y agentes de usuario son las:",
+      "opciones": {
+        "a": "WAI-ARIA.",
+        "b": "ATAG.",
+        "c": "WCAG.",
+        "d": "UAAG."
+      },
+      "respuesta": "d",
+      "explicacion": "ATAG: herramientas de autor; WCAG: contenido; WAI-ARIA: atributos role y aria-*."
+    },
+    {
+      "pregunta": "La norma española UNE 139803:2012:",
+      "opciones": {
+        "a": "Regula la usabilidad.",
+        "b": "Hace referencia explícita a las WCAG 2.0 y sustituye a la de 2004.",
+        "c": "Se basa en las WCAG 1.0 y sustituye a la UNE 139803:2004.",
+        "d": "Es la norma de calidad del software basada en la ISO/IEC 25010."
+      },
+      "respuesta": "b",
+      "explicacion": "La de 2004 se basaba en las WCAG 1.0."
+    },
+    {
+      "pregunta": "La normativa vigente sobre accesibilidad de los sitios web y aplicaciones móviles del sector público en España es:",
+      "opciones": {
+        "a": "El Real Decreto 1494/2007 en exclusiva, sobre accesibilidad TIC.",
+        "b": "La Ley 51/2003 en exclusiva.",
+        "c": "La Ley 11/2023, sobre accesibilidad de productos del sector privado.",
+        "d": "El RD 1112/2018, que transpone la Directiva (UE) 2016/2102."
+      },
+      "respuesta": "d",
+      "explicacion": "Exige cumplir la UNE-EN 301 549 (≈ WCAG 2.1 AA). La Ley 11/2023 traspone la Directiva 2019/882 para el sector privado."
+    },
+    {
+      "pregunta": "Las herramientas automáticas de validación de accesibilidad:",
+      "opciones": {
+        "a": "Garantizan por sí solas la conformidad con las WCAG, por lo que no hace falta revisión manual.",
+        "b": "Interpretan el contenido de las imágenes.",
+        "c": "No detectan todos los problemas y pueden dar falsos positivos, por lo que hace falta revisión manual.",
+        "d": "Sustituyen las pruebas con usuarios con discapacidad y detectan todos los problemas del sitio."
+      },
+      "respuesta": "c",
+      "explicacion": "Detectan si existe un texto alternativo, pero no si es adecuado."
+    },
+    {
+      "pregunta": "La herramienta gratuita de Google integrada en Chrome DevTools que audita accesibilidad, rendimiento y SEO es:",
+      "opciones": {
+        "a": "axe DevTools.",
+        "b": "WAVE.",
+        "c": "Lighthouse.",
+        "d": "Pa11y."
+      },
+      "respuesta": "c",
+      "explicacion": "WAVE es de WebAIM; Pa11y funciona por línea de comandos; axe es de Deque."
+    },
+    {
+      "pregunta": "Según la ISO 9241-11, la usabilidad es:",
+      "opciones": {
+        "a": "El número de funciones que ofrece un producto a los usuarios para alcanzar sus objetivos en un contexto de uso específico.",
+        "b": "La capacidad de un software de ser accesible para las personas con discapacidad en cualquier contexto de uso y con cualquier tecnología.",
+        "c": "La eficacia, eficiencia y satisfacción con que un producto permite a usuarios específicos lograr objetivos concretos en un contexto de uso.",
+        "d": "La velocidad de carga de una página."
+      },
+      "respuesta": "c",
+      "explicacion": "La usabilidad es una medida empírica y relativa."
+    },
+    {
+      "pregunta": "En usabilidad, la eficiencia se refiere a:",
+      "opciones": {
+        "a": "Conseguir o no el objetivo planteado, con independencia del esfuerzo.",
+        "b": "El cumplimiento de las WCAG.",
+        "c": "La sensación de agrado y comodidad del usuario al usar el producto.",
+        "d": "Los recursos empleados para lograr el objetivo (tiempo, clics…)."
+      },
+      "respuesta": "d",
+      "explicacion": "Eficacia: lograr el objetivo; satisfacción: agrado."
+    },
+    {
+      "pregunta": "Los cinco criterios de usabilidad de Jakob Nielsen son:",
+      "opciones": {
+        "a": "Visibilidad, control del usuario, consistencia, prevención de errores y ayuda.",
+        "b": "Funcionalidad, fiabilidad, usabilidad, eficiencia y mantenibilidad.",
+        "c": "Facilidad de aprendizaje, eficiencia, memorización, errores y satisfacción.",
+        "d": "Perceptible, operable, comprensible, robusto y compatible con la tecnología."
+      },
+      "respuesta": "c",
+      "explicacion": "Nielsen también propuso 10 heurísticos de diseño."
+    },
+    {
+      "pregunta": "El heurístico de Nielsen que recomienda soportar deshacer y rehacer y ofrecer «salidas de emergencia» claras es:",
+      "opciones": {
+        "a": "Visibilidad del estado del sistema.",
+        "b": "Control y libertad del usuario.",
+        "c": "Prevención de errores.",
+        "d": "Flexibilidad y eficiencia de uso."
+      },
+      "respuesta": "b",
+      "explicacion": "La visibilidad del estado se consigue con feedback, como una barra de progreso."
+    },
+    {
+      "pregunta": "Según Nielsen, para identificar los principales problemas de usabilidad suele bastar un test con:",
+      "opciones": {
+        "a": "500 usuarios.",
+        "b": "5 usuarios.",
+        "c": "50 usuarios.",
+        "d": "1 usuario."
+      },
+      "respuesta": "b",
+      "explicacion": "Es mejor hacer muchos tests pequeños que un gran estudio."
+    },
+    {
+      "pregunta": "La norma ISO 9241-210:2010, sobre diseño centrado en el usuario para sistemas interactivos, sustituye a la:",
+      "opciones": {
+        "a": "ISO 9241-11.",
+        "b": "ISO 13407:1999.",
+        "c": "ISO/IEC 9126.",
+        "d": "ISO/IEC 40500."
+      },
+      "respuesta": "b",
+      "explicacion": "Clarifica el papel de la iteración en el diseño."
+    },
+    {
+      "pregunta": "La evaluación de la usabilidad formativa:",
+      "opciones": {
+        "a": "Es una valoración absoluta o comparativa al final del proyecto.",
+        "b": "Aporta información para mejorar el diseño durante el desarrollo.",
+        "c": "Solo la realiza una auditoría externa e independiente del equipo.",
+        "d": "Es obligatoria por ley."
+      },
+      "respuesta": "b",
+      "explicacion": "La sumativa valora al final si se han alcanzado los objetivos."
+    },
+    {
+      "pregunta": "WS-Security, frente a SSL/TLS:",
+      "opciones": {
+        "a": "Protege el nivel del mensaje SOAP (extremo a extremo), mientras que SSL/TLS protege el transporte (punto a punto).",
+        "b": "Es un estándar del W3C.",
+        "c": "Cifra solo la capa de transporte (punto a punto), mientras que SSL/TLS protege el mensaje SOAP de extremo a extremo.",
+        "d": "No permite firmar ni cifrar partes del mensaje, sino solo autenticar al llamador mediante tokens en la cabecera HTTP."
+      },
+      "respuesta": "a",
+      "explicacion": "WS-Security es de OASIS."
+    },
+    {
+      "pregunta": "En WS-Security, la integridad del mensaje se garantiza con:",
+      "opciones": {
+        "a": "XML Signature (firma digital XML).",
+        "b": "XML Encryption (cifrado XML).",
+        "c": "Tokens de usuario y contraseña.",
+        "d": "WS-Addressing y WS-Policy."
+      },
+      "respuesta": "a",
+      "explicacion": "La confidencialidad, con XML Encryption."
+    },
+    {
+      "pregunta": "La especificación XML para definir políticas de control de acceso es:",
+      "opciones": {
+        "a": "SAML.",
+        "b": "XAdES.",
+        "c": "XACML.",
+        "d": "XKMS."
+      },
+      "respuesta": "c",
+      "explicacion": "XAdES es firma avanzada; XKMS, gestión de claves; SAML, aserciones."
+    },
+    {
+      "pregunta": "Según la taxonomía del temario, la subcategoría que impide la difusión de la información en cualquier estado (almacenada, en tránsito o en uso) es:",
+      "opciones": {
+        "a": "ILM (gestión del ciclo de vida).",
+        "b": "SSO (inicio de sesión único).",
+        "c": "NAC (control de acceso a red).",
+        "d": "DLP (Data Loss Prevention)."
+      },
+      "respuesta": "d",
+      "explicacion": "ILM gestiona el ciclo de vida de la información."
+    },
+    {
+      "pregunta": "El SSO (Single Sign-On) permite:",
+      "opciones": {
+        "a": "Acceder a distintos sistemas y aplicaciones con una identificación común.",
+        "b": "Borrar de forma remota un dispositivo móvil perdido o robado.",
+        "c": "Controlar el acceso de usuarios y dispositivos a la red corporativa.",
+        "d": "Cifrar un disco duro."
+      },
+      "respuesta": "a",
+      "explicacion": "El control de acceso a la red es NAC."
+    },
+    {
+      "pregunta": "La vulnerabilidad web en la que el atacante fuerza al navegador de la víctima a enviar peticiones ya autenticadas a una aplicación vulnerable es:",
+      "opciones": {
+        "a": "CSRF (Cross-Site Request Forgery).",
+        "b": "Remote File Inclusion (RFI).",
+        "c": "XSS (Cross-Site Scripting) reflejado.",
+        "d": "Inyección SQL en formularios."
+      },
+      "respuesta": "a",
+      "explicacion": "En XSS se inyecta un script que se ejecuta en el navegador de la víctima."
+    },
+    {
+      "pregunta": "Las aplicaciones web son muy atacadas, entre otros motivos, porque:",
+      "opciones": {
+        "a": "No reciben datos del usuario.",
+        "b": "Usan los puertos TCP 80 y 443, que los cortafuegos deben dejar pasar.",
+        "c": "Usan puertos que ningún cortafuegos tradicional permite inspeccionar.",
+        "d": "Siempre han pasado controles de seguridad, lo que genera falsa confianza."
+      },
+      "respuesta": "b",
+      "explicacion": "Para protegerlas se usan WAF (cortafuegos de aplicación, en la capa 7)."
+    }
+  ]
+}

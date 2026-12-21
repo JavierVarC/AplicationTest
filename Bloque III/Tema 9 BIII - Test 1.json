@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 9 BIII - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, un repositorio es:",
+      "opciones": {
+        "a": "Un lenguaje de cuarta generación orientado al almacenamiento de información digital.",
+        "b": "Un sitio centralizado donde se guarda y mantiene información digital lista para distribuirse.",
+        "c": "Una metodología ágil.",
+        "d": "Un programa de control de versiones exclusivamente, que guarda el historial de cada fichero."
+      },
+      "respuesta": "b",
+      "explicacion": "En desarrollo de software, «repositorio» es el servidor de versiones."
+    },
+    {
+      "pregunta": "El tipo de repositorio que reúne documentos de un mismo tema, normalmente artículos científicos (como arXiv), es el de:",
+      "opciones": {
+        "a": "Institucionales.",
+        "b": "Objetos de aprendizaje.",
+        "c": "Eprints o temáticos.",
+        "d": "Materiales académicos."
+      },
+      "respuesta": "c",
+      "explicacion": "Los institucionales se organizan por institución, no por tema."
+    },
+    {
+      "pregunta": "Los lenguajes de cuarta generación (4GL) se caracterizan por ser:",
+      "opciones": {
+        "a": "Lenguajes ensambladores.",
+        "b": "Lenguajes de bajo nivel.",
+        "c": "Lenguajes para sistemas expertos e inteligencia artificial.",
+        "d": "No procedurales: indican qué hacer, no cómo hacerlo."
+      },
+      "respuesta": "d",
+      "explicacion": "Los 5GL están orientados a la IA y los sistemas expertos, por ejemplo Prolog."
+    },
+    {
+      "pregunta": "SAS, SPSS y Stata son, según el temario, ejemplos de 4GL de tipo:",
+      "opciones": {
+        "a": "Generadores de gráficos, cuadros de mando e informes de gestión.",
+        "b": "Generadores de formularios y de pantallas.",
+        "c": "Lenguajes de consulta.",
+        "d": "Administradores de datos para análisis estadísticos."
+      },
+      "respuesta": "d",
+      "explicacion": "Manipulan y documentan datos para informes estadísticos."
+    },
+    {
+      "pregunta": "La diferencia entre version control y release management es que:",
+      "opciones": {
+        "a": "Son sinónimos.",
+        "b": "El version control solo existe en ITIL como práctica de gestión, y el release management, en las herramientas de desarrollo.",
+        "c": "El release management controla los cambios de cada línea de código durante el desarrollo y el version control los despliega.",
+        "d": "El primero controla los cambios del código durante el desarrollo; el segundo prueba, empaqueta y despliega."
+      },
+      "respuesta": "d",
+      "explicacion": "ITIL lo denomina release and deployment management."
+    },
+    {
+      "pregunta": "En ITIL v3, el proceso de gestión de entregas y despliegues pertenece al libro:",
+      "opciones": {
+        "a": "Continual Service Improvement.",
+        "b": "Service Design.",
+        "c": "Service Transition.",
+        "d": "Service Strategy."
+      },
+      "respuesta": "c",
+      "explicacion": "Tiene 4 fases: planificación, construcción y pruebas, despliegue, y revisión y cierre."
+    },
+    {
+      "pregunta": "La opción de despliegue que lleva la modificación completa a todas las unidades usuarias a la vez se denomina:",
+      "opciones": {
+        "a": "Incremental.",
+        "b": "Big bang.",
+        "c": "Faseado.",
+        "d": "Pull."
+      },
+      "respuesta": "b",
+      "explicacion": "El faseado es gradual; en pull, el usuario descarga la versión."
+    },
+    {
+      "pregunta": "En control de versiones, un fork se diferencia de un branch en que:",
+      "opciones": {
+        "a": "El fork es la rama principal (trunk) del proyecto y el branch es una copia de otro proyecto distinto.",
+        "b": "Son exactamente lo mismo.",
+        "c": "El fork no volverá a fusionarse y evoluciona como otro producto; la rama sí se fusiona (merge).",
+        "d": "El branch nunca se fusiona con la rama principal y el fork sí lo hace al terminar el desarrollo."
+      },
+      "respuesta": "c",
+      "explicacion": "Ejemplo: Linux Mint es un fork de Ubuntu."
+    },
+    {
+      "pregunta": "En los sistemas de control de versiones distribuidos, la operación fetch:",
+      "opciones": {
+        "a": "Descarga el código de un servidor sin integrarlo en la copia local.",
+        "b": "Descarga e integra el código remoto en la copia local de trabajo.",
+        "c": "Envía el código de la copia local a otros servidores remotos.",
+        "d": "Borra el repositorio remoto."
+      },
+      "respuesta": "a",
+      "explicacion": "Push sube; pull descarga e integra (fetch + merge)."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes es un sistema de control de versiones local?",
+      "opciones": {
+        "a": "Subversion.",
+        "b": "Git.",
+        "c": "Mercurial.",
+        "d": "RCS."
+      },
+      "respuesta": "d",
+      "explicacion": "Locales: RCS, SCCS; centralizados: CVS, SVN; distribuidos: Git, Mercurial, Bazaar."
+    },
+    {
+      "pregunta": "Git fue diseñado en 2005 por:",
+      "opciones": {
+        "a": "Linus Torvalds, para desarrollar el núcleo de Linux.",
+        "b": "Microsoft, para el desarrollo de Windows y Office.",
+        "c": "Richard Stallman, para el proyecto GNU y la FSF.",
+        "d": "Martin Fowler."
+      },
+      "respuesta": "a",
+      "explicacion": "Hasta abril de 2005 el kernel usaba BitKeeper."
+    },
+    {
+      "pregunta": "El sistema de control de versiones distribuido creado por Richard Hipp para SQLite, que incluye wiki y seguimiento de fallos, es:",
+      "opciones": {
+        "a": "Fossil.",
+        "b": "Darcs.",
+        "c": "Bazaar.",
+        "d": "Monotone."
+      },
+      "respuesta": "a",
+      "explicacion": "Darcs está escrito en Haskell; Bazaar lo patrocina Canonical."
+    },
+    {
+      "pregunta": "En Git, el equivalente del checkout de Subversion es:",
+      "opciones": {
+        "a": "push.",
+        "b": "clone.",
+        "c": "fetch.",
+        "d": "pull."
+      },
+      "respuesta": "b",
+      "explicacion": "El update de SVN equivale a pull en Git."
+    },
+    {
+      "pregunta": "La integración continua, propuesta inicialmente por Martin Fowler, consiste en:",
+      "opciones": {
+        "a": "Sustituir las pruebas por revisiones manuales.",
+        "b": "Integrar el código solo al final del proyecto, compilarlo y probarlo de una vez para ahorrar recursos.",
+        "c": "Integrar, compilar y probar el proyecto automáticamente lo más a menudo posible para detectar fallos pronto.",
+        "d": "Desplegar en producción una vez al año, tras integrar y probar manualmente todo el código del proyecto."
+      },
+      "respuesta": "c",
+      "explicacion": "Herramientas: Jenkins, GitLab CI, GitHub Actions…"
+    },
+    {
+      "pregunta": "Jenkins es:",
+      "opciones": {
+        "a": "Un servidor de integración continua libre, escrito en Java y derivado de Hudson.",
+        "b": "Una forja de Canonical.",
+        "c": "Un sistema de control de versiones distribuido escrito en Java por Oracle.",
+        "d": "Una herramienta de infraestructura como código derivada de Puppet y Chef."
+      },
+      "respuesta": "a",
+      "explicacion": "Tiene más de 1.800 plugins."
+    },
+    {
+      "pregunta": "La herramienta de gestión de la configuración sin agentes, que usa SSH y playbooks en YAML, es:",
+      "opciones": {
+        "a": "Chef.",
+        "b": "Puppet.",
+        "c": "Ansible.",
+        "d": "SaltStack."
+      },
+      "respuesta": "c",
+      "explicacion": "Puppet usa maestro-agente; Chef, cookbooks; SaltStack, maestro-minion."
+    },
+    {
+      "pregunta": "La diferencia entre entrega continua y despliegue continuo es que:",
+      "opciones": {
+        "a": "La entrega continua despliega automáticamente en producción sin pruebas, mientras que el despliegue continuo exige la aprobación manual de cada versión.",
+        "b": "Son sinónimos.",
+        "c": "El despliegue continuo no requiere pruebas automatizadas, mientras que la entrega continua exige probar cada cambio manualmente antes de desplegarlo.",
+        "d": "En la entrega continua el software está siempre listo para desplegar; en el despliegue continuo, cada cambio que pasa las pruebas va solo a producción."
+      },
+      "respuesta": "d",
+      "explicacion": "La integración continua integra y prueba cada cambio."
+    },
+    {
+      "pregunta": "La forja GNU Savannah pertenece a:",
+      "opciones": {
+        "a": "Google (Code).",
+        "b": "La Free Software Foundation.",
+        "c": "Canonical, la empresa de Ubuntu.",
+        "d": "Microsoft (GitHub)."
+      },
+      "respuesta": "b",
+      "explicacion": "Launchpad es de Canonical y CodePlex, de Microsoft."
+    },
+    {
+      "pregunta": "Launchpad, la forja de Canonical para el desarrollo de Ubuntu, utiliza como control de versiones:",
+      "opciones": {
+        "a": "Bazaar.",
+        "b": "Subversion.",
+        "c": "Mercurial.",
+        "d": "Git."
+      },
+      "respuesta": "a",
+      "explicacion": "Se apoya en el servidor Zope."
+    },
+    {
+      "pregunta": "El directorio general de aplicaciones de la Administración para reutilizar soluciones es:",
+      "opciones": {
+        "a": "La forja de Canonical para proyectos públicos.",
+        "b": "El CTT (Centro de Transferencia de Tecnología), en el PAe.",
+        "c": "GitHub, donde la AGE publica su código abierto.",
+        "d": "El SIA, el inventario de procedimientos y servicios de la AGE."
+      },
+      "respuesta": "b",
+      "explicacion": "Se publica en el Portal de Administración Electrónica."
+    },
+    {
+      "pregunta": "Las metodologías estructuradas aparecieron en el ámbito académico a principios de los años:",
+      "opciones": {
+        "a": "50, y en la empresa a principios de los 60.",
+        "b": "60, y en la empresa a mediados de los 70.",
+        "c": "2000, junto con las metodologías ágiles.",
+        "d": "80, y en la empresa a mediados de los 90."
+      },
+      "respuesta": "b",
+      "explicacion": "Los 50: desarrollo convencional; los 80: orientación a objetos; 2001: Manifiesto Ágil."
+    },
+    {
+      "pregunta": "RUP (Rational Unified Process) es una evolución de:",
+      "opciones": {
+        "a": "Scrum, XP y Kanban.",
+        "b": "Warnier-Orr, JSP y Yourdon.",
+        "c": "SSADM, MERISE y Métrica versión 2.",
+        "d": "OMT, OOAD (Booch) y OOSE (Jacobson)."
+      },
+      "respuesta": "d",
+      "explicacion": "Es una metodología orientada a objetos de enfoque evolutivo."
+    },
+    {
+      "pregunta": "El Manifiesto Ágil se publicó en:",
+      "opciones": {
+        "a": "2001, con 4 valores y 12 principios.",
+        "b": "2009, con 3 valores.",
+        "c": "1995, con 5 valores y 10 principios.",
+        "d": "1986, con 12 valores."
+      },
+      "respuesta": "a",
+      "explicacion": "Lo firmaron 17 personas."
+    },
+    {
+      "pregunta": "Uno de los valores del Manifiesto Ágil es valorar más:",
+      "opciones": {
+        "a": "Seguir un plan que responder al cambio.",
+        "b": "La colaboración con el cliente que la negociación contractual.",
+        "c": "Los procesos y las herramientas que los individuos y sus interacciones.",
+        "d": "La documentación extensiva que el software que funciona."
+      },
+      "respuesta": "b",
+      "explicacion": "Los demás: individuos sobre procesos, software que funciona sobre documentación y respuesta al cambio sobre seguir un plan."
+    },
+    {
+      "pregunta": "En Scrum, el rol que prioriza las historias de usuario en el Product Backlog y representa la voz del cliente es el:",
+      "opciones": {
+        "a": "Equipo de desarrollo.",
+        "b": "Stakeholder.",
+        "c": "Scrum Master.",
+        "d": "Product Owner."
+      },
+      "respuesta": "d",
+      "explicacion": "El Scrum Master facilita y elimina impedimentos; no es el jefe."
+    },
+    {
+      "pregunta": "El Daily Scrum tiene una duración máxima de:",
+      "opciones": {
+        "a": "1 hora.",
+        "b": "4 horas.",
+        "c": "15 minutos.",
+        "d": "30 minutos."
+      },
+      "respuesta": "c",
+      "explicacion": "Se hace de pie, cada día a la misma hora y en el mismo lugar."
+    },
+    {
+      "pregunta": "En Scrum, las tareas del Sprint Backlog no deben superar:",
+      "opciones": {
+        "a": "16 horas; si no, se dividen.",
+        "b": "1 semana de trabajo completa.",
+        "c": "40 horas; si no, se dividen.",
+        "d": "4 horas; si no, se agrupan."
+      },
+      "respuesta": "a",
+      "explicacion": "El burndown chart muestra los requisitos pendientes."
+    },
+    {
+      "pregunta": "La metodología XP (Extreme Programming) la creó:",
+      "opciones": {
+        "a": "Kent Beck.",
+        "b": "Jeff Sutherland.",
+        "c": "Dean Leffingwell.",
+        "d": "Ken Schwaber."
+      },
+      "respuesta": "a",
+      "explicacion": "Schwaber y Sutherland crearon Scrum; Leffingwell, SAFe."
+    },
+    {
+      "pregunta": "En TDD (desarrollo guiado por pruebas):",
+      "opciones": {
+        "a": "Solo se prueban las interfaces gráficas.",
+        "b": "Se escribe primero la prueba, se ve que falla, se implementa lo mínimo para que pase y se refactoriza.",
+        "c": "Se escribe primero el código, se prueba manualmente y después se escriben las pruebas automatizadas.",
+        "d": "No se automatizan las pruebas, sino que las escribe y ejecuta el cliente al final de cada iteración."
+      },
+      "respuesta": "b",
+      "explicacion": "Ciclo rojo → verde → refactorizar."
+    },
+    {
+      "pregunta": "La métrica principal de Kanban es:",
+      "opciones": {
+        "a": "La velocidad del sprint.",
+        "b": "La duración del Daily.",
+        "c": "El tiempo de ciclo.",
+        "d": "El número de historias por sprint."
+      },
+      "respuesta": "c",
+      "explicacion": "Kanban limita el trabajo en curso (WIP) por columna."
+    }
+  ]
+}

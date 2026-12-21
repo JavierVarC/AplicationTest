@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 6 BI - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "España Digital 2026 actualizó la estrategia lanzada en:",
+      "opciones": {
+        "a": "Febrero de 2026, denominada «Acelerar la soberanía digital».",
+        "b": "Julio de 2020, denominada España Digital 2025.",
+        "c": "Febrero de 2013, denominada Agenda Digital para España.",
+        "d": "Septiembre de 2015, junto con la Agenda 2030."
+      },
+      "respuesta": "b",
+      "explicacion": "España Digital 2025 se lanzó en julio de 2020; España Digital 2026 se presentó el 8-7-2022. La hoja de ruta de soberanía digital es de 2026."
+    },
+    {
+      "pregunta": "Según España Digital 2026, el objetivo del eje de conectividad digital es que en 2025:",
+      "opciones": {
+        "a": "El 100 % del espectro radioeléctrico esté preparado para el 5G.",
+        "b": "El 50 % de la población tenga cobertura de fibra óptica.",
+        "c": "El 100 % de la población tenga cobertura de 100 Mbps.",
+        "d": "El 80 % de la población tenga cobertura de 1 Gbps."
+      },
+      "respuesta": "c",
+      "explicacion": "Eje 1 (conectividad): 100 % con 100 Mbps; eje 2 (5G): 100 % del espectro preparado para el 5G en 2025."
+    },
+    {
+      "pregunta": "Según España Digital 2026, el eje de competencias digitales fija como meta que:",
+      "opciones": {
+        "a": "El 80 % de las personas tengan competencias digitales básicas.",
+        "b": "El 50 % de los servicios públicos estén disponibles en app móvil.",
+        "c": "El 100 % de los empleados públicos tengan formación en ciberseguridad.",
+        "d": "El 25 % de las empresas usen inteligencia artificial."
+      },
+      "respuesta": "a",
+      "explicacion": "Eje 9: 80 % con competencias básicas y paridad de género entre especialistas. El 25 % de empresas con IA es el eje 4 y el 50 % de servicios en app, el eje 5."
+    },
+    {
+      "pregunta": "El Plan de Digitalización de las AAPP 2021-2025 se enmarca principalmente en:",
+      "opciones": {
+        "a": "La Estrategia Nacional de Ciberseguridad.",
+        "b": "El componente 1 del Plan de Recuperación, Transformación y Resiliencia, de movilidad sostenible.",
+        "c": "El Reglamento eIDAS y la Estrategia Nacional de Ciberseguridad de 2019.",
+        "d": "El componente 11 del Plan de Recuperación, de modernización de las Administraciones Públicas."
+      },
+      "respuesta": "d",
+      "explicacion": "Se incardina en España Digital 2026 y pone el foco en los ámbitos tractores: empleo, justicia y sanidad."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes medidas pertenece al eje 2, Proyectos de alto impacto, del Plan de Digitalización de las AAPP 2021-2025?",
+      "opciones": {
+        "a": "El nuevo modelo de identidad digital para la ciudadanía.",
+        "b": "La transformación digital de la Justicia (Plan Justicia 2030).",
+        "c": "El puesto de trabajo inteligente de los empleados públicos.",
+        "d": "El servicio de infraestructura cloud."
+      },
+      "respuesta": "b",
+      "explicacion": "Eje 2: sanidad, Justicia 2030, empleo, inclusión-SS-migraciones, consular y otros ámbitos. Las demás opciones son del eje 1."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes actividades SÍ es un servicio de la sociedad de la información según la LSSI?",
+      "opciones": {
+        "a": "El uso del correo electrónico para fines ajenos a la actividad económica de quienes lo utilizan.",
+        "b": "El envío de un fax.",
+        "c": "La gestión de compras en grupo por medios electrónicos.",
+        "d": "La emisión de teletexto."
+      },
+      "respuesta": "c",
+      "explicacion": "Son servicios de la SI la contratación electrónica, las subastas, las compras en grupo, las comunicaciones comerciales, el suministro de información y la intermediación."
+    },
+    {
+      "pregunta": "Según la LSSI, NO tienen la consideración de comunicación comercial:",
+      "opciones": {
+        "a": "La publicidad de servicios profesionales en una página web, aunque incluya el nombre de dominio.",
+        "b": "Los datos que permiten acceder directamente a la actividad de una persona, como el dominio o el correo electrónico.",
+        "c": "Los correos promocionales de una empresa.",
+        "d": "Los banners publicitarios de una tienda online que redirigen directamente a su catálogo de productos y ofertas comerciales."
+      },
+      "respuesta": "b",
+      "explicacion": "Tampoco lo son las comunicaciones relativas a bienes o servicios elaboradas por un tercero sin contraprestación económica."
+    },
+    {
+      "pregunta": "La LSSI se aplica a los prestadores de servicios:",
+      "opciones": {
+        "a": "Que se dirijan a usuarios españoles, con independencia de dónde estén establecidos o de dónde se encuentren sus servidores.",
+        "b": "Establecidos en España o que operen mediante un establecimiento permanente en España, sin que baste usar medios tecnológicos situados aquí.",
+        "c": "Inscritos en el Registro Mercantil de cualquier Estado de la UE.",
+        "d": "Que utilicen servidores o medios tecnológicos situados en territorio español, aunque estén establecidos en otro Estado miembro de la Unión Europea."
+      },
+      "respuesta": "b",
+      "explicacion": "Se presume el establecimiento en España si hay inscripción en el Registro Mercantil u otro registro público español."
+    },
+    {
+      "pregunta": "¿Quién queda excluido del ámbito de la LSSI según el temario?",
+      "opciones": {
+        "a": "Los prestadores de juegos de azar online con apuestas en dinero y premios en metálico.",
+        "b": "Los notarios y registradores en el ejercicio de sus funciones públicas.",
+        "c": "Las tiendas online establecidas en España.",
+        "d": "Los proveedores de alojamiento de datos y de copia temporal."
+      },
+      "respuesta": "b",
+      "explicacion": "También quedan excluidos los abogados y procuradores en la representación y defensa en juicio. La LSSI sí se aplica a los juegos de azar."
+    },
+    {
+      "pregunta": "En la LSSI, las infracciones leves prescriben a los seis meses y las sanciones impuestas por faltas leves:",
+      "opciones": {
+        "a": "Al año.",
+        "b": "A los seis meses.",
+        "c": "A los dos años.",
+        "d": "A los tres meses."
+      },
+      "respuesta": "a",
+      "explicacion": "LSSI: infracciones 3 años / 2 años / 6 meses; sanciones 3 años / 2 años / 1 año."
+    },
+    {
+      "pregunta": "Según el artículo 5 de la Ley 6/2020, ¿cuál de las siguientes NO es causa de revocación de los certificados electrónicos?",
+      "opciones": {
+        "a": "La violación o puesta en peligro del secreto de los datos de creación de firma.",
+        "b": "La terminación de la representación.",
+        "c": "El cambio de domicilio del firmante.",
+        "d": "El fallecimiento del firmante."
+      },
+      "respuesta": "c",
+      "explicacion": "Causas: solicitud, compromiso de claves, resolución judicial o administrativa, fallecimiento o extinción, fin de la representación, cese del prestador, datos falsos, criptografía insegura y otras de la declaración de prácticas."
+    },
+    {
+      "pregunta": "Según el artículo 7 de la Ley 6/2020, la comprobación de la identidad para expedir un certificado cualificado:",
+      "opciones": {
+        "a": "No es necesaria para los certificados cualificados de sello.",
+        "b": "Puede hacerse siempre mediante el envío de una fotocopia del DNI o de otro documento oficial de identidad equivalente.",
+        "c": "Exige la personación del solicitante, salvo firma legitimada notarialmente o identificación a distancia con seguridad equivalente.",
+        "d": "Exige en todo caso la personación del solicitante ante la Policía o ante un notario, sin que quepa la identificación a distancia."
+      },
+      "respuesta": "c",
+      "explicacion": "No es necesaria si existe relación previa con identificación presencial hace menos de 5 años."
+    },
+    {
+      "pregunta": "Según el artículo 9 de la Ley 6/2020, los prestadores de servicios de confianza:",
+      "opciones": {
+        "a": "No pueden almacenar ni copiar los datos de creación de firma, sello o autenticación web del titular, salvo que los gestionen en su nombre bajo su control exclusivo.",
+        "b": "Pueden almacenar y copiar las claves privadas del titular siempre que este lo consienta por escrito y se custodien con sistemas fiables.",
+        "c": "Deben entregar a la Policía una copia de las claves privadas.",
+        "d": "Deben conservar una copia de las claves privadas de sus clientes durante quince años, custodiada con sistemas fiables y bajo control exclusivo del prestador."
+      },
+      "respuesta": "a",
+      "explicacion": "Almacenar o copiar las claves del titular es infracción grave (art. 18.3)."
+    },
+    {
+      "pregunta": "Los prestadores no cualificados de servicios de confianza, según el artículo 12 de la Ley 6/2020:",
+      "opciones": {
+        "a": "No requieren verificación previa, pero deben comunicar el inicio de su actividad en tres meses.",
+        "b": "Requieren verificación previa del Ministerio, que debe resolver en el plazo de seis meses.",
+        "c": "Deben inscribirse en la lista de confianza europea antes de iniciar su actividad en España.",
+        "d": "Están excluidos de la supervisión del Ministerio."
+      },
+      "respuesta": "a",
+      "explicacion": "El Ministerio los publica en una lista diferente de la de los cualificados."
+    },
+    {
+      "pregunta": "Los prestadores cualificados deben remitir al Ministerio un informe anual sobre su actividad:",
+      "opciones": {
+        "a": "Antes del 31 de marzo.",
+        "b": "Antes del 1 de enero.",
+        "c": "Antes del 30 de junio.",
+        "d": "Antes del 1 de febrero."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 17 Ley 6/2020. No hacerlo es infracción leve."
+    },
+    {
+      "pregunta": "Según la Ley 6/2020, es infracción muy grave:",
+      "opciones": {
+        "a": "No comunicar el cese de actividad.",
+        "b": "Presentarse como prestador cualificado sin serlo, aunque no se haya causado ningún perjuicio a los usuarios.",
+        "c": "No remitir al Ministerio el informe anual de actividad ni la auditoría de conformidad en el plazo establecido.",
+        "d": "Cometer una infracción grave en los dos años siguientes a otra grave de igual naturaleza sancionada en firme."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 18.2. También expedir certificados cualificados sin comprobar la identidad cuando afecte a la mayoría de los expedidos el año anterior. Presentarse como cualificado sin serlo es grave; no remitir el informe o no comunicar el cese, leve."
+    },
+    {
+      "pregunta": "Los certificados de firma centralizados de Cl@ve:",
+      "opciones": {
+        "a": "Se almacenan en el chip del DNI electrónico.",
+        "b": "Se almacenan en una tarjeta criptográfica que la Administración entrega al ciudadano tras su registro presencial en una oficina.",
+        "c": "Son certificados cualificados, custodiados por la Administración, que permiten firmar desde cualquier dispositivo con Internet.",
+        "d": "Son certificados no cualificados que solo sirven para identificarse, no para firmar, desde cualquier dispositivo."
+      },
+      "respuesta": "c",
+      "explicacion": "Garantizan integridad y no repudio sin necesidad de equipamiento adicional."
+    },
+    {
+      "pregunta": "Una factura electrónica en formato Facturae se firma normalmente con el formato:",
+      "opciones": {
+        "a": "PAdES.",
+        "b": "XAdES.",
+        "c": "CAdES.",
+        "d": "ODF."
+      },
+      "respuesta": "b",
+      "explicacion": "XAdES (XML Advanced Electronic Signature) se usa en documentos XML como Facturae."
+    },
+    {
+      "pregunta": "El formato CAdES:",
+      "opciones": {
+        "a": "Es el formato propio de los documentos de Microsoft Office.",
+        "b": "Solo se aplica a documentos XML estructurados, como la factura electrónica, y genera un fichero independiente con extensión .xsig.",
+        "c": "Solo puede aplicarse a documentos PDF, la firma es visible en el propio documento y no requiere software específico para verificarla.",
+        "d": "Se aplica a cualquier tipo de fichero y suele generar un fichero independiente o encapsulado .p7m que requiere software específico."
+      },
+      "respuesta": "d",
+      "explicacion": "CAdES = CMS Advanced Electronic Signature (Cryptographic Message Syntax)."
+    },
+    {
+      "pregunta": "Según el Reglamento eIDAS, la autenticación reforzada exige:",
+      "opciones": {
+        "a": "Dos contraseñas distintas.",
+        "b": "Un certificado cualificado de firma y un sello cualificado de tiempo emitidos por prestadores distintos.",
+        "c": "Al menos dos factores de categorías distintas e independientes: conocimiento, posesión e inherencia.",
+        "d": "La personación del usuario ante un prestador cualificado y la verificación de su documento de identidad."
+      },
+      "respuesta": "c",
+      "explicacion": "Algo que se sabe, algo que se tiene y algo que se es."
+    },
+    {
+      "pregunta": "Según el artículo 3 del Reglamento eIDAS, el firmante es:",
+      "opciones": {
+        "a": "Una persona física que crea una firma electrónica.",
+        "b": "El prestador que expide el certificado de firma.",
+        "c": "Una persona física o jurídica que crea una firma electrónica.",
+        "d": "Una persona jurídica que crea un sello electrónico."
+      },
+      "respuesta": "a",
+      "explicacion": "El creador de un sello es la persona jurídica que crea un sello electrónico."
+    },
+    {
+      "pregunta": "Según el Reglamento eIDAS, el servicio que permite transmitir datos entre terceros por medios electrónicos, aportando pruebas del envío y de la recepción y protegiéndolos frente a pérdida, robo o alteración, es:",
+      "opciones": {
+        "a": "La entrega electrónica certificada.",
+        "b": "El archivo electrónico.",
+        "c": "La validación de firmas electrónicas.",
+        "d": "El sello de tiempo electrónico."
+      },
+      "respuesta": "a",
+      "explicacion": "El archivo electrónico asegura la durabilidad, legibilidad e integridad de los datos; el sello de tiempo vincula datos con un instante."
+    },
+    {
+      "pregunta": "Según el artículo 2 del Reglamento eIDAS, este NO se aplica a:",
+      "opciones": {
+        "a": "Las carteras europeas de identidad digital.",
+        "b": "Los prestadores de servicios de confianza establecidos en la Unión Europea.",
+        "c": "Los sistemas de identificación electrónica notificados por los Estados miembros.",
+        "d": "Los servicios de confianza utilizados exclusivamente dentro de sistemas cerrados."
+      },
+      "respuesta": "d",
+      "explicacion": "Tampoco afecta al Derecho sobre la validez de los contratos y se entiende sin perjuicio del RGPD."
+    },
+    {
+      "pregunta": "Los organismos de evaluación de la conformidad de los prestadores cualificados son acreditados en España por:",
+      "opciones": {
+        "a": "ENAC, conforme a la norma EN 319 403.",
+        "b": "El Centro Criptológico Nacional, conforme al ENS.",
+        "c": "La FNMT, conforme a la norma ISO 27001.",
+        "d": "AENOR, conforme a la norma ISO 9001."
+      },
+      "respuesta": "a",
+      "explicacion": "Si el prestador no remite el informe de evaluación de la conformidad, se le retira la cualificación."
+    },
+    {
+      "pregunta": "El DNI electrónico es expedido por:",
+      "opciones": {
+        "a": "El Registro Civil.",
+        "b": "La Dirección General de la Policía, del Ministerio del Interior.",
+        "c": "El Ministerio para la Transformación Digital y de la Función Pública.",
+        "d": "La FNMT-Real Casa de la Moneda."
+      },
+      "respuesta": "b",
+      "explicacion": "La Policía es además la Autoridad de Certificación del DNIe."
+    },
+    {
+      "pregunta": "Según el RD 255/2025, el DNI expedido a una persona de 72 años:",
+      "opciones": {
+        "a": "Es permanente, sin fecha de caducidad, a partir de los setenta años.",
+        "b": "Tiene una validez de cinco años.",
+        "c": "Tiene una validez de diez años, como el de los mayores de treinta.",
+        "d": "Tiene una validez superior a diez años, con fecha de caducidad."
+      },
+      "respuesta": "d",
+      "explicacion": "Desde los 70 años: más de 10 años, con fecha consignada (art. 7 RD 255/2025)."
+    },
+    {
+      "pregunta": "En el reverso del DNI figuran, entre otros datos:",
+      "opciones": {
+        "a": "La fecha de nacimiento, el sexo y la nacionalidad.",
+        "b": "El número de soporte, la fotografía digitalizada, la firma manuscrita y dos líneas MRZ.",
+        "c": "El número del DNI con su carácter de verificación, los apellidos y nombre y la fecha de caducidad.",
+        "d": "El domicilio, el lugar de nacimiento, los progenitores y tres líneas MRZ de 30 caracteres OCR-B."
+      },
+      "respuesta": "d",
+      "explicacion": "En el anverso figuran el número del DNI, apellidos y nombre, fecha de nacimiento, sexo, nacionalidad, emisión, validez, número de soporte, fotografía y firma."
+    },
+    {
+      "pregunta": "La tarjeta del DNIe 3.0 se fabrica en:",
+      "opciones": {
+        "a": "Papel de seguridad laminado.",
+        "b": "PVC, conforme al estándar ISO-14443, sin antena y con personalización por impresión térmica.",
+        "c": "Policarbonato, conforme a ISO-7816-1, con antena NFC y personalización por grabado láser.",
+        "d": "Policarbonato, con banda magnética, chip solo con contactos y personalización por grabado láser."
+      },
+      "respuesta": "c",
+      "explicacion": "El grabado láser hace imposible manipular los datos, la foto y la firma."
+    },
+    {
+      "pregunta": "La aplicación MiDNI, que permite llevar el DNI en el móvil:",
+      "opciones": {
+        "a": "Sustituye al DNI físico, que deja de expedirse a partir de 2026, y guarda los datos de identidad cifrados en la memoria del móvil.",
+        "b": "Está disponible desde el 2 de abril de 2025 y genera un QR temporal firmado por la Policía, sin guardar los datos en el móvil.",
+        "c": "Solo puede utilizarse ante las Administraciones Públicas.",
+        "d": "Almacena en el móvil una copia cifrada del chip del DNI y genera un código QR permanente firmado por la Policía."
+      },
+      "respuesta": "b",
+      "explicacion": "Convive con el DNI físico; desde el 2-4-2026 las entidades públicas y privadas deben aceptarlo."
+    },
+    {
+      "pregunta": "El middleware para Android que gestiona la conexión NFC con el DNIe se denomina:",
+      "opciones": {
+        "a": "DNIeDroid.",
+        "b": "MiDNI.",
+        "c": "AutoFirma.",
+        "d": "Cl@ve PIN."
+      },
+      "respuesta": "a",
+      "explicacion": "La interfaz sin contactos (NFC) del DNIe 3.0 permite usarlo sin lector ni drivers."
+    }
+  ]
+}

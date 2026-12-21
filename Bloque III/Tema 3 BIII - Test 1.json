@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 3 BIII - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "El lenguaje SQL tiene su origen en el lenguaje SEQUEL, desarrollado por IBM en:",
+      "opciones": {
+        "a": "1982, por Oracle, como primer producto comercial.",
+        "b": "1974, por Donald Chamberlin y Raymond Boyce.",
+        "c": "1970, por Edgar F. Codd en el laboratorio de IBM.",
+        "d": "1986, por ANSI."
+      },
+      "respuesta": "b",
+      "explicacion": "SQL fue estándar ANSI en 1986 e ISO en 1987."
+    },
+    {
+      "pregunta": "El estándar internacional del lenguaje SQL es:",
+      "opciones": {
+        "a": "ISO/IEC 9075.",
+        "b": "ISO/IEC 29500.",
+        "c": "ISO 8601.",
+        "d": "ISO/IEC 27001."
+      },
+      "respuesta": "a",
+      "explicacion": "27001: seguridad; 29500: OOXML; 8601: fechas."
+    },
+    {
+      "pregunta": "La versión del estándar SQL que introdujo el comando MERGE es:",
+      "opciones": {
+        "a": "SQL:2016.",
+        "b": "SQL-92.",
+        "c": "SQL:2008.",
+        "d": "SQL:1999."
+      },
+      "respuesta": "c",
+      "explicacion": "SQL-92: outer join; SQL:1999: objetos; SQL:2016: JSON."
+    },
+    {
+      "pregunta": "Las sentencias GRANT y REVOKE pertenecen al subconjunto:",
+      "opciones": {
+        "a": "DML.",
+        "b": "TPL.",
+        "c": "DDL.",
+        "d": "DCL."
+      },
+      "respuesta": "d",
+      "explicacion": "DCL controla la seguridad y los permisos de acceso."
+    },
+    {
+      "pregunta": "El subconjunto CCL de ANSI SQL sirve para:",
+      "opciones": {
+        "a": "Recorrer filas una a una de un resultado con cursores (DECLARE CURSOR, FETCH INTO…).",
+        "b": "Conceder y revocar permisos sobre los objetos con GRANT y REVOKE.",
+        "c": "Crear, modificar y borrar tablas, vistas e índices con CREATE y ALTER.",
+        "d": "Confirmar o deshacer las transacciones con COMMIT, ROLLBACK, SAVEPOINT y SET TRANSACTION."
+      },
+      "respuesta": "a",
+      "explicacion": "CCL = Cursor-Control Language."
+    },
+    {
+      "pregunta": "El SQL embebido es un tipo de SQL estático en el que:",
+      "opciones": {
+        "a": "El usuario escribe las sentencias directamente.",
+        "b": "Las sentencias se compilan por separado del lenguaje anfitrión y después se enlazan con los módulos.",
+        "c": "Las sentencias se construyen como cadenas durante la ejecución del programa y se envían al gestor.",
+        "d": "Las sentencias se insertan en el código de otro lenguaje y un precompilador las procesa y envía al gestor."
+      },
+      "respuesta": "d",
+      "explicacion": "Lo segundo es SQL dinámico; lo tercero, interactivo; lo cuarto, modular."
+    },
+    {
+      "pregunta": "Según el temario, el SQL dinámico:",
+      "opciones": {
+        "a": "Es más seguro y rápido que el estático, porque se compila de antemano.",
+        "b": "No puede modificarse en ejecución.",
+        "c": "Solo se usa de forma interactiva desde la consola del gestor de la base.",
+        "d": "Es más flexible, pero más arriesgado, por ejemplo ante la inyección SQL."
+      },
+      "respuesta": "d",
+      "explicacion": "En la práctica se usan consultas parametrizadas."
+    },
+    {
+      "pregunta": "En SQL Server, el tipo NVARCHAR se caracteriza por ser:",
+      "opciones": {
+        "a": "De longitud variable y no Unicode, con un máximo de 8.000.",
+        "b": "De longitud fija y no Unicode, con un máximo de 8.000.",
+        "c": "De longitud variable y Unicode, con un máximo de 4.000 caracteres.",
+        "d": "Un tipo numérico de coma flotante de precisión doble y 8 bytes."
+      },
+      "respuesta": "c",
+      "explicacion": "La N indica Unicode (2 bytes por carácter); VAR indica longitud variable."
+    },
+    {
+      "pregunta": "El orden de escritura de las cláusulas de una consulta SELECT es:",
+      "opciones": {
+        "a": "FROM → SELECT → GROUP BY → WHERE → ORDER BY → HAVING.",
+        "b": "SELECT → FROM → WHERE → GROUP BY → HAVING → ORDER BY.",
+        "c": "SELECT → WHERE → FROM → HAVING → GROUP BY → ORDER BY.",
+        "d": "SELECT → FROM → GROUP BY → WHERE → ORDER BY → HAVING."
+      },
+      "respuesta": "b",
+      "explicacion": "WHERE filtra filas y HAVING filtra grupos."
+    },
+    {
+      "pregunta": "La diferencia entre WHERE y HAVING es que:",
+      "opciones": {
+        "a": "HAVING filtra las filas antes de agrupar y WHERE filtra los grupos.",
+        "b": "WHERE filtra filas antes de agrupar; HAVING filtra los grupos.",
+        "c": "HAVING solo puede usarse en consultas que no tengan GROUP BY.",
+        "d": "Son sinónimos."
+      },
+      "respuesta": "b",
+      "explicacion": "No se puede escribir WHERE COUNT(*) > 2 porque WHERE actúa antes de que existan los grupos."
+    },
+    {
+      "pregunta": "Dada la tabla Arboles (Clave, Tipo, Altura, Precio, Vendido) con las filas: 1 pino 2 10 No · 2 abeto 3 12 Sí · 3 pino 2 15 No · 4 cerezo 3 14 No · 5 pino 4 13 Sí · 6 abeto 3 18 No · 7 pino 2 15 No · 8 pino 5 14 No · 9 abeto 6 16 No · 10 cerezo 4 17 Sí. ¿Cuántas filas devuelve SELECT DISTINCT Tipo FROM Arboles?",
+      "opciones": {
+        "a": "3.",
+        "b": "5.",
+        "c": "10.",
+        "d": "2."
+      },
+      "respuesta": "a",
+      "explicacion": "DISTINCT omite duplicados: pino, abeto y cerezo."
+    },
+    {
+      "pregunta": "Dada la tabla Arboles (Clave, Tipo, Altura, Precio, Vendido) con las filas: 1 pino 2 10 No · 2 abeto 3 12 Sí · 3 pino 2 15 No · 4 cerezo 3 14 No · 5 pino 4 13 Sí · 6 abeto 3 18 No · 7 pino 2 15 No · 8 pino 5 14 No · 9 abeto 6 16 No · 10 cerezo 4 17 Sí. ¿Qué devuelve SELECT COUNT(*) FROM Arboles WHERE Vendido = 'Sí'?",
+      "opciones": {
+        "a": "7.",
+        "b": "10.",
+        "c": "3.",
+        "d": "1."
+      },
+      "respuesta": "c",
+      "explicacion": "Están vendidos los árboles 2, 5 y 10."
+    },
+    {
+      "pregunta": "Dada la tabla Arboles (Clave, Tipo, Altura, Precio, Vendido) con las filas: 1 pino 2 10 No · 2 abeto 3 12 Sí · 3 pino 2 15 No · 4 cerezo 3 14 No · 5 pino 4 13 Sí · 6 abeto 3 18 No · 7 pino 2 15 No · 8 pino 5 14 No · 9 abeto 6 16 No · 10 cerezo 4 17 Sí. ¿Qué devuelve SELECT MAX(Precio) FROM Arboles WHERE Tipo = 'pino'?",
+      "opciones": {
+        "a": "14.",
+        "b": "15.",
+        "c": "10.",
+        "d": "18."
+      },
+      "respuesta": "b",
+      "explicacion": "Precios de los pinos: 10, 15, 13, 15 y 14."
+    },
+    {
+      "pregunta": "Dada la tabla Arboles (Clave, Tipo, Altura, Precio, Vendido) con las filas: 1 pino 2 10 No · 2 abeto 3 12 Sí · 3 pino 2 15 No · 4 cerezo 3 14 No · 5 pino 4 13 Sí · 6 abeto 3 18 No · 7 pino 2 15 No · 8 pino 5 14 No · 9 abeto 6 16 No · 10 cerezo 4 17 Sí. ¿Cuántas filas devuelve SELECT * FROM Arboles WHERE Tipo LIKE '%o'?",
+      "opciones": {
+        "a": "3.",
+        "b": "0.",
+        "c": "10.",
+        "d": "5."
+      },
+      "respuesta": "c",
+      "explicacion": "Pino, abeto y cerezo terminan en «o», así que se devuelven todas las filas."
+    },
+    {
+      "pregunta": "En el operador LIKE, el comodín «_» (barra baja) representa:",
+      "opciones": {
+        "a": "Un solo carácter cualquiera.",
+        "b": "Un dígito.",
+        "c": "Cualquier cadena de caracteres.",
+        "d": "Un carácter que no esté en el rango."
+      },
+      "respuesta": "a",
+      "explicacion": "% representa cualquier cadena (cero o más caracteres)."
+    },
+    {
+      "pregunta": "La función COUNT(campo), a diferencia de COUNT(*):",
+      "opciones": {
+        "a": "Devuelve la suma del campo.",
+        "b": "No cuenta los registros en los que el campo es nulo.",
+        "c": "Solo funciona con campos numéricos y devuelve un entero largo.",
+        "d": "Cuenta también los registros con el campo nulo, como COUNT(*)."
+      },
+      "respuesta": "b",
+      "explicacion": "COUNT(*) cuenta todos los registros y es más rápido."
+    },
+    {
+      "pregunta": "La condición «Precio > ALL (subconsulta)» selecciona las filas cuyo precio es:",
+      "opciones": {
+        "a": "Menor que todos los valores.",
+        "b": "Mayor que alguno de los valores de la subconsulta, es decir, mayor que el mínimo.",
+        "c": "Igual a alguno de los valores devueltos por la subconsulta, como con IN.",
+        "d": "Mayor que todos los valores de la subconsulta, es decir, mayor que el máximo."
+      },
+      "respuesta": "d",
+      "explicacion": "> ANY equivale a mayor que el mínimo; ANY y SOME son sinónimos."
+    },
+    {
+      "pregunta": "El operador IN aplicado a una subconsulta equivale a:",
+      "opciones": {
+        "a": "NOT EXISTS.",
+        "b": "= ANY.",
+        "c": "<> ALL.",
+        "d": "> ALL."
+      },
+      "respuesta": "b",
+      "explicacion": "NOT IN equivale a <> ALL."
+    },
+    {
+      "pregunta": "La diferencia entre UNION y UNION ALL es que:",
+      "opciones": {
+        "a": "No hay diferencia.",
+        "b": "UNION elimina las filas duplicadas y UNION ALL no.",
+        "c": "UNION solo combina dos tablas con la misma clave.",
+        "d": "UNION ALL elimina duplicados y UNION no."
+      },
+      "respuesta": "b",
+      "explicacion": "UNION se comporta como la unión del álgebra relacional."
+    },
+    {
+      "pregunta": "Un LEFT OUTER JOIN devuelve:",
+      "opciones": {
+        "a": "Todas las filas de la tabla izquierda, con NULL donde no hay correspondencia en la derecha.",
+        "b": "Todas las filas de la tabla derecha, con NULL donde no hay correspondencia en la izquierda.",
+        "c": "Solo las filas que tienen correspondencia en ambas tablas, igual que un INNER JOIN.",
+        "d": "El producto cartesiano de ambas tablas."
+      },
+      "respuesta": "a",
+      "explicacion": "INNER: solo coincidencias; RIGHT: todas las de la derecha; CROSS: producto cartesiano."
+    },
+    {
+      "pregunta": "Según el temario, respecto al anidamiento de JOIN:",
+      "opciones": {
+        "a": "Un OUTER JOIN puede anidarse dentro de un INNER JOIN, pero un INNER JOIN no puede anidarse dentro de un OUTER JOIN.",
+        "b": "No se pueden anidar JOIN de ningún tipo, por lo que hay que encadenarlos en la cláusula FROM con subconsultas.",
+        "c": "Solo pueden anidarse CROSS JOIN.",
+        "d": "Un INNER JOIN puede anidarse dentro de cualquier LEFT o RIGHT OUTER JOIN, pero no al contrario en ningún caso."
+      },
+      "respuesta": "a",
+      "explicacion": "Es una regla del texto que conviene memorizar."
+    },
+    {
+      "pregunta": "La función CEIL(4,2) devuelve:",
+      "opciones": {
+        "a": "5.",
+        "b": "4.",
+        "c": "4,2.",
+        "d": "4,5."
+      },
+      "respuesta": "a",
+      "explicacion": "CEIL redondea hacia arriba (techo); FLOOR, hacia abajo (suelo)."
+    },
+    {
+      "pregunta": "La sentencia DELETE:",
+      "opciones": {
+        "a": "Borra registros completos; no puede vaciar un campo concreto.",
+        "b": "Elimina el valor de un campo concreto dejando el registro.",
+        "c": "Es una sentencia DDL.",
+        "d": "Borra la estructura de la tabla junto con todos sus registros."
+      },
+      "respuesta": "a",
+      "explicacion": "Para vaciar un campo se usa UPDATE … SET campo = NULL."
+    },
+    {
+      "pregunta": "La diferencia entre INSERT INTO … SELECT y SELECT … INTO es que:",
+      "opciones": {
+        "a": "INSERT INTO … SELECT borra la tabla de origen tras copiar sus filas a la de destino, con sus índices.",
+        "b": "SELECT … INTO inserta en una tabla ya existente, mientras que INSERT INTO … SELECT crea una tabla nueva.",
+        "c": "Ambas crean una tabla nueva.",
+        "d": "INSERT INTO … SELECT inserta en una tabla existente; SELECT … INTO crea una tabla nueva sin claves ni índices."
+      },
+      "respuesta": "d",
+      "explicacion": "La nueva tabla copia tipos y tamaños, pero no otras propiedades."
+    },
+    {
+      "pregunta": "La sentencia TRUNCATE:",
+      "opciones": {
+        "a": "Modifica el tipo de una columna.",
+        "b": "Borra solo las filas que cumplen una condición indicada en WHERE.",
+        "c": "Vacía el contenido de una tabla sin modificar su estructura.",
+        "d": "Elimina la tabla y su estructura del catálogo de la base de datos."
+      },
+      "respuesta": "c",
+      "explicacion": "DROP elimina el objeto; DELETE puede filtrar con WHERE."
+    },
+    {
+      "pregunta": "Una vista es:",
+      "opciones": {
+        "a": "Un índice sobre una tabla.",
+        "b": "Un procedimiento almacenado que devuelve un conjunto de filas y admite parámetros de entrada.",
+        "c": "Una SELECT con nombre guardada en el catálogo, que se consulta como una tabla pero sin datos propios.",
+        "d": "Una copia física de una tabla que se refresca periódicamente y se consulta como una tabla más."
+      },
+      "respuesta": "c",
+      "explicacion": "Se crea con CREATE VIEW nombre AS sentencia_select."
+    },
+    {
+      "pregunta": "En SQL Server, las variables globales se identifican con el prefijo:",
+      "opciones": {
+        "a": "#.",
+        "b": "@ (una arroba).",
+        "c": "@@.",
+        "d": "$."
+      },
+      "respuesta": "c",
+      "explicacion": "Las locales usan @. Ejemplos de globales: @@ERROR, @@FETCH_STATUS."
+    },
+    {
+      "pregunta": "En un cursor, la instrucción OPEN:",
+      "opciones": {
+        "a": "Borra el identificador del cursor.",
+        "b": "Recupera la primera fila del conjunto del cursor y la guarda en las variables indicadas en la cláusula INTO.",
+        "c": "Libera los recursos del cursor y borra su definición del servidor.",
+        "d": "Evalúa la consulta y crea el conjunto del cursor, con el puntero antes de la primera fila, sin recuperar ninguna."
+      },
+      "respuesta": "d",
+      "explicacion": "FETCH recupera filas; CLOSE libera recursos; DEALLOCATE borra el identificador."
+    },
+    {
+      "pregunta": "El valor de retorno de un procedimiento almacenado:",
+      "opciones": {
+        "a": "No existe.",
+        "b": "Es siempre una cadena de texto con el mensaje de error o de éxito.",
+        "c": "Puede ser de cualquier tipo de datos, incluidas tablas y cadenas.",
+        "d": "Es siempre un entero y, por convenio, 0 indica que todo fue bien."
+      },
+      "respuesta": "d",
+      "explicacion": "Los parámetros de salida se declaran con OUTPUT."
+    },
+    {
+      "pregunta": "En un trigger asociado a un UPDATE, la tabla Deleted contiene:",
+      "opciones": {
+        "a": "Las filas insertadas.",
+        "b": "Los valores antiguos de las filas modificadas.",
+        "c": "Nada, porque solo se usa en los triggers de DELETE.",
+        "d": "Los valores nuevos de las filas modificadas."
+      },
+      "respuesta": "b",
+      "explicacion": "Un UPDATE es físicamente un DELETE seguido de un INSERT: Inserted contiene los nuevos."
+    }
+  ]
+}

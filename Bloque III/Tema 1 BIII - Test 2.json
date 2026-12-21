@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 1 BIII - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "Según la arquitectura ANSI/SPARC, el SGBD se encarga de:",
+      "opciones": {
+        "a": "La transformación o correspondencia entre unos esquemas y otros.",
+        "b": "Normalizar las tablas.",
+        "c": "Diseñar el modelo E/R.",
+        "d": "Definir los esquemas externos de cada usuario de forma automática sin intervención."
+      },
+      "respuesta": "a",
+      "explicacion": "Del esquema conceptual se derivan los esquemas externos."
+    },
+    {
+      "pregunta": "El nivel conceptual de la arquitectura ANSI/SPARC se caracteriza por:",
+      "opciones": {
+        "a": "Ser la definición abstracta de la base de datos para la empresa, sin considerar la implementación física.",
+        "b": "Describir cómo se almacenan físicamente los datos en el disco, con sus índices, bloques y estructuras.",
+        "c": "Depender del hardware concreto.",
+        "d": "Representar las vistas personalizadas de cada usuario o aplicación sobre la base de datos."
+      },
+      "respuesta": "a",
+      "explicacion": "Es la visión más estable."
+    },
+    {
+      "pregunta": "El nivel externo de la arquitectura ANSI/SPARC aumenta la seguridad porque:",
+      "opciones": {
+        "a": "Cifra todos los datos almacenados en el disco y en las comunicaciones con el usuario.",
+        "b": "Aísla al usuario del aspecto físico y de las partes de la base de datos que no le afectan.",
+        "c": "Impide el acceso del administrador a los datos personales de los usuarios finales.",
+        "d": "Elimina el esquema interno."
+      },
+      "respuesta": "b",
+      "explicacion": "Los usuarios trabajan con los datos como si existiesen físicamente tal como los ven."
+    },
+    {
+      "pregunta": "La independencia lógica de los datos consiste en que:",
+      "opciones": {
+        "a": "No exista esquema conceptual.",
+        "b": "Los cambios del esquema conceptual no obligan a modificar los esquemas externos ni las aplicaciones.",
+        "c": "Las aplicaciones pueden acceder directamente al disco sin pasar por el esquema conceptual.",
+        "d": "Los cambios en el almacenamiento físico no afectan al esquema conceptual ni a las aplicaciones."
+      },
+      "respuesta": "b",
+      "explicacion": "La independencia física: cambios en el nivel interno no afectan al conceptual."
+    },
+    {
+      "pregunta": "Diferencia entre diseño lógico y diseño físico de una base de datos:",
+      "opciones": {
+        "a": "Son sinónimos.",
+        "b": "El lógico depende del SGBD concreto que se vaya a utilizar, mientras que el físico define los datos con independencia de él.",
+        "c": "El lógico define qué datos se guardan y cómo se relacionan, sin depender del SGBD; el físico, cómo se implementan en uno concreto.",
+        "d": "El físico es anterior al lógico, porque primero se decide cómo se almacenan los datos y después cómo se relacionan."
+      },
+      "respuesta": "c",
+      "explicacion": "Lógico = «qué»; físico = «cómo» (índices, tipos, particiones…)."
+    },
+    {
+      "pregunta": "Según Métrica v3, una entidad es:",
+      "opciones": {
+        "a": "El conjunto de valores posibles que puede tomar una propiedad de un objeto sobre el que se quiere información.",
+        "b": "Cualquier objeto real o abstracto con existencia propia, identificable con claridad, sobre el que se quiere información.",
+        "c": "Una propiedad de un objeto.",
+        "d": "Una asociación entre varios objetos reales o abstractos, identificable con claridad, sobre la que se quiere información."
+      },
+      "respuesta": "b",
+      "explicacion": "La asociación es la relación; la propiedad, el atributo; el conjunto de valores, el dominio."
+    },
+    {
+      "pregunta": "En el modelo E/R, las relaciones se representan con:",
+      "opciones": {
+        "a": "Un triángulo.",
+        "b": "Un rectángulo etiquetado con un sustantivo.",
+        "c": "Un óvalo unido a las entidades.",
+        "d": "Un rombo etiquetado, normalmente con un verbo."
+      },
+      "respuesta": "d",
+      "explicacion": "Las relaciones débiles, con dos rombos concéntricos."
+    },
+    {
+      "pregunta": "Una superclave es:",
+      "opciones": {
+        "a": "Una clave elegida por el diseñador entre las candidatas para identificar a todas las entidades del conjunto.",
+        "b": "Una superclave mínima, sin ningún atributo innecesario, elegida por el diseñador.",
+        "c": "Cualquier conjunto de atributos que distingue a todas las entidades, aunque incluya atributos de más.",
+        "d": "Un atributo que puede ser nulo."
+      },
+      "respuesta": "c",
+      "explicacion": "Puede haber muchas superclaves; el conjunto de todos los atributos siempre lo es."
+    },
+    {
+      "pregunta": "Un atributo compuesto es aquel que:",
+      "opciones": {
+        "a": "Se calcula a partir de otros atributos, como la edad a partir de la fecha de nacimiento.",
+        "b": "Forma parte de la clave primaria.",
+        "c": "Se puede descomponer en otros más pequeños, como el domicilio en calle, número y ciudad.",
+        "d": "Puede tener varios valores simultáneos para una misma entidad, como los teléfonos."
+      },
+      "respuesta": "c",
+      "explicacion": "El que tiene varios valores es multivalorado; el calculado, derivado."
+    },
+    {
+      "pregunta": "En la cardinalidad (mín, máx) del modelo E/R, un mínimo de 0 indica que:",
+      "opciones": {
+        "a": "La relación es N:M.",
+        "b": "La participación es opcional: puede no haber ninguna instancia asociada.",
+        "c": "Hay exactamente una instancia asociada, ni más ni menos.",
+        "d": "La participación es obligatoria: debe haber al menos una instancia asociada."
+      },
+      "respuesta": "b",
+      "explicacion": "Un mínimo de 1 indica participación obligatoria."
+    },
+    {
+      "pregunta": "Según el temario, la relación «un país pertenece a un continente» es realmente de tipo:",
+      "opciones": {
+        "a": "1:1 (cada país tiene un continente).",
+        "b": "1:N (un continente tiene muchos países).",
+        "c": "Ternaria.",
+        "d": "N:M (países y continentes)."
+      },
+      "respuesta": "b",
+      "explicacion": "El texto la ponía como ejemplo de 1:1, pero en un continente hay muchos países."
+    },
+    {
+      "pregunta": "En el E/R extendido, la especialización:",
+      "opciones": {
+        "a": "Elimina los atributos de la superentidad.",
+        "b": "Va de abajo arriba: de varias entidades se extrae lo común en una superentidad.",
+        "c": "Va de arriba abajo: de una entidad se crean subtipos con lo particular.",
+        "d": "Consiste en agrupar entidades y relaciones para tratarlas como una sola entidad."
+      },
+      "respuesta": "c",
+      "explicacion": "La generalización va de abajo arriba; la agrupación es la agregación."
+    },
+    {
+      "pregunta": "En el E/R extendido, IS A se lee:",
+      "opciones": {
+        "a": "«Es un(a)», como en «una cuenta de ahorro es una cuenta».",
+        "b": "«Depende de».",
+        "c": "«Tiene un(a)», como en «un cliente tiene una cuenta».",
+        "d": "«Parte de», como en «una rueda es parte de un coche»."
+      },
+      "respuesta": "a",
+      "explicacion": "Representa la relación de generalización/especialización."
+    },
+    {
+      "pregunta": "La agregación en el E/R extendido consiste en:",
+      "opciones": {
+        "a": "Tratar un conjunto de entidades y relaciones como un único tipo de entidad.",
+        "b": "Crear una jerarquía de herencia entre una superentidad y sus subtipos.",
+        "c": "Eliminar entidades redundantes.",
+        "d": "Sumar los valores de los atributos numéricos de varias entidades."
+      },
+      "respuesta": "a",
+      "explicacion": "Ejemplo del tema: profesor imparte a grupo en aula, con incidencias de la clase."
+    },
+    {
+      "pregunta": "En la reestructuración del modelo E/R, el análisis de redundancias busca:",
+      "opciones": {
+        "a": "Añadir atributos derivados para acelerar consultas.",
+        "b": "Convertir las relaciones 1:N en relaciones N:M para ganar flexibilidad.",
+        "c": "Crear más entidades débiles.",
+        "d": "Eliminar los atributos cuyo valor se puede derivar de otros."
+      },
+      "respuesta": "d",
+      "explicacion": "La redundancia consume más almacenamiento y dificulta mantener la consistencia."
+    },
+    {
+      "pregunta": "Dado que el modelo relacional no puede representar directamente las generalizaciones, una alternativa en la reestructuración es:",
+      "opciones": {
+        "a": "Crear un índice por subentidad.",
+        "b": "Convertir la generalización en un atributo multivalorado de la entidad padre.",
+        "c": "Eliminar la superentidad sin más y repartir sus atributos entre las hijas.",
+        "d": "Plegar las hijas hacia el padre o sustituir la generalización por relaciones."
+      },
+      "respuesta": "d",
+      "explicacion": "Se eligen según la semántica y los nulos que se generen."
+    },
+    {
+      "pregunta": "En las reglas de paso, una entidad débil con dependencia en identificación:",
+      "opciones": {
+        "a": "Incorpora la clave de la entidad fuerte, que suele formar parte de su clave primaria.",
+        "b": "Se fusiona con la entidad fuerte en una sola tabla con todos los atributos.",
+        "c": "Genera siempre una tabla independiente para la relación con la entidad fuerte.",
+        "d": "No se transforma en tabla."
+      },
+      "respuesta": "a",
+      "explicacion": "Su relación con la fuerte no necesita tabla propia."
+    },
+    {
+      "pregunta": "En las reglas de paso, una agregación se transforma:",
+      "opciones": {
+        "a": "Del mismo modo que las relaciones 1:N.",
+        "b": "En un atributo compuesto de la entidad.",
+        "c": "Como una relación N:M con tabla propia.",
+        "d": "Siempre en dos tablas nuevas relacionadas."
+      },
+      "respuesta": "a",
+      "explicacion": "Lo establece el temario."
+    },
+    {
+      "pregunta": "Codd propuso el modelo relacional en 1970 con el objetivo de:",
+      "opciones": {
+        "a": "Almacenar datos sin estructura.",
+        "b": "Crear una base de datos en red con punteros entre registros más eficiente que la jerárquica.",
+        "c": "Sustituir los lenguajes de programación por un lenguaje de consulta para usuarios no informáticos.",
+        "d": "Separar el punto de vista físico del lógico, para que las aplicaciones no dependan de la implementación."
+      },
+      "respuesta": "d",
+      "explicacion": "Antes hacía falta un conocimiento detallado del almacenamiento para programar."
+    },
+    {
+      "pregunta": "En el modelo relacional, el universo de una relación es:",
+      "opciones": {
+        "a": "La unión de todos los dominios de la relación.",
+        "b": "El conjunto de todas las relaciones de la BD.",
+        "c": "El número de atributos.",
+        "d": "El conjunto de tuplas."
+      },
+      "respuesta": "a",
+      "explicacion": "El dominio es el conjunto de valores válidos de un atributo."
+    },
+    {
+      "pregunta": "En SQL, para comprobar si un teléfono es nulo se debe escribir:",
+      "opciones": {
+        "a": "WHERE NULL(Telefono).",
+        "b": "WHERE Telefono = NULL.",
+        "c": "WHERE Telefono IS NULL.",
+        "d": "WHERE Telefono == NULL."
+      },
+      "respuesta": "c",
+      "explicacion": "Cualquier comparación con NULL mediante = da NULL, incluso NULL = NULL."
+    },
+    {
+      "pregunta": "La restricción de identidad de la entidad establece que:",
+      "opciones": {
+        "a": "Ninguna tupla puede tener nulos en los atributos de su clave primaria.",
+        "b": "Los valores deben ser atómicos.",
+        "c": "Toda referencia de una clave ajena debe apuntar a una tupla existente.",
+        "d": "No puede haber tuplas repetidas en una misma relación de la base de datos."
+      },
+      "respuesta": "a",
+      "explicacion": "La clave es lo que distingue las tuplas, así que sus valores deben ser conocidos."
+    },
+    {
+      "pregunta": "Los atributos principales de una relación son:",
+      "opciones": {
+        "a": "Los que aparecen primero en el esquema.",
+        "b": "Los que forman parte de la clave foránea.",
+        "c": "Los que no admiten valores nulos en ninguna tupla.",
+        "d": "Los que forman parte de alguna clave candidata."
+      },
+      "respuesta": "d",
+      "explicacion": "Los no principales son los demás."
+    },
+    {
+      "pregunta": "Las cuatro reglas de independencia de Codd son las de independencia:",
+      "opciones": {
+        "a": "De información, de acceso, de vistas y de no subversión.",
+        "b": "De acceso, de nulos, de catálogo y de vistas.",
+        "c": "Física, lógica, de integridad y de distribución.",
+        "d": "Física, de red, de seguridad y de usuarios."
+      },
+      "respuesta": "c",
+      "explicacion": "Son las reglas 8, 9, 10 y 11 (F-L-I-D)."
+    },
+    {
+      "pregunta": "La regla 7 de Codd exige que el SGBD tenga:",
+      "opciones": {
+        "a": "Un catálogo en línea basado en el modelo relacional y accesible con el mismo lenguaje.",
+        "b": "Soporte para valores nulos.",
+        "c": "Independencia de distribución, de modo que las consultas no cambien al distribuir los datos.",
+        "d": "Operadores para recuperar, insertar, actualizar y borrar conjuntos de datos, no solo filas."
+      },
+      "respuesta": "d",
+      "explicacion": "Es la regla de inserción, actualización y borrado de alto nivel."
+    },
+    {
+      "pregunta": "Según el temario, la FNBC fue definida por:",
+      "opciones": {
+        "a": "Codd en solitario, en 1970.",
+        "b": "Peter Chen, en 1976, junto con el modelo E/R.",
+        "c": "Ronald Fagin, en 1977, junto con la 4FN.",
+        "d": "Codd y Raymond F. Boyce, en 1974."
+      },
+      "respuesta": "d",
+      "explicacion": "La 1FN, 2FN y 3FN se atribuyen a Codd; 4FN, 5FN y 6FN, a otros autores."
+    },
+    {
+      "pregunta": "Un atributo B depende funcionalmente de A cuando:",
+      "opciones": {
+        "a": "A cada valor de B le corresponde un único valor de A.",
+        "b": "A cada valor de A le corresponde un único valor de B.",
+        "c": "A cada valor de A le corresponde un conjunto de valores de B.",
+        "d": "A y B son claves candidatas."
+      },
+      "respuesta": "b",
+      "explicacion": "A es el determinante. Un conjunto de valores corresponde a la dependencia multivaluada."
+    },
+    {
+      "pregunta": "Una tabla está en 3FN si está en 2FN y además:",
+      "opciones": {
+        "a": "No hay grupos repetitivos.",
+        "b": "Ningún atributo no principal depende transitivamente de la clave.",
+        "c": "Toda dependencia multivaluada está determinada por una clave.",
+        "d": "Todos los atributos determinantes son claves candidatas de la tabla."
+      },
+      "respuesta": "b",
+      "explicacion": "Para eliminar la dependencia transitiva se divide la tabla usando el atributo intermedio como enlace."
+    },
+    {
+      "pregunta": "La operación de selección (σ) del álgebra relacional:",
+      "opciones": {
+        "a": "Combina todas las tuplas de dos relaciones.",
+        "b": "Filtra filas que cumplen una condición.",
+        "c": "Cambia el nombre de una relación.",
+        "d": "Elige columnas."
+      },
+      "respuesta": "b",
+      "explicacion": "La proyección elige columnas; el producto combina; el renombramiento cambia nombres."
+    },
+    {
+      "pregunta": "El cálculo relacional de tuplas es un lenguaje:",
+      "opciones": {
+        "a": "Exclusivo de las bases de datos en red, con expresiones sobre conjuntos CODASYL.",
+        "b": "Procedimental, basado en una secuencia de operaciones sobre relaciones completas.",
+        "c": "Declarativo, equivalente al álgebra relacional, con expresiones { t / condición sobre t }.",
+        "d": "De definición de datos."
+      },
+      "respuesta": "c",
+      "explicacion": "El álgebra relacional es procedimental. SQL se basa en ambos."
+    }
+  ]
+}

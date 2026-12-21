@@ -1,0 +1,335 @@
+{
+  "titulo": "C++ - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "La diferencia entre class y struct en C++ es que:",
+      "opciones": {
+        "a": "En struct los miembros son privados por defecto y en class son públicos por defecto.",
+        "b": "En class los miembros son privados por defecto y en struct son públicos por defecto.",
+        "c": "class admite herencia y struct no puede heredar de otras clases ni de otras estructuras.",
+        "d": "struct no puede tener métodos ni constructores, igual que las estructuras del lenguaje C."
+      },
+      "respuesta": "b",
+      "explicacion": "Aparte del acceso por defecto (también en la herencia), class y struct son equivalentes en C++."
+    },
+    {
+      "pregunta": "Para que delete sobre un puntero a la clase base destruya correctamente un objeto derivado, la clase base debe tener:",
+      "opciones": {
+        "a": "Un destructor virtual.",
+        "b": "Un constructor de copia explícito.",
+        "c": "Un destructor declarado static.",
+        "d": "Un constructor por defecto."
+      },
+      "respuesta": "a",
+      "explicacion": "Sin destructor virtual, borrar un derivado a través de un puntero a la base es comportamiento indefinido."
+    },
+    {
+      "pregunta": "Una clase con al menos una función virtual pura (virtual void f() = 0;):",
+      "opciones": {
+        "a": "Es final y no se puede heredar de ella en ninguna otra clase.",
+        "b": "Se instancia normalmente, pero llamar a f() lanza una excepción.",
+        "c": "Es abstracta y no se pueden crear objetos de ella directamente.",
+        "d": "Solo puede tener miembros estáticos y ningún dato de instancia."
+      },
+      "respuesta": "c",
+      "explicacion": "Las clases derivadas deben implementar la función para poder instanciarse."
+    },
+    {
+      "pregunta": "La diferencia entre sobrecarga (overloading) y redefinición (overriding) es que:",
+      "opciones": {
+        "a": "La redefinición son funciones con el mismo nombre y distintos parámetros; la sobrecarga reemplaza en una derivada un método virtual.",
+        "b": "La sobrecarga solo es posible con operadores y la redefinición solo con constructores de la clase.",
+        "c": "Son sinónimos y el compilador decide cuál aplicar según el nivel de optimización del proyecto.",
+        "d": "La sobrecarga son funciones con el mismo nombre y distintos parámetros; la redefinición reemplaza en una derivada un método virtual."
+      },
+      "respuesta": "d",
+      "explicacion": "La sobrecarga se resuelve en compilación; la redefinición de métodos virtuales permite el enlace dinámico."
+    },
+    {
+      "pregunta": "Una referencia en C++ (int &r = x;):",
+      "opciones": {
+        "a": "Puede ser nula, igual que un puntero, y debe comprobarse antes de usarla.",
+        "b": "Debe inicializarse al declararse y no puede hacerse referir a otro objeto después.",
+        "c": "Ocupa siempre el doble de memoria que un puntero normal del mismo tipo.",
+        "d": "Puede declararse sin inicializar y hacerse referir más tarde a cualquier otra variable."
+      },
+      "respuesta": "b",
+      "explicacion": "Una asignación posterior r = y copia el valor de y en x; no cambia a qué objeto se refiere r."
+    },
+    {
+      "pregunta": "Para liberar un array reservado con new int[10] se debe usar:",
+      "opciones": {
+        "a": "delete[]",
+        "b": "free()",
+        "c": "delete",
+        "d": "release()"
+      },
+      "respuesta": "a",
+      "explicacion": "Usar delete sin corchetes con un array creado con new[] es comportamiento indefinido."
+    },
+    {
+      "pregunta": "El principio RAII (Resource Acquisition Is Initialization) consiste en:",
+      "opciones": {
+        "a": "Adquirir los recursos de forma perezosa la primera vez que se usan y no liberarlos nunca después.",
+        "b": "Reservar todos los recursos al iniciar el programa y liberarlos todos en bloque justo antes de que termine.",
+        "c": "Inicializar todas las variables globales del programa antes de entrar en la función principal main.",
+        "d": "Ligar la vida de un recurso a la de un objeto: se adquiere en el constructor y se libera en el destructor."
+      },
+      "respuesta": "d",
+      "explicacion": "Así los recursos se liberan aunque se produzca una excepción; std::lock_guard o los punteros inteligentes lo aplican."
+    },
+    {
+      "pregunta": "Respecto a los punteros inteligentes de C++11:",
+      "opciones": {
+        "a": "Ambos usan un recolector de basura de la biblioteca estándar que se ejecuta cada cierto tiempo.",
+        "b": "unique_ptr y shared_ptr son sinónimos y se diferencian solo en el nombre de la cabecera que se incluye.",
+        "c": "shared_ptr tiene propiedad exclusiva y se puede mover pero no copiar; unique_ptr usa un contador de referencias.",
+        "d": "unique_ptr tiene propiedad exclusiva y se puede mover pero no copiar; shared_ptr usa un contador de referencias."
+      },
+      "respuesta": "d",
+      "explicacion": "weak_ptr observa un objeto gestionado por shared_ptr sin aumentar el contador, lo que rompe ciclos."
+    },
+    {
+      "pregunta": "La «regla de tres» de C++ indica que, si una clase define uno de estos miembros, normalmente debe definir los tres:",
+      "opciones": {
+        "a": "El destructor, el constructor de copia y el operador de asignación por copia.",
+        "b": "El constructor por defecto, el destructor y el operador de comparación de igualdad.",
+        "c": "El constructor de movimiento, el operador de salida << y el constructor por defecto.",
+        "d": "Los operadores new, delete y la función miembro estática de creación de objetos."
+      },
+      "respuesta": "a",
+      "explicacion": "Con C++11 se amplía a la regla de cinco, añadiendo el constructor y la asignación por movimiento."
+    },
+    {
+      "pregunta": "La firma habitual del constructor de copia de una clase T es:",
+      "opciones": {
+        "a": "void T(T&& otro);",
+        "b": "T(T otro);",
+        "c": "T(const T& otro);",
+        "d": "T(T* otro);"
+      },
+      "respuesta": "c",
+      "explicacion": "Recibir el parámetro por valor provocaría una recursión infinita; T(T&&) sería el constructor de movimiento."
+    },
+    {
+      "pregunta": "std::move(x):",
+      "opciones": {
+        "a": "Mueve físicamente el objeto x a otra zona de memoria del montículo para compactarlo.",
+        "b": "Convierte x en una referencia a valor r para permitir moverlo, pero no mueve nada por sí mismo.",
+        "c": "Copia x en una nueva posición de memoria y libera inmediatamente toda la memoria original que ocupaba x.",
+        "d": "Intercambia el contenido de x con el de un objeto temporal vacío creado por el compilador."
+      },
+      "respuesta": "b",
+      "explicacion": "El movimiento real lo hacen el constructor o la asignación por movimiento que acepten T&&."
+    },
+    {
+      "pregunta": "Las plantillas (templates) de C++:",
+      "opciones": {
+        "a": "Permiten elegir en tiempo de ejecución el tipo de los datos mediante reflexión.",
+        "b": "Son ficheros de cabecera precompilados que aceleran la compilación de todo el proyecto.",
+        "c": "Permiten escribir código genérico que el compilador instancia para cada tipo usado.",
+        "d": "Solo pueden usarse con funciones y nunca para definir clases o estructuras."
+      },
+      "respuesta": "c",
+      "explicacion": "La instanciación se hace en tiempo de compilación, por eso su definición suele ir en las cabeceras."
+    },
+    {
+      "pregunta": "¿Qué contenedor de la STL guarda pares clave-valor ordenados por clave, normalmente con un árbol rojo-negro?",
+      "opciones": {
+        "a": "std::deque",
+        "b": "std::map",
+        "c": "std::vector",
+        "d": "std::unordered_map"
+      },
+      "respuesta": "b",
+      "explicacion": "std::unordered_map usa una tabla hash, sin orden y con acceso medio de coste constante."
+    },
+    {
+      "pregunta": "Una característica de std::vector es que:",
+      "opciones": {
+        "a": "Mantiene sus elementos ordenados automáticamente al insertarlos con push_back.",
+        "b": "Tiene un tamaño fijo que debe indicarse al compilar, igual que std::array.",
+        "c": "Almacena sus elementos de forma contigua y permite acceso aleatorio en tiempo constante.",
+        "d": "Es una lista doblemente enlazada con inserción en tiempo constante en cualquier posición."
+      },
+      "respuesta": "c",
+      "explicacion": "Insertar al final es de coste constante amortizado; std::list es la lista doblemente enlazada."
+    },
+    {
+      "pregunta": "El problema del diamante en la herencia múltiple se resuelve en C++ con:",
+      "opciones": {
+        "a": "La palabra clave final aplicada a la clase base común.",
+        "b": "Las interfaces declaradas con interface.",
+        "c": "La herencia virtual (class B : virtual public A).",
+        "d": "La directiva using namespace en las derivadas."
+      },
+      "respuesta": "c",
+      "explicacion": "Con herencia virtual la clase más derivada contiene una única copia del subobjeto de la base común."
+    },
+    {
+      "pregunta": "Una función o clase declarada friend de una clase:",
+      "opciones": {
+        "a": "Se convierte en un método estático más de esa clase.",
+        "b": "Hereda automáticamente todos los miembros públicos de esa clase.",
+        "c": "Solo puede llamarse desde los constructores de esa clase.",
+        "d": "Puede acceder a los miembros privados y protegidos de esa clase."
+      },
+      "respuesta": "d",
+      "explicacion": "La amistad no es recíproca ni se hereda ni es transitiva."
+    },
+    {
+      "pregunta": "Un método declarado como int obtener() const;:",
+      "opciones": {
+        "a": "Devuelve un valor constante que el código llamador no puede modificar después de recibirlo.",
+        "b": "Promete no modificar el estado del objeto y puede llamarse sobre objetos const.",
+        "c": "Se evalúa en tiempo de compilación, igual que una función constexpr.",
+        "d": "Solo puede llamarse desde otros métodos const de la misma clase."
+      },
+      "respuesta": "b",
+      "explicacion": "Dentro de un método const, this es un puntero a objeto constante; mutable permite excepciones puntuales."
+    },
+    {
+      "pregunta": "Un atributo static de una clase:",
+      "opciones": {
+        "a": "Se destruye cada vez que se destruye un objeto de esa clase.",
+        "b": "Es compartido por todos los objetos de la clase y existe aunque no haya ninguno.",
+        "c": "Tiene una copia distinta en cada uno de los objetos que se crean a partir de la clase.",
+        "d": "Solo puede ser modificado desde el constructor de la propia clase."
+      },
+      "respuesta": "b",
+      "explicacion": "Se accede con Clase::atributo y, antes de C++17, debía definirse fuera de la clase salvo excepciones."
+    },
+    {
+      "pregunta": "Una función declarada noexcept:",
+      "opciones": {
+        "a": "Captura automáticamente todas las excepciones que se lancen en ella.",
+        "b": "Se ejecuta más rápido porque el compilador elimina todas sus comprobaciones.",
+        "c": "No puede llamar a ninguna otra función que no sea también noexcept.",
+        "d": "Indica que no lanza excepciones; si lo hace, se llama a std::terminate."
+      },
+      "respuesta": "d",
+      "explicacion": "Es importante en constructores de movimiento, porque los contenedores solo los usan si son noexcept."
+    },
+    {
+      "pregunta": "Para poder escribir cout << p, siendo p un objeto de tipo Punto, se sobrecarga normalmente:",
+      "opciones": {
+        "a": "string Punto::toString() const, que cout llama automáticamente al imprimir.",
+        "b": "Punto& operator>>(istream&, Punto&) como método miembro de la clase Punto.",
+        "c": "ostream& operator<<(ostream&, const Punto&) como función no miembro.",
+        "d": "void Punto::print(ostream&) como método virtual puro de la clase Punto."
+      },
+      "respuesta": "c",
+      "explicacion": "Se devuelve el ostream para poder encadenar varias salidas; suele declararse friend si necesita acceder a miembros privados."
+    },
+    {
+      "pregunta": "En C++11, la palabra clave auto en auto x = 3.5; indica que:",
+      "opciones": {
+        "a": "El tipo de x se decide en tiempo de ejecución según el valor asignado.",
+        "b": "El compilador deduce el tipo de x a partir del inicializador (double).",
+        "c": "x es una variable automática que se destruye al terminar el programa.",
+        "d": "x puede cambiar de tipo en cada asignación, como en los lenguajes dinámicos."
+      },
+      "respuesta": "b",
+      "explicacion": "La deducción se hace en compilación; el tipo de x es fijo una vez deducido."
+    },
+    {
+      "pregunta": "En la lambda [&total](int v) { total += v; }, la captura [&total] significa que:",
+      "opciones": {
+        "a": "total se captura por referencia, de modo que la lambda modifica la variable original.",
+        "b": "total se captura por valor y la lambda trabaja con una copia que no altera la original.",
+        "c": "total se declara como variable global accesible desde cualquier otra parte del programa.",
+        "d": "total es un parámetro de la lambda que debe pasarse en cada llamada junto con v."
+      },
+      "respuesta": "a",
+      "explicacion": "[=] capturaría todo por valor y [&] todo por referencia; capturar por valor no permite modificar sin mutable."
+    },
+    {
+      "pregunta": "El estándar internacional del lenguaje C++ es:",
+      "opciones": {
+        "a": "ISO/IEC 14882.",
+        "b": "ISO/IEC 25010.",
+        "c": "ISO/IEC 9075.",
+        "d": "ISO/IEC 9899."
+      },
+      "respuesta": "a",
+      "explicacion": "Sus revisiones principales son C++98, C++11, C++14, C++17, C++20 y C++23."
+    },
+    {
+      "pregunta": "El especificador de acceso protected permite acceder al miembro:",
+      "opciones": {
+        "a": "Solo desde la propia clase, y nunca desde sus clases derivadas.",
+        "b": "Desde la propia clase, sus clases derivadas y sus amigas.",
+        "c": "Desde cualquier función del mismo fichero fuente.",
+        "d": "Desde cualquier clase del mismo espacio de nombres."
+      },
+      "respuesta": "b",
+      "explicacion": "private limita el acceso a la propia clase (y amigas); public lo permite desde cualquier lugar."
+    },
+    {
+      "pregunta": "Es obligatorio usar la lista de inicialización del constructor para:",
+      "opciones": {
+        "a": "Los miembros estáticos y los punteros que se inicializan con nullptr.",
+        "b": "Los miembros públicos y los que tienen tipos básicos como int o double.",
+        "c": "Los miembros const, las referencias y las bases o miembros sin constructor por defecto.",
+        "d": "Todos los miembros sin excepción, porque no se puede asignar ningún valor en el cuerpo del constructor."
+      },
+      "respuesta": "c",
+      "explicacion": "Los miembros se inicializan en el orden de su declaración en la clase, no en el de la lista."
+    },
+    {
+      "pregunta": "La ventaja de nullptr frente a NULL es que:",
+      "opciones": {
+        "a": "Libera automáticamente la memoria a la que apuntaba el puntero al asignárselo.",
+        "b": "Es compatible con C, mientras que NULL solo existe en el lenguaje C++.",
+        "c": "Ocupa menos memoria que NULL y acelera las comparaciones entre todos los punteros del programa.",
+        "d": "Tiene su propio tipo (std::nullptr_t) y no se confunde con el entero 0 en la sobrecarga."
+      },
+      "respuesta": "d",
+      "explicacion": "Con NULL, una llamada f(NULL) podía elegir la sobrecarga f(int) en lugar de f(char*)."
+    },
+    {
+      "pregunta": "El slicing (rebanado) se produce cuando:",
+      "opciones": {
+        "a": "Se copia un objeto derivado en una variable de la clase base por valor y se pierde la parte derivada.",
+        "b": "Se reserva un array de objetos con new[] y se libera solo una parte de él con delete.",
+        "c": "Se hereda de una clase con miembros privados y estos no se copian en la clase derivada.",
+        "d": "Se divide una cadena std::string en varias subcadenas más pequeñas con el método substr de la clase."
+      },
+      "respuesta": "a",
+      "explicacion": "Para conservar el comportamiento polimórfico hay que usar punteros o referencias a la base."
+    },
+    {
+      "pregunta": "Declarar un constructor de un argumento como explicit:",
+      "opciones": {
+        "a": "Impide que la clase tenga otros constructores distintos.",
+        "b": "Hace que el constructor se genere automáticamente.",
+        "c": "Obliga a llamarlo siempre con todos sus argumentos.",
+        "d": "Impide que se use para conversiones implícitas de tipo."
+      },
+      "respuesta": "d",
+      "explicacion": "Por ejemplo, evita que una función que espera un objeto acepte un int sin conversión explícita."
+    },
+    {
+      "pregunta": "El bucle for (const auto& e : v) introducido en C++11:",
+      "opciones": {
+        "a": "Recorre todos los elementos de v sin copiarlos y sin poder modificarlos.",
+        "b": "Recorre los índices de v desde 0 hasta su tamaño menos uno, como un for clásico.",
+        "c": "Solo funciona con arrays de C y no con los contenedores de la biblioteca estándar.",
+        "d": "Recorre una copia de v para evitar que el bucle modifique el contenedor original."
+      },
+      "respuesta": "a",
+      "explicacion": "Funciona con cualquier tipo que ofrezca begin() y end()."
+    },
+    {
+      "pregunta": "En C++, una clase derivada que redefine un método virtual con la palabra override consigue que:",
+      "opciones": {
+        "a": "El compilador compruebe que realmente redefine un método virtual de la base.",
+        "b": "El método de la clase base se elimine y no pueda llamarse con Base::metodo().",
+        "c": "El método deje de ser virtual y se resuelva siempre en tiempo de compilación.",
+        "d": "Ninguna clase que herede de la derivada pueda volver a redefinir ese método."
+      },
+      "respuesta": "a",
+      "explicacion": "Si la firma no coincide con ningún método virtual de la base, se produce un error; final es lo que impide nuevas redefiniciones."
+    }
+  ]
+}

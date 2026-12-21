@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 1 BIV - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "El comando de Windows que permite ejecutar un programa con un nombre de usuario distinto del que inició la sesión es:",
+      "opciones": {
+        "a": "sudo.",
+        "b": "su.",
+        "c": "runas.",
+        "d": "chown."
+      },
+      "respuesta": "c",
+      "explicacion": "sudo y su son sus equivalentes en Unix/Linux."
+    },
+    {
+      "pregunta": "Según el temario, el significado actual de sudo es:",
+      "opciones": {
+        "a": "«Secure user domain».",
+        "b": "«Switch user daemon»: servicio que cambia de sesión de usuario en segundo plano y sin contraseña.",
+        "c": "«Super user do»: ejecuta siempre un programa como root, sin poder elegir otro usuario distinto.",
+        "d": "«Substitute user do»: ejecuta un programa con privilegios de otro usuario (root por defecto)."
+      },
+      "respuesta": "d",
+      "explicacion": "Originalmente significaba «superuser do»."
+    },
+    {
+      "pregunta": "La certificación oficial de Linux citada en el temario es:",
+      "opciones": {
+        "a": "LPIC (Linux Professional Institute).",
+        "b": "MCSE (Microsoft Certified Solutions Expert).",
+        "c": "CISSP (de seguridad, de ISC2).",
+        "d": "CCNA (Cisco Certified Network Associate)."
+      },
+      "respuesta": "a",
+      "explicacion": "MCSE es la certificación de Microsoft para Windows Server."
+    },
+    {
+      "pregunta": "WSUS (Windows Server Update Services) sirve para:",
+      "opciones": {
+        "a": "Distribuir las actualizaciones de Microsoft Update a los equipos de la red.",
+        "b": "Activar por volumen las licencias de Windows y Office de los equipos de la red.",
+        "c": "Cifrar las unidades de disco.",
+        "d": "Gestionar y rotar las contraseñas de administrador local de los equipos del dominio."
+      },
+      "respuesta": "a",
+      "explicacion": "VAMT/KMS: activación; BitLocker: cifrado; LAPS: contraseñas."
+    },
+    {
+      "pregunta": "WinRM es la implementación de Microsoft de:",
+      "opciones": {
+        "a": "RDP, para el acceso remoto al escritorio gráfico de los servidores Windows.",
+        "b": "WS-Management, basado en SOAP, para administración local o remota.",
+        "c": "LDAP sobre TLS.",
+        "d": "SNMP sobre UDP, para monitorizar dispositivos de red de forma remota."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo usa, por ejemplo, Chef (puerto 5985)."
+    },
+    {
+      "pregunta": "La herramienta de Windows que mantiene un repositorio central de las contraseñas de administrador local de los equipos del dominio es:",
+      "opciones": {
+        "a": "IPAM.",
+        "b": "EMET.",
+        "c": "AppLocker.",
+        "d": "LAPS."
+      },
+      "respuesta": "d",
+      "explicacion": "AppLocker controla qué aplicaciones se ejecutan; EMET mitiga vulnerabilidades; IPAM gestiona direcciones IP."
+    },
+    {
+      "pregunta": "Hyper-V es:",
+      "opciones": {
+        "a": "Un servidor web.",
+        "b": "Un gestor de contenedores Linux de Microsoft.",
+        "c": "Un hipervisor de tipo 1 (bare-metal) de Microsoft.",
+        "d": "Un hipervisor de tipo 2 alojado, que se ejecuta sobre Windows."
+      },
+      "respuesta": "c",
+      "explicacion": "IIS es el servidor web de Microsoft."
+    },
+    {
+      "pregunta": "En PowerShell, los comandos se denominan:",
+      "opciones": {
+        "a": "Macros, con extensión .vbs.",
+        "b": "Applets, con sintaxis Sustantivo-Verbo; los scripts usan la extensión .bat.",
+        "c": "Daemons, con sintaxis Verbo-Objeto; los scripts usan la extensión .sh.",
+        "d": "Cmdlets, con sintaxis Verbo-Sustantivo; los scripts usan la extensión .ps1."
+      },
+      "respuesta": "d",
+      "explicacion": "Ejemplos: Get-Process, Get-Service, Get-Help."
+    },
+    {
+      "pregunta": "El comando net use sirve para:",
+      "opciones": {
+        "a": "Crear y modificar cuentas de usuario locales del equipo.",
+        "b": "Sincronizar el reloj.",
+        "c": "Listar los recursos compartidos que ofrece un servidor remoto.",
+        "d": "Conectar (mapear) un recurso compartido remoto como unidad."
+      },
+      "respuesta": "d",
+      "explicacion": "net user gestiona cuentas; net view lista recursos; net time sincroniza."
+    },
+    {
+      "pregunta": "En Active Directory, el mayor contenedor lógico, que incluye todos los dominios y árboles, es:",
+      "opciones": {
+        "a": "El bosque.",
+        "b": "El dominio.",
+        "c": "El sitio.",
+        "d": "La unidad organizativa."
+      },
+      "respuesta": "a",
+      "explicacion": "Jerarquía: bosque › árbol › dominio › OU."
+    },
+    {
+      "pregunta": "El comando de Active Directory que diagnostica problemas de replicación entre controladores de dominio es:",
+      "opciones": {
+        "a": "Dcpromo.",
+        "b": "Repadmin.",
+        "c": "Ntdsutil.",
+        "d": "Csvde."
+      },
+      "respuesta": "b",
+      "explicacion": "Dcpromo instala AD DS; Rendom renombra dominios; Csvde importa/exporta en CSV."
+    },
+    {
+      "pregunta": "El comando que fuerza la actualización inmediata de las directivas de grupo en un equipo es:",
+      "opciones": {
+        "a": "gpresult.",
+        "b": "gpupdate.",
+        "c": "secpol.msc.",
+        "d": "gpedit.msc."
+      },
+      "respuesta": "b",
+      "explicacion": "gpresult muestra el conjunto resultante de directivas."
+    },
+    {
+      "pregunta": "Para unir un equipo Linux a un dominio de Active Directory se puede usar:",
+      "opciones": {
+        "a": "Hyper-V y DirectAccess.",
+        "b": "SSSD y realmd, o Samba.",
+        "c": "WSUS y LAPS de Microsoft.",
+        "d": "AppLocker con BitLocker."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo indica el temario."
+    },
+    {
+      "pregunta": "En las distribuciones de la familia Debian, los paquetes tienen formato:",
+      "opciones": {
+        "a": ".deb y se gestionan con dpkg y APT.",
+        "b": ".rpm y se gestionan con yum.",
+        "c": ".pkg.tar.xz y se gestionan con pacman.",
+        "d": ".tgz y se gestionan con slackpkg."
+      },
+      "respuesta": "a",
+      "explicacion": ".rpm: Red Hat; pacman: Arch; .tgz: Slackware."
+    },
+    {
+      "pregunta": "El gestor de paquetes de openSUSE es:",
+      "opciones": {
+        "a": "dnf, con PackageKit.",
+        "b": "pacman, con el AUR (yay).",
+        "c": "apt, con Synaptic.",
+        "d": "zypper (ZYpp), con YaST."
+      },
+      "respuesta": "d",
+      "explicacion": "También usa paquetes .rpm."
+    },
+    {
+      "pregunta": "Las fuentes de los repositorios de APT se configuran en:",
+      "opciones": {
+        "a": "/etc/yum.repos.d/apt.repo.",
+        "b": "/etc/apt/apt.conf.d/repos.",
+        "c": "/etc/apt/sources.list.",
+        "d": "/var/lib/rpm."
+      },
+      "respuesta": "c",
+      "explicacion": "Las líneas deb son binarios y las deb-src, código fuente."
+    },
+    {
+      "pregunta": "El comando apt-get update:",
+      "opciones": {
+        "a": "Actualiza la lista de paquetes disponibles en los repositorios, sin instalar versiones nuevas.",
+        "b": "Actualiza exclusivamente el kernel del sistema y los módulos que dependen de él en el equipo.",
+        "c": "Elimina todos los paquetes.",
+        "d": "Instala las nuevas versiones de todos los paquetes instalados, incluidos los cambios de dependencias."
+      },
+      "respuesta": "a",
+      "explicacion": "apt-get upgrade instala las nuevas versiones."
+    },
+    {
+      "pregunta": "El comando de Linux que muestra la ruta del ejecutable que se usaría al invocar un comando es:",
+      "opciones": {
+        "a": "which.",
+        "b": "whereis.",
+        "c": "locate.",
+        "d": "find."
+      },
+      "respuesta": "a",
+      "explicacion": "whereis busca binario, manual y fuentes; locate usa la base de datos de updatedb."
+    },
+    {
+      "pregunta": "Los comandos df y du se diferencian en que:",
+      "opciones": {
+        "a": "Ambos borran ficheros.",
+        "b": "df muestra la ocupación de cada fichero y directorio, y du el espacio libre de cada sistema de ficheros.",
+        "c": "df muestra el espacio libre de los sistemas de ficheros y du lo que ocupan ficheros y directorios.",
+        "d": "du formatea los discos y crea particiones, y df monta los sistemas de ficheros en el árbol de directorios."
+      },
+      "respuesta": "c",
+      "explicacion": "Ambos son comandos de discos y sistemas de ficheros."
+    },
+    {
+      "pregunta": "El comando de Linux que permite el borrado seguro de un fichero sobrescribiéndolo es:",
+      "opciones": {
+        "a": "dd.",
+        "b": "shred.",
+        "c": "wipefs.",
+        "d": "fsck."
+      },
+      "respuesta": "b",
+      "explicacion": "dd copia y convierte; fsck comprueba sistemas de ficheros."
+    },
+    {
+      "pregunta": "Puppet utiliza por defecto el puerto:",
+      "opciones": {
+        "a": "TCP 22 (SSH, sin agente).",
+        "b": "TCP 8140 (servidor).",
+        "c": "TCP 4505 y 4506 (ZeroMQ).",
+        "d": "TCP 5985 (WinRM, HTTP)."
+      },
+      "respuesta": "b",
+      "explicacion": "22: Ansible; 4505/4506: Salt; 5985: Chef sobre WinRM."
+    },
+    {
+      "pregunta": "Ansible se caracteriza por:",
+      "opciones": {
+        "a": "Ser exclusivo de Windows.",
+        "b": "Estar escrito en Ruby, usar manifests con su propio lenguaje y necesitar agentes en cada equipo.",
+        "c": "Estar escrito en Python, usar playbooks YAML y no necesitar agentes, conectando por SSH.",
+        "d": "Estar escrito en Python, usar minions con ZeroMQ en los puertos 4505 y 4506 y un servidor maestro."
+      },
+      "respuesta": "c",
+      "explicacion": "Lo adquirió Red Hat en 2015."
+    },
+    {
+      "pregunta": "Chef se diferencia de Puppet en que:",
+      "opciones": {
+        "a": "No necesita agentes en los nodos y se comunica solo por SSH, como Ansible.",
+        "b": "Está más orientado a desarrolladores con experiencia en Ruby y usa recipes.",
+        "c": "Está orientado a administradores sin conocimientos de programación y usa playbooks.",
+        "d": "Usa playbooks en YAML."
+      },
+      "respuesta": "b",
+      "explicacion": "Puppet usa manifests y lenguaje de dominio propio."
+    },
+    {
+      "pregunta": "Vagrant es una herramienta para:",
+      "opciones": {
+        "a": "Crear entornos de desarrollo virtuales, envolviendo software de virtualización y configuración.",
+        "b": "Monitorizar los centros de datos y los servicios en la nube con alertas y paneles de control.",
+        "c": "Gestionar de forma centralizada los dispositivos móviles corporativos y sus aplicaciones.",
+        "d": "Distribuir actualizaciones de Windows."
+      },
+      "respuesta": "a",
+      "explicacion": "Envuelve, por ejemplo, VirtualBox con Chef, Salt o Puppet."
+    },
+    {
+      "pregunta": "Microsoft Intune se diferencia de SCCM en que:",
+      "opciones": {
+        "a": "Intune solo gestiona servidores Linux, y SCCM, equipos Windows.",
+        "b": "Intune es on-premises y SCCM está en la nube.",
+        "c": "Intune gestiona endpoints desde la nube y SCCM es on-premises.",
+        "d": "Intune es el antiguo nombre de SCCM antes de 2012."
+      },
+      "respuesta": "c",
+      "explicacion": "Intune se usa sobre todo como MDM."
+    },
+    {
+      "pregunta": "La evolución de las soluciones de gestión de dispositivos es:",
+      "opciones": {
+        "a": "MDM → EMM (añade MAM, MCM…) → UEM (todos los endpoints, incluido IoT).",
+        "b": "EMM → MDM (añade MAM, MCM…) → UEM (todos los endpoints, incluido el IoT).",
+        "c": "MDM → UEM → EMM.",
+        "d": "UEM → EMM (añade MDM, MAM…) → MDM (solo los dispositivos móviles, sin IoT)."
+      },
+      "respuesta": "a",
+      "explicacion": "UEM = Unified Endpoint Management."
+    },
+    {
+      "pregunta": "Workspace ONE UEM se llamaba anteriormente:",
+      "opciones": {
+        "a": "MobileIron.",
+        "b": "BlackBerry Enterprise.",
+        "c": "AirWatch.",
+        "d": "MaaS360."
+      },
+      "respuesta": "c",
+      "explicacion": "Hoy pertenece a Omnissa (antes VMware)."
+    },
+    {
+      "pregunta": "El modelo de movilidad en el que el dispositivo es del empleado y se usa de forma mixta es:",
+      "opciones": {
+        "a": "COPE (Corporate-Owned, Personally Enabled).",
+        "b": "BYOD (Bring Your Own Device).",
+        "c": "COBO (Corporate-Owned, Business Only).",
+        "d": "CYOD (Choose Your Own Device)."
+      },
+      "respuesta": "b",
+      "explicacion": "Ahorra hardware, pero es más difícil de asegurar."
+    },
+    {
+      "pregunta": "El modelo de movilidad en el que el dispositivo es de la organización y está en modo quiosco con una o pocas aplicaciones es:",
+      "opciones": {
+        "a": "COBO (Corporate-Owned, Business Only).",
+        "b": "CYOD (Choose Your Own Device).",
+        "c": "BYOA (Bring Your Own Application).",
+        "d": "COSU (Corporate-Owned, Single-Use)."
+      },
+      "respuesta": "d",
+      "explicacion": "Ejemplo: una tableta de inventario."
+    },
+    {
+      "pregunta": "El equivalente en Linux del comando tracert de Windows es:",
+      "opciones": {
+        "a": "netstat -r.",
+        "b": "dig.",
+        "c": "pathping.",
+        "d": "traceroute."
+      },
+      "respuesta": "d",
+      "explicacion": "Ambos trazan la ruta hasta un destino."
+    }
+  ]
+}

@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 1 BIV - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, por razones de seguridad se recomienda que el administrador:",
+      "opciones": {
+        "a": "Desactive el registro de actividad para mejorar el rendimiento del sistema y de los servidores.",
+        "b": "Trabaje habitualmente con perfiles menos privilegiados y eleve privilegios solo al necesitarlo.",
+        "c": "Comparta su contraseña con los usuarios.",
+        "d": "Use siempre la cuenta root o Administrador para evitar problemas de permisos en las tareas."
+      },
+      "respuesta": "b",
+      "explicacion": "El administrador tiene todos los permisos sobre el sistema."
+    },
+    {
+      "pregunta": "La certificación de Microsoft para Windows Server citada en el temario es:",
+      "opciones": {
+        "a": "LPIC-2 (Linux Professional Institute Certification).",
+        "b": "RHCE (Red Hat Certified Engineer).",
+        "c": "CompTIA Linux+ (de la CompTIA).",
+        "d": "MCSE (Microsoft Certified Solutions Expert)."
+      },
+      "respuesta": "d",
+      "explicacion": "LPIC es la de Linux."
+    },
+    {
+      "pregunta": "Las herramientas VAMT, KMS y MAK de Microsoft se utilizan para:",
+      "opciones": {
+        "a": "El cifrado de discos.",
+        "b": "La monitorización de centros de datos y servidores Windows.",
+        "c": "La activación por volumen de las licencias de Windows y Office.",
+        "d": "La distribución centralizada de actualizaciones de Windows y Office."
+      },
+      "respuesta": "c",
+      "explicacion": "WSUS distribuye las actualizaciones."
+    },
+    {
+      "pregunta": "System Center Operations Manager (SCOM) se utiliza para:",
+      "opciones": {
+        "a": "La gestión de direcciones IP, DNS y DHCP del dominio.",
+        "b": "La monitorización multiplataforma de centros de datos.",
+        "c": "La activación de licencias.",
+        "d": "El control de las aplicaciones que se ejecutan en los equipos."
+      },
+      "respuesta": "b",
+      "explicacion": "IPAM gestiona direcciones IP."
+    },
+    {
+      "pregunta": "DirectAccess permite:",
+      "opciones": {
+        "a": "Cifrar las unidades extraíbles de los equipos del dominio.",
+        "b": "Reconocer biométricamente a los usuarios al iniciar sesión.",
+        "c": "Ejecutar Linux dentro de Windows.",
+        "d": "Acceder a la red corporativa sin una VPN tradicional."
+      },
+      "respuesta": "d",
+      "explicacion": "Windows Hello: biometría; WSL: Linux dentro de Windows."
+    },
+    {
+      "pregunta": "WSL (Windows Subsystem for Linux):",
+      "opciones": {
+        "a": "Es una distribución de Linux de Microsoft para servidores Azure, con su propio kernel.",
+        "b": "Ofrece un entorno GNU/Linux dentro de Windows sin máquina virtual ni arranque dual.",
+        "c": "Es un gestor de paquetes .deb para Windows.",
+        "d": "Es un hipervisor de tipo 2 que ejecuta distribuciones Linux completas dentro de ventanas."
+      },
+      "respuesta": "b",
+      "explicacion": "Viene instalado por defecto en Windows 11."
+    },
+    {
+      "pregunta": "El comando net accounts sirve para:",
+      "opciones": {
+        "a": "Ver o modificar los valores por defecto de las cuentas, como la longitud mínima de contraseña.",
+        "b": "Agregar un equipo al dominio.",
+        "c": "Crear una cuenta de usuario local y asignarle una contraseña y los grupos a los que pertenece.",
+        "d": "Mostrar las sesiones abiertas en el equipo y los recursos compartidos a los que acceden."
+      },
+      "respuesta": "a",
+      "explicacion": "net user crea cuentas; net computer agrega equipos; net session muestra sesiones."
+    },
+    {
+      "pregunta": "El cmdlet de PowerShell que muestra los procesos activos es:",
+      "opciones": {
+        "a": "Get-Process.",
+        "b": "Get-Acl.",
+        "c": "Get-EventLog.",
+        "d": "Get-Service."
+      },
+      "respuesta": "a",
+      "explicacion": "Get-Service: servicios; Get-EventLog: registros; Get-Acl: listas de control de acceso."
+    },
+    {
+      "pregunta": "Active Directory es accesible mediante el protocolo:",
+      "opciones": {
+        "a": "LDAP; cada objeto se identifica por su DN.",
+        "b": "SNMP; cada objeto se identifica por su OID.",
+        "c": "NFS; cada objeto se identifica por su ruta.",
+        "d": "SMTP; cada objeto se identifica por su correo."
+      },
+      "respuesta": "a",
+      "explicacion": "Usa además Kerberos para la autenticación."
+    },
+    {
+      "pregunta": "En Active Directory, un árbol es:",
+      "opciones": {
+        "a": "Un lugar físico con buena conectividad.",
+        "b": "Un conjunto de dominios jerárquicos con raíz común y espacio de nombres contiguo.",
+        "c": "El mayor contenedor lógico, formado por dominios con espacios de nombres distintos.",
+        "d": "Un contenedor que organiza objetos dentro de un dominio y al que se aplican directivas."
+      },
+      "respuesta": "b",
+      "explicacion": "La OU organiza objetos dentro de un dominio; el bosque es el mayor contenedor."
+    },
+    {
+      "pregunta": "El comando de Active Directory que instala o quita AD DS, promocionando un servidor a controlador de dominio, es:",
+      "opciones": {
+        "a": "Dcdiag.",
+        "b": "Dcpromo.",
+        "c": "Setspn.",
+        "d": "Ntdsutil."
+      },
+      "respuesta": "b",
+      "explicacion": "Dcdiag analiza el estado de los DC; Setspn gestiona los SPN."
+    },
+    {
+      "pregunta": "El comando de Active Directory que crea, modifica y elimina objetos mediante ficheros LDIF es:",
+      "opciones": {
+        "a": "Csvde.",
+        "b": "Dsquery.",
+        "c": "LDIFDE.",
+        "d": "Netdom."
+      },
+      "respuesta": "c",
+      "explicacion": "Csvde trabaja con CSV; Netdom gestiona dominios y confianzas."
+    },
+    {
+      "pregunta": "Tras renombrar un dominio con Rendom, para refrescar las directivas de grupo se utiliza:",
+      "opciones": {
+        "a": "GPFixup.",
+        "b": "Repadmin.",
+        "c": "gpupdate /force.",
+        "d": "Adprep."
+      },
+      "respuesta": "a",
+      "explicacion": "Rendom sigue los pasos /list, /upload, /prepare y /execute."
+    },
+    {
+      "pregunta": "La consola eventvwr.msc corresponde a:",
+      "opciones": {
+        "a": "El administrador de dispositivos.",
+        "b": "El visor de eventos.",
+        "c": "La administración de discos.",
+        "d": "La directiva de seguridad local."
+      },
+      "respuesta": "b",
+      "explicacion": "devmgmt: dispositivos; diskmgmt: discos; secpol: seguridad local."
+    },
+    {
+      "pregunta": "En las distribuciones de la familia Red Hat modernas, el gestor de paquetes es:",
+      "opciones": {
+        "a": "Pacman, con paquetes .pkg.tar.xz (y el AUR).",
+        "b": "Entropy, con paquetes .tar.gz.",
+        "c": "APT («Advanced Packaging Tool»), con paquetes .deb.",
+        "d": "DNF («Dandified YUM»), con paquetes .rpm."
+      },
+      "respuesta": "d",
+      "explicacion": "Sustituye a YUM."
+    },
+    {
+      "pregunta": "Las interfaces aptitude y Synaptic funcionan sobre:",
+      "opciones": {
+        "a": "RPM.",
+        "b": "Zypper.",
+        "c": "Pacman.",
+        "d": "APT."
+      },
+      "respuesta": "d",
+      "explicacion": "aptitude es interactiva y Synaptic, gráfica."
+    },
+    {
+      "pregunta": "Los formatos universales de paquetes de Linux incluyen:",
+      "opciones": {
+        "a": "JAR y WAR.",
+        "b": ".deb, .rpm y .tgz exclusivamente.",
+        "c": "MSI y EXE.",
+        "d": "Flatpak, Snap y AppImage."
+      },
+      "respuesta": "d",
+      "explicacion": "Flatpak usa el sandbox Bubblewrap."
+    },
+    {
+      "pregunta": "El comando de Linux que localiza ficheros usando la base de datos generada por updatedb es:",
+      "opciones": {
+        "a": "locate.",
+        "b": "grep.",
+        "c": "find.",
+        "d": "whereis."
+      },
+      "respuesta": "a",
+      "explicacion": "find recorre el sistema de ficheros en tiempo real."
+    },
+    {
+      "pregunta": "El comando de Linux que fuerza el desmontaje de un sistema de ficheros matando los procesos que lo usan es:",
+      "opciones": {
+        "a": "fuser -km.",
+        "b": "df -h.",
+        "c": "mount -a.",
+        "d": "umount -l."
+      },
+      "respuesta": "a",
+      "explicacion": "fuser identifica los procesos que usan un fichero o sistema de ficheros."
+    },
+    {
+      "pregunta": "El comando de Linux que captura el tráfico de red es:",
+      "opciones": {
+        "a": "scp.",
+        "b": "netstat.",
+        "c": "tcpdump.",
+        "d": "nmap -sS."
+      },
+      "respuesta": "c",
+      "explicacion": "nmap explora puertos; dig consulta DNS; scp copia por SSH."
+    },
+    {
+      "pregunta": "Salt (SaltStack) utiliza los puertos:",
+      "opciones": {
+        "a": "TCP 22 (SSH).",
+        "b": "TCP 389 y 636.",
+        "c": "TCP 8140 (Puppet).",
+        "d": "TCP 4505 y 4506."
+      },
+      "respuesta": "d",
+      "explicacion": "Usa una arquitectura maestro-minion."
+    },
+    {
+      "pregunta": "Puppet define el estado deseado de los sistemas mediante:",
+      "opciones": {
+        "a": "Scripts .ps1.",
+        "b": "Playbooks en YAML, sin agentes, conectando a los equipos gestionados por SSH.",
+        "c": "Manifests, en un lenguaje propio basado en Ruby, con agentes en los equipos.",
+        "d": "Recipes y cookbooks en Python, con un servidor maestro central."
+      },
+      "respuesta": "c",
+      "explicacion": "Es de código abierto."
+    },
+    {
+      "pregunta": "Spacewalk es una herramienta de gestión de sistemas:",
+      "opciones": {
+        "a": "Windows exclusivamente, base de System Center Configuration Manager.",
+        "b": "De redes inalámbricas.",
+        "c": "De dispositivos móviles, base de Intune y EMM.",
+        "d": "Linux y Solaris, base de Red Hat Network Satellite."
+      },
+      "respuesta": "d",
+      "explicacion": "Ofrece inventario, actualización, aprovisionamiento y monitorización."
+    },
+    {
+      "pregunta": "SCCM es:",
+      "opciones": {
+        "a": "System Center Cloud Manager: gestión desde la nube de los dispositivos móviles de la empresa.",
+        "b": "Una herramienta de activación por volumen de licencias de Windows y Office con KMS y MAK.",
+        "c": "System Center Configuration Manager: administración centralizada on-premises de muchos equipos.",
+        "d": "Un servidor web."
+      },
+      "respuesta": "c",
+      "explicacion": "Hoy forma parte de Microsoft Endpoint Manager / Intune."
+    },
+    {
+      "pregunta": "EMM añade a MDM la gestión de:",
+      "opciones": {
+        "a": "Aplicaciones (MAM) y contenidos (MCM) móviles, entre otros.",
+        "b": "Servidores físicos (MSM) y redes (MNM) del centro de datos.",
+        "c": "Redes WAN.",
+        "d": "Bases de datos (MDB) y copias de seguridad corporativas."
+      },
+      "respuesta": "a",
+      "explicacion": "UEM amplía la gestión a todos los endpoints."
+    },
+    {
+      "pregunta": "La herramienta de gestión de dispositivos móviles de IBM es:",
+      "opciones": {
+        "a": "Workspace ONE.",
+        "b": "MaaS360.",
+        "c": "Intune.",
+        "d": "Jamf."
+      },
+      "respuesta": "b",
+      "explicacion": "Intune es de Microsoft; Workspace ONE, de Omnissa."
+    },
+    {
+      "pregunta": "En el modelo CYOD:",
+      "opciones": {
+        "a": "El dispositivo es de la empresa y solo tiene una aplicación en modo quiosco para el trabajo.",
+        "b": "El empleado instala aplicaciones públicas no gestionadas.",
+        "c": "El empleado elige el dispositivo de una lista preaprobada que cumple los requisitos.",
+        "d": "El empleado usa su propio dispositivo personal sin restricciones ni gestión de la empresa."
+      },
+      "respuesta": "c",
+      "explicacion": "Es un modelo intermedio."
+    },
+    {
+      "pregunta": "El riesgo característico del modelo BYOA (Bring Your Own Application) es:",
+      "opciones": {
+        "a": "La imposibilidad de usar el correo corporativo en el dispositivo.",
+        "b": "Manejar datos corporativos en aplicaciones públicas no gestionadas.",
+        "c": "El modo quiosco.",
+        "d": "El coste de comprar los dispositivos y las licencias de cada empleado."
+      },
+      "respuesta": "b",
+      "explicacion": "Las apps pueden estar en dispositivos personales o corporativos."
+    },
+    {
+      "pregunta": "El equivalente en Linux de tasklist y taskkill de Windows es:",
+      "opciones": {
+        "a": "tar y gzip.",
+        "b": "chmod y chown.",
+        "c": "ps y kill.",
+        "d": "df y du."
+      },
+      "respuesta": "c",
+      "explicacion": "Para los servicios: sc/net en Windows y systemctl/service en Linux."
+    },
+    {
+      "pregunta": "Para el escritorio remoto, Windows usa mstsc con el protocolo:",
+      "opciones": {
+        "a": "RDP.",
+        "b": "VNC exclusivamente.",
+        "c": "Telnet.",
+        "d": "SSH."
+      },
+      "respuesta": "a",
+      "explicacion": "En Linux se usan SSH o VNC."
+    }
+  ]
+}

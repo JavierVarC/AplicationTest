@@ -1,0 +1,335 @@
+{
+  "titulo": "XSLT - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "El espacio de nombres de los elementos XSLT es:",
+      "opciones": {
+        "a": "http://www.w3.org/1999/XSL/Format",
+        "b": "http://www.w3.org/1999/xhtml/Transform",
+        "c": "http://www.w3.org/2001/XMLSchema",
+        "d": "http://www.w3.org/1999/XSL/Transform"
+      },
+      "respuesta": "d",
+      "explicacion": "El espacio .../XSL/Format corresponde a XSL-FO, la parte de formateo de XSL."
+    },
+    {
+      "pregunta": "El elemento raíz de una hoja de estilos XSLT puede ser:",
+      "opciones": {
+        "a": "xsl:stylesheet o xsl:transform, que son sinónimos.",
+        "b": "xsl:root, que contiene todas las plantillas.",
+        "c": "xsl:template, con el atributo match=\"/\" obligatorio.",
+        "d": "xsl:output, que define el formato del resultado."
+      },
+      "respuesta": "a",
+      "explicacion": "Ambos elementos tienen el mismo significado y requieren el atributo version."
+    },
+    {
+      "pregunta": "La diferencia entre xsl:apply-templates y xsl:call-template es que:",
+      "opciones": {
+        "a": "apply-templates elige plantillas por coincidencia con match; call-template invoca una por su nombre.",
+        "b": "call-template cambia el nodo de contexto al nodo seleccionado y apply-templates lo mantiene igual.",
+        "c": "apply-templates solo puede usarse en la plantilla raíz y call-template en cualquier otra plantilla.",
+        "d": "call-template elige plantillas por coincidencia con match; apply-templates invoca una por su nombre."
+      },
+      "respuesta": "a",
+      "explicacion": "call-template conserva el nodo de contexto actual; apply-templates procesa los nodos seleccionados uno a uno."
+    },
+    {
+      "pregunta": "La instrucción <xsl:value-of select=\"titulo\"/>:",
+      "opciones": {
+        "a": "Comprueba si existe un elemento titulo y devuelve verdadero o falso en el resultado.",
+        "b": "Copia en el resultado el elemento titulo completo, con sus etiquetas, sus atributos y sus hijos.",
+        "c": "Asigna el valor de titulo a una variable que puede usarse después en toda la hoja.",
+        "d": "Escribe en el resultado el valor de cadena del primer nodo titulo seleccionado (en XSLT 1.0)."
+      },
+      "respuesta": "d",
+      "explicacion": "Para copiar el elemento con su marcado se usa xsl:copy-of; en XSLT 2.0 value-of concatena todos los valores con un separador."
+    },
+    {
+      "pregunta": "Para recorrer los libros ordenados por precio de mayor a menor se usa:",
+      "opciones": {
+        "a": "xsl:apply-templates con mode=\"descending\" y el atributo sort=\"precio\" indicado.",
+        "b": "xsl:sort fuera de cualquier bucle, con el atributo select=\"//libro/precio\" al final.",
+        "c": "xsl:for-each con el atributo order-by=\"precio desc\" en el propio elemento for-each.",
+        "d": "xsl:for-each con xsl:sort select=\"precio\" data-type=\"number\" order=\"descending\"."
+      },
+      "respuesta": "d",
+      "explicacion": "Sin data-type=\"number\", en XSLT 1.0 se ordenaría alfabéticamente, de modo que 100 iría antes que 20."
+    },
+    {
+      "pregunta": "En XSLT, para implementar una condición con varias alternativas y un caso por defecto se usa:",
+      "opciones": {
+        "a": "xsl:test con xsl:then y xsl:otherwise.",
+        "b": "xsl:choose con xsl:when y xsl:otherwise.",
+        "c": "xsl:if con xsl:else y xsl:elseif.",
+        "d": "xsl:switch con xsl:case y xsl:default al final."
+      },
+      "respuesta": "b",
+      "explicacion": "xsl:if no tiene rama else; para eso se usa xsl:choose."
+    },
+    {
+      "pregunta": "El atributo method de xsl:output puede tomar en XSLT 1.0 los valores:",
+      "opciones": {
+        "a": "xml, json y csv.",
+        "b": "xml, xhtml y fo.",
+        "c": "xml, html y text.",
+        "d": "html, pdf y text."
+      },
+      "respuesta": "c",
+      "explicacion": "XSLT 2.0 añadió xhtml y XSLT 3.0, json y adaptive."
+    },
+    {
+      "pregunta": "Si una hoja de estilos no tiene ninguna plantilla propia, al aplicarla sobre un documento se obtiene:",
+      "opciones": {
+        "a": "Un documento vacío, porque sin plantillas no se procesa ningún nodo.",
+        "b": "Una copia exacta del documento original, con todas sus etiquetas, atributos y comentarios.",
+        "c": "Un error del procesador, porque la plantilla match=\"/\" es obligatoria.",
+        "d": "El texto de todos los nodos del documento, sin etiquetas, por las reglas predefinidas."
+      },
+      "respuesta": "d",
+      "explicacion": "Las plantillas predefinidas recorren los elementos y copian los nodos de texto; los atributos no se copian."
+    },
+    {
+      "pregunta": "Las variables declaradas con xsl:variable:",
+      "opciones": {
+        "a": "Pueden modificarse con xsl:set dentro de un bucle.",
+        "b": "No pueden cambiar de valor una vez asignadas.",
+        "c": "Solo pueden contener números y cadenas de texto.",
+        "d": "Son siempre globales, aunque se declaren en una plantilla."
+      },
+      "respuesta": "b",
+      "explicacion": "XSLT es un lenguaje declarativo; para acumular se usa la recursión o xsl:iterate en XSLT 3.0."
+    },
+    {
+      "pregunta": "Para pasar un valor a una plantilla con nombre se usa:",
+      "opciones": {
+        "a": "xsl:with-param en la llamada y xsl:param en la plantilla.",
+        "b": "xsl:variable en la llamada y xsl:argument en la plantilla.",
+        "c": "xsl:param en la llamada y xsl:with-param en la plantilla.",
+        "d": "El atributo args de xsl:call-template con una lista."
+      },
+      "respuesta": "a",
+      "explicacion": "xsl:param también puede declararse en el nivel superior para recibir parámetros externos del procesador."
+    },
+    {
+      "pregunta": "En <a href=\"{@url}\">, las llaves indican:",
+      "opciones": {
+        "a": "Una referencia a una variable global de nombre url.",
+        "b": "Un literal que se copia tal cual, con las llaves incluidas.",
+        "c": "Una plantilla de valor de atributo: se evalúa la expresión XPath.",
+        "d": "Un comentario que el procesador XSLT elimina del resultado final."
+      },
+      "respuesta": "c",
+      "explicacion": "Las llaves solo se evalúan en los atributos que lo admiten; para escribir una llave literal se duplica: {{."
+    },
+    {
+      "pregunta": "La diferencia entre xsl:copy y xsl:copy-of es que:",
+      "opciones": {
+        "a": "xsl:copy solo funciona con atributos y xsl:copy-of solo funciona con elementos del árbol.",
+        "b": "Ambas copian el árbol completo, pero xsl:copy elimina además los comentarios y los textos.",
+        "c": "xsl:copy copia solo el nodo actual (sin hijos ni atributos) y xsl:copy-of, el árbol completo.",
+        "d": "xsl:copy-of copia solo el nodo actual (sin hijos ni atributos) y xsl:copy, el árbol completo."
+      },
+      "respuesta": "c",
+      "explicacion": "Con xsl:copy hay que procesar después los hijos y atributos, como hace la transformación identidad."
+    },
+    {
+      "pregunta": "La transformación identidad se basa en una plantilla con:",
+      "opciones": {
+        "a": "match=\"@*|node()\" que usa xsl:copy y aplica plantillas a atributos e hijos.",
+        "b": "match=\"*\" que usa xsl:copy-of select=\"text()\" sobre todos los elementos.",
+        "c": "match=\"/\" que usa xsl:value-of select=\".\" para copiar el documento de entrada entero.",
+        "d": "match=\"node()\" que usa xsl:element con el mismo nombre que el nodo actual."
+      },
+      "respuesta": "a",
+      "explicacion": "Se usa como base para cambiar solo algunas partes del documento, añadiendo plantillas más específicas."
+    },
+    {
+      "pregunta": "Si dos plantillas coinciden con el mismo nodo, el procesador aplica:",
+      "opciones": {
+        "a": "Las dos plantillas, una detrás de otra, en el orden en que aparecen en el fichero.",
+        "b": "Ninguna de las dos, y escribe un aviso de conflicto en la salida del procesador.",
+        "c": "La primera plantilla que aparece en la hoja de estilos, sin tener en cuenta su patrón.",
+        "d": "La de mayor prioridad, explícita o calculada según la especificidad del patrón."
+      },
+      "respuesta": "d",
+      "explicacion": "Se puede fijar con el atributo priority; si persiste el empate, el procesador puede dar error o aplicar la última."
+    },
+    {
+      "pregunta": "El atributo mode de xsl:template y xsl:apply-templates permite:",
+      "opciones": {
+        "a": "Ejecutar la plantilla en modo de depuración, mostrando los avisos y trazas del procesador.",
+        "b": "Procesar los mismos nodos de distintas formas, por ejemplo un índice y el contenido.",
+        "c": "Fijar el orden de las plantillas cuando hay varias con el mismo patrón.",
+        "d": "Indicar si la plantilla genera salida en formato XML, HTML o texto plano."
+      },
+      "respuesta": "b",
+      "explicacion": "Solo se aplican las plantillas cuyo mode coincide con el indicado en apply-templates."
+    },
+    {
+      "pregunta": "La instrucción xsl:key junto con la función key() sirve para:",
+      "opciones": {
+        "a": "Cifrar el resultado de la transformación con una clave simétrica.",
+        "b": "Ordenar los nodos según una clave antes de procesarlos.",
+        "c": "Indexar nodos por un valor y acceder a ellos de forma eficiente.",
+        "d": "Declarar la clave primaria del documento XML de entrada."
+      },
+      "respuesta": "c",
+      "explicacion": "Es la base de la agrupación de Muench en XSLT 1.0."
+    },
+    {
+      "pregunta": "En XSLT 2.0, la forma estándar de agrupar nodos es:",
+      "opciones": {
+        "a": "xsl:group-by dentro de xsl:apply-templates con select.",
+        "b": "xsl:sort con el atributo group=\"yes\".",
+        "c": "xsl:for-each-group, con atributos como group-by.",
+        "d": "La función distinct() dentro de xsl:if."
+      },
+      "respuesta": "c",
+      "explicacion": "En XSLT 1.0 se recurría al método de Muench con xsl:key; current-group() da los miembros de cada grupo."
+    },
+    {
+      "pregunta": "La diferencia entre xsl:include y xsl:import es que:",
+      "opciones": {
+        "a": "Las plantillas importadas tienen menor precedencia que las de la hoja que importa.",
+        "b": "Las plantillas incluidas tienen menor precedencia que las de la hoja que las incluye.",
+        "c": "xsl:import puede aparecer en cualquier punto y xsl:include solo al principio.",
+        "d": "xsl:include solo admite hojas remotas y xsl:import, solo ficheros locales."
+      },
+      "respuesta": "a",
+      "explicacion": "xsl:import debe ir al principio de la hoja; xsl:include equivale a copiar las plantillas en ese punto."
+    },
+    {
+      "pregunta": "Para que un navegador aplique una hoja XSLT al abrir un documento XML se añade:",
+      "opciones": {
+        "a": "<link rel=\"stylesheet\" href=\"estilo.xsl\"/> dentro del raíz",
+        "b": "<xsl:import href=\"estilo.xsl\"/> como primer hijo del raíz",
+        "c": "<!DOCTYPE xsl SYSTEM \"estilo.xsl\"> en la cabecera del XML",
+        "d": "<?xml-stylesheet type=\"text/xsl\" href=\"estilo.xsl\"?>"
+      },
+      "respuesta": "d",
+      "explicacion": "Es una instrucción de procesamiento que va tras la declaración XML y antes del elemento raíz."
+    },
+    {
+      "pregunta": "Un procesador XSLT que implementa las versiones 2.0 y 3.0 es:",
+      "opciones": {
+        "a": "Xalan-J.",
+        "b": "Saxon.",
+        "c": "MSXML 6.0.",
+        "d": "libxslt."
+      },
+      "respuesta": "b",
+      "explicacion": "libxslt, Xalan y MSXML implementan XSLT 1.0; Saxon, de Michael Kay, es la referencia de 2.0 y 3.0."
+    },
+    {
+      "pregunta": "Dentro de XSL, XSL-FO es:",
+      "opciones": {
+        "a": "El vocabulario para describir el formateo del documento, por ejemplo para generar PDF.",
+        "b": "La parte de XSL que define las reglas de validación estructural de los documentos de entrada.",
+        "c": "El lenguaje de consultas sobre bases de datos XML, equivalente a SQL para XML.",
+        "d": "La extensión de XSLT para transformar documentos XML en ficheros JSON y CSV."
+      },
+      "respuesta": "a",
+      "explicacion": "XSL está formado por XSLT, XPath y XSL-FO; procesadores como Apache FOP convierten XSL-FO en PDF."
+    },
+    {
+      "pregunta": "La función document() en XSLT permite:",
+      "opciones": {
+        "a": "Escribir el resultado de la transformación en varios ficheros distintos.",
+        "b": "Generar la declaración DOCTYPE del documento resultado.",
+        "c": "Acceder a nodos de otros documentos XML durante la transformación.",
+        "d": "Obtener la URL del documento de entrada que se está transformando."
+      },
+      "respuesta": "c",
+      "explicacion": "Para escribir en varios ficheros de salida se usa xsl:result-document, disponible desde XSLT 2.0."
+    },
+    {
+      "pregunta": "La instrucción xsl:number sirve para:",
+      "opciones": {
+        "a": "Generar números de secuencia formateados, como la numeración de capítulos.",
+        "b": "Declarar una variable numérica que se puede incrementar en un bucle.",
+        "c": "Redondear un valor numérico al número de decimales indicado.",
+        "d": "Convertir el valor de un nodo en número antes de compararlo con otro valor numérico."
+      },
+      "respuesta": "a",
+      "explicacion": "Admite formatos como 1, a, i o 1.1 y puede contar en varios niveles."
+    },
+    {
+      "pregunta": "La instrucción <xsl:strip-space elements=\"*\"/>:",
+      "opciones": {
+        "a": "Elimina todos los espacios en blanco del texto de salida, incluidos los intermedios entre palabras.",
+        "b": "Elimina del árbol de entrada los nodos de texto formados solo por espacios en blanco.",
+        "c": "Elimina los atributos vacíos de todos los elementos del documento de entrada.",
+        "d": "Comprime el documento de salida eliminando los saltos de línea y la sangría."
+      },
+      "respuesta": "b",
+      "explicacion": "Evita que la sangría del XML de entrada aparezca como texto en el resultado; xsl:preserve-space hace lo contrario."
+    },
+    {
+      "pregunta": "Para crear en el resultado un elemento cuyo nombre se calcula en la transformación se usa:",
+      "opciones": {
+        "a": "<xsl:copy name=\"{$nombre}\">",
+        "b": "<xsl:element name=\"{$nombre}\">",
+        "c": "<xsl:node element-name=\"$nombre\">",
+        "d": "<xsl:create tag=\"$nombre\">"
+      },
+      "respuesta": "b",
+      "explicacion": "De forma análoga, xsl:attribute crea un atributo con nombre o valor calculados."
+    },
+    {
+      "pregunta": "Dentro de xsl:for-each, la función position() devuelve:",
+      "opciones": {
+        "a": "El número de iteraciones que faltan para que termine el bucle actual.",
+        "b": "El número total de nodos que se recorren en el bucle xsl:for-each.",
+        "c": "La posición del nodo actual dentro del conjunto que se está recorriendo.",
+        "d": "La posición del nodo actual dentro del documento original, sin tener en cuenta el orden."
+      },
+      "respuesta": "c",
+      "explicacion": "Si hay un xsl:sort, la posición se refiere al orden ya ordenado; el total lo da last()."
+    },
+    {
+      "pregunta": "La instrucción <xsl:message terminate=\"yes\">:",
+      "opciones": {
+        "a": "Escribe un comentario en el documento resultado y continúa.",
+        "b": "Muestra un aviso al usuario en el navegador mediante alert().",
+        "c": "Envía el resultado de la transformación por correo electrónico.",
+        "d": "Emite un mensaje de diagnóstico y detiene la transformación."
+      },
+      "respuesta": "d",
+      "explicacion": "Con terminate=\"no\" (por defecto) el mensaje se emite y la transformación sigue."
+    },
+    {
+      "pregunta": "Una novedad de XSLT 3.0 (Recomendación del W3C de 2017) es:",
+      "opciones": {
+        "a": "El procesamiento en streaming de documentos muy grandes y xsl:iterate.",
+        "b": "La salida en formato HTML con el atributo method del elemento xsl:output.",
+        "c": "Las instrucciones xsl:if, xsl:choose y xsl:for-each para el control de flujo.",
+        "d": "La posibilidad de usar plantillas con match y llamadas a apply-templates."
+      },
+      "respuesta": "a",
+      "explicacion": "XSLT 3.0 añadió también paquetes, mapas, arrays, xsl:try/xsl:catch y salida JSON."
+    },
+    {
+      "pregunta": "Para escribir caracteres como < sin escapar en la salida (por ejemplo, HTML preformado) XSLT 1.0 ofrece:",
+      "opciones": {
+        "a": "El método de salida xml con el atributo indent=\"no\" en xsl:output.",
+        "b": "El atributo disable-output-escaping=\"yes\" de xsl:text o xsl:value-of.",
+        "c": "El atributo escape=\"none\" del elemento raíz xsl:stylesheet de la hoja.",
+        "d": "La función unescape() aplicada a la expresión select de xsl:value-of."
+      },
+      "respuesta": "b",
+      "explicacion": "Su uso no está garantizado en todos los procesadores ni contextos, por lo que conviene evitarlo."
+    },
+    {
+      "pregunta": "Al aplicar <xsl:apply-templates select=\"libro\"/>, si no existe ninguna plantilla para libro:",
+      "opciones": {
+        "a": "Se produce un error y la transformación se detiene en ese punto.",
+        "b": "Se usa la regla predefinida, que procesa sus hijos y copia su texto.",
+        "c": "Se copia el elemento libro completo con sus etiquetas al resultado.",
+        "d": "Se omite el elemento libro y todo su contenido del resultado final."
+      },
+      "respuesta": "b",
+      "explicacion": "Las reglas predefinidas garantizan que siempre haya una plantilla aplicable a cualquier nodo."
+    }
+  ]
+}

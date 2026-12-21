@@ -1,0 +1,335 @@
+{
+  "titulo": "PHP - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "En PHP, respecto a la distinción entre mayúsculas y minúsculas:",
+      "opciones": {
+        "a": "Ni las variables ni las funciones distinguen entre mayúsculas y minúsculas.",
+        "b": "Los nombres de variables la distinguen; los de funciones y clases, no.",
+        "c": "Las funciones la distinguen y las variables no, al revés que en C.",
+        "d": "Todo el lenguaje la distingue, incluidas las palabras reservadas."
+      },
+      "respuesta": "b",
+      "explicacion": "$nombre y $Nombre son variables distintas, pero strlen() y STRLEN() llaman a la misma función."
+    },
+    {
+      "pregunta": "En PHP 8, ¿cuál es el resultado de 0 == \"abc\"?",
+      "opciones": {
+        "a": "null.",
+        "b": "false.",
+        "c": "true.",
+        "d": "Un TypeError."
+      },
+      "respuesta": "b",
+      "explicacion": "PHP 8 cambió la comparación entre números y cadenas no numéricas: ahora el número se convierte a cadena."
+    },
+    {
+      "pregunta": "El operador de concatenación de cadenas en PHP es:",
+      "opciones": {
+        "a": "La barra vertical (|).",
+        "b": "El signo más (+).",
+        "c": "El punto (.).",
+        "d": "El ampersand (&)."
+      },
+      "respuesta": "c",
+      "explicacion": "El operador .= concatena y asigna; + en PHP es solo aritmético."
+    },
+    {
+      "pregunta": "Con $n = 5;, la diferencia entre echo \"Valor: $n\"; y echo 'Valor: $n'; es que:",
+      "opciones": {
+        "a": "Las dos muestran Valor: 5, porque PHP siempre interpreta las variables.",
+        "b": "La primera muestra Valor: 5 y la segunda muestra el texto literal Valor: $n.",
+        "c": "La primera produce un error de sintaxis porque $ no puede ir entre comillas.",
+        "d": "La segunda muestra Valor: 5 y la primera muestra el texto literal Valor: $n."
+      },
+      "respuesta": "b",
+      "explicacion": "Las comillas dobles interpolan variables y secuencias de escape; las simples no."
+    },
+    {
+      "pregunta": "La variable superglobal que contiene los datos enviados por un formulario con method=\"post\" es:",
+      "opciones": {
+        "a": "$_POST",
+        "b": "$_ENV",
+        "c": "$_GET",
+        "d": "$_SERVER"
+      },
+      "respuesta": "a",
+      "explicacion": "$_GET contiene los parámetros de la URL; $_REQUEST combina varios orígenes según la configuración."
+    },
+    {
+      "pregunta": "Para usar variables de sesión en PHP hay que:",
+      "opciones": {
+        "a": "Llamar a session_start() antes de enviar ninguna salida al navegador y usar $_SESSION.",
+        "b": "Declarar las variables con la palabra clave session al principio del script PHP.",
+        "c": "Activar la directiva register_globals en php.ini y usar después variables globales normales.",
+        "d": "Guardar las variables en $_COOKIE y llamar a session_save() al final del script."
+      },
+      "respuesta": "a",
+      "explicacion": "La sesión suele identificarse con una cookie (PHPSESSID) que el servidor envía en las cabeceras."
+    },
+    {
+      "pregunta": "La diferencia entre include y require es que:",
+      "opciones": {
+        "a": "require solo admite ficheros remotos por HTTP e include, solo ficheros locales.",
+        "b": "Si el fichero no existe, include produce un error fatal y require solo un aviso.",
+        "c": "include incluye el fichero una única vez y require cada vez que se ejecuta.",
+        "d": "Si el fichero no existe, require produce un error fatal y include solo un aviso."
+      },
+      "respuesta": "d",
+      "explicacion": "Las variantes include_once y require_once evitan incluir el mismo fichero más de una vez."
+    },
+    {
+      "pregunta": "¿Qué devuelve empty(\"0\") en PHP?",
+      "opciones": {
+        "a": "null, porque \"0\" no es una variable.",
+        "b": "Un error, porque empty solo admite arrays.",
+        "c": "true, porque la cadena \"0\" se considera vacía.",
+        "d": "false, porque la cadena tiene un carácter dentro."
+      },
+      "respuesta": "c",
+      "explicacion": "empty() es verdadero para \"\", \"0\", 0, 0.0, null, false y arrays vacíos; isset() solo comprueba que exista y no sea null."
+    },
+    {
+      "pregunta": "La forma recomendada de ejecutar consultas SQL con datos del usuario en PHP es:",
+      "opciones": {
+        "a": "Concatenar los datos con la consulta tras aplicarles la función trim().",
+        "b": "Usar la función eval() para construir la consulta de forma dinámica.",
+        "c": "Escapar los datos con htmlspecialchars() antes de concatenarlos.",
+        "d": "Usar sentencias preparadas de PDO o mysqli con parámetros enlazados."
+      },
+      "respuesta": "d",
+      "explicacion": "Los parámetros enlazados evitan la inyección SQL; htmlspecialchars protege frente a XSS, no frente a SQL."
+    },
+    {
+      "pregunta": "Para mostrar en una página HTML un texto introducido por el usuario evitando ataques XSS se usa:",
+      "opciones": {
+        "a": "strip_tags($texto, '<b><i><p>', 'UTF-8')",
+        "b": "htmlspecialchars($texto, ENT_QUOTES, 'UTF-8')",
+        "c": "mysqli_real_escape_string($conexion, $texto)",
+        "d": "addslashes($texto, ENT_QUOTES, 'UTF-8')"
+      },
+      "respuesta": "b",
+      "explicacion": "Convierte <, >, & y las comillas en entidades HTML para que el navegador no los interprete como código."
+    },
+    {
+      "pregunta": "Para almacenar contraseñas de forma segura en PHP se recomienda:",
+      "opciones": {
+        "a": "crypt() con el algoritmo DES y una sal fija para todos los usuarios.",
+        "b": "password_hash() para generar el hash y password_verify() para comprobarlo.",
+        "c": "md5() para generar el hash y una comparación con == para comprobar si coincide.",
+        "d": "base64_encode() para guardarla y base64_decode() para comprobarla."
+      },
+      "respuesta": "b",
+      "explicacion": "password_hash usa por defecto bcrypt con una sal aleatoria; MD5 y Base64 no son adecuados."
+    },
+    {
+      "pregunta": "Composer, en el ecosistema PHP, es:",
+      "opciones": {
+        "a": "El servidor web integrado que se arranca con el comando php -S en desarrollo.",
+        "b": "El compilador que convierte el código PHP en código máquina nativo antes de desplegarlo.",
+        "c": "El framework de plantillas que separa la lógica de la presentación en las vistas.",
+        "d": "El gestor de dependencias que instala paquetes y genera la carga automática de clases."
+      },
+      "respuesta": "d",
+      "explicacion": "Su repositorio principal es Packagist y la carga automática sigue normalmente el estándar PSR-4."
+    },
+    {
+      "pregunta": "En PHP, un trait es:",
+      "opciones": {
+        "a": "Un mecanismo para reutilizar métodos en varias clases sin usar herencia.",
+        "b": "Una función anónima que se asigna a una variable y captura su entorno.",
+        "c": "Una interfaz con métodos implementados que sustituye a la herencia múltiple.",
+        "d": "Una clase abstracta que solo puede tener métodos estáticos y constantes."
+      },
+      "respuesta": "a",
+      "explicacion": "Se incorpora a una clase con la palabra use dentro de su cuerpo."
+    },
+    {
+      "pregunta": "La diferencia entre self:: y static:: dentro de un método es que:",
+      "opciones": {
+        "a": "self:: solo puede acceder a constantes de la clase y static:: solo a métodos estáticos de la misma.",
+        "b": "Son sinónimos desde PHP 5.3 y la elección entre los dos es solo una cuestión de estilo del código.",
+        "c": "static:: se resuelve con la clase que realmente se llamó (enlace estático tardío) y self::, con la clase donde está el código.",
+        "d": "self:: se resuelve con la clase que realmente se llamó (enlace estático tardío) y static::, con la clase donde está el código."
+      },
+      "respuesta": "c",
+      "explicacion": "El enlace estático tardío permite, por ejemplo, métodos de fábrica que devuelven instancias de la subclase."
+    },
+    {
+      "pregunta": "El operador ?? de PHP 7:",
+      "opciones": {
+        "a": "Devuelve el operando izquierdo si se evalúa como verdadero; si no, el derecho.",
+        "b": "Convierte el operando izquierdo en null si es una cadena vacía.",
+        "c": "Devuelve el operando izquierdo si existe y no es null; si no, el derecho.",
+        "d": "Compara dos valores y devuelve -1, 0 o 1 según cuál sea mayor."
+      },
+      "respuesta": "c",
+      "explicacion": "$_GET['p'] ?? 1 no produce aviso aunque el índice no exista; <=> es el operador nave espacial que devuelve -1, 0 o 1."
+    },
+    {
+      "pregunta": "La directiva declare(strict_types=1); al principio de un fichero hace que:",
+      "opciones": {
+        "a": "Los tipos escalares de los parámetros se comprueben de forma estricta, sin conversiones automáticas.",
+        "b": "Todas las variables del fichero deban declararse con su tipo antes de poder usarse.",
+        "c": "Los errores de tipo se conviertan en avisos que no detienen la ejecución del script.",
+        "d": "Se prohíba usar variables globales y superglobales dentro de todas las funciones definidas en el fichero."
+      },
+      "respuesta": "a",
+      "explicacion": "Sin ella, PHP convierte por ejemplo \"5\" a int al llamar a una función que espera int."
+    },
+    {
+      "pregunta": "¿Cuál de estas características se introdujo en PHP 8.0?",
+      "opciones": {
+        "a": "La expresión match y los argumentos con nombre.",
+        "b": "Las clases, las interfaces y los espacios de nombres.",
+        "c": "El operador ?? y las declaraciones de tipos de retorno.",
+        "d": "Las funciones anónimas y las closures con use."
+      },
+      "respuesta": "a",
+      "explicacion": "PHP 8.0 añadió también el operador nullsafe ?->, los tipos unión y el compilador JIT."
+    },
+    {
+      "pregunta": "Para recorrer un array asociativo obteniendo clave y valor se escribe:",
+      "opciones": {
+        "a": "foreach ($datos as $clave => $valor) { ... }",
+        "b": "foreach ($datos as $valor, $clave) { ... }",
+        "c": "foreach ($clave => $valor in $datos) { ... }",
+        "d": "for ($clave, $valor : $datos) { ... }"
+      },
+      "respuesta": "a",
+      "explicacion": "Para modificar los elementos dentro del bucle se recorre por referencia: as &$valor."
+    },
+    {
+      "pregunta": "La función header(\"Location: inicio.php\") falla con el aviso «headers already sent» cuando:",
+      "opciones": {
+        "a": "Se llama dentro de una función en lugar de hacerlo en el nivel superior del script PHP.",
+        "b": "El navegador del usuario tiene desactivadas las cookies de sesión del sitio.",
+        "c": "Ya se ha enviado alguna salida al navegador, aunque sea un espacio antes de <?php.",
+        "d": "La página de destino inicio.php no existe en el mismo directorio del servidor."
+      },
+      "respuesta": "c",
+      "explicacion": "Las cabeceras HTTP deben enviarse antes que el cuerpo; el búfer de salida (ob_start) puede evitarlo."
+    },
+    {
+      "pregunta": "En PHP 7 y posteriores, para capturar tanto excepciones como errores internos (Error) se captura:",
+      "opciones": {
+        "a": "Exception.",
+        "b": "RuntimeException.",
+        "c": "Throwable.",
+        "d": "ErrorException."
+      },
+      "respuesta": "c",
+      "explicacion": "Exception y Error implementan la interfaz Throwable; capturar Exception no atrapa un TypeError."
+    },
+    {
+      "pregunta": "Al asignar un array a otra variable ($b = $a;) y modificar $b:",
+      "opciones": {
+        "a": "$a no cambia, porque los arrays se copian por valor.",
+        "b": "$a pasa a valer null hasta que se reasigna.",
+        "c": "$a cambia también, porque los arrays se pasan por referencia.",
+        "d": "Se produce un error, porque los arrays son inmutables."
+      },
+      "respuesta": "a",
+      "explicacion": "Los objetos, en cambio, se manejan mediante identificadores: dos variables pueden apuntar al mismo objeto."
+    },
+    {
+      "pregunta": "La función explode(\",\", \"a,b,c\") devuelve:",
+      "opciones": {
+        "a": "El número 3.",
+        "b": "La cadena \"abc\".",
+        "c": "La cadena \"a b c\" con espacios.",
+        "d": "El array [\"a\", \"b\", \"c\"]."
+      },
+      "respuesta": "d",
+      "explicacion": "implode hace la operación inversa: une los elementos de un array con un separador."
+    },
+    {
+      "pregunta": "En PHP, ¿cuál es el resultado de 7 / 2 y de intdiv(7, 2)?",
+      "opciones": {
+        "a": "3 y 4.",
+        "b": "3 y 3.",
+        "c": "3.5 y 3.",
+        "d": "3.5 y 3.5."
+      },
+      "respuesta": "c",
+      "explicacion": "El operador / devuelve float si la división no es exacta; intdiv hace la división entera."
+    },
+    {
+      "pregunta": "En producción, la directiva display_errors de php.ini debería estar:",
+      "opciones": {
+        "a": "Activada solo para los errores de tipo E_NOTICE y E_WARNING.",
+        "b": "Desactivada, registrando los errores en un log con log_errors.",
+        "c": "Desactivada junto con log_errors, para no consumir disco.",
+        "d": "Activada, para que el usuario pueda informar de los errores que vea."
+      },
+      "respuesta": "b",
+      "explicacion": "Mostrar errores al público revela rutas y detalles internos útiles para un atacante."
+    },
+    {
+      "pregunta": "Una función generadora en PHP se caracteriza por:",
+      "opciones": {
+        "a": "Ejecutarse en un hilo independiente del script principal hasta terminar su trabajo.",
+        "b": "Devolver siempre un número aleatorio distinto cada vez que se llama a la función.",
+        "c": "Generar automáticamente el código de una clase a partir de una tabla de la base de datos.",
+        "d": "Usar yield para devolver valores uno a uno sin construir todo el array en memoria."
+      },
+      "respuesta": "d",
+      "explicacion": "Es útil para recorrer ficheros grandes o resultados extensos con poco consumo de memoria."
+    },
+    {
+      "pregunta": "El método mágico __toString() de una clase se invoca cuando:",
+      "opciones": {
+        "a": "Se crea un objeto nuevo de la clase con la palabra clave new.",
+        "b": "El objeto se usa en un contexto de cadena, como en echo $objeto.",
+        "c": "Se accede a una propiedad del objeto que no existe o no es accesible.",
+        "d": "El objeto se serializa con la función serialize() para guardarlo."
+      },
+      "respuesta": "b",
+      "explicacion": "__construct se llama al crear el objeto, __get al leer propiedades inaccesibles y __sleep al serializar."
+    },
+    {
+      "pregunta": "Para guardar en el servidor un fichero subido con un formulario se usa:",
+      "opciones": {
+        "a": "move_uploaded_file($_FILES['f']['tmp_name'], $destino)",
+        "b": "file_put_contents($destino, $_GET['f']['contents'])",
+        "c": "upload($_REQUEST['f']['tmp_name'], $destino, true)",
+        "d": "copy($_POST['f']['name'], $_SERVER['DOCUMENT_ROOT'])"
+      },
+      "respuesta": "a",
+      "explicacion": "move_uploaded_file comprueba que el fichero procede de una subida HTTP; conviene validar también tipo y tamaño."
+    },
+    {
+      "pregunta": "El modo de ejecución PHP-FPM consiste en:",
+      "opciones": {
+        "a": "Un módulo cargado dentro del proceso de Apache que ejecuta PHP en cada hilo.",
+        "b": "Un compilador que convierte los scripts PHP en ejecutables nativos independientes.",
+        "c": "Un intérprete de PHP integrado en el navegador que ejecuta todo el código en el cliente.",
+        "d": "Un gestor de procesos FastCGI que ejecuta PHP separado del servidor web, como Nginx."
+      },
+      "respuesta": "d",
+      "explicacion": "PHP también puede ejecutarse como módulo de Apache (mod_php) o desde la línea de comandos (CLI)."
+    },
+    {
+      "pregunta": "En la definición class Cliente extends Persona implements Exportable, es cierto que:",
+      "opciones": {
+        "a": "Cliente hereda de Persona y de Exportable, porque PHP admite la herencia múltiple.",
+        "b": "Cliente hereda de una sola clase y puede implementar una o varias interfaces.",
+        "c": "Exportable debe ser una clase abstracta con todos sus métodos ya implementados.",
+        "d": "Persona debe ser una interfaz y Exportable una clase de la que se hereda código."
+      },
+      "respuesta": "b",
+      "explicacion": "PHP solo admite herencia simple de clases; los traits y las interfaces cubren otras necesidades."
+    },
+    {
+      "pregunta": "Si $usuario puede ser null, la expresión $usuario?->getNombre() de PHP 8:",
+      "opciones": {
+        "a": "Crea un objeto usuario vacío y llama después al método.",
+        "b": "Lanza un Error si $usuario es null.",
+        "c": "Devuelve una cadena vacía si es null.",
+        "d": "Devuelve null sin error si $usuario es null."
+      },
+      "respuesta": "d",
+      "explicacion": "Es el operador nullsafe; sin él, llamar a un método sobre null produce un Error."
+    }
+  ]
+}

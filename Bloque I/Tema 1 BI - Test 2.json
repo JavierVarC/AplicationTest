@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 1 BI - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "Las elecciones democráticas de las que surgieron las Cortes Constituyentes se celebraron el:",
+      "opciones": {
+        "a": "31 de octubre de 1977.",
+        "b": "15 de junio de 1977.",
+        "c": "15 de diciembre de 1976.",
+        "d": "4 de enero de 1977."
+      },
+      "respuesta": "b",
+      "explicacion": "La Ley para la Reforma Política se ratificó en referéndum el 15-12-1976 y se promulgó el 4-1-1977; las elecciones se celebraron el 15-6-1977."
+    },
+    {
+      "pregunta": "Que la Constitución Española sea una constitución «rígida» significa que:",
+      "opciones": {
+        "a": "No necesita leyes de desarrollo para ser aplicada directamente por jueces y tribunales.",
+        "b": "No puede ser reformada en ningún caso, al haber sido ratificada por el pueblo español.",
+        "c": "Solo puede reformarse mediante referéndum, sin intervención de las Cortes Generales.",
+        "d": "Exige para su reforma un procedimiento más gravoso que el de las demás leyes."
+      },
+      "respuesta": "d",
+      "explicacion": "La rigidez se refiere a su procedimiento agravado de reforma (Título X). La aplicación directa es otra característica distinta."
+    },
+    {
+      "pregunta": "El Título de la Constitución que regula «las relaciones entre el Gobierno y las Cortes Generales» es el:",
+      "opciones": {
+        "a": "Título IV.",
+        "b": "Título III.",
+        "c": "Título V.",
+        "d": "Título VI."
+      },
+      "respuesta": "c",
+      "explicacion": "Título III: Cortes Generales; Título IV: Gobierno y Administración; Título V: relaciones entre el Gobierno y las Cortes (arts. 108-116); Título VI: Poder Judicial."
+    },
+    {
+      "pregunta": "El Título VII de la Constitución (arts. 128-136) regula:",
+      "opciones": {
+        "a": "De la Organización Territorial del Estado.",
+        "b": "Del Tribunal Constitucional.",
+        "c": "Economía y Hacienda.",
+        "d": "Del Poder Judicial."
+      },
+      "respuesta": "c",
+      "explicacion": "Título VI: Poder Judicial (117-127); Título VII: Economía y Hacienda (128-136); Título VIII: Organización Territorial (137-158); Título IX: Tribunal Constitucional (159-165)."
+    },
+    {
+      "pregunta": "Según el artículo 1.2 de la Constitución, la soberanía nacional:",
+      "opciones": {
+        "a": "Reside en el Rey, como símbolo de la unidad y permanencia del Estado.",
+        "b": "Reside en las Cortes Generales, que representan al pueblo español.",
+        "c": "Reside en la Nación española, patria común e indivisible.",
+        "d": "Reside en el pueblo español, del que emanan los poderes del Estado."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 1.2 CE literal. Las Cortes representan al pueblo español (art. 66), pero la soberanía reside en el pueblo."
+    },
+    {
+      "pregunta": "El artículo 2 de la Constitución reconoce y garantiza el derecho a la autonomía de:",
+      "opciones": {
+        "a": "Las nacionalidades y regiones que integran la Nación española.",
+        "b": "Los pueblos de España y sus instituciones, tradiciones, lenguas y culturas.",
+        "c": "Los municipios, provincias y Comunidades Autónomas que integran el Estado.",
+        "d": "Las Comunidades Autónomas, las provincias y las islas que integran el Estado."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 2: la Constitución se fundamenta en la indisoluble unidad de la Nación española y reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones y la solidaridad entre todas ellas."
+    },
+    {
+      "pregunta": "El mandato a los poderes públicos de «remover los obstáculos que impidan o dificulten» la plenitud de la libertad y la igualdad se recoge en el artículo:",
+      "opciones": {
+        "a": "9.2 de la Constitución.",
+        "b": "14 de la Constitución.",
+        "c": "1.1 de la Constitución.",
+        "d": "10.1 de la Constitución."
+      },
+      "respuesta": "a",
+      "explicacion": "El art. 9.2 recoge la igualdad material (real y efectiva). El art. 14 recoge la igualdad formal ante la ley."
+    },
+    {
+      "pregunta": "Según el artículo 7 de la Constitución, los sindicatos de trabajadores y las asociaciones empresariales:",
+      "opciones": {
+        "a": "Contribuyen a la defensa y promoción de los intereses económicos y sociales que les son propios.",
+        "b": "Expresan el pluralismo político y concurren a la formación y manifestación de la voluntad popular.",
+        "c": "Son instrumento fundamental para la participación política de los trabajadores y empresarios.",
+        "d": "Deben inscribirse en un registro especial del Ministerio de Trabajo a los solos efectos de publicidad."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 7 CE. La expresión del pluralismo político y la participación política son propias de los partidos (art. 6)."
+    },
+    {
+      "pregunta": "De acuerdo con el Capítulo I del Título I de la Constitución, señale la afirmación correcta:",
+      "opciones": {
+        "a": "Los españoles son mayores de edad a los dieciocho años, salvo lo que dispongan los Estatutos de Autonomía.",
+        "b": "La nacionalidad española se adquiere, se conserva y se pierde según lo establecido en los tratados internacionales.",
+        "c": "Solo los españoles de origen pueden concertar tratados de doble nacionalidad con los países iberoamericanos.",
+        "d": "Los extranjeros gozarán de las libertades públicas del Título I en los términos de los tratados y la ley."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 13.1. La nacionalidad se rige por la ley (art. 11.1), la mayoría de edad es a los 18 años sin excepciones (art. 12) y los tratados de doble nacionalidad los concierta el Estado (art. 11.3)."
+    },
+    {
+      "pregunta": "Según el artículo 13.4 de la Constitución, el derecho de asilo:",
+      "opciones": {
+        "a": "Podrán gozarlo los ciudadanos de otros países y los apátridas en los términos que establezca la ley.",
+        "b": "Está excluido para los apátridas, que solo podrán acogerse a la protección subsidiaria que establezca la ley.",
+        "c": "Solo podrá concederse en virtud de un tratado internacional y atendiendo siempre al principio de reciprocidad.",
+        "d": "Solo corresponde a los ciudadanos de países iberoamericanos o que hayan tenido especial vinculación con España."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 13.4: la ley establecerá los términos en que los ciudadanos de otros países y los apátridas podrán gozar del derecho de asilo en España."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes razones de discriminación NO aparece expresamente enumerada en el artículo 14 de la Constitución?",
+      "opciones": {
+        "a": "El nacimiento.",
+        "b": "La religión.",
+        "c": "La opinión.",
+        "d": "La edad."
+      },
+      "respuesta": "d",
+      "explicacion": "El art. 14 enumera nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social. La edad no se cita expresamente."
+    },
+    {
+      "pregunta": "En relación con la libertad religiosa, el artículo 16.3 de la Constitución establece que:",
+      "opciones": {
+        "a": "Ninguna confesión tendrá carácter estatal, y los poderes públicos cooperarán con la Iglesia Católica y las demás confesiones.",
+        "b": "El Estado es laico y los poderes públicos no mantendrán relaciones de cooperación con ninguna confesión religiosa.",
+        "c": "La religión católica es la oficial del Estado, sin perjuicio de la libertad de culto de las demás confesiones reconocidas.",
+        "d": "Ninguna confesión tendrá carácter estatal, y los poderes públicos solo cooperarán con las confesiones inscritas en el registro."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 16.3: aconfesionalidad del Estado y deber de cooperación con la Iglesia Católica y las demás confesiones."
+    },
+    {
+      "pregunta": "Según el artículo 17.3 de la Constitución, la asistencia de abogado al detenido:",
+      "opciones": {
+        "a": "Se garantiza únicamente en las diligencias judiciales, en los términos que establezca la ley.",
+        "b": "Se garantiza solo a partir del momento en que el detenido sea puesto a disposición judicial.",
+        "c": "Se garantiza en las diligencias policiales y judiciales, salvo durante el estado de excepción.",
+        "d": "Se garantiza en las diligencias policiales y judiciales, en los términos que la ley establezca."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 17.3: asistencia de abogado en las diligencias policiales y judiciales. Este apartado no se suspende en el estado de excepción, solo en el de sitio."
+    },
+    {
+      "pregunta": "El procedimiento de «habeas corpus» previsto en el artículo 17.4 de la Constitución tiene por objeto:",
+      "opciones": {
+        "a": "Recurrir en amparo ante el Tribunal Constitucional las detenciones practicadas ilegalmente.",
+        "b": "Fijar el plazo máximo de duración de la prisión provisional de las personas detenidas.",
+        "c": "Garantizar la asistencia de abogado al detenido en las diligencias policiales y judiciales.",
+        "d": "Producir la inmediata puesta a disposición judicial de toda persona detenida ilegalmente."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 17.4: la ley regulará un procedimiento de habeas corpus para la inmediata puesta a disposición judicial del detenido ilegalmente. La prisión provisional se regula en el mismo apartado, pero es otra cuestión."
+    },
+    {
+      "pregunta": "El derecho a elegir libremente la residencia y a circular por el territorio nacional del artículo 19 de la Constitución:",
+      "opciones": {
+        "a": "Corresponde a los españoles y no podrá ser limitado por motivos políticos o ideológicos.",
+        "b": "Corresponde a los ciudadanos y solo puede limitarse por ley orgánica.",
+        "c": "Corresponde a los españoles y a los ciudadanos de la Unión Europea en los términos de los tratados.",
+        "d": "Corresponde a todas las personas y no podrá ser limitado en ningún caso."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 19: titulares, los españoles; el derecho no podrá ser limitado por motivos políticos o ideológicos. Es uno de los derechos suspendibles en excepción y sitio (art. 55.1)."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes derechos NO se recoge en el artículo 20.1 de la Constitución?",
+      "opciones": {
+        "a": "El derecho a la libertad de cátedra.",
+        "b": "El derecho a la propia imagen.",
+        "c": "El derecho a comunicar o recibir libremente información veraz por cualquier medio de difusión.",
+        "d": "El derecho a la producción y creación literaria, artística, científica y técnica."
+      },
+      "respuesta": "b",
+      "explicacion": "El derecho a la propia imagen está en el art. 18.1 y actúa como límite de las libertades del art. 20 (art. 20.4)."
+    },
+    {
+      "pregunta": "Según el artículo 23.2 de la Constitución, los ciudadanos tienen derecho a:",
+      "opciones": {
+        "a": "Acceder en condiciones de igualdad, mérito y capacidad a la función pública, sin más requisitos legales.",
+        "b": "Acceder en condiciones de igualdad a las funciones y cargos públicos, con los requisitos que señalen las leyes.",
+        "c": "Acceder a los cargos públicos representativos por sufragio universal, libre, igual, directo y secreto.",
+        "d": "Participar en los asuntos públicos únicamente por medio de representantes elegidos en elecciones periódicas."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 23.2 literal. El art. 23.1 permite participar directamente o por medio de representantes; los principios de mérito y capacidad están en el art. 103.3."
+    },
+    {
+      "pregunta": "Según el artículo 24.2 de la Constitución, la ley regulará los casos en que no se estará obligado a declarar sobre hechos presuntamente delictivos por razón de:",
+      "opciones": {
+        "a": "Parentesco o secreto profesional.",
+        "b": "Secreto profesional o cláusula de conciencia.",
+        "c": "Parentesco o amistad íntima.",
+        "d": "Parentesco o interés legítimo."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 24.2 in fine: parentesco o secreto profesional."
+    },
+    {
+      "pregunta": "Respecto al derecho a la educación del artículo 27 de la Constitución, señale la afirmación INCORRECTA:",
+      "opciones": {
+        "a": "Se reconoce la autonomía de las Universidades, en los términos que la ley establezca.",
+        "b": "La enseñanza básica es obligatoria y gratuita.",
+        "c": "Se reconoce la libertad de creación de centros docentes solo a las personas físicas.",
+        "d": "Los poderes públicos garantizan el derecho de los padres a que sus hijos reciban la formación religiosa y moral acorde con sus convicciones."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 27.6: la libertad de creación de centros docentes se reconoce a las personas físicas y jurídicas."
+    },
+    {
+      "pregunta": "Según el artículo 28.1 de la Constitución, la ley podrá limitar o exceptuar el ejercicio del derecho de sindicación:",
+      "opciones": {
+        "a": "A los jueces, magistrados y fiscales mientras se hallen en servicio activo.",
+        "b": "A las Fuerzas o Institutos armados o a los demás Cuerpos sometidos a disciplina militar.",
+        "c": "A los funcionarios públicos y a los miembros de las Fuerzas Armadas y de la Guardia Civil.",
+        "d": "A los trabajadores de los servicios esenciales para la comunidad, por ley orgánica."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 28.1: puede limitarse o exceptuarse a las Fuerzas o Institutos armados y Cuerpos sometidos a disciplina militar; para los funcionarios públicos la ley solo regula las peculiaridades de su ejercicio. (Jueces y fiscales: art. 127)."
+    },
+    {
+      "pregunta": "Los miembros de las Fuerzas o Institutos armados podrán ejercer el derecho de petición del artículo 29:",
+      "opciones": {
+        "a": "Solo colectivamente, a través de sus mandos y por conducto reglamentario.",
+        "b": "En ningún caso, al estar sometidos a disciplina militar y a su legislación.",
+        "c": "Solo individualmente y con arreglo a su legislación específica.",
+        "d": "Individual y colectivamente, por escrito y en los términos de la ley."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 29.2. Con carácter general, el derecho de petición es individual y colectivo y por escrito (art. 29.1), y su titularidad es de los españoles."
+    },
+    {
+      "pregunta": "Conforme al artículo 31.1 de la Constitución, el sistema tributario se inspirará en los principios de:",
+      "opciones": {
+        "a": "Capacidad económica, proporcionalidad y suficiencia financiera.",
+        "b": "Eficiencia y economía, y en ningún caso tendrá alcance confiscatorio.",
+        "c": "Igualdad y progresividad, y en ningún caso tendrá alcance confiscatorio.",
+        "d": "Igualdad, progresividad y estabilidad presupuestaria de las Administraciones."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 31.1: igualdad y progresividad, sin alcance confiscatorio. Eficiencia y economía son criterios del gasto público (art. 31.2)."
+    },
+    {
+      "pregunta": "Según el artículo 33.3 de la Constitución, nadie podrá ser privado de sus bienes y derechos sino:",
+      "opciones": {
+        "a": "Por causa justificada de utilidad pública o interés social, con la debida indemnización y conforme a las leyes.",
+        "b": "Por causa de utilidad pública declarada por ley orgánica, que fijará en cada caso la indemnización correspondiente.",
+        "c": "Por causa de interés general declarada por el Gobierno, sin perjuicio de la indemnización posterior que proceda.",
+        "d": "Por resolución judicial firme y mediante el justiprecio fijado por el Tribunal Supremo conforme a las leyes."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 33.3 CE literal: utilidad pública o interés social, indemnización y conforme a las leyes."
+    },
+    {
+      "pregunta": "El artículo 34.2 de la Constitución extiende a las fundaciones lo dispuesto para las asociaciones en:",
+      "opciones": {
+        "a": "Los apartados 1 y 3 del artículo 22.",
+        "b": "Todo el artículo 22.",
+        "c": "Los apartados 2 y 4 del artículo 22.",
+        "d": "Los apartados 3 y 5 del artículo 22."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 34.2: rigen para las fundaciones el 22.2 (ilegalidad si persiguen fines o usan medios delictivos) y el 22.4 (disolución o suspensión solo por resolución judicial motivada)."
+    },
+    {
+      "pregunta": "Según el artículo 41 de la Constitución, el régimen público de Seguridad Social garantizará la asistencia y prestaciones sociales suficientes ante situaciones de necesidad:",
+      "opciones": {
+        "a": "Especialmente en caso de enfermedad, siendo públicas y obligatorias todas las prestaciones complementarias.",
+        "b": "Especialmente en caso de desempleo, siendo libres la asistencia y prestaciones complementarias.",
+        "c": "Solo para los trabajadores afiliados y en alta, siendo libres la asistencia y prestaciones complementarias.",
+        "d": "Especialmente en caso de jubilación, siendo obligatorias la asistencia y las prestaciones complementarias."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 41: régimen público para todos los ciudadanos, especialmente en caso de desempleo; la asistencia y prestaciones complementarias serán libres."
+    },
+    {
+      "pregunta": "Según el artículo 45.3 de la Constitución, para quienes violen la obligación de utilización racional de los recursos naturales se establecerán:",
+      "opciones": {
+        "a": "Sanciones penales o administrativas y, en su caso, la pérdida de los derechos de propiedad afectados.",
+        "b": "Únicamente sanciones administrativas, así como la obligación de reparar íntegramente el daño causado.",
+        "c": "Sanciones administrativas que podrán implicar privación de libertad y la reparación del daño causado.",
+        "d": "Sanciones penales o, en su caso, administrativas, así como la obligación de reparar el daño causado."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 45.3 CE literal. La Administración civil nunca puede imponer sanciones privativas de libertad (art. 25.3)."
+    },
+    {
+      "pregunta": "De acuerdo con el artículo 53.1 de la Constitución, los derechos y libertades del Capítulo II del Título I:",
+      "opciones": {
+        "a": "Vinculan solo a la Administración y su ejercicio puede regularse por reglamento que respete su contenido.",
+        "b": "Solo pueden alegarse ante la jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen.",
+        "c": "Vinculan a todos los poderes públicos y su ejercicio solo podrá regularse por ley que respete su contenido esencial.",
+        "d": "Vinculan a todos los poderes públicos y se tutelan en todo caso mediante el recurso de amparo constitucional."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 53.1: vinculación de todos los poderes, reserva de ley y respeto al contenido esencial, tutelado mediante el recurso de inconstitucionalidad (art. 161.1.a). Alegarse según sus leyes es propio del Capítulo III (art. 53.3)."
+    },
+    {
+      "pregunta": "La suspensión individual de derechos del artículo 55.2 de la Constitución:",
+      "opciones": {
+        "a": "Puede acordarla el Gobierno sin intervención judicial, dando cuenta al Congreso en el plazo de 24 horas.",
+        "b": "Afecta a los artículos 17.2, 18.2 y 18.3 de personas determinadas investigadas por bandas armadas o terrorismo.",
+        "c": "Afecta a todos los derechos del artículo 55.1 y requiere la previa declaración del estado de excepción por el Congreso.",
+        "d": "Afecta a los derechos de los artículos 17.3, 19 y 21 de las personas investigadas por terrorismo o bandas armadas."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 55.2: por ley orgánica, de forma individual, con intervención judicial y control parlamentario, para los arts. 17.2, 18.2 y 18.3; su uso abusivo genera responsabilidad penal."
+    },
+    {
+      "pregunta": "Según el artículo 60 de la Constitución, si el Rey difunto no hubiese nombrado tutor en su testamento, será tutor del Rey menor:",
+      "opciones": {
+        "a": "El Regente, en todo caso.",
+        "b": "El padre o la madre mientras permanezcan viudos.",
+        "c": "La persona que designen las Cortes Generales.",
+        "d": "El pariente mayor de edad más próximo a suceder en la Corona."
+      },
+      "respuesta": "b",
+      "explicacion": "Orden del art. 60.1: 1.º el nombrado en testamento (mayor de edad y español de nacimiento); 2.º padre o madre mientras permanezcan viudos; 3.º el que nombren las Cortes Generales."
+    },
+    {
+      "pregunta": "¿Cuál de las siguientes reformas exigiría el procedimiento agravado del artículo 168 de la Constitución?",
+      "opciones": {
+        "a": "La modificación del artículo 14, relativo a la igualdad ante la ley.",
+        "b": "La modificación del artículo 57, relativo al orden de sucesión a la Corona.",
+        "c": "La modificación del artículo 30, relativo a la objeción de conciencia.",
+        "d": "La modificación del artículo 135, relativo a la estabilidad presupuestaria."
+      },
+      "respuesta": "b",
+      "explicacion": "El art. 168 protege la revisión total, el Título Preliminar, la Sección 1.ª del Capítulo II del Título I (arts. 15-29) y el Título II (Corona, arts. 56-65). El art. 14, la Sección 2.ª y el art. 135 se reforman por la vía ordinaria."
+    }
+  ]
+}

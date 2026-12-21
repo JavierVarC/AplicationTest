@@ -1,0 +1,335 @@
+{
+  "titulo": "Big Data - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "Las tres «V» clásicas que caracterizan el Big Data son:",
+      "opciones": {
+        "a": "Velocidad, vigencia y verificación.",
+        "b": "Volumen, velocidad y variedad.",
+        "c": "Valor, virtualización y volatilidad.",
+        "d": "Validez, versión y visibilidad."
+      },
+      "respuesta": "b",
+      "explicacion": "Con frecuencia se añaden veracidad y valor, hasta hablar de cinco o más «V»."
+    },
+    {
+      "pregunta": "Los componentes principales de Apache Hadoop son:",
+      "opciones": {
+        "a": "HBase (almacenamiento), ZooKeeper (procesamiento) y Pig (gestión de recursos).",
+        "b": "Spark (almacenamiento), Kafka (gestión de recursos) y Hive (procesamiento).",
+        "c": "HDFS (almacenamiento), YARN (gestión de recursos) y MapReduce (procesamiento).",
+        "d": "Cassandra (almacenamiento), Mesos (procesamiento) y Flume (consultas)."
+      },
+      "respuesta": "c",
+      "explicacion": "YARN se incorporó en Hadoop 2 para separar la gestión de recursos del modelo MapReduce."
+    },
+    {
+      "pregunta": "En HDFS, el NameNode:",
+      "opciones": {
+        "a": "Replica los bloques de datos entre centros de datos situados en distintos países.",
+        "b": "Ejecuta las tareas map y reduce de los trabajos enviados al clúster.",
+        "c": "Guarda los bloques de datos de los ficheros y los envía a los clientes.",
+        "d": "Guarda los metadatos del sistema de ficheros y la ubicación de los bloques."
+      },
+      "respuesta": "d",
+      "explicacion": "Los DataNodes almacenan los bloques; el NameNode sabe qué bloques forman cada fichero y dónde están."
+    },
+    {
+      "pregunta": "Por defecto, en las versiones actuales de HDFS, el tamaño de bloque y el factor de replicación son:",
+      "opciones": {
+        "a": "128 MB y 3.",
+        "b": "1 GB y 5 réplicas.",
+        "c": "64 KB y 2.",
+        "d": "4 KB y 1."
+      },
+      "respuesta": "a",
+      "explicacion": "Los bloques grandes reducen los metadatos y favorecen la lectura secuencial de ficheros grandes."
+    },
+    {
+      "pregunta": "Las fases de un trabajo MapReduce, en orden, son:",
+      "opciones": {
+        "a": "Map, barajado y ordenación (shuffle and sort) y reduce.",
+        "b": "Map, reduce y después barajado y ordenación del resultado.",
+        "c": "Reduce, barajado y ordenación (shuffle and sort) y map.",
+        "d": "Barajado inicial, map, ordenación final y reduce."
+      },
+      "respuesta": "a",
+      "explicacion": "Las salidas map se agrupan por clave antes de llegar a los reductores."
+    },
+    {
+      "pregunta": "Un combinador (combiner) en MapReduce:",
+      "opciones": {
+        "a": "Combina varios trabajos MapReduce en una única tarea que se ejecuta en un nodo.",
+        "b": "Divide los ficheros de entrada en fragmentos para repartirlos entre los mappers.",
+        "c": "Hace una reducción local de la salida de cada map para reducir el tráfico de red.",
+        "d": "Une los resultados finales de todos los reductores en un único fichero de salida."
+      },
+      "respuesta": "c",
+      "explicacion": "Solo es aplicable cuando la operación es asociativa y conmutativa, como una suma."
+    },
+    {
+      "pregunta": "La principal ventaja de Apache Spark frente a Hadoop MapReduce es que:",
+      "opciones": {
+        "a": "Procesa los datos en memoria, lo que lo hace mucho más rápido en algoritmos iterativos.",
+        "b": "No necesita ningún sistema de almacenamiento, porque guarda los datos en el código.",
+        "c": "Usa exclusivamente el lenguaje SQL, sin posibilidad de programar en otros lenguajes distintos.",
+        "d": "Solo funciona en un único servidor, lo que simplifica la configuración del clúster."
+      },
+      "respuesta": "a",
+      "explicacion": "Spark admite Scala, Java, Python (PySpark), R y SQL, y puede leer de HDFS, S3 y otras fuentes."
+    },
+    {
+      "pregunta": "En Spark, la diferencia entre transformaciones y acciones es que:",
+      "opciones": {
+        "a": "Las transformaciones son perezosas y crean un nuevo conjunto; las acciones lanzan el cálculo y devuelven un resultado.",
+        "b": "Las transformaciones solo pueden aplicarse a ficheros de texto y las acciones solo a tablas de bases de datos.",
+        "c": "Las acciones son perezosas y crean un nuevo conjunto; las transformaciones lanzan el cálculo y devuelven un resultado.",
+        "d": "Las acciones modifican los datos originales en disco y las transformaciones solo trabajan en memoria."
+      },
+      "respuesta": "a",
+      "explicacion": "map o filter son transformaciones; count, collect o save son acciones."
+    },
+    {
+      "pregunta": "Los módulos de Apache Spark incluyen:",
+      "opciones": {
+        "a": "Cassandra, HBase, MongoDB y Redis, como motores de almacenamiento propios.",
+        "b": "HDFS, YARN, Hive y Pig, como módulos internos del núcleo de Spark.",
+        "c": "Kafka, Flume, Sqoop y ZooKeeper, integrados como librerías de Spark.",
+        "d": "Spark SQL, Spark Streaming (Structured Streaming), MLlib y GraphX."
+      },
+      "respuesta": "d",
+      "explicacion": "MLlib ofrece aprendizaje automático y GraphX, procesamiento de grafos."
+    },
+    {
+      "pregunta": "Apache Kafka es:",
+      "opciones": {
+        "a": "Una plataforma distribuida de mensajería basada en un registro de eventos dividido en temas.",
+        "b": "Una base de datos de grafos para analizar las relaciones entre los eventos de una red.",
+        "c": "Un motor de consultas SQL interactivas sobre ficheros almacenados en HDFS, en Amazon S3 y en otros sistemas.",
+        "d": "Un sistema de ficheros distribuido optimizado para ficheros pequeños y muy numerosos."
+      },
+      "respuesta": "a",
+      "explicacion": "Los consumidores leen los temas por particiones y los mensajes se conservan durante un periodo configurable."
+    },
+    {
+      "pregunta": "La arquitectura Lambda para Big Data combina:",
+      "opciones": {
+        "a": "Una base de datos relacional y otra NoSQL sincronizadas mediante disparadores de cambios.",
+        "b": "Una capa por lotes (batch), una capa de velocidad (tiempo real) y una capa de servicio.",
+        "c": "Funciones sin servidor de AWS Lambda que sustituyen al clúster de procesamiento por lotes.",
+        "d": "Una única capa de procesamiento en flujo que reprocesa todo el histórico cuando hace falta."
+      },
+      "respuesta": "b",
+      "explicacion": "La arquitectura Kappa simplifica Lambda usando solo procesamiento en flujo."
+    },
+    {
+      "pregunta": "La diferencia entre un data lake y un data warehouse es que:",
+      "opciones": {
+        "a": "El data lake guarda datos en bruto con esquema en lectura; el data warehouse, datos depurados con esquema en escritura.",
+        "b": "Son sinónimos y la diferencia es solo comercial entre los distintos proveedores de servicios en la nube.",
+        "c": "El data lake solo admite datos estructurados en tablas y el data warehouse solo admite ficheros de vídeo e imagen.",
+        "d": "El data warehouse guarda datos en bruto con esquema en lectura; el data lake, datos depurados con esquema en escritura."
+      },
+      "respuesta": "a",
+      "explicacion": "El data lakehouse intenta combinar ambos enfoques sobre formatos abiertos."
+    },
+    {
+      "pregunta": "Apache Hive permite:",
+      "opciones": {
+        "a": "Transferir datos entre bases relacionales y HDFS de forma masiva.",
+        "b": "Coordinar los servicios distribuidos del clúster y elegir entre ellos un nodo líder.",
+        "c": "Consultar datos almacenados en Hadoop con un lenguaje parecido a SQL (HiveQL).",
+        "d": "Recoger y mover grandes volúmenes de registros de logs hacia HDFS."
+      },
+      "respuesta": "c",
+      "explicacion": "La transferencia con bases relacionales la hacía Sqoop, los logs los recogía Flume y la coordinación es tarea de ZooKeeper."
+    },
+    {
+      "pregunta": "Apache ZooKeeper se utiliza en los ecosistemas Big Data para:",
+      "opciones": {
+        "a": "Entrenar modelos de aprendizaje automático distribuido sobre grandes volúmenes de datos.",
+        "b": "Coordinar servicios distribuidos: configuración, sincronización y elección de líder.",
+        "c": "Comprimir los ficheros de HDFS para reducir el espacio ocupado.",
+        "d": "Visualizar los datos del clúster en cuadros de mando interactivos."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo han usado, entre otros, HBase, Kafka (en versiones anteriores a KRaft) y Hadoop para la alta disponibilidad."
+    },
+    {
+      "pregunta": "El principio de localidad de los datos en Hadoop consiste en:",
+      "opciones": {
+        "a": "Guardar todos los datos en un único nodo central para que el cálculo sea más rápido.",
+        "b": "Mantener los datos en el mismo país que la organización para cumplir la normativa.",
+        "c": "Llevar el cálculo a los nodos donde están los datos, en lugar de mover los datos al cálculo.",
+        "d": "Almacenar los datos cerca del usuario final mediante una red de distribución de contenidos (CDN)."
+      },
+      "respuesta": "c",
+      "explicacion": "Mover un programa pequeño es mucho más barato que mover terabytes de datos por la red."
+    },
+    {
+      "pregunta": "Apache Parquet es:",
+      "opciones": {
+        "a": "Un lenguaje de consultas sobre ficheros CSV almacenados en HDFS.",
+        "b": "Un formato de almacenamiento columnar, eficiente para consultas analíticas.",
+        "c": "Un formato de almacenamiento por filas con el esquema incluido en formato JSON.",
+        "d": "Un sistema de colas de mensajes para procesar eventos en tiempo real."
+      },
+      "respuesta": "b",
+      "explicacion": "Avro es un formato orientado a filas con esquema, útil para intercambio de datos y streaming."
+    },
+    {
+      "pregunta": "La diferencia entre ETL y ELT es que:",
+      "opciones": {
+        "a": "ELT elimina la fase de extracción porque los datos se generan directamente en el almacén de destino.",
+        "b": "En ETL los datos se cargan primero en el destino y se transforman allí, aprovechando su capacidad de cálculo.",
+        "c": "ETL solo trabaja con datos no estructurados y ELT solo con tablas de bases de datos relacionales.",
+        "d": "En ELT los datos se cargan primero en el destino y se transforman allí, aprovechando su capacidad de cálculo."
+      },
+      "respuesta": "d",
+      "explicacion": "ELT es habitual con almacenes en la nube y data lakes de gran capacidad de proceso."
+    },
+    {
+      "pregunta": "Apache Flink se caracteriza por:",
+      "opciones": {
+        "a": "Almacenar ficheros de gran tamaño en bloques replicados entre varios nodos del clúster.",
+        "b": "Procesar flujos de datos en tiempo real con estado y semántica exactamente una vez.",
+        "c": "Ser una base de datos clave-valor en memoria para cachés distribuidas.",
+        "d": "Ser un gestor de recursos del clúster que sustituye a YARN en Hadoop 3."
+      },
+      "respuesta": "b",
+      "explicacion": "También permite procesamiento por lotes, que trata como un caso particular de flujo acotado."
+    },
+    {
+      "pregunta": "En un modelo en estrella de un almacén de datos:",
+      "opciones": {
+        "a": "Una tabla de dimensiones con medidas se relaciona con varias tablas de hechos.",
+        "b": "Solo existe una única tabla con todos los datos, sin ninguna relación.",
+        "c": "Todas las tablas están normalizadas en tercera forma normal y sin redundancia.",
+        "d": "Una tabla de hechos con medidas se relaciona con varias tablas de dimensiones."
+      },
+      "respuesta": "d",
+      "explicacion": "El modelo en copo de nieve normaliza además las dimensiones en varias tablas."
+    },
+    {
+      "pregunta": "La técnica de minería de datos que descubre reglas como «quien compra pan también compra leche» es:",
+      "opciones": {
+        "a": "La regresión lineal sobre variables numéricas continuas.",
+        "b": "La clasificación mediante árboles de decisión supervisados.",
+        "c": "La reducción de la dimensionalidad con componentes principales.",
+        "d": "Las reglas de asociación (análisis de la cesta de la compra)."
+      },
+      "respuesta": "d",
+      "explicacion": "Algoritmos como Apriori calculan medidas de soporte y confianza para cada regla."
+    },
+    {
+      "pregunta": "La diferencia entre aprendizaje supervisado y no supervisado es que:",
+      "opciones": {
+        "a": "El supervisado solo trabaja con imágenes y el no supervisado solo trabaja con textos y documentos.",
+        "b": "El supervisado necesita que una persona revise cada predicción y el no supervisado funciona sin ordenador.",
+        "c": "El supervisado aprende de ejemplos etiquetados con la respuesta correcta; el no supervisado busca estructura sin etiquetas.",
+        "d": "El no supervisado aprende de ejemplos etiquetados con la respuesta correcta; el supervisado busca estructura sin etiquetas."
+      },
+      "respuesta": "c",
+      "explicacion": "La clasificación y la regresión son supervisadas; el agrupamiento (clustering) es no supervisado."
+    },
+    {
+      "pregunta": "El algoritmo k-means es un ejemplo de:",
+      "opciones": {
+        "a": "Agrupamiento (clustering) no supervisado.",
+        "b": "Clasificación supervisada con datos etiquetados.",
+        "c": "Reglas de asociación entre productos.",
+        "d": "Compresión de ficheros sin pérdida."
+      },
+      "respuesta": "a",
+      "explicacion": "Divide los datos en k grupos según su distancia a los centroides, que se recalculan iterativamente."
+    },
+    {
+      "pregunta": "Según el RGPD, los datos personales seudonimizados:",
+      "opciones": {
+        "a": "Dejan de ser datos personales y quedan fuera del ámbito del RGPD, igual que ocurre con los datos anonimizados.",
+        "b": "Solo pueden tratarse en servidores ubicados en el mismo país que el responsable.",
+        "c": "Siguen siendo datos personales, porque pueden volver a atribuirse a una persona con información adicional.",
+        "d": "Deben borrarse obligatoriamente en un plazo máximo de 30 días desde su obtención."
+      },
+      "respuesta": "c",
+      "explicacion": "Solo los datos realmente anonimizados, sin posibilidad razonable de reidentificación, quedan fuera del RGPD."
+    },
+    {
+      "pregunta": "En una arquitectura Kappa:",
+      "opciones": {
+        "a": "Todo el procesamiento se hace por lotes nocturnos y no existe ningún procesamiento en tiempo real.",
+        "b": "Todo el procesamiento se hace como flujo y el histórico se recalcula reproduciendo el registro de eventos.",
+        "c": "Se mantienen dos códigos distintos, uno por lotes y otro en tiempo real, igual que en la arquitectura Lambda.",
+        "d": "Los datos se procesan directamente en los dispositivos que los generan, sin ningún servidor central."
+      },
+      "respuesta": "b",
+      "explicacion": "Suele apoyarse en un registro persistente como Kafka y en motores de flujo como Flink."
+    },
+    {
+      "pregunta": "Apache Sqoop se utilizaba para:",
+      "opciones": {
+        "a": "Programar flujos de trabajo con dependencias entre las distintas tareas del clúster.",
+        "b": "Recoger en tiempo real los registros de logs de los servidores web.",
+        "c": "Visualizar los resultados de las consultas en cuadros de mando.",
+        "d": "Transferir datos de forma masiva entre bases de datos relacionales y Hadoop."
+      },
+      "respuesta": "d",
+      "explicacion": "Flume recogía logs y Oozie (o hoy Airflow) programaba flujos de trabajo; Sqoop fue retirado por Apache en 2021."
+    },
+    {
+      "pregunta": "En YARN, el ResourceManager:",
+      "opciones": {
+        "a": "Asigna los recursos del clúster entre las aplicaciones; los NodeManager gestionan cada nodo.",
+        "b": "Replica los bloques de datos entre los nodos para garantizar la tolerancia a fallos.",
+        "c": "Guarda los metadatos de los ficheros del clúster y la ubicación de todos los bloques.",
+        "d": "Ejecuta directamente las tareas map y reduce en el nodo donde se encuentran almacenados los datos."
+      },
+      "respuesta": "a",
+      "explicacion": "Cada aplicación tiene además un ApplicationMaster que negocia contenedores con el ResourceManager."
+    },
+    {
+      "pregunta": "La «veracidad» como dimensión del Big Data se refiere a:",
+      "opciones": {
+        "a": "La diversidad de formatos, estructurados y no estructurados.",
+        "b": "La cantidad total de datos que hay que almacenar y procesar.",
+        "c": "La calidad y fiabilidad de los datos, que pueden ser incompletos o incorrectos.",
+        "d": "La rapidez con la que se generan los datos y con la que deben procesarse."
+      },
+      "respuesta": "c",
+      "explicacion": "Rapidez, cantidad y diversidad corresponden a velocidad, volumen y variedad."
+    },
+    {
+      "pregunta": "Un data lakehouse se caracteriza por:",
+      "opciones": {
+        "a": "Copiar el contenido del data warehouse en el data lake cada noche para tener dos versiones idénticas.",
+        "b": "Combinar el almacenamiento barato de un data lake con transacciones y esquemas propios del data warehouse.",
+        "c": "Guardar solo datos estructurados en tablas normalizadas y descartar todos los ficheros no estructurados recibidos.",
+        "d": "Sustituir el almacenamiento en la nube por servidores locales con bases de datos relacionales clásicas."
+      },
+      "respuesta": "b",
+      "explicacion": "Formatos de tabla como Delta Lake, Apache Iceberg o Apache Hudi añaden transacciones ACID sobre ficheros."
+    },
+    {
+      "pregunta": "En Kafka, un grupo de consumidores (consumer group) permite que:",
+      "opciones": {
+        "a": "Los mensajes se borren del tema en cuanto el primer consumidor del grupo los ha leído.",
+        "b": "Todos los consumidores del grupo reciban todos los mensajes de todas y cada una de las particiones del tema.",
+        "c": "Los productores elijan a qué consumidor concreto del grupo envían cada mensaje.",
+        "d": "Las particiones de un tema se repartan entre los consumidores del grupo para procesarlas en paralelo."
+      },
+      "respuesta": "d",
+      "explicacion": "Cada partición la consume un único miembro del grupo; distintos grupos leen el tema de forma independiente."
+    },
+    {
+      "pregunta": "En el ecosistema Hadoop, Apache Flume se usaba principalmente para:",
+      "opciones": {
+        "a": "Transferir tablas completas entre bases de datos relacionales y HDFS de Hadoop.",
+        "b": "Recoger y mover grandes volúmenes de datos de registro (logs) hacia HDFS.",
+        "c": "Coordinar la configuración de los servicios distribuidos y elegir un nodo líder.",
+        "d": "Consultar los datos de HDFS con un lenguaje parecido a SQL llamado FlumeQL."
+      },
+      "respuesta": "b",
+      "explicacion": "La transferencia con bases relacionales era tarea de Sqoop y la coordinación, de ZooKeeper."
+    }
+  ]
+}

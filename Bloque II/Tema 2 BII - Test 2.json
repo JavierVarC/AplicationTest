@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 2 BII - Test 2",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, un periférico tiene dos partes:",
+      "opciones": {
+        "a": "Un núcleo y una memoria caché.",
+        "b": "Una parte analógica y una parte cuántica.",
+        "c": "Una parte mecánica y una parte electrónica.",
+        "d": "Un firmware y un sistema operativo."
+      },
+      "respuesta": "c",
+      "explicacion": "La parte electrónica recibe las órdenes de la CPU y controla la mecánica."
+    },
+    {
+      "pregunta": "El bus USB, normalizado en 1995, conecta hasta 127 dispositivos siguiendo una topología en:",
+      "opciones": {
+        "a": "Bus lineal con terminadores.",
+        "b": "Estrella (árbol de hubs).",
+        "c": "Malla completa.",
+        "d": "Anillo."
+      },
+      "respuesta": "b",
+      "explicacion": "Además, transmite energía a los dispositivos."
+    },
+    {
+      "pregunta": "El bus SCSI paralelo clásico (no Wide) admite por controladora:",
+      "opciones": {
+        "a": "2 dispositivos (maestro y esclavo).",
+        "b": "7 dispositivos.",
+        "c": "16.000 dispositivos.",
+        "d": "127 dispositivos."
+      },
+      "respuesta": "b",
+      "explicacion": "Wide SCSI: 15; IDE: 2 por canal; USB: 127; SAS: hasta 16.000."
+    },
+    {
+      "pregunta": "El teclado de membrana se caracteriza por:",
+      "opciones": {
+        "a": "Estar fabricado en silicona sumergible.",
+        "b": "Estar formado por capas (pistas conductoras, separadora con agujeros, conductora con «montañitas» y goma), como un mando de TV.",
+        "c": "Proyectar las teclas con un láser sobre una superficie plana y detectar mediante un sensor infrarrojo la posición de los dedos.",
+        "d": "Usar un interruptor independiente sobre muelle para cada tecla, con recorrido largo y sonido característico, como los teclados mecánicos."
+      },
+      "respuesta": "b",
+      "explicacion": "Los mecánicos usan interruptores sobre muelles; los de proyección, láser; los flexibles, silicona."
+    },
+    {
+      "pregunta": "La tecnología de escáner CIS, frente a la CCD:",
+      "opciones": {
+        "a": "Usa un fotomultiplicador y una fuente láser, por lo que ofrece la máxima fidelidad, aunque es lento y caro.",
+        "b": "Solo se usa en escáneres 3D.",
+        "c": "Usa sensores pegados al original, sin espejos ni lentes, por lo que es más delgado y barato, pero de menor calidad.",
+        "d": "Usa espejos y lentes para enfocar la luz reflejada en el sensor, por lo que ofrece mayor calidad y profundidad de campo."
+      },
+      "respuesta": "c",
+      "explicacion": "El fotomultiplicador es propio del escáner de tambor."
+    },
+    {
+      "pregunta": "El escáner de tambor:",
+      "opciones": {
+        "a": "Se arrastra a mano sobre el original.",
+        "b": "Fotografía los libros abiertos desde un brazo superior, sin necesidad de presionarlos contra un cristal, y es muy rápido.",
+        "c": "Es el más barato y habitual en los hogares, con sensor CIS pegado al original y sin necesidad de operador experto.",
+        "d": "Ofrece la máxima fidelidad, con láser y fotomultiplicador, pero es lento, caro y requiere un operador experto."
+      },
+      "respuesta": "d",
+      "explicacion": "Se usa en artes gráficas."
+    },
+    {
+      "pregunta": "La tecnología ICR se utiliza para reconocer:",
+      "opciones": {
+        "a": "Escritura a mano, con un margen de error elevado.",
+        "b": "Marcas en casillas.",
+        "c": "Caracteres impresos en tipografías estándar.",
+        "d": "Códigos de barras unidimensionales y QR."
+      },
+      "respuesta": "a",
+      "explicacion": "ICR = Intelligent Character Recognition."
+    },
+    {
+      "pregunta": "Según el método de impresión, la impresora láser imprime:",
+      "opciones": {
+        "a": "Carácter a carácter.",
+        "b": "Línea a línea.",
+        "c": "Punto a punto por impacto.",
+        "d": "Página a página."
+      },
+      "respuesta": "d",
+      "explicacion": "Las matriciales, de inyección y térmicas imprimen carácter a carácter; las de cadena o tambor, línea a línea."
+    },
+    {
+      "pregunta": "La impresora de tinta sólida (cambio de fase):",
+      "opciones": {
+        "a": "Usa tóner en polvo y un tambor fotosensible cargado electrostáticamente, fijándolo con calor.",
+        "b": "Transfiere por calor la tinta de una cinta con paneles de color a tarjetas de plástico.",
+        "c": "Usa papel termosensible.",
+        "d": "Funde barras sólidas CMYK que un cabezal deposita en un tambor engrasado, que las pasa al papel."
+      },
+      "respuesta": "d",
+      "explicacion": "Prácticamente solo la fabrica Xerox (Phaser)."
+    },
+    {
+      "pregunta": "La impresora de sublimación de tinta se utiliza sobre todo para:",
+      "opciones": {
+        "a": "Fotografía en color de alta calidad y tarjetas de plástico.",
+        "b": "Recibos autocopiativos.",
+        "c": "Impresión masiva de texto en oficinas y centros de datos.",
+        "d": "Tiques de supermercado y recibos en papel térmico."
+      },
+      "respuesta": "a",
+      "explicacion": "Es poco recomendable para texto. Los tiques se imprimen con impresoras térmicas."
+    },
+    {
+      "pregunta": "Los lenguajes de descripción de página utilizados por las impresoras incluyen:",
+      "opciones": {
+        "a": "HTML, CSS y XML.",
+        "b": "SQL, PL/SQL, T-SQL y JSON.",
+        "c": "PostScript, PCL y HPGL.",
+        "d": "SNMP, LDAP, SMTP e IPP."
+      },
+      "respuesta": "c",
+      "explicacion": "HPGL se usa en plotters."
+    },
+    {
+      "pregunta": "Una impresora conectada a la red Ethernet mediante RJ-45:",
+      "opciones": {
+        "a": "Solo puede usar el puerto paralelo.",
+        "b": "Necesita siempre un PC encendido que la comparta con el resto de usuarios.",
+        "c": "Tiene su propia dirección IP, a diferencia de una compartida desde un PC.",
+        "d": "No puede imprimir trabajos de varios usuarios de forma simultánea o en cola."
+      },
+      "respuesta": "c",
+      "explicacion": "El cable paralelo tenía un máximo de 2 metros."
+    },
+    {
+      "pregunta": "El tiempo de respuesta (latencia) de un monitor es:",
+      "opciones": {
+        "a": "Las veces por segundo que se redibuja la imagen completa en la pantalla.",
+        "b": "Lo que tarda un píxel en pasar de activo a inactivo y de nuevo a activo.",
+        "c": "La distancia entre dos puntos del mismo color.",
+        "d": "La proporción de brillo entre un píxel negro y uno blanco."
+      },
+      "respuesta": "b",
+      "explicacion": "El contraste es la proporción de brillo; el refresco vertical, los redibujados por segundo."
+    },
+    {
+      "pregunta": "La luminancia de un monitor se mide en:",
+      "opciones": {
+        "a": "Candelas por metro cuadrado (cd/m²).",
+        "b": "Grados de ángulo de visión.",
+        "c": "Vatios por pulgada cuadrada.",
+        "d": "Hercios de frecuencia de refresco."
+      },
+      "respuesta": "a",
+      "explicacion": "El ángulo de visión se mide en grados; el refresco, en Hz; el consumo, en vatios."
+    },
+    {
+      "pregunta": "Las pantallas de plasma funcionan mediante:",
+      "opciones": {
+        "a": "Un haz de electrones que incide contra una pantalla de fósforo y plomo dentro de un tubo de vacío.",
+        "b": "Diodos orgánicos que emiten luz propia al recibir corriente, sin necesidad de retroiluminación.",
+        "c": "Cristal líquido con retroiluminación LED.",
+        "d": "Celdas con gases nobles (neón, argón, xenón) que pasan a plasma y hacen brillar un fósforo."
+      },
+      "respuesta": "d",
+      "explicacion": "Se usaban en televisores grandes y hoy han desaparecido."
+    },
+    {
+      "pregunta": "Una pantalla AMOLED es:",
+      "opciones": {
+        "a": "Una pantalla de plasma de matriz activa con celdas de gases nobles y transistores.",
+        "b": "Una pantalla CRT de apertura de rejilla.",
+        "c": "Una pantalla OLED de matriz activa, con los píxeles en una matriz de transistores TFT.",
+        "d": "Una pantalla LCD retroiluminada por LED con la capa táctil integrada en el panel."
+      },
+      "respuesta": "c",
+      "explicacion": "Super AMOLED integra además la capa táctil en la pantalla."
+    },
+    {
+      "pregunta": "La pantalla táctil resistiva:",
+      "opciones": {
+        "a": "Usa ultrasonidos.",
+        "b": "Ofrece mejor brillo y nitidez que las capacitivas y admite gestos multitáctiles.",
+        "c": "Funciona por la presión de capas que se tocan y admite cualquier puntero.",
+        "d": "Requiere el dedo u otro conductor, porque detecta el cambio del campo electrostático."
+      },
+      "respuesta": "c",
+      "explicacion": "Puede perder hasta un 15 % de brillo, pero es barata y resistente."
+    },
+    {
+      "pregunta": "La salida de vídeo DVI:",
+      "opciones": {
+        "a": "Es digital y no transmite audio.",
+        "b": "Es una interfaz propietaria pensada para televisores.",
+        "c": "Es analógica con conector DE-15.",
+        "d": "Transmite vídeo y audio cifrados sin compresión."
+      },
+      "respuesta": "a",
+      "explicacion": "HDMI transmite audio y vídeo cifrados; VGA es analógica."
+    },
+    {
+      "pregunta": "Las APIs gráficas citadas en el temario para la programación de tarjetas gráficas son:",
+      "opciones": {
+        "a": "SATA y SAS.",
+        "b": "Direct3D y OpenGL.",
+        "c": "PCL y PostScript.",
+        "d": "NFS y CIFS."
+      },
+      "respuesta": "b",
+      "explicacion": "Son las interfaces de programación 3D más extendidas."
+    },
+    {
+      "pregunta": "Los platos de los discos duros de sobremesa y de portátil tienen, respectivamente, un tamaño de:",
+      "opciones": {
+        "a": "5,25 y 3,5 pulgadas.",
+        "b": "3,5 y 2,5 pulgadas.",
+        "c": "2,5 y 1,8 pulgadas.",
+        "d": "3,5 y 1 pulgada."
+      },
+      "respuesta": "b",
+      "explicacion": "Los platos están recubiertos de una aleación magnética (hoy, de cobalto)."
+    },
+    {
+      "pregunta": "En un disco duro, el cilindro es:",
+      "opciones": {
+        "a": "El conjunto de pistas alineadas en todas las caras, que se leen sin mover el brazo.",
+        "b": "La unidad mínima direccionable del disco, normalmente de 512 bytes o de 4 KB.",
+        "c": "El eje sobre el que giran los platos.",
+        "d": "Un grupo de sectores contiguos que el sistema de ficheros asigna como unidad."
+      },
+      "respuesta": "a",
+      "explicacion": "El eje es el spindle; el grupo de sectores, el clúster."
+    },
+    {
+      "pregunta": "La interfaz IDE/ATA se caracteriza por:",
+      "opciones": {
+        "a": "Integrar la controladora en el disco y admitir dos discos por canal (maestro y esclavo) con cable de 40 hilos.",
+        "b": "Ser una interfaz serie punto a punto con cable de 7 hilos, conexión en caliente y un disco por puerto.",
+        "c": "Usar conexión en caliente.",
+        "d": "Admitir hasta 7 dispositivos por controladora en cadena, con terminadores en ambos extremos del bus."
+      },
+      "respuesta": "a",
+      "explicacion": "SATA es serie punto a punto de 7 hilos con conexión en caliente."
+    },
+    {
+      "pregunta": "NVMe es:",
+      "opciones": {
+        "a": "Un protocolo para SSD sobre PCIe que sustituye a AHCI, propio de SATA.",
+        "b": "Una tabla de particiones.",
+        "c": "Un nivel RAID con doble paridad distribuida y un mínimo de 4 discos.",
+        "d": "Un tipo de celda flash de 4 bits por celda, más densa que la TLC."
+      },
+      "respuesta": "a",
+      "explicacion": "La celda de 4 bits es QLC; la tabla de particiones, GPT o MBR."
+    },
+    {
+      "pregunta": "Entre las desventajas de un SSD frente a un disco duro mecánico figura:",
+      "opciones": {
+        "a": "Mayor ruido y consumo.",
+        "b": "Un precio por GB más alto y una vida útil limitada por los ciclos de escritura.",
+        "c": "Una mayor sensibilidad a los golpes y vibraciones, debida a sus partes móviles internas.",
+        "d": "Un mayor tiempo de búsqueda, debido al movimiento mecánico de las cabezas de lectura."
+      },
+      "respuesta": "b",
+      "explicacion": "El SSD no tiene partes móviles ni tiempo de búsqueda."
+    },
+    {
+      "pregunta": "Un CD-RW permite regrabar porque:",
+      "opciones": {
+        "a": "Sus pozos se borran con luz ultravioleta y se vuelven a grabar con un láser de mayor potencia que el de lectura.",
+        "b": "Usa una capa magnética como los disquetes, que el láser calienta para poder cambiar su polaridad.",
+        "c": "Su capa de plata, indio, antimonio y telurio pasa de cristalina a amorfa según la temperatura del láser.",
+        "d": "Tiene dos capas de colorante orgánico."
+      },
+      "respuesta": "c",
+      "explicacion": "Usa tres potencias de láser: escritura, borrado y lectura."
+    },
+    {
+      "pregunta": "La velocidad 1× de un DVD equivale a:",
+      "opciones": {
+        "a": "150 KB/s.",
+        "b": "36 MB/s.",
+        "c": "4.500 KB/s.",
+        "d": "1.350 KB/s."
+      },
+      "respuesta": "d",
+      "explicacion": "1× CD = 150 KB/s; 1× DVD = 1.350 KB/s."
+    },
+    {
+      "pregunta": "La cinta DAT se caracteriza por:",
+      "opciones": {
+        "a": "Ser un estándar abierto de HP, IBM y Seagate.",
+        "b": "Usar cinta de 4 mm con grabación helicoidal.",
+        "c": "Usar un cartucho de un solo carrete con grabación lineal.",
+        "d": "Alcanzar 12 TB nativos."
+      },
+      "respuesta": "b",
+      "explicacion": "DLT: un carrete y grabación lineal; LTO: estándar abierto; LTO-8: 12 TB."
+    },
+    {
+      "pregunta": "¿Qué nivel RAID divide los datos en bloques y utiliza un disco dedicado a paridad, lo que provoca un cuello de botella en escritura?",
+      "opciones": {
+        "a": "RAID 6.",
+        "b": "RAID 3.",
+        "c": "RAID 5.",
+        "d": "RAID 4."
+      },
+      "respuesta": "d",
+      "explicacion": "RAID 3 divide a nivel de byte; RAID 5 distribuye la paridad; RAID 6 usa doble paridad."
+    },
+    {
+      "pregunta": "Un disco hot spare es:",
+      "opciones": {
+        "a": "La sustitución de un disco averiado sin apagar el sistema ni detener el servicio del servidor.",
+        "b": "Un espejo con controladoras duplicadas.",
+        "c": "Un disco dedicado que almacena solo la información de paridad de todo el conjunto RAID.",
+        "d": "Un disco de reserva ya instalado que entra solo en funcionamiento cuando falla otro disco del RAID."
+      },
+      "respuesta": "d",
+      "explicacion": "Hot swap es la sustitución en caliente; duplexing, espejo con controladoras duplicadas."
+    },
+    {
+      "pregunta": "En una arquitectura NAS:",
+      "opciones": {
+        "a": "Los clientes acceden a ficheros por la LAN con NFS o CIFS, y el sistema de ficheros lo gestiona el NAS.",
+        "b": "Los clientes acceden a bloques por una red dedicada de fibra óptica, y el sistema de ficheros lo gestiona cada servidor.",
+        "c": "El almacenamiento se conecta directamente a un único servidor mediante SAS o SATA, sin pasar por ninguna red.",
+        "d": "El sistema de ficheros lo gestiona cada servidor cliente."
+      },
+      "respuesta": "a",
+      "explicacion": "SAN: bloques por red dedicada; DAS: conexión directa."
+    }
+  ]
+}

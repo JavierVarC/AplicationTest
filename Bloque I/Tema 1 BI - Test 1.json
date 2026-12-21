@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 1 BI - Test 1",
+  "preguntas": [
+    {
+      "pregunta": "¿Cuál es la fecha que se considera oficialmente como fecha de la Constitución Española de 1978?",
+      "opciones": {
+        "a": "El 27 de diciembre de 1978, fecha en que el Rey la sancionó y promulgó.",
+        "b": "El 31 de octubre de 1978, fecha de su aprobación en sesiones plenarias de las Cortes.",
+        "c": "El 29 de diciembre de 1978, fecha en que se publicó en el BOE y entró en vigor.",
+        "d": "El 6 de diciembre de 1978, día en que fue ratificada en referéndum por el pueblo español."
+      },
+      "respuesta": "a",
+      "explicacion": "La fecha oficial es la de la sanción (27-12-1978). El 31-10 fue la aprobación por las Cortes, el 6-12 el referéndum y el 29-12 la publicación en el BOE y entrada en vigor."
+    },
+    {
+      "pregunta": "En cuanto a su estructura formal, la Constitución Española consta de:",
+      "opciones": {
+        "a": "Preámbulo, 169 artículos, 4 disposiciones adicionales, 9 transitorias, 1 derogatoria y 1 final.",
+        "b": "Preámbulo, 196 artículos, 4 disposiciones adicionales, 9 transitorias, 1 derogatoria y 1 final.",
+        "c": "Preámbulo, 169 artículos, 9 disposiciones adicionales, 4 transitorias, 1 derogatoria y 1 final.",
+        "d": "Preámbulo, 169 artículos, 4 disposiciones adicionales, 9 transitorias, 2 derogatorias y 1 final."
+      },
+      "respuesta": "a",
+      "explicacion": "La CE tiene 169 artículos (Título Preliminar y diez Títulos), 4 disposiciones adicionales, 9 transitorias, 1 derogatoria y 1 final."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes NO es uno de los valores superiores del ordenamiento jurídico que propugna el artículo 1.1 de la Constitución?",
+      "opciones": {
+        "a": "La justicia.",
+        "b": "La igualdad.",
+        "c": "La seguridad.",
+        "d": "El pluralismo político."
+      },
+      "respuesta": "c",
+      "explicacion": "Los valores superiores del art. 1.1 son cuatro: libertad, justicia, igualdad y pluralismo político. La seguridad aparece en el Preámbulo, no en el art. 1.1."
+    },
+    {
+      "pregunta": "Entre los principios que garantiza el artículo 9.3 de la Constitución NO se encuentra:",
+      "opciones": {
+        "a": "El principio de eficacia.",
+        "b": "La publicidad de las normas.",
+        "c": "La responsabilidad de los poderes públicos.",
+        "d": "La interdicción de la arbitrariedad de los poderes públicos."
+      },
+      "respuesta": "a",
+      "explicacion": "El art. 9.3 garantiza legalidad, jerarquía normativa, publicidad, irretroactividad de las disposiciones sancionadoras no favorables, seguridad jurídica, responsabilidad e interdicción de la arbitrariedad. La eficacia es un principio de la Administración (art. 103)."
+    },
+    {
+      "pregunta": "Según el artículo 3.1 de la Constitución, respecto del castellano todos los españoles:",
+      "opciones": {
+        "a": "Tienen el deber de conocerlo y de usarlo en sus relaciones con la Administración.",
+        "b": "Tienen el derecho a conocerlo y a usarlo, sin que exista deber alguno.",
+        "c": "Tienen el deber de conocerlo y el derecho a usarlo.",
+        "d": "Tienen el derecho a conocerlo y el deber de usarlo."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 3.1 CE: el castellano es la lengua española oficial del Estado; todos los españoles tienen el deber de conocerla y el derecho a usarla."
+    },
+    {
+      "pregunta": "De acuerdo con el artículo 4.2 de la Constitución, las banderas y enseñas propias de las Comunidades Autónomas:",
+      "opciones": {
+        "a": "Podrán sustituir a la bandera de España en los edificios públicos y actos de la Comunidad Autónoma.",
+        "b": "Se utilizarán junto a la bandera de España en sus edificios públicos y en sus actos oficiales.",
+        "c": "Solo podrán utilizarse en los actos oficiales de la Comunidad, pero nunca en sus edificios públicos.",
+        "d": "Requieren la autorización de las Cortes Generales mediante ley orgánica para ser reconocidas."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 4.2 CE: los Estatutos podrán reconocer banderas y enseñas propias, que se utilizarán junto a la bandera de España en sus edificios públicos y actos oficiales."
+    },
+    {
+      "pregunta": "El artículo 6 de la Constitución define a los partidos políticos como:",
+      "opciones": {
+        "a": "Organizaciones que contribuyen a la defensa y promoción de los intereses económicos y sociales que les son propios, con estructura democrática.",
+        "b": "Expresión de la soberanía nacional e instrumento exclusivo para la participación política de los ciudadanos en los asuntos públicos.",
+        "c": "Expresión del pluralismo político, que concurren a formar y manifestar la voluntad popular y son instrumento fundamental de participación.",
+        "d": "Asociaciones de interés general que concurren a la formación de la voluntad popular y cuya estructura interna puede organizarse libremente."
+      },
+      "respuesta": "c",
+      "explicacion": "Es la definición literal del art. 6. La defensa de intereses económicos y sociales corresponde a sindicatos y asociaciones empresariales (art. 7). La estructura y funcionamiento de los partidos deben ser democráticos."
+    },
+    {
+      "pregunta": "Según el artículo 8.1 de la Constitución, las Fuerzas Armadas tienen como misión:",
+      "opciones": {
+        "a": "Proteger el libre ejercicio de los derechos y libertades y garantizar la seguridad ciudadana en todo el territorio nacional.",
+        "b": "Garantizar la soberanía e independencia de España, defender su integridad territorial y el ordenamiento constitucional.",
+        "c": "Defender la Corona, la integridad territorial y el orden público, y auxiliar a las Comunidades Autónomas.",
+        "d": "Garantizar la soberanía nacional, la unidad de la Nación y el orden público, bajo la dirección del Ministerio del Interior."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 8.1 CE. Proteger el libre ejercicio de derechos y garantizar la seguridad ciudadana es la misión de las Fuerzas y Cuerpos de Seguridad (art. 104)."
+    },
+    {
+      "pregunta": "La denominada parte dogmática de la Constitución comprende:",
+      "opciones": {
+        "a": "El Título Preliminar y el Título I.",
+        "b": "Los Títulos I a X.",
+        "c": "El Preámbulo, el Título Preliminar y el Título I.",
+        "d": "El Título I y el Título II."
+      },
+      "respuesta": "a",
+      "explicacion": "Parte dogmática: Título Preliminar y Título I (valores, principios y derechos). Parte orgánica: Títulos II a IX. El Título X (reforma) no pertenece a ninguna de las dos y el Preámbulo está fuera del articulado."
+    },
+    {
+      "pregunta": "Respecto al Preámbulo de la Constitución, es correcto afirmar que:",
+      "opciones": {
+        "a": "Recoge como valores superiores del ordenamiento la justicia, la libertad y la seguridad.",
+        "b": "Solo puede reformarse por el procedimiento agravado previsto en el artículo 168.",
+        "c": "Tiene valor declarativo pero no preceptivo, al estar fuera del articulado.",
+        "d": "Forma parte del Título Preliminar y tiene plena fuerza normativa directa."
+      },
+      "respuesta": "c",
+      "explicacion": "El Preámbulo es la exposición de motivos, fuera del articulado, con valor declarativo y no preceptivo. Sus principios (justicia, libertad, seguridad) no son los valores superiores del art. 1.1."
+    },
+    {
+      "pregunta": "Conforme al artículo 10.2 de la Constitución, las normas relativas a los derechos fundamentales y libertades se interpretarán de conformidad con:",
+      "opciones": {
+        "a": "El Convenio Europeo de Derechos Humanos y la jurisprudencia del Tribunal Supremo y del Tribunal Constitucional.",
+        "b": "La Carta de Derechos Fundamentales de la Unión Europea, con exclusión de cualquier otro texto internacional.",
+        "c": "La Declaración Universal de Derechos Humanos, con exclusión de los tratados internacionales firmados por España.",
+        "d": "La Declaración Universal de Derechos Humanos y los tratados y acuerdos internacionales ratificados por España."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 10.2 CE: criterio interpretativo conforme a la DUDH y a los tratados y acuerdos internacionales sobre las mismas materias ratificados por España."
+    },
+    {
+      "pregunta": "En relación con la nacionalidad, el artículo 11 de la Constitución establece que:",
+      "opciones": {
+        "a": "Ningún español de origen podrá ser privado de su nacionalidad.",
+        "b": "Los españoles solo pueden naturalizarse en países iberoamericanos si estos reconocen un derecho recíproco.",
+        "c": "La nacionalidad se adquiere, conserva y pierde según lo establecido en los tratados internacionales.",
+        "d": "Ningún español podrá ser privado de su nacionalidad, sea de origen o no."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 11.2: la protección es solo para el español de origen. La nacionalidad se regula por ley (11.1) y los españoles pueden naturalizarse en esos países aunque no reconozcan derecho recíproco (11.3)."
+    },
+    {
+      "pregunta": "Según el artículo 13.2 de la Constitución, tras la reforma de 1992, los extranjeros podrán ser titulares:",
+      "opciones": {
+        "a": "Del derecho de sufragio activo y pasivo en las elecciones municipales y autonómicas, con reciprocidad.",
+        "b": "Del derecho de acceso en condiciones de igualdad a todas las funciones y cargos públicos del Estado.",
+        "c": "Solo del derecho de sufragio activo en las elecciones municipales, por tratado o ley y con reciprocidad.",
+        "d": "Del sufragio activo y pasivo en las elecciones municipales, atendiendo a criterios de reciprocidad."
+      },
+      "respuesta": "d",
+      "explicacion": "Los derechos del art. 23 solo corresponden a los españoles, salvo el sufragio activo y pasivo municipal por reciprocidad. La reforma de 1992 (Tratado de Maastricht) añadió «y pasivo»."
+    },
+    {
+      "pregunta": "En materia de extradición, el artículo 13.3 de la Constitución dispone que:",
+      "opciones": {
+        "a": "Se concederá en todo caso cuando la solicite un Estado miembro de la Unión Europea o del Consejo de Europa.",
+        "b": "Quedan excluidos los delitos políticos, no considerándose como tales los actos de terrorismo.",
+        "c": "Quedan excluidos de la extradición tanto los delitos políticos como los actos de terrorismo.",
+        "d": "Solo se concederá en cumplimiento de un tratado, sin que pueda establecerse por una ley ordinaria."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 13.3: la extradición solo se concede en cumplimiento de un tratado o de la ley, atendiendo a la reciprocidad; se excluyen los delitos políticos, pero el terrorismo no se considera delito político."
+    },
+    {
+      "pregunta": "Respecto a la pena de muerte, el artículo 15 de la Constitución establece que:",
+      "opciones": {
+        "a": "Queda abolida sin excepción alguna, incluidas las leyes penales militares para tiempos de guerra.",
+        "b": "Queda abolida, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra.",
+        "c": "Queda abolida, salvo para los delitos de terrorismo y de traición cometidos en tiempo de guerra.",
+        "d": "Queda abolida, salvo lo que disponga el Código Penal durante la vigencia del estado de sitio declarado."
+      },
+      "respuesta": "b",
+      "explicacion": "Es la redacción literal del art. 15 CE. (La LO 11/1995 la abolió también en el ámbito militar, pero el texto constitucional mantiene esa salvedad)."
+    },
+    {
+      "pregunta": "Según el artículo 17.2 de la Constitución, la detención preventiva:",
+      "opciones": {
+        "a": "Durará el tiempo estrictamente necesario y, como máximo, 72 horas, tras las que el detenido será liberado o puesto a disposición judicial.",
+        "b": "No podrá exceder de 24 horas, salvo autorización expresa del Ministerio Fiscal, que podrá prorrogarla hasta un máximo de 72 horas.",
+        "c": "No podrá exceder de 72 horas, salvo durante el estado de alarma, en que podrá ampliarse hasta 10 días con autorización judicial.",
+        "d": "Podrá durar como máximo 48 horas, prorrogables por otras 24 horas mediante resolución judicial motivada, tras las que el detenido será liberado."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 17.2: plazo máximo de 72 horas. La ampliación a 10 días se da en el estado de excepción, no en el de alarma, en el que no se suspenden derechos."
+    },
+    {
+      "pregunta": "Conforme al artículo 18.2 de la Constitución, podrá entrarse o registrarse un domicilio sin consentimiento del titular ni resolución judicial:",
+      "opciones": {
+        "a": "Con orden motivada de la autoridad gubernativa.",
+        "b": "Con autorización del Ministerio Fiscal.",
+        "c": "En ningún caso.",
+        "d": "En caso de flagrante delito."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 18.2: el domicilio es inviolable; ninguna entrada o registro sin consentimiento del titular o resolución judicial, salvo flagrante delito."
+    },
+    {
+      "pregunta": "El secuestro de publicaciones, grabaciones y otros medios de información:",
+      "opciones": {
+        "a": "Está prohibido en todo caso, al igual que la censura previa.",
+        "b": "Solo podrá acordarse en virtud de resolución judicial.",
+        "c": "Podrá acordarse por el Ministerio Fiscal cuando afecte a la protección de la infancia.",
+        "d": "Podrá acordarse por la autoridad gubernativa en caso de urgencia, con posterior control judicial."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 20.5 CE: solo por resolución judicial. La censura previa sí está prohibida en todo caso (art. 20.2)."
+    },
+    {
+      "pregunta": "Según el artículo 21.2 de la Constitución, la autoridad solo podrá prohibir las reuniones en lugares de tránsito público y manifestaciones cuando:",
+      "opciones": {
+        "a": "Afecten gravemente al normal funcionamiento de los servicios públicos o del tráfico rodado.",
+        "b": "Se celebren durante la vigencia del estado de alarma declarado por el Gobierno de la Nación.",
+        "c": "No se haya obtenido la autorización previa y expresa de la autoridad gubernativa competente.",
+        "d": "Existan razones fundadas de alteración del orden público, con peligro para personas o bienes."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 21.2: se da comunicación previa a la autoridad, que solo podrá prohibirlas cuando existan razones fundadas de alteración del orden público, con peligro para personas o bienes. No se exige autorización."
+    },
+    {
+      "pregunta": "Respecto al derecho de asociación del artículo 22 de la Constitución, señale la afirmación INCORRECTA:",
+      "opciones": {
+        "a": "Las asociaciones que persigan fines o utilicen medios tipificados como delito son ilegales.",
+        "b": "Las asociaciones deberán inscribirse en un registro público a los solos efectos de publicidad.",
+        "c": "Se prohíben las asociaciones secretas y las de carácter paramilitar, cualquiera que sea su fin.",
+        "d": "Las asociaciones podrán ser suspendidas en sus actividades mediante resolución gubernativa motivada."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 22.4: las asociaciones solo pueden ser disueltas o suspendidas en virtud de resolución judicial motivada, nunca gubernativa."
+    },
+    {
+      "pregunta": "De acuerdo con el artículo 25.3 de la Constitución:",
+      "opciones": {
+        "a": "La Administración civil no podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad.",
+        "b": "La Administración civil solo podrá imponer sanciones privativas de libertad con autorización judicial previa.",
+        "c": "Las penas privativas de libertad podrán consistir en trabajos forzados durante el tiempo de guerra declarado.",
+        "d": "La Administración podrá imponer arrestos domiciliarios de hasta 72 horas por infracciones muy graves."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 25.3 CE. Además, las penas privativas de libertad no pueden consistir en trabajos forzados (art. 25.2)."
+    },
+    {
+      "pregunta": "El artículo 26 de la Constitución prohíbe los Tribunales de Honor:",
+      "opciones": {
+        "a": "En el ámbito de la Administración civil y de las organizaciones profesionales.",
+        "b": "En todos los ámbitos de la vida pública, incluido el ámbito militar.",
+        "c": "Únicamente en el ámbito de los colegios y organizaciones profesionales.",
+        "d": "En el ámbito de la Administración civil y de la Administración militar."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 26: se prohíben en el ámbito de la Administración civil y de las organizaciones profesionales (no menciona el ámbito militar)."
+    },
+    {
+      "pregunta": "El recurso de amparo ante el Tribunal Constitucional, según el artículo 53.2 de la Constitución, protege:",
+      "opciones": {
+        "a": "Los derechos de la Sección 1.ª del Capítulo II y los principios rectores de la política social y económica del Capítulo III.",
+        "b": "Los derechos del artículo 14, los de la Sección 1.ª del Capítulo II del Título I y la objeción de conciencia.",
+        "c": "Los derechos de la Sección 1.ª del Capítulo II, sin incluir el artículo 14 ni la objeción de conciencia del artículo 30.",
+        "d": "Todos los derechos y libertades reconocidos en el Capítulo II del Título I, es decir, de los artículos 14 a 38."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 53.2: amparo para el art. 14, la Sección 1.ª (arts. 15-29) y la objeción de conciencia (art. 30.2)."
+    },
+    {
+      "pregunta": "Según el artículo 54 de la Constitución, el Defensor del Pueblo:",
+      "opciones": {
+        "a": "Es un alto comisionado del Congreso de los Diputados, regulado por ley ordinaria, que da cuenta al Pleno del Congreso.",
+        "b": "Es un alto comisionado de las Cortes Generales, regulado por ley orgánica, que da cuenta de su actividad a las Cortes Generales.",
+        "c": "Es un órgano de la Administración General del Estado que supervisa la actividad de las Comunidades Autónomas.",
+        "d": "Es un alto comisionado de las Cortes Generales, regulado por ley orgánica, que da cuenta de su actividad al Gobierno."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 54: ley orgánica; alto comisionado de las Cortes Generales, designado por estas para defender los derechos del Título I; supervisa la Administración dando cuenta a las Cortes."
+    },
+    {
+      "pregunta": "Según el artículo 116.2 de la Constitución, el estado de alarma:",
+      "opciones": {
+        "a": "Lo declara el Congreso por mayoría absoluta, a propuesta exclusiva del Gobierno, por un plazo máximo de 15 días.",
+        "b": "Lo declara el Gobierno por un plazo máximo de 15 días, prorrogables automáticamente por otros 15 sin autorización.",
+        "c": "Lo declara el Gobierno por un plazo máximo de 15 días, dando cuenta al Congreso, sin cuya autorización no podrá prorrogarse.",
+        "d": "Lo declara el Gobierno, previa autorización del Congreso de los Diputados, por un plazo máximo de 30 días prorrogables."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 116.2: alarma por decreto del Consejo de Ministros, máximo 15 días, dando cuenta al Congreso, que debe autorizar la prórroga."
+    },
+    {
+      "pregunta": "En el estado de excepción, de los derechos enumerados en el artículo 55.1 de la Constitución:",
+      "opciones": {
+        "a": "No puede suspenderse ninguno de ellos, ya que en el estado de excepción solo pueden limitarse temporalmente.",
+        "b": "Solo pueden suspenderse los de los artículos 18.2 y 18.3 (inviolabilidad del domicilio y secreto de las comunicaciones).",
+        "c": "Pueden suspenderse todos ellos, incluido el del artículo 17.3 sobre la asistencia de abogado al detenido.",
+        "d": "Pueden suspenderse todos salvo el del artículo 17.3 (información de derechos y asistencia de abogado al detenido)."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 55.1: el 17.3 queda exceptuado en el estado de excepción y solo puede suspenderse en el de sitio. En la alarma no se suspende ningún derecho."
+    },
+    {
+      "pregunta": "El artículo 56.1 de la Constitución define al Rey como:",
+      "opciones": {
+        "a": "Jefe del Estado, garante de la soberanía nacional, que preside el Consejo de Ministros y asume su más alta representación.",
+        "b": "Jefe del Estado, símbolo de su unidad y permanencia, que arbitra y modera el funcionamiento regular de las instituciones.",
+        "c": "Jefe del Estado, que dirige la política exterior y arbitra y modera el funcionamiento regular de las instituciones.",
+        "d": "Jefe del Estado y del Gobierno, símbolo de la unidad de la Nación, que modera el funcionamiento de las instituciones."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 56.1 literal. La dirección de la política exterior corresponde al Gobierno (art. 97) y el Rey solo preside el Consejo de Ministros a petición del Presidente."
+    },
+    {
+      "pregunta": "En la sucesión a la Corona, según el artículo 57.1 de la Constitución, dentro de la misma línea se prefiere:",
+      "opciones": {
+        "a": "La persona de más edad a la de menos, con independencia del grado.",
+        "b": "El varón a la mujer, con independencia del grado.",
+        "c": "El grado más próximo al más remoto.",
+        "d": "La línea posterior a la anterior."
+      },
+      "respuesta": "c",
+      "explicacion": "Orden del art. 57.1: línea anterior a las posteriores; en la misma línea, el grado más próximo; en el mismo grado, el varón a la mujer; en el mismo sexo, la persona de más edad."
+    },
+    {
+      "pregunta": "Conforme al artículo 62.g) de la Constitución, el Rey preside las sesiones del Consejo de Ministros:",
+      "opciones": {
+        "a": "Una vez al mes con carácter preceptivo, y de forma extraordinaria cuando lo soliciten las Cortes Generales.",
+        "b": "Cuando se trate de aprobar decretos-leyes o decretos legislativos, a petición de cualquiera de los Ministros.",
+        "c": "Siempre que lo considere oportuno, sin necesidad de petición alguna, para ser informado de los asuntos de Estado.",
+        "d": "A efectos de ser informado de los asuntos de Estado, cuando lo estime oportuno y a petición del Presidente del Gobierno."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 62.g: ser informado de los asuntos de Estado y presidir, a estos efectos, el Consejo de Ministros cuando lo estime oportuno, a petición del Presidente del Gobierno."
+    },
+    {
+      "pregunta": "En el procedimiento ordinario de reforma constitucional (art. 167), la reforma aprobada por las Cortes se someterá a referéndum:",
+      "opciones": {
+        "a": "Cuando lo soliciten, dentro de los 30 días siguientes a su aprobación, la mayoría absoluta de cualquiera de las Cámaras.",
+        "b": "En todo caso y de forma obligatoria, en el plazo de los 30 días siguientes a la aprobación del texto por las Cortes.",
+        "c": "Cuando lo solicite, en los 15 días siguientes a su aprobación, una décima parte de los miembros de cualquier Cámara.",
+        "d": "Cuando lo solicite el Gobierno o una quinta parte de los Diputados, dentro de los 15 días siguientes a su aprobación."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 167.3: referéndum facultativo a petición de 1/10 de los miembros de cualquier Cámara en 15 días. En el procedimiento agravado (art. 168) el referéndum es obligatorio."
+    }
+  ]
+}

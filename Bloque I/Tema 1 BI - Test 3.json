@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 1 BI - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "La Constitución Española fue publicada en el BOE y entró en vigor el:",
+      "opciones": {
+        "a": "6 de diciembre de 1978, día del referéndum de ratificación.",
+        "b": "27 de diciembre de 1978, fecha en que el Rey la sancionó.",
+        "c": "29 de diciembre de 1978, conforme a su disposición final.",
+        "d": "1 de enero de 1979, tras la vacatio legis de veinte días."
+      },
+      "respuesta": "c",
+      "explicacion": "Disposición final: entra en vigor el mismo día de su publicación en el BOE (29-12-1978). El 27-12 es la fecha de sanción y oficial."
+    },
+    {
+      "pregunta": "Según el temario, la Constitución histórica española que más influyó en la de 1978 fue la de:",
+      "opciones": {
+        "a": "1876, de la Restauración.",
+        "b": "1812, de Cádiz.",
+        "c": "1931, de la Segunda República.",
+        "d": "1869, del Sexenio Democrático."
+      },
+      "respuesta": "c",
+      "explicacion": "El temario destaca la de 1931 (II República) como la que más influye en la de 1978. La de 1812 es la más extensa antes de la vigente."
+    },
+    {
+      "pregunta": "El Título X de la Constitución, relativo a la reforma constitucional:",
+      "opciones": {
+        "a": "Está protegido por el procedimiento agravado del artículo 168, como el Título II.",
+        "b": "No pertenece ni a la parte dogmática ni a la orgánica, pues regula un procedimiento.",
+        "c": "Forma parte de la parte dogmática, junto con el Título Preliminar y el Título I.",
+        "d": "Forma parte de la parte orgánica de la Constitución, junto con los Títulos II a IX."
+      },
+      "respuesta": "b",
+      "explicacion": "Parte dogmática: Preliminar y Título I; orgánica: Títulos II a IX. El Título X regula un procedimiento y no está protegido por el art. 168."
+    },
+    {
+      "pregunta": "Según el artículo 116.5 de la Constitución, mientras esté declarado alguno de los estados de alarma, excepción o sitio:",
+      "opciones": {
+        "a": "No podrá disolverse el Congreso, y las Cámaras quedarán convocadas si no estuvieren en período de sesiones.",
+        "b": "El Gobierno podrá disolver el Congreso de los Diputados si lo autoriza el Senado por mayoría absoluta de sus miembros.",
+        "c": "Las Cámaras suspenderán su funcionamiento ordinario hasta el fin de la vigencia del estado declarado por el Gobierno.",
+        "d": "Las competencias del Congreso serán asumidas en todo caso por el Senado o, en su defecto, por la Diputación Permanente."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 116.5: no cabe disolver el Congreso y no puede interrumpirse el funcionamiento de las Cámaras. Si el Congreso está disuelto o ha expirado su mandato, asume sus competencias la Diputación Permanente."
+    },
+    {
+      "pregunta": "Conforme al artículo 116.6 de la Constitución, la declaración de los estados de alarma, excepción y sitio:",
+      "opciones": {
+        "a": "Trasladará la responsabilidad de los actos del Gobierno y de sus agentes al Congreso de los Diputados.",
+        "b": "No modificará el principio de responsabilidad del Gobierno y de sus agentes reconocido en la Constitución y en las leyes.",
+        "c": "Suspenderá la responsabilidad del Gobierno y de sus agentes durante su vigencia, que se exigirá al finalizar.",
+        "d": "Solo mantendrá la responsabilidad del Gobierno y de sus agentes en el estado de alarma, no en el de excepción."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 116.6: la responsabilidad del Gobierno y sus agentes se mantiene en todos los estados."
+    },
+    {
+      "pregunta": "En el estado de sitio, según el artículo 116.4 de la Constitución, el ámbito territorial, la duración y las condiciones:",
+      "opciones": {
+        "a": "Los determina el Gobierno en el decreto de declaración.",
+        "b": "Los fija la Ley Orgánica 4/1981, con un máximo de 30 días.",
+        "c": "Los determina el Congreso de los Diputados.",
+        "d": "Los determinan conjuntamente el Gobierno y el Senado."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 116.4: el sitio lo declara el Congreso por mayoría absoluta a propuesta exclusiva del Gobierno, y el Congreso determina su ámbito, duración y condiciones."
+    },
+    {
+      "pregunta": "Según la Ley Orgánica 4/1981, una crisis sanitaria por epidemia que exija medidas extraordinarias puede dar lugar a la declaración del estado de:",
+      "opciones": {
+        "a": "Emergencia sanitaria, regulado en el artículo 43 de la Constitución.",
+        "b": "Excepción.",
+        "c": "Sitio.",
+        "d": "Alarma."
+      },
+      "respuesta": "d",
+      "explicacion": "La LO 4/1981 prevé como causas de la alarma las catástrofes, las crisis sanitarias (epidemias), el desabastecimiento y la paralización de servicios esenciales. Así se declaró en 2020 por la COVID-19."
+    },
+    {
+      "pregunta": "Cuando los supuestos que justifican el estado de alarma afecten exclusivamente a todo o parte del territorio de una Comunidad Autónoma:",
+      "opciones": {
+        "a": "No puede declararse el estado de alarma para una sola Comunidad Autónoma.",
+        "b": "Solo podrá declararlo el Congreso a propuesta de la Asamblea autonómica.",
+        "c": "El Presidente de la Comunidad Autónoma podrá declararlo por sí mismo, dando cuenta a la Asamblea autonómica.",
+        "d": "Su Presidente podrá proponer al Gobierno la declaración del estado de alarma."
+      },
+      "respuesta": "d",
+      "explicacion": "Según la LO 4/1981, el Presidente de la CA puede proponer al Gobierno la declaración; la competencia para declararlo es siempre del Gobierno."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes derechos NO figura entre los que pueden suspenderse en los estados de excepción o sitio según el artículo 55.1 de la Constitución?",
+      "opciones": {
+        "a": "El derecho de asociación del artículo 22.",
+        "b": "La libertad de residencia y circulación del artículo 19.",
+        "c": "El derecho de reunión del artículo 21.",
+        "d": "El derecho a adoptar medidas de conflicto colectivo del artículo 37.2."
+      },
+      "respuesta": "a",
+      "explicacion": "Suspendibles: 17, 18.2 y 18.3, 19, 20.1.a), 20.1.d) y 20.5, 21, 28.2 y 37.2. La asociación (art. 22) no está."
+    },
+    {
+      "pregunta": "En el estado de excepción, la detención preventiva podrá durar como máximo:",
+      "opciones": {
+        "a": "30 días, que es la duración máxima del estado de excepción.",
+        "b": "5 días.",
+        "c": "72 horas, sin posibilidad de ampliación.",
+        "d": "10 días."
+      },
+      "respuesta": "d",
+      "explicacion": "En el estado de excepción puede suspenderse el art. 17 (salvo el 17.3) y la detención puede extenderse hasta 10 días. El máximo de 5 días (72 + 48 h) corresponde a la suspensión individual por terrorismo."
+    },
+    {
+      "pregunta": "En la suspensión individual de derechos por investigaciones de terrorismo, la duración máxima de la detención puede alcanzar:",
+      "opciones": {
+        "a": "Diez días, con autorización del Congreso.",
+        "b": "Las 72 horas ordinarias más una prórroga de 48 horas.",
+        "c": "Las 72 horas ordinarias, sin prórroga posible.",
+        "d": "Las 72 horas ordinarias más una prórroga de 72 horas."
+      },
+      "respuesta": "b",
+      "explicacion": "En la suspensión individual (art. 55.2 y LECrim) la detención puede prorrogarse 48 horas sobre las 72, hasta un máximo de 5 días, con intervención judicial."
+    },
+    {
+      "pregunta": "Según el artículo 169 de la Constitución, no podrá iniciarse la reforma constitucional:",
+      "opciones": {
+        "a": "En tiempo de guerra o de vigencia de alguno de los estados previstos en el artículo 116.",
+        "b": "Mientras esté pendiente ante el Tribunal Constitucional un recurso de inconstitucionalidad.",
+        "c": "Durante el último año de la legislatura ni mientras esté disuelto el Congreso.",
+        "d": "En tiempo de guerra, aunque sí durante la vigencia del estado de alarma o de excepción."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 169: límite temporal a la reforma en tiempo de guerra o mientras rija cualquiera de los estados de alarma, excepción o sitio."
+    },
+    {
+      "pregunta": "¿Quién NO puede ejercer la iniciativa de reforma constitucional según el artículo 166 de la Constitución?",
+      "opciones": {
+        "a": "Los ciudadanos, mediante iniciativa popular avalada por 500.000 firmas.",
+        "b": "El Senado, mediante proposición tomada en consideración por el Pleno.",
+        "c": "El Gobierno, mediante proyecto aprobado en Consejo de Ministros.",
+        "d": "Las Asambleas de las Comunidades Autónomas, ante el Gobierno o el Congreso."
+      },
+      "respuesta": "a",
+      "explicacion": "El art. 166 remite a los apartados 1 y 2 del art. 87 (Gobierno, Congreso, Senado y Asambleas de las CCAA). La iniciativa popular (87.3) no sirve para reformar la Constitución."
+    },
+    {
+      "pregunta": "En el procedimiento ordinario de reforma, si no se logra la aprobación por 3/5 de cada Cámara ni mediante la comisión paritaria, el Congreso podrá aprobar la reforma:",
+      "opciones": {
+        "a": "Por mayoría de dos tercios, siempre que el texto hubiera obtenido el voto favorable de la mayoría absoluta del Senado.",
+        "b": "Por mayoría de tres quintos, sin necesidad de nueva votación del Senado ni de convocar referéndum.",
+        "c": "Por mayoría de dos tercios, siempre que se someta después a referéndum obligatorio para su ratificación.",
+        "d": "Por mayoría absoluta, siempre que el texto hubiera obtenido el voto favorable de los tres quintos del Senado."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 167.2: mayoría absoluta del Senado + 2/3 del Congreso. El referéndum en el art. 167 es facultativo."
+    },
+    {
+      "pregunta": "La primera reforma de la Constitución, en 1992, afectó al artículo 13.2 para:",
+      "opciones": {
+        "a": "Consagrar el principio de estabilidad presupuestaria de todas las Administraciones Públicas.",
+        "b": "Reconocer a los extranjeros el sufragio activo y pasivo en las elecciones autonómicas y municipales.",
+        "c": "Reconocer a los extranjeros el sufragio pasivo en las elecciones municipales, conforme a Maastricht.",
+        "d": "Sustituir el término «disminuidos» por «personas con discapacidad» conforme a la Convención de la ONU."
+      },
+      "respuesta": "c",
+      "explicacion": "La reforma de 1992 añadió «y pasivo» al art. 13.2. La estabilidad presupuestaria es la reforma del art. 135 (2011) y la de la discapacidad, la del art. 49 (2024)."
+    },
+    {
+      "pregunta": "La reforma constitucional de 2011 tuvo por objeto:",
+      "opciones": {
+        "a": "Sustituir íntegramente el artículo 135 para consagrar la estabilidad presupuestaria de todas las Administraciones Públicas.",
+        "b": "Modificar el artículo 49 en línea con la Convención de la ONU sobre los derechos de las personas con discapacidad.",
+        "c": "Modificar el artículo 69.3 para que las islas de Ibiza y Formentera elijan cada una a un senador.",
+        "d": "Modificar el artículo 13.2 para adaptarlo al Tratado de la Unión Europea firmado en Maastricht en 1992."
+      },
+      "respuesta": "a",
+      "explicacion": "Reformas: 1992 (art. 13.2), 2011 (art. 135, estabilidad presupuestaria), 2024 (art. 49) y 2026 (art. 69.3)."
+    },
+    {
+      "pregunta": "Según el temario, la reforma constitucional de 2026:",
+      "opciones": {
+        "a": "Modificó el artículo 135 para flexibilizar el principio de estabilidad presupuestaria de las Administraciones.",
+        "b": "Modificó el artículo 49 para sustituir el término «disminuidos» por «personas con discapacidad».",
+        "c": "Modificó el artículo 69.3 para que Ibiza y Formentera elijan un senador cada una.",
+        "d": "Modificó el artículo 57 para eliminar la preferencia del varón sobre la mujer en la sucesión a la Corona."
+      },
+      "respuesta": "c",
+      "explicacion": "La cuarta reforma (BOE y vigor 20-5-2026) modificó el art. 69.3: antes la agrupación Ibiza-Formentera elegía un senador. La preferencia del varón del art. 57 sigue vigente."
+    },
+    {
+      "pregunta": "Las cuatro reformas de la Constitución realizadas hasta la fecha:",
+      "opciones": {
+        "a": "Se tramitaron por el procedimiento ordinario y fueron ratificadas en referéndum.",
+        "b": "Se aprobaron por ley orgánica de las Cortes Generales.",
+        "c": "Se tramitaron por el procedimiento agravado y con referéndum obligatorio.",
+        "d": "Se tramitaron por el procedimiento ordinario del artículo 167 y sin referéndum."
+      },
+      "respuesta": "d",
+      "explicacion": "Ninguna décima parte de una Cámara solicitó el referéndum, por lo que ninguna se sometió a consulta."
+    },
+    {
+      "pregunta": "Según el artículo 57.3 de la Constitución, extinguidas todas las líneas llamadas en Derecho a la sucesión de la Corona:",
+      "opciones": {
+        "a": "Las Cortes Generales proveerán a la sucesión en la forma que más convenga a los intereses de España.",
+        "b": "Se procederá a la revisión total de la Constitución por el procedimiento agravado del artículo 168.",
+        "c": "El Gobierno propondrá al Congreso un candidato que deberá ser ratificado en referéndum consultivo.",
+        "d": "La sucesión corresponderá a la persona nombrada Regente por las Cortes Generales hasta nueva ley."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 57.3 CE literal."
+    },
+    {
+      "pregunta": "Quedarán excluidos de la sucesión a la Corona, por sí y sus descendientes, quienes teniendo derecho a ella contrajeren matrimonio:",
+      "opciones": {
+        "a": "Sin la autorización previa del Consejo de Estado y del Gobierno.",
+        "b": "Contra la expresa prohibición del Rey y de las Cortes Generales.",
+        "c": "Con persona de nacionalidad extranjera sin autorización de las Cortes.",
+        "d": "Contra la expresa prohibición del Rey o del Gobierno de la Nación."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 57.4: la prohibición debe ser del Rey y de las Cortes Generales."
+    },
+    {
+      "pregunta": "Según el artículo 58 de la Constitución, la Reina consorte o el consorte de la Reina:",
+      "opciones": {
+        "a": "Asumirán la tutela del Rey menor en todo caso.",
+        "b": "Podrán asumir funciones constitucionales por delegación del Rey.",
+        "c": "No podrán asumir en ningún caso funciones constitucionales, ni siquiera la Regencia.",
+        "d": "No podrán asumir funciones constitucionales, salvo lo dispuesto para la Regencia."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 58: la única excepción es la Regencia (por ejemplo, el padre o la madre del Rey menor, art. 59.1)."
+    },
+    {
+      "pregunta": "Según el artículo 59.1 de la Constitución, cuando el Rey fuere menor de edad, ejercerá la Regencia:",
+      "opciones": {
+        "a": "El Príncipe heredero, si fuere mayor de edad, y en su defecto el pariente más próximo a suceder en la Corona.",
+        "b": "La persona que hubiere designado en su testamento el Rey difunto, siempre que fuere español y mayor de edad.",
+        "c": "El padre o la madre del Rey y, en su defecto, el pariente mayor de edad más próximo a suceder en la Corona.",
+        "d": "Una Regencia de una, tres o cinco personas nombrada en todo caso por las Cortes Generales."
+      },
+      "respuesta": "c",
+      "explicacion": "El Príncipe heredero es regente en caso de inhabilitación del Rey (59.2); el testamento designa al tutor (art. 60); las Cortes solo nombran la Regencia si no hay a quien corresponda (59.3)."
+    },
+    {
+      "pregunta": "¿Qué requisitos exige la Constitución para ejercer la Regencia?",
+      "opciones": {
+        "a": "Ser español, mayor de edad y miembro de la Familia Real.",
+        "b": "Ser español y mayor de 25 años.",
+        "c": "Ser español y mayor de edad.",
+        "d": "Ser español de nacimiento y mayor de edad."
+      },
+      "respuesta": "c",
+      "explicacion": "Art. 59.4: español y mayor de edad. Para el tutor nombrado en testamento se exige ser mayor de edad y español de nacimiento (art. 60.1)."
+    },
+    {
+      "pregunta": "Según el artículo 60.1 de la Constitución, los cargos de Regente y de tutor del Rey menor:",
+      "opciones": {
+        "a": "Podrán acumularse en cualquier persona nombrada por las Cortes Generales.",
+        "b": "Solo podrán acumularse en el padre, la madre o los ascendientes directos del Rey.",
+        "c": "Deberán acumularse siempre en la misma persona, que será nombrada por el Rey difunto.",
+        "d": "No podrán acumularse en ningún caso, ni siquiera en los padres del Rey."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 60.1 in fine."
+    },
+    {
+      "pregunta": "Conforme al artículo 60.2 de la Constitución, el ejercicio de la tutela del Rey menor:",
+      "opciones": {
+        "a": "Es incompatible con la Regencia en todo caso, salvo para los padres del Rey.",
+        "b": "Es compatible con la condición de Diputado o Senador de las Cortes Generales.",
+        "c": "Es incompatible solo con el cargo de Presidente del Gobierno y de Ministro.",
+        "d": "Es incompatible con el de todo cargo o representación política."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 60.2: incompatibilidad con todo cargo o representación política."
+    },
+    {
+      "pregunta": "Según el artículo 61.2 de la Constitución, el Príncipe heredero, al alcanzar la mayoría de edad:",
+      "opciones": {
+        "a": "Prestará el mismo juramento que el Rey, así como el de fidelidad al Rey.",
+        "b": "Prestará juramento ante el Tribunal Constitucional y ante las Cortes Generales.",
+        "c": "Prestará juramento únicamente si va a ejercer la Regencia o la tutela del Rey.",
+        "d": "Solo prestará juramento de fidelidad al Rey ante el Presidente del Gobierno."
+      },
+      "respuesta": "a",
+      "explicacion": "Art. 61.2: el Príncipe heredero al alcanzar la mayoría de edad, y el Regente al hacerse cargo de sus funciones, prestan el mismo juramento y el de fidelidad al Rey. La Princesa Leonor juró el 31-10-2023."
+    },
+    {
+      "pregunta": "En relación con el derecho de gracia, el artículo 62.i) de la Constitución dispone que corresponde al Rey:",
+      "opciones": {
+        "a": "Ejercerlo a propuesta del Consejo General del Poder Judicial, incluidos los indultos generales.",
+        "b": "Autorizar los indultos generales previa autorización de las Cortes Generales.",
+        "c": "Ejercerlo libremente y sin necesidad de refrendo.",
+        "d": "Ejercerlo con arreglo a la ley, que no podrá autorizar indultos generales."
+      },
+      "respuesta": "d",
+      "explicacion": "Art. 62.i: derecho de gracia con arreglo a la ley; los indultos generales están prohibidos. Como acto del Rey, necesita refrendo."
+    },
+    {
+      "pregunta": "Según el artículo 63 de la Constitución, corresponde al Rey:",
+      "opciones": {
+        "a": "Acreditar a los embajadores y representantes diplomáticos, previa autorización de las Cortes Generales.",
+        "b": "Manifestar el consentimiento del Estado para obligarse internacionalmente por medio de tratados.",
+        "c": "Negociar y firmar los tratados internacionales en nombre del Gobierno, de conformidad con las leyes.",
+        "d": "Declarar la guerra y hacer la paz, previa autorización del Gobierno y del Consejo de Seguridad Nacional."
+      },
+      "respuesta": "b",
+      "explicacion": "Art. 63.2. La guerra y la paz requieren autorización de las Cortes Generales (63.3) y la acreditación de embajadores no exige autorización (63.1)."
+    },
+    {
+      "pregunta": "¿Cuál de los siguientes actos del Rey NO necesita refrendo?",
+      "opciones": {
+        "a": "Convocar a referéndum en los casos previstos en la Constitución.",
+        "b": "Nombrar y relevar libremente a los miembros civiles y militares de su Casa.",
+        "c": "Nombrar y separar a los miembros del Gobierno a propuesta de su Presidente.",
+        "d": "Conceder honores y distinciones con arreglo a las leyes vigentes."
+      },
+      "respuesta": "b",
+      "explicacion": "El art. 65 recoge los actos sin refrendo: distribuir libremente la cantidad global de los Presupuestos para su Familia y Casa (65.1) y nombrar y relevar a los miembros de su Casa (65.2)."
+    },
+    {
+      "pregunta": "El Rey decreta la disolución anticipada de las Cortes a propuesta del Presidente del Gobierno (art. 115). ¿Quién refrenda este acto?",
+      "opciones": {
+        "a": "No requiere refrendo.",
+        "b": "El Presidente del Gobierno.",
+        "c": "El Presidente del Senado.",
+        "d": "El Presidente del Congreso de los Diputados."
+      },
+      "respuesta": "b",
+      "explicacion": "Con carácter general refrenda el Presidente del Gobierno (art. 64.1). Solo la disolución automática del art. 99 (fallida la investidura), junto con la propuesta y el nombramiento del Presidente del Gobierno, la refrenda el Presidente del Congreso."
+    }
+  ]
+}

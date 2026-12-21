@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 2 BII - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "Según el temario, ¿a qué tipo de periféricos pertenecen los discos magnéticos, las cintas y los pendrives?",
+      "opciones": {
+        "a": "Periféricos de salida.",
+        "b": "Periféricos de almacenamiento (memoria masiva auxiliar).",
+        "c": "Periféricos de comunicaciones y de transmisión de datos.",
+        "d": "Periféricos de entrada de datos al sistema."
+      },
+      "respuesta": "b",
+      "explicacion": "Complementan a la memoria principal, que es volátil y de poca capacidad."
+    },
+    {
+      "pregunta": "El bus GPIB (IEEE 488) fue desarrollado por:",
+      "opciones": {
+        "a": "Hewlett-Packard, para conectar instrumentos.",
+        "b": "Apple, como NuBus.",
+        "c": "IBM, para sus equipos PS/2 y mainframes.",
+        "d": "Intel, como evolución del bus Multibus."
+      },
+      "respuesta": "a",
+      "explicacion": "MCA fue de IBM; Multibus, de Intel; NuBus se usó en Macintosh."
+    },
+    {
+      "pregunta": "La distribución de teclado QWERTY se debe a:",
+      "opciones": {
+        "a": "William Crookes.",
+        "b": "Douglas Engelbart.",
+        "c": "Federico Faggin.",
+        "d": "Christopher Sholes."
+      },
+      "respuesta": "d",
+      "explicacion": "Engelbart inventó el ratón; Crookes, el tubo de rayos catódicos; Faggin participó en el Intel 4004."
+    },
+    {
+      "pregunta": "El ratón de tipo trackball:",
+      "opciones": {
+        "a": "Se maneja moviendo la bola con el pulgar, sin desplazar el aparato; se usó en navegación marítima.",
+        "b": "Es una superficie lisa sin botones.",
+        "c": "Fotografía la superficie sobre la que se desliza y compara imágenes sucesivas para calcular el movimiento.",
+        "d": "Funciona con un láser de 2.000 ppp que detecta el desplazamiento sobre cualquier superficie, incluso el cristal."
+      },
+      "respuesta": "a",
+      "explicacion": "La superficie sin botones es el multitáctil (Magic Mouse); fotografiar la superficie es propio del óptico."
+    },
+    {
+      "pregunta": "Un escáner anunciado como de «300 × 600 ppp» tiene:",
+      "opciones": {
+        "a": "300 ppp de resolución óptica y 600 ppp de resolución interpolada por software.",
+        "b": "300 ppp de resolución óptica horizontal y 600 ppp vertical.",
+        "c": "300 ppp en color y 600 ppp en blanco y negro o en escala de grises.",
+        "d": "300 colores y 600 grises."
+      },
+      "respuesta": "b",
+      "explicacion": "La resolución vertical suele ser el doble; comercialmente se cita la mayor."
+    },
+    {
+      "pregunta": "¿Qué conexión de escáner es rápida y apenas usa la CPU, pero obliga a abrir el equipo y configurar una cadena de dispositivos?",
+      "opciones": {
+        "a": "USB.",
+        "b": "PS/2.",
+        "c": "SCSI.",
+        "d": "Paralelo."
+      },
+      "respuesta": "c",
+      "explicacion": "La paralela es fácil pero lenta; USB es plug and play."
+    },
+    {
+      "pregunta": "La tecnología OCR parte normalmente de:",
+      "opciones": {
+        "a": "Una digitalización en blanco y negro del texto impreso, que se compara con juegos de caracteres para pasarla a texto.",
+        "b": "Una tableta digitalizadora con lápiz, que registra los trazos de la escritura manual y los compara con plantillas.",
+        "c": "Una imagen de códigos de barras exclusivamente, que se compara con una base de datos de productos para identificarlos.",
+        "d": "Una grabación de voz."
+      },
+      "respuesta": "a",
+      "explicacion": "Suele usarse un escáner estándar más software."
+    },
+    {
+      "pregunta": "Las impresoras matriciales de impacto tienen cabezales de:",
+      "opciones": {
+        "a": "9, 18 o 24 agujas.",
+        "b": "Inyectores térmicos de picolitros.",
+        "c": "Una rueda de margarita con 96 tipos.",
+        "d": "Una sola aguja láser."
+      },
+      "respuesta": "a",
+      "explicacion": "Forman los caracteres mediante una matriz de puntos."
+    },
+    {
+      "pregunta": "La impresora de margarita se caracteriza por:",
+      "opciones": {
+        "a": "Imprimir sobre papel termosensible.",
+        "b": "Usar tóner, un tambor fotosensible y una rueda de tipos para imprimir texto de alta calidad.",
+        "c": "Formar caracteres de trazo continuo con tipos en una rueda radial y solo imprimir texto.",
+        "d": "Formar caracteres con una matriz de agujas que golpean una cinta y admitir también gráficos."
+      },
+      "respuesta": "c",
+      "explicacion": "Es una impresora de impacto, histórica."
+    },
+    {
+      "pregunta": "Las impresoras de páginas alcanzan velocidades de:",
+      "opciones": {
+        "a": "200 a 400 caracteres por segundo en modo borrador.",
+        "b": "4 a 800 páginas por minuto en blanco y negro.",
+        "c": "400 a 2.000 líneas por minuto en papel continuo.",
+        "d": "10 a 20 caracteres por minuto."
+      },
+      "respuesta": "b",
+      "explicacion": "200-400 cps: impresoras de caracteres; 400-2.000 lpm: de líneas."
+    },
+    {
+      "pregunta": "La impresora LED se diferencia de la láser en que:",
+      "opciones": {
+        "a": "Usa barras de cera.",
+        "b": "Usa tinta líquida en lugar de tóner y un cabezal térmico para formar la imagen sobre el papel.",
+        "c": "Es de impacto, con una matriz de agujas que golpea una cinta, pero ilumina el papel con diodos LED.",
+        "d": "Usa diodos LED en lugar de láser para formar la imagen en el tambor, pero también usa tóner."
+      },
+      "respuesta": "d",
+      "explicacion": "Ambas son electrofotográficas (xerografía)."
+    },
+    {
+      "pregunta": "El monitor CRT fue inventado por William Crookes en 1875 y su pantalla está recubierta de:",
+      "opciones": {
+        "a": "Gases nobles.",
+        "b": "Cristal líquido y una retroiluminación de lámparas fluorescentes.",
+        "c": "Fósforo, que reproduce la imagen, y plomo, que bloquea los rayos X.",
+        "d": "Capas orgánicas electroluminiscentes que emiten luz propia."
+      },
+      "respuesta": "c",
+      "explicacion": "Ha sido sustituido por LCD, plasma y LED."
+    },
+    {
+      "pregunta": "La resolución WUXGA es:",
+      "opciones": {
+        "a": "2048 × 1536, con relación 4:3.",
+        "b": "1920 × 1200, con relación de aspecto 16:10.",
+        "c": "1920 × 1080, con relación de aspecto 16:9.",
+        "d": "1600 × 1200, con relación de aspecto 4:3."
+      },
+      "respuesta": "b",
+      "explicacion": "Full HD: 1920 × 1080; UXGA: 1600 × 1200; QXGA: 2048 × 1536."
+    },
+    {
+      "pregunta": "El primer televisor OLED fue el:",
+      "opciones": {
+        "a": "Samsung Galaxy Tab.",
+        "b": "Apple iMac.",
+        "c": "Philips Ambilight.",
+        "d": "Sony XEL-1."
+      },
+      "respuesta": "d",
+      "explicacion": "OLED usa una capa electroluminiscente orgánica."
+    },
+    {
+      "pregunta": "Super AMOLED se diferencia de AMOLED en que:",
+      "opciones": {
+        "a": "Integra la capa táctil en la propia pantalla en lugar de superponerla.",
+        "b": "Es de matriz pasiva, sin transistores TFT, por lo que consume menos.",
+        "c": "Usa retroiluminación LED en lugar de emitir luz propia como la AMOLED.",
+        "d": "Utiliza gases nobles."
+      },
+      "respuesta": "a",
+      "explicacion": "Ofrece más brillo, menos reflejos al sol y menor consumo."
+    },
+    {
+      "pregunta": "Los shaders unificados de una GPU, introducidos desde 2007, permiten que:",
+      "opciones": {
+        "a": "La GPU funcione sin memoria gráfica dedicada, usando solo la caché del procesador.",
+        "b": "El monitor funcione en modo analógico.",
+        "c": "Las mismas unidades hagan indistintamente el trabajo de cualquier tipo de shader.",
+        "d": "Se elimine la necesidad de refrigeración activa en las tarjetas gráficas de gama alta."
+      },
+      "respuesta": "c",
+      "explicacion": "Llegaron con NVIDIA G80 (Series 8000) y AMD R600 (HD 2000)."
+    },
+    {
+      "pregunta": "La memoria gráfica compartida, frente a la dedicada:",
+      "opciones": {
+        "a": "Es exclusiva de la GPU y se fabrica con memoria GDDR o HBM.",
+        "b": "Toma una parte de la RAM del sistema, por lo que es menos eficiente.",
+        "c": "Es siempre de tipo HBM.",
+        "d": "Se conecta a la GPU mediante el RAMDAC y el bus AGP."
+      },
+      "respuesta": "b",
+      "explicacion": "La memoria dedicada es exclusiva de la GPU y más eficiente."
+    },
+    {
+      "pregunta": "El método de codificación que agrupa bits con una longitud mínima y un límite máximo entre cambios de fase, y que usan en variantes los discos actuales, es:",
+      "opciones": {
+        "a": "RLL.",
+        "b": "NRZ.",
+        "c": "FM.",
+        "d": "MFM."
+      },
+      "respuesta": "a",
+      "explicacion": "FM: un cambio de flujo por cada 1; MFM se mantuvo en los disquetes."
+    },
+    {
+      "pregunta": "Los discos duros para servidores suelen girar a:",
+      "opciones": {
+        "a": "5.400 o 7.200 RPM.",
+        "b": "3.600 RPM, para reducir el consumo.",
+        "c": "10.000 o 15.000 RPM.",
+        "d": "1.200 RPM, para evitar vibraciones."
+      },
+      "respuesta": "c",
+      "explicacion": "Más velocidad implica más transferencia, pero más ruido y calor. Los comunes giran a 5.400 o 7.200."
+    },
+    {
+      "pregunta": "La interfaz SAS, frente a SCSI paralelo:",
+      "opciones": {
+        "a": "Es incompatible con SATA.",
+        "b": "Es serie, admite conexión en caliente y escala hasta 16.000 dispositivos.",
+        "c": "Es paralela, admite 15 dispositivos por canal y requiere terminadores.",
+        "d": "No admite conexión en caliente, pero alcanza mayores velocidades que SCSI."
+      },
+      "respuesta": "b",
+      "explicacion": "SAS: 3 a 12 Gb/s, 8 m por dispositivo."
+    },
+    {
+      "pregunta": "Una de las razones de que el disco duro mecánico resista mejor los campos magnéticos y la electricidad estática que un SSD es que:",
+      "opciones": {
+        "a": "Sus platos son de cobalto puro y aíslan los campos magnéticos.",
+        "b": "Está protegido por una jaula de Faraday.",
+        "c": "Gira a gran velocidad.",
+        "d": "No tiene electrónica sensible, solo componentes mecánicos."
+      },
+      "respuesta": "b",
+      "explicacion": "Dentro de un conductor en equilibrio, el campo electromagnético es nulo."
+    },
+    {
+      "pregunta": "¿Qué tipo de disco óptico regrabable permite el acceso aleatorio y verifica los datos tras escribirlos?",
+      "opciones": {
+        "a": "DVD-RAM.",
+        "b": "DVD-R DL.",
+        "c": "DVD+R.",
+        "d": "DVD-ROM."
+      },
+      "respuesta": "a",
+      "explicacion": "DVD+R y DVD-R DL son de una sola escritura; DVD-ROM es de solo lectura."
+    },
+    {
+      "pregunta": "En los discos ópticos, CLV significa:",
+      "opciones": {
+        "a": "Código de longitud variable.",
+        "b": "Velocidad angular constante: el disco gira siempre a la misma velocidad.",
+        "c": "Capa de lectura variable: el láser enfoca capas distintas según el sector.",
+        "d": "Velocidad lineal constante: varía el giro para mantener constante la lectura."
+      },
+      "respuesta": "d",
+      "explicacion": "CAV = velocidad angular constante."
+    },
+    {
+      "pregunta": "La cinta LTO-8 tiene una capacidad nativa de:",
+      "opciones": {
+        "a": "30 TB.",
+        "b": "18 TB.",
+        "c": "6 TB.",
+        "d": "12 TB."
+      },
+      "respuesta": "d",
+      "explicacion": "LTO-7: 6 TB; LTO-9: 18 TB; LTO-10: 30 TB. Desde LTO-6 la compresión se calcula 2,5:1."
+    },
+    {
+      "pregunta": "El RAID 1+0 (10) consiste en:",
+      "opciones": {
+        "a": "Bandas de espejos: los datos se reparten en striping entre conjuntos RAID 1, con un mínimo de 4 discos.",
+        "b": "Striping de varios conjuntos RAID 5 con paridad distribuida, que requiere un mínimo de 6 discos.",
+        "c": "Una única paridad distribuida entre todos los discos del conjunto, con un mínimo de 3 discos.",
+        "d": "Striping sin redundancia con 2 discos."
+      },
+      "respuesta": "a",
+      "explicacion": "RAID 50 es striping de varios RAID 5; RAID 0, striping sin redundancia."
+    },
+    {
+      "pregunta": "Un RAID 6 con 6 discos de 4 TB ofrece una capacidad útil de:",
+      "opciones": {
+        "a": "24 TB.",
+        "b": "12 TB.",
+        "c": "16 TB.",
+        "d": "20 TB."
+      },
+      "respuesta": "c",
+      "explicacion": "RAID 6 = (N − 2) · C = 4 · 4 TB. Aguanta el fallo de 2 discos."
+    },
+    {
+      "pregunta": "En una SAN Fibre Channel, el WWN (World Wide Name) de cada equipo:",
+      "opciones": {
+        "a": "Es un identificador de 24 bits asignado al registrarse en el switch.",
+        "b": "Es el número de la LUN.",
+        "c": "Es la dirección IP del dispositivo.",
+        "d": "Es un identificador de 64 bits asignado de fábrica."
+      },
+      "respuesta": "d",
+      "explicacion": "El FCID de 24 bits se asigna al registrarse según la topología."
+    },
+    {
+      "pregunta": "La técnica de SAN en la que la cabina solo presenta cada LUN a una lista de servidores autorizados es:",
+      "opciones": {
+        "a": "Port binding.",
+        "b": "Zoning.",
+        "c": "Fabric.",
+        "d": "LUN masking."
+      },
+      "respuesta": "d",
+      "explicacion": "Zoning divide la SAN en zonas en el switch; port binding liga un WWN a un puerto."
+    },
+    {
+      "pregunta": "En la rotación de medios abuelo-padre-hijo, la copia «padre» es:",
+      "opciones": {
+        "a": "Una copia diaria que se guarda una semana.",
+        "b": "Una copia incremental horaria.",
+        "c": "Una copia completa semanal que se guarda durante un mes.",
+        "d": "Una copia completa mensual que se guarda durante un año."
+      },
+      "respuesta": "c",
+      "explicacion": "Abuelo: mensual, un año; hijo: diaria, una semana."
+    },
+    {
+      "pregunta": "La tecnología de almacenamiento que mueve en tiempo real los datos entre capas de distinta calidad (SSD, SAS, SATA) según su frecuencia de acceso es:",
+      "opciones": {
+        "a": "Deduplicación.",
+        "b": "Auto-tiering.",
+        "c": "Mirroring.",
+        "d": "Wear leveling."
+      },
+      "respuesta": "b",
+      "explicacion": "La deduplicación guarda una sola copia de los bloques repetidos."
+    }
+  ]
+}

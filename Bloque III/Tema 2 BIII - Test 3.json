@@ -1,0 +1,335 @@
+{
+  "titulo": "Tema 2 BIII - Test 3",
+  "preguntas": [
+    {
+      "pregunta": "La traducción de un programa a lenguaje máquina puede hacerse mediante:",
+      "opciones": {
+        "a": "Virtualización o paginación.",
+        "b": "Encriptación o compresión.",
+        "c": "Normalización o indexación.",
+        "d": "Compilación o interpretación."
+      },
+      "respuesta": "d",
+      "explicacion": "El compilador traduce todo antes; el intérprete, línea a línea."
+    },
+    {
+      "pregunta": "Si una pregunta habla de «ejecutable binario que no necesita el fuente», se refiere a un lenguaje:",
+      "opciones": {
+        "a": "De marcado.",
+        "b": "Lógico.",
+        "c": "Interpretado.",
+        "d": "Compilado."
+      },
+      "respuesta": "d",
+      "explicacion": "Si habla de portabilidad y ejecución línea a línea, se refiere a uno interpretado."
+    },
+    {
+      "pregunta": "El compilador habitual de Go es:",
+      "opciones": {
+        "a": "swiftc.",
+        "b": "go build.",
+        "c": "rustc.",
+        "d": "gfortran."
+      },
+      "respuesta": "b",
+      "explicacion": "rustc compila Rust; gfortran, Fortran; swiftc, Swift."
+    },
+    {
+      "pregunta": "Según el «A destacar» del temario, LISP, Scheme y ML son lenguajes del paradigma:",
+      "opciones": {
+        "a": "Lógico.",
+        "b": "Imperativo.",
+        "c": "Funcional.",
+        "d": "Orientado a objetos."
+      },
+      "respuesta": "c",
+      "explicacion": "Imperativos: Fortran, Cobol, C, Pascal, Ada; OO: Java, C#, C++, Smalltalk."
+    },
+    {
+      "pregunta": "Los pilares del paradigma orientado a objetos son:",
+      "opciones": {
+        "a": "Hilos, procesos y sincronización.",
+        "b": "Inmutabilidad, recursión y funciones puras.",
+        "c": "Encapsulamiento, herencia y polimorfismo.",
+        "d": "Hechos, reglas e inferencia."
+      },
+      "respuesta": "c",
+      "explicacion": "Lo demás corresponde al funcional, el lógico y el concurrente."
+    },
+    {
+      "pregunta": "El paradigma reactivo se basa en:",
+      "opciones": {
+        "a": "Reaccionar a eventos o flujos de datos, y es muy usado en interfaces y programación asíncrona.",
+        "b": "La descripción del resultado sin estructuras de control, como en los lenguajes declarativos.",
+        "c": "La lógica formal con predicados.",
+        "d": "La ejecución secuencial de instrucciones sin eventos, propia de los programas por lotes."
+      },
+      "respuesta": "a",
+      "explicacion": "Ejemplos: RxJS, Elm, ReactiveX."
+    },
+    {
+      "pregunta": "Según el temario, los objetos de un programa son:",
+      "opciones": {
+        "a": "Todos los elementos que manejan las instrucciones del programa, reales o abstractos, si son identificables.",
+        "b": "Los ficheros de disco y las tablas de las bases de datos a las que accede el programa durante su ejecución.",
+        "c": "Únicamente las instancias de clases en la programación orientada a objetos, con sus atributos y métodos.",
+        "d": "Los comentarios del código."
+      },
+      "respuesta": "a",
+      "explicacion": "En este contexto, «objeto» tiene un sentido general."
+    },
+    {
+      "pregunta": "La modificación del valor de una variable afecta:",
+      "opciones": {
+        "a": "A su posición en memoria, que el sistema reasigna con cada nuevo valor.",
+        "b": "También a su tipo, que se ajusta al del nuevo valor asignado.",
+        "c": "Solo a su valor, no a su posición en memoria, su tipo ni su identificación.",
+        "d": "A su nombre."
+      },
+      "respuesta": "c",
+      "explicacion": "Las variables pueden ser inicializadas o no inicializadas."
+    },
+    {
+      "pregunta": "Una expresión es:",
+      "opciones": {
+        "a": "Una combinación de operadores y datos cuyo resultado es un valor.",
+        "b": "Una variable global.",
+        "c": "Una instrucción de salto incondicional a otra parte del programa.",
+        "d": "Un comentario multilínea que documenta el funcionamiento del código."
+      },
+      "respuesta": "a",
+      "explicacion": "Por ejemplo, (a + b) * 2."
+    },
+    {
+      "pregunta": "Las instrucciones repetitivas:",
+      "opciones": {
+        "a": "Toman decisiones comparando valores una sola vez y ejecutan una rama u otra.",
+        "b": "Repiten un bloque un número de veces o hasta que se cumpla una condición.",
+        "c": "Recogen datos de un dispositivo externo y los almacenan en variables.",
+        "d": "Fijan el valor de una variable."
+      },
+      "respuesta": "b",
+      "explicacion": "Las condicionales toman decisiones; las de entrada leen datos; las de asignación fijan valores."
+    },
+    {
+      "pregunta": "Las listas, pilas, colas y árboles son estructuras:",
+      "opciones": {
+        "a": "Dinámicas, cuyo tamaño puede cambiar durante la ejecución.",
+        "b": "Externas, que residen en disco y se leen por bloques.",
+        "c": "Estáticas, cuyo tamaño se fija en tiempo de compilación.",
+        "d": "Básicas, como los enteros."
+      },
+      "respuesta": "a",
+      "explicacion": "La tabla es estática."
+    },
+    {
+      "pregunta": "Los árboles y los grafos son estructuras de datos no lineales porque:",
+      "opciones": {
+        "a": "Solo existen en disco.",
+        "b": "Cada elemento puede enlazarse con más de un anterior o posterior.",
+        "c": "Cada elemento tiene un solo anterior y un solo posterior en la estructura.",
+        "d": "Son siempre estructuras estáticas, de tamaño fijado en compilación."
+      },
+      "respuesta": "b",
+      "explicacion": "Las lineales (pilas, colas) tienen un solo anterior y un solo posterior."
+    },
+    {
+      "pregunta": "Un registro (struct) es un dato:",
+      "opciones": {
+        "a": "Estático con elementos del mismo tipo accesibles mediante un índice.",
+        "b": "Lógico de dos valores.",
+        "c": "Compuesto que agrupa campos de distinto tipo accesibles por nombre.",
+        "d": "Derivado que guarda la dirección de memoria de otra variable."
+      },
+      "respuesta": "c",
+      "explicacion": "El vector agrupa elementos del mismo tipo accesibles por índice."
+    },
+    {
+      "pregunta": "Según el temario, el producto, la división y el módulo:",
+      "opciones": {
+        "a": "Se evalúan de derecha a izquierda, igual que la asignación y la potencia.",
+        "b": "Tienen la misma prioridad y, a igual prioridad, se evalúan de izquierda a derecha.",
+        "c": "Se evalúan después de la suma.",
+        "d": "Tienen distinta prioridad: primero el módulo, después la división y por último el producto."
+      },
+      "respuesta": "b",
+      "explicacion": "Lo mismo ocurre con la suma y la resta."
+    },
+    {
+      "pregunta": "En C o Java, a diferencia del convenio de pseudocódigo del temario, el operador NOT (!):",
+      "opciones": {
+        "a": "Tiene menos prioridad que OR y que AND en las expresiones.",
+        "b": "No existe.",
+        "c": "Es un operador binario que compara dos valores lógicos.",
+        "d": "Es unario y tiene más prioridad que los aritméticos."
+      },
+      "respuesta": "d",
+      "explicacion": "Si la pregunta no indica el lenguaje, se aplica el orden del tema."
+    },
+    {
+      "pregunta": "Si x = 10, la expresión (x > 5) AND NOT (x > 8) es:",
+      "opciones": {
+        "a": "Verdadera.",
+        "b": "Falsa.",
+        "c": "Nula.",
+        "d": "Un error de sintaxis."
+      },
+      "respuesta": "b",
+      "explicacion": "x > 5 es verdadero; x > 8 es verdadero y su negación es falsa; verdadero AND falso = falso."
+    },
+    {
+      "pregunta": "El operador alfanumérico «+» aplicado a «Hola» y «Mundo» produce:",
+      "opciones": {
+        "a": "La concatenación «HolaMundo».",
+        "b": "La comparación de ambas cadenas.",
+        "c": "La longitud de ambas cadenas.",
+        "d": "Un error, porque solo suma números."
+      },
+      "respuesta": "a",
+      "explicacion": "En el temario, el «−» alfanumérico concatena eliminando espacios."
+    },
+    {
+      "pregunta": "Las instrucciones de definición de datos sirven para:",
+      "opciones": {
+        "a": "Mostrar los resultados del programa por pantalla o impresora.",
+        "b": "Repetir un bloque de código.",
+        "c": "Declarar las variables, constantes y tipos que usará el programa.",
+        "d": "Leer datos del teclado y guardarlos en variables del programa."
+      },
+      "respuesta": "c",
+      "explicacion": "Las primitivas son entrada, asignación y salida."
+    },
+    {
+      "pregunta": "Un bucle do-while:",
+      "opciones": {
+        "a": "Se ejecuta un número de veces fijado de antemano con un contador.",
+        "b": "No necesita condición.",
+        "c": "Se ejecuta entre 0 y n veces, porque evalúa la condición antes del cuerpo.",
+        "d": "Se ejecuta entre 1 y n veces, porque evalúa la condición tras el cuerpo."
+      },
+      "respuesta": "d",
+      "explicacion": "El while se ejecuta entre 0 y n veces."
+    },
+    {
+      "pregunta": "En el código «for (i = 1; i <= 10; i = i + 2) { … }», el cuerpo se ejecuta:",
+      "opciones": {
+        "a": "10 veces.",
+        "b": "4 veces.",
+        "c": "5 veces.",
+        "d": "6 veces."
+      },
+      "respuesta": "c",
+      "explicacion": "i toma los valores 1, 3, 5, 7 y 9."
+    },
+    {
+      "pregunta": "Frente a la recursividad, la iteración:",
+      "opciones": {
+        "a": "No puede resolver el factorial.",
+        "b": "Repite con un bucle, necesita condición de salida y es más eficiente.",
+        "c": "Es siempre más elegante y legible, aunque consume más memoria.",
+        "d": "Necesita un caso base, usa la pila del sistema y es menos eficiente."
+      },
+      "respuesta": "b",
+      "explicacion": "La recursividad usa la pila y es menos eficiente."
+    },
+    {
+      "pregunta": "En el paso de parámetros por referencia:",
+      "opciones": {
+        "a": "Se pasa la dirección de la variable, y los cambios dentro del subprograma afectan a la original.",
+        "b": "Se pasa una copia del valor de la variable, y los cambios no afectan a la variable original.",
+        "c": "El subprograma no puede modificar el parámetro, que se trata como una constante local.",
+        "d": "Solo pueden pasarse constantes."
+      },
+      "respuesta": "a",
+      "explicacion": "Por valor se pasa una copia."
+    },
+    {
+      "pregunta": "La estructura más sencilla de un programa es:",
+      "opciones": {
+        "a": "Compilación → Enlazado → Ejecución.",
+        "b": "Declaración → Comentarios → Fin.",
+        "c": "Análisis → Diseño → Pruebas.",
+        "d": "Entrada → Proceso → Salida."
+      },
+      "respuesta": "d",
+      "explicacion": "El proceso es una especie de caja negra para el usuario."
+    },
+    {
+      "pregunta": "Una variable que en cada pasada de un bucle hace «total = total + importe» es un:",
+      "opciones": {
+        "a": "Contador.",
+        "b": "Interruptor.",
+        "c": "Puntero.",
+        "d": "Acumulador."
+      },
+      "respuesta": "d",
+      "explicacion": "Su variación no es fija: depende del importe."
+    },
+    {
+      "pregunta": "Según el temario, en la práctica conviene acercarse al 100 % de cobertura de segmentos, mientras que la cobertura de ramas supondría probar:",
+      "opciones": {
+        "a": "Menos del 5 %.",
+        "b": "Entre el 60 % y el 80 % del código.",
+        "c": "Exactamente el 100 % del código.",
+        "d": "Entre el 10 % y el 20 % del código."
+      },
+      "respuesta": "b",
+      "explicacion": "En aplicaciones críticas hay que llegar más lejos."
+    },
+    {
+      "pregunta": "Las pruebas de caja negra también se denominan:",
+      "opciones": {
+        "a": "De aguante.",
+        "b": "Funcionales, de entrada/salida, inducidas por los datos o de caja opaca.",
+        "c": "De integración ascendente o descendente, según el orden de los módulos.",
+        "d": "Estructurales o de caja transparente, basadas en el código interno del módulo."
+      },
+      "respuesta": "b",
+      "explicacion": "Las estructurales o de caja transparente son las de caja blanca."
+    },
+    {
+      "pregunta": "En las pruebas de integración, la semántica dinámica comprueba que:",
+      "opciones": {
+        "a": "Todas las sentencias se ejecutan.",
+        "b": "Se importan los procedimientos adecuados.",
+        "c": "El sistema aguanta el 90 % de CPU.",
+        "d": "Un módulo recibe de otro lo que se espera."
+      },
+      "respuesta": "d",
+      "explicacion": "La semántica estática comprueba que se importan los procedimientos adecuados."
+    },
+    {
+      "pregunta": "Las pruebas de aceptación:",
+      "opciones": {
+        "a": "Las realiza solo el programador.",
+        "b": "Se realizan durante la codificación de cada módulo, por el propio programador que lo escribe.",
+        "c": "Las hace el cliente sobre el sistema completo, tras las pruebas de integración y antes de pagarlo.",
+        "d": "Son pruebas de caja blanca sobre el código fuente, realizadas por un equipo independiente."
+      },
+      "respuesta": "c",
+      "explicacion": "Buscan la cobertura de la especificación de requisitos y del manual de usuario."
+    },
+    {
+      "pregunta": "Las pruebas de aguante (stress testing):",
+      "opciones": {
+        "a": "Comprueban hasta dónde aguanta el programa con carga extrema, como la CPU al 90 % o forzando el swapping.",
+        "b": "Comprueban la reacción del programa ante datos de entrada erróneos, incompletos o fuera de rango.",
+        "c": "Comprueban la comunicación con otras aplicaciones.",
+        "d": "Miden los tiempos de respuesta del programa en condiciones normales de carga y de uso real."
+      },
+      "respuesta": "a",
+      "explicacion": "Solidez: datos erróneos; prestaciones: medir tiempos; interoperabilidad: comunicación."
+    },
+    {
+      "pregunta": "Las pruebas alfa se realizan:",
+      "opciones": {
+        "a": "Invitando al cliente al entorno de desarrollo, de forma controlada y con un experto.",
+        "b": "Solo de forma automática, sin intervención de personas, mediante scripts de prueba.",
+        "c": "En el entorno del cliente, sin el desarrollador, después de las pruebas de integración.",
+        "d": "Después de las pruebas beta."
+      },
+      "respuesta": "a",
+      "explicacion": "Primero alfa, luego beta."
+    }
+  ]
+}
