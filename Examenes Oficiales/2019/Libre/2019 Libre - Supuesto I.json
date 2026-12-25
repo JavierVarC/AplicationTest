@@ -1,0 +1,314 @@
+{
+ "titulo": "2019 Libre · Supuesto I",
+ "descripcion": "TAI 2019 · Acceso libre · Supuesto I. Preguntas anuladas (no incluidas): ninguna.",
+ "supuestos": {
+  "S1": {
+   "texto": "En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá, entre otras, las siguientes funcionalidades:\n  - Gestión de solicitudes de inscripción de aspirantes al proceso selectivo.\n  - Gestión de colaboradores.\n  - Generación de listados, estadísticas y cuadros de mando.\n  - Generación de certificados para aspirantes y colaboradores.\nDada la envergadura del proyecto, y para aprovechar las aplicaciones ya implantadas en la Subdirección y la experiencia profesional del personal, van a convivir diferentes lenguajes de programación, entre otros, Java, C# o Python, así como distintos gestores de Bases de Datos. Como repositorio de código se utiliza Git. A continuación se muestra un diagrama simplificado de clases que describe parte del sistema:\n\n[Diagrama de clases: ver imagen]\n\nSalvo que el enunciado diga lo contrario, se asume que aquellas preguntas que contengan un fragmento de código tendrán declaradas correctamente todas las clases, librerías y variables que no aparezcan explícitamente. Del mismo modo sí se trata de lenguaje HTML, se da por supuesto que éste será HTML5 y será ejecutado en navegadores que soporten dicha versión. Las sentencias SQL que aparecen se encuentran dentro del estándar ANSI SQL. Como metodología de base el organismo aplica Métrica v3.",
+   "imagenes": [
+    "data:image/png;base64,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"
+   ]
+  }
+ },
+ "preguntas": [
+  {
+   "pregunta": "Se necesita presentar una estadística utilizando HTML5 mediante una tabla en la que una de sus columnas contendrá la descripción de cada Proceso Selectivo. Suponiendo que a dicha columna la denominamos \"Proceso\", ¿qué etiqueta deberá utilizar para definir la celda de encabezado de la tabla para dicha columna, con un formato de letra diferenciado?",
+   "opciones": {
+    "a": "<th>Proceso</th>",
+    "b": "<tableheader>Proceso</tableheader>",
+    "c": "<theader>Proceso</theader>",
+    "d": "<tableh>Proceso</tableh>"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 1 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Le indican que debe presentar también una lista de opositores con las notas correspondientes a los dos primeros ejercicios. Las notas se representarán como una lista anidada para cada opositor, debiendo ser el resultado a obtener: • Opositor ◦ Nota 1 ◦ Nota 2 ¿Cuál es el código HTML5 correcto si presentamos un solo opositor?",
+   "opciones": {
+    "a": "<ul><li>Opositor<ul><li>Nota 1</li><li>Nota 2</li></ul></li></ul>",
+    "b": "<ul><li>Opositor</li></ul><ul><li>Nota 1</li><li>Nota 2</li></ul>",
+    "c": "<ul><li1>Opositor</li1><li2>Nota 1</li2><li2>Nota 2</li2></ul>",
+    "d": "<ul><li>Opositor<li>Nota 1</li><li>Nota 2</li></li></ul>"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 2 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "En el formulario web de inscripción se le pide forzar a la introducción del nombre del opositor como campo obligatorio.\nPara desarrollar esta petición, de entre las siguientes opciones de código, ¿cuál debería utilizar para incorporarlo en el\nfragmento de código marcado como [---------------------------------------] ?\n<form>\n<label for=\"username\">Nombre de Opositor:</label>\n[---------------------------------------]\n<input type=\"submit\" value=\"Confirmar\"/>\n</form>",
+   "opciones": {
+    "a": "<input type=\"text\" name=\"username\" required/>",
+    "b": "<input type=\"text\" name=\"username\" enforced/>",
+    "c": "<input type=\"text\" name=\"username\" mandatory/>",
+    "d": "<input type=\"text\" name=\"username\" compulsory/>"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 3 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "En la página web a la que accederán los aspirantes, se quiere aplicar el color verde a todos los elementos que tengan etiqueta <a> que sean hijos de un elemento con etiqueta <li> ¿Cuál es el código CSS adecuado?",
+   "opciones": {
+    "a": "li.a {color: green;}",
+    "b": "li>a {color: green;}",
+    "c": "li#a {color: green;}",
+    "d": "li_a {color: green;}"
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 4 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Un compañero le consulta la forma de aplicar el modelo de Diseño de Caja Flexible (o Flexbox) a un elemento div con id=\"principal\". De entre los siguientes, ¿cuál es el código CSS correcto que debería proponer?",
+   "opciones": {
+    "a": "div#principal {display: flex;}",
+    "b": "div#principal {display: flexbox;}",
+    "c": "div#principal {display: flex-container;}",
+    "d": "div#principal {display:flexible;}"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 5 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Se han detectado varios errores en la exportación a XML de los diferentes listados de notas y le solicitan su ayuda. Sin tener en cuenta si la información está bien representada, ¿cuál de los siguientes XML está bien formado?",
+   "opciones": {
+    "a": "<Opositor>Winston Churchill<Nota1>95</nota1><Nota2>65</nota2></opositor>",
+    "b": "<Opositor>Winston Churchill<Nota1>95</Nota1><Nota2>65</Opositor></Nota2>",
+    "c": "<Opositor>Winston Churchill<Nota1/>95<Nota2/>65</Opositor>",
+    "d": "<Opositor>Winston Churchill<Nota1>95</><Nota2>65</></>"
+   },
+   "respuesta": "c",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 6 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "En su Subdirección van a usar JSON para realizar intercambio de datos, y le preguntan, de entre los siguientes, cuál sería un fichero JSON válido.",
+   "opciones": {
+    "a": "{\"nombre\": \"Juana\", \"apellido\": \"Ruiz\"}",
+    "b": "{'nombre': 'Juana', 'apellido': 'Ruiz'}",
+    "c": "{nombre: \"Juana\", apellido: \"Ruiz\"}",
+    "d": "{nombre: \"Juana\"; apellido: \"Ruiz\"}"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 7 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Dentro de las tecnologías para el desarrollo web utilizadas en su unidad, se contempla utilizar javascript. ¿Qué valor\ndevuelve la siguiente función javascript?\nFunction prueba() {\nvar i = 1;\nvar j = 0;\nwhile (i < 7) {\nj += i;\ni += 2; }\nreturn j; }",
+   "opciones": {
+    "a": "2",
+    "b": "9",
+    "c": "6",
+    "d": "0"
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 8 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Utilizando el lenguaje Python, a continuación se muestra la variable opositor, en la que se almacena el nombre y las\npuntuaciones de tres ejercicios por orden:\nopositor = {'nombre': 'Sandra Gomez', 'notas': [27, 36, 12]}\n¿Cómo asignaría a una variable llamada notaSegundoEjercicio el valor 36?",
+   "opciones": {
+    "a": "notaSegundoEjercicio = opositor.notas.Value.Item2",
+    "b": "notaSegundoEjercicio = opositor['notas'][1]",
+    "c": "notaSegundoEjercicio = opositor.Key[notas].Value[1]",
+    "d": "notaSegundoEjercicio = opositor(notas(2))"
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 9 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Se está valorando la realización de otros desarrollos de Machine Learning para Python y le preguntan cuál de las siguientes podría ser una librería válida para ello.",
+   "opciones": {
+    "a": "Keras",
+    "b": "Yum",
+    "c": "Mahotas",
+    "d": "Openpyxl"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 10 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Le piden opinión porque en uno de los módulos Java se detecta un bucle que concatena una cantidad muy elevada de cadenas de texto, penalizando el rendimiento. ¿Qué clase de java.lang habría que utilizar para mejorar la eficiencia?",
+   "opciones": {
+    "a": "StringConcat",
+    "b": "StringConstruct",
+    "c": "StringBuilder",
+    "d": "StringCreator"
+   },
+   "respuesta": "c",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 11 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "¿Cómo debe definir el equipo de desarrollo en Java una clase llamada Ejercicio si quiere impedir que se pueda heredar de la misma?",
+   "opciones": {
+    "a": "closed class Ejercicio",
+    "b": "final class Ejercicio",
+    "c": "private class Ejercicio",
+    "d": "immutable class Ejercicio"
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 12 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "En C# debe crear un objeto de tipo SqlConnection y que se llame al método Dispose, para así liberar recursos al final del bloque de código que aparece entre llaves. ¿Qué instrucción debemos utilizar?",
+   "opciones": {
+    "a": "using (SqlConnection conn = new SqlConnection(connString)) {conn.Open();}",
+    "b": "scope (SqlConnection conn = new SqlConnection(connString)) {conn.Open();}",
+    "c": "dispose (SqlConnection conn = new SqlConnection(connString)) {conn.Open();}",
+    "d": "internal (SqlConnection conn = new SqlConnection(connString)) {conn.Open();}"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 13 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Para cumplir el cometido que le ha sido asignado va a tener que definir arrays. ¿Cuál es la forma correcta de definir un array de enteros en C#?",
+   "opciones": {
+    "a": "int[] arrayEnteros = new {1, 2, 3};",
+    "b": "int arrayEnteros[] = new() {1, 2, 3};",
+    "c": "int[] arrayEnteros = new[] {1, 2, 3};",
+    "d": "int arrayEnteros[] = new {1, 2, 3};"
+   },
+   "respuesta": "c",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 14 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Su equipo está estudiando la información existente dispersa en distintas fuentes de datos con el fin de consolidarla. En\nuna base de datos antigua, hay una tabla que contiene el siguiente registro:\nNIF: 12345678Z\nNombre: Emilia\nPrimerApellido: Pardo\nSegundoApellido: Bazán\nDireccion: Atocha 106\nTelefonos: 916666666;917777777\n¿En qué forma normal está la tabla?",
+   "opciones": {
+    "a": "En primera forma normal.",
+    "b": "En segunda forma normal.",
+    "c": "En tercera forma normal.",
+    "d": "No está en ninguna forma normal."
+   },
+   "respuesta": "d",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 15 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "En la base de datos, el campo \"IdFormaAcceso\" de la tabla \"Proceso\" es de tipo char(1) y puede tomar los valores \"L\"\n(Ingreso Libre) y \"P\" (Promocion Interna). ¿Qué instrucción deberá utilizar para obtener un listado de todos los\nIdProceso de forma que aparezca el nombre descriptivo de la correspondiente Forma de Acceso?",
+   "opciones": {
+    "a": "SELECT IdProceso, IF IdFormaAcceso = 'L' THEN 'Ingreso Libre' ELSE 'Promocion Interna' ENDIF AS FormaAcceso FROM Proceso",
+    "b": "SELECT IdProceso, CASE IdFormaAcceso WHEN 'L' THEN 'Ingreso Libre' WHEN 'P' THEN 'Promocion Interna' END AS FormaAcceso FROM Proceso",
+    "c": "SELECT IdProceso, SWITCH IdFormaAcceso ('L' = 'Ingreso Libre', 'P' = 'Promocion Interna') AS FormaAcceso FROM Proceso",
+    "d": "SELECT IdProceso, IIF(IdFormaAcceso, 'L' = 'Ingreso Libre', 'P' = 'Promocion Interna') AS FormaAcceso FROM Proceso"
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 16 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "También le consultan sobre la sentencia SQL a utilizar para obtener el listado del identificador de los opositores (IdOpositor) que tienen más de una entrada en la tabla Solicitud.",
+   "opciones": {
+    "a": "SELECT IdOpositor, COUNT(IdSolicitud) AS NumeroSolicitudes FROM Solicitud GROUP BY IdOpositor WHERE NumeroSolicitudes > 1",
+    "b": "SELECT IdOpositor, IdSolicitud FROM Solicitud WHERE COUNT(IdSolicitud) > 1",
+    "c": "SELECT IdOpositor, COUNT(IdSolicitud) FROM Solicitud WHERE COUNT(IdSolicitud) > 1 GROUP BY IdOpositor",
+    "d": "SELECT IdOpositor, COUNT(IdSolicitud) FROM Solicitud GROUP BY IdOpositor HAVING COUNT(IdSolicitud) > 1"
+   },
+   "respuesta": "d",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 17 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "¿Con qué instrucción ANSI SQL incrementaría un diez por ciento el valor de la columna Duracion para todos los registros de la tabla Ejercicio?",
+   "opciones": {
+    "a": "UPDATE Duracion = Duracion + (0.10 * Duracion) FROM Ejercicio",
+    "b": "UPDATE Ejercicio SET Duracion = Duracion * 1.1",
+    "c": "UPDATE TABLE Ejercicio (Duracion = Duracion + 10%)",
+    "d": "UPDATE SET Duracion *= 1.10 FROM Ejercicio"
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 18 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Si el campo DNI de la tabla Opositor es de tipo char(9), ¿cuál es la instrucción SQL para obtener el listado de todos los registros de la tabla Opositor cuyo DNI empieza por 3?",
+   "opciones": {
+    "a": "SELECT * FROM Opositor WHERE DNI = 3*",
+    "b": "SELECT * FROM Opositor WHERE DNI IN ('3.')",
+    "c": "SELECT * FROM Opositor WHERE DNI LIKE '3%'",
+    "d": "SELECT DNI(3*) FROM Opositor"
+   },
+   "respuesta": "c",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 19 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Como repositorio de código en su unidad se utiliza Git, y le preguntan, ¿qué comando, de entre los siguientes, muestra una lista de los commits anteriores?",
+   "opciones": {
+    "a": "git commit",
+    "b": "git fetch",
+    "c": "git status",
+    "d": "git log"
+   },
+   "respuesta": "d",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 20 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Dentro del código de la página web a la que acceden los opositores, se encuentra el siguiente código HTML:\n<html><body><h1 id=\"titulo\">Primer ejercicio TAI</h1></body></html>\n¿Cuál es el código javascript para obtener la cadena \"Primer ejercicio TAI\"?",
+   "opciones": {
+    "a": "var titulo = document.getElementById(\"titulo\").firstChild.nodeValue;",
+    "b": "var titulo = document.titulo.InnerHTML;",
+    "c": "var titulo = document.getElement(\"h1\").InnerText;",
+    "d": "var titulo = document.children[0].getValue();"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta Reserva 1 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "El equipo de proyecto está estudiando varios framework para valorar su utilización. ¿Cuál es el propósito principal del framework de javascript Jest?",
+   "opciones": {
+    "a": "Testeado de código.",
+    "b": "Machine learning.",
+    "c": "Animacion y efectos gráficos.",
+    "d": "Funciones matemáticas y tratamiento de cadenas."
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta Reserva 2 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Entre los lenguajes contemplados para el nuevo sistema de información se encuentra Python. De entre los siguientes, ¿cuál es un framework para desarrollo web en Python?",
+   "opciones": {
+    "a": "Django",
+    "b": "Keras",
+    "c": "Pip",
+    "d": "Numpy"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta Reserva 3 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Se ha realizado un vídeo explicativo para los opositores y se ha publicado en una página web. ¿Qué mostrará el\nsiguiente fragmento de código en un navegador que soporte HTML5?:\n<video width=\"320\" height=\"240\" controls><source src=\"movie.mp4\" type=\"video/mp4\"><source src=\"movie.ogg\"\ntype=\"video/ogg\">No soportado</video>",
+   "opciones": {
+    "a": "Se mostrarán los dos vídeos \"movie.mp4\" y \"movie.ogg\".",
+    "b": "Se mostrará el mensaje \"No soportado\" en todos los casos.",
+    "c": "Se mostrará el vídeo \"movie.mp4\" si el navegador soporta el formato mp4.",
+    "d": "No se mostrará nada porque el código no está bien formado."
+   },
+   "respuesta": "c",
+   "supuesto": "S1",
+   "explicacion": "Pregunta Reserva 4 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Para intentar obtener información de la base de datos de aspirantes, un usuario malintencionado introduce la siguiente cadena en el campo \"Número de opositor\" de un formulario incluido en la página web de inscripciones al proceso: 100 OR 1=1 ¿Qué técnica está utilizando?",
+   "opciones": {
+    "a": "Denial of Service.",
+    "b": "Phishing",
+    "c": "Malware attack.",
+    "d": "SQL Injection."
+   },
+   "respuesta": "d",
+   "supuesto": "S1",
+   "explicacion": "Pregunta Reserva 5 del examen oficial. Respuesta según la plantilla definitiva: D."
+  }
+ ]
+}

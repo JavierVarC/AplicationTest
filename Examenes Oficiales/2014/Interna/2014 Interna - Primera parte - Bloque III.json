@@ -1,0 +1,314 @@
+{
+ "titulo": "2014 Interna · Primera parte · Bloque III",
+ "descripcion": "TAI 2014 · Promoción interna · Primera parte - Bloque III. Preguntas anuladas (no incluidas): ninguna.",
+ "preguntas": [
+  {
+   "pregunta": "En la elaboración de un Diagrama de Flujo de Datos, ¿cuál de las siguientes afirmaciones es FALSA?",
+   "opciones": {
+    "a": "Un proceso debe poder generar sus flujos de salida a partir de los flujos de entrada.",
+    "b": "Las relaciones existentes entre dos entidades externas no se representan.",
+    "c": "El \"balanceo del diagrama\" debe ser validado en cada descomposición.",
+    "d": "Un flujo de datos entre dos procesos es posible cuando la información es asíncrona."
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 1 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Según las 12 reglas de Codd para un sistema gestor de bases de datos (SGBD), señale cuál es la definición de la regla de no subversión:",
+   "opciones": {
+    "a": "Toda la información en la base de datos es representada unidireccionalmente, por valores en posiciones de las columnas dentro de filas de tablas.",
+    "b": "Todas las vistas que son teóricamente actualizables deben ser actualizables por el SGBD.",
+    "c": "Ningún lenguaje de bajo nivel puede ser usado para violar las restricciones de integridad expresadas en el lenguaje de alto nivel, como SQL.",
+    "d": "Los cambios al nivel lógico (tablas, columnas, filas, etc.) no deben requerir un cambio en los programas de aplicación."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 2 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Una relación (una tabla) se compone de los campos o atributos A, B, C y D. Sólo existe una clave candidata, y es la clave compuesta (A, B). Además, se cumple que (A, B) determina funcionalmente a C, y C determina funcionalmente a D. Indique la respuesta correcta:",
+   "opciones": {
+    "a": "La tabla no cumple ninguna forma normal.",
+    "b": "La tabla está en 1FN, pero no en 2FN, ni en 3FN.",
+    "c": "La tabla está en 1FN y en 2FN, pero no en 3FN.",
+    "d": "La tabla está en 1FN, en 2FN y en 3FN."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 3 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "En álgebra relacional la operación que, a partir de dos relaciones del mismo tipo, obtiene una nueva relación formada por la tuplas que pertenecen a las dos relaciones de partida, se llama:",
+   "opciones": {
+    "a": "Unión.",
+    "b": "Intersección.",
+    "c": "Diferencia.",
+    "d": "Producto cartesiano."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 4 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Indique cuál de los siguientes es un lenguaje orientado a objetos puro:",
+   "opciones": {
+    "a": "Smalltalk",
+    "b": "C",
+    "c": "Cobol",
+    "d": "C++"
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 5 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Cuando se habla de cohesión en los módulos de un determinado programa, señale su definición y cuál es el valor deseado:",
+   "opciones": {
+    "a": "Grado de interdependencia entre los distintos módulos de un programa. Debe ser alto.",
+    "b": "Relación funcional entre los distintos elementos que componen un módulo. Debe ser alto.",
+    "c": "Grado de interdependencia entre los distintos módulos de un programa. Debe ser bajo.",
+    "d": "Relación funcional entre los distintos elementos que componen un módulo. Debe ser bajo."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 6 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Indique la sentencia correcta en relación al acoplamiento de marca:",
+   "opciones": {
+    "a": "Los módulos están ligados a componentes externos (dispositivos E/S, protocolos de comunicaciones, etc.).",
+    "b": "Cuando uno o varios de los parámetros de comunicación entre módulos son de control.",
+    "c": "Varios módulos hacen referencia a un área común de datos, los módulos asociados a esa área pueden modificar los valores de los elementos de datos o estructuras de datos que se incluyen en dicha área.",
+    "d": "La comunicación entre módulos es a través de estructuras de datos."
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 7 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "En SQL-92, para especificar una condición que debe cumplir un grupo de agregación, usamos:",
+   "opciones": {
+    "a": "GROUP BY",
+    "b": "COUNT",
+    "c": "SELECT",
+    "d": "HAVING"
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 8 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "La sentencia SQL-92 que nos permite generar una vista de una tabla es:",
+   "opciones": {
+    "a": "DEFINE VIEW",
+    "b": "DROP VIEW",
+    "c": "CREATE VIEW",
+    "d": "NEW VIEW"
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 9 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Señale la opción INCORRECTA con respecto de las restricciones de integridad (CONSTRAINTS) en SQL2:",
+   "opciones": {
+    "a": "Pueden definirse en la creación de la tabla.",
+    "b": "Pueden definirse después de que la tabla haya sido creada.",
+    "c": "Se definen mediante la sentencia CREATE RESTRICTION.",
+    "d": "FOREIGN KEY y NOT NULL son dos tipos de restricciones."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 10 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Según el estándar ANSI SQL 92, cuál es el tamaño por defecto de un tipo de datos VARCHAR:",
+   "opciones": {
+    "a": "255 caracteres.",
+    "b": "255 bits.",
+    "c": "1 carácter.",
+    "d": "VARCHAR siempre debe especificar un tamaño entre paréntesis."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 11 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "En el contexto de la notación UML 2.4.1, indique cuál de los siguientes diagramas NO se incluye en este lenguaje de modelado:",
+   "opciones": {
+    "a": "Diagrama de colaboración.",
+    "b": "Diagrama de secuencia.",
+    "c": "Diagrama de actuación.",
+    "d": "Diagrama de despliegue."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 12 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "¿Qué patrón de diseño permite que clases con interfaces incompatibles se comuniquen?",
+   "opciones": {
+    "a": "Bridge.",
+    "b": "Adapter.",
+    "c": "Facade.",
+    "d": "Interface."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 13 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Cuál de los siguientes es un patrón de diseño que representa y externaliza el estado interno de un objeto sin violar la encapsulación, de forma que éste puede volver a dicho estado más tarde:",
+   "opciones": {
+    "a": "Flyweight.",
+    "b": "Memento.",
+    "c": "Observer.",
+    "d": "State."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 14 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "En cuanto a la Java API for XML Processing (JAXP):",
+   "opciones": {
+    "a": "Permite procesar documentos XML tanto a través del modelo SAX, DOM y XSLT.",
+    "b": "Trabaja únicamente con el modelo DOM y SAX.",
+    "c": "No existe tal librería en el lenguaje Java.",
+    "d": "No tiene una implementación propia para el parser y obligatoriamente debe utilizar el parser del modelo DOM."
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 15 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Indique la afirmación correcta respecto al modificador native de Java:",
+   "opciones": {
+    "a": "Se puede aplicar a clases, métodos y variables.",
+    "b": "Se emplea únicamente con métodos.",
+    "c": "Se emplea únicamente con variables.",
+    "d": "Se emplea en clases y métodos."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 16 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "En el contexto de un modelo de distribución de la arquitectura cliente/servidor indique la afirmación FALSA:",
+   "opciones": {
+    "a": "Las peticiones que dirigen los clientes a los servidores pueden iniciarse en modo síncrono o asíncrono.",
+    "b": "En el modelo cliente/servidor es relevante la ubicación de un proceso con respecto del otro.",
+    "c": "El middleware permite la interoperabilidad de las aplicaciones distribuidas.",
+    "d": "El modelo cliente/servidor facilita la escalabilidad tanto vertical como horizontal del sistema."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 17 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "En JavaScript, ¿cómo se escribe una sentencia condicional para comprobar que la variable \"x\" es distinta de 2?",
+   "opciones": {
+    "a": "if x <> 2",
+    "b": "if (x != 2)",
+    "c": "ix <> 2",
+    "d": "if x != 2"
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 18 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "En HTML5 cuál es la forma correcta de escribir la etiqueta que permite referenciar mapas de imagen en el cliente:",
+   "opciones": {
+    "a": "<map src=\"imagen.jpg\" alt=\"Mi imagen con mapa seleccionable\"/>",
+    "b": "<map src=\"imagen.jpg\" alt=\"Mi imagen con mapa seleccionable\" area=\"#Mapa\"/>",
+    "c": "<img src=\"imagen.jpg\" alt=\"Mi imagen con mapa seleccionable\" map=\"#Mapa\" />",
+    "d": "<img src=\"imagen.jpg\" alt=\"Mi imagen con mapa seleccionable\" usemap=\"#Mapa\" />"
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 19 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "En HTML5, ¿cuál es la forma correcta de representar acrónimos, siglas o abreviaturas?",
+   "opciones": {
+    "a": "<acronym title=\"Administración General del Estado\">AGE</acronym>",
+    "b": "<abbr title=\"Administración General del Estado\">AGE</abbr>, ya que <acronym> se ha declarado obsoleto.",
+    "c": "Con el tag <acronym> o con el tag <abbr>, son equivalentes.",
+    "d": "<span title=\"Administración General del Estado\">AGE</span>"
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 20 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "En el lenguaje Xpath, utilizado en XSL, ¿qué obtenemos al aplicar la ruta de ubicación @name?",
+   "opciones": {
+    "a": "La selección del nodo denominado \"name\".",
+    "b": "La selección del atributo \"name\" del nodo actual.",
+    "c": "La selección del nodo padre relativo al nodo \"name\".",
+    "d": "La selección del atributo \"name\" del nodo padre al nodo actual."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 21 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "¿Cuál de las siguientes herramientas es un lector de pantallas para las personas invidentes?",
+   "opciones": {
+    "a": "Jaws.",
+    "b": "Lynx.",
+    "c": "Hera.",
+    "d": "Web Accessibility Toolbar."
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 22 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "En el contexto de la accesibilidad de los contenidos web, señale la respuesta FALSA:",
+   "opciones": {
+    "a": "La norma UNE 139803:2012 anula y sustituye la UNE 139803:2004.",
+    "b": "La norma que establece los requisitos de accesibilidad para los contenidos web es la UNE 139803:2012.",
+    "c": "La norma UNE 139803:2012 no es aplicable al software utilizado para acceder a los contenidos web.",
+    "d": "La UNE 139803:2012 se basa en las Pautas de Accesibilidad para el Contenido Web (WCAG) en su versión 1.0."
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 23 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "En el contexto de la accesibilidad web, en la recomendación WCAG 2.0 se hace referencia a cuatro principios generales que engloban aspectos generales aplicables a todos los contenidos. ¿Cuáles son esos principios?",
+   "opciones": {
+    "a": "Perceptible, operable, comprensible y robusto.",
+    "b": "Perceptible, abstraible, comprensible y operable.",
+    "c": "Perceptible, robusto, inferible y operable.",
+    "d": "Perceptible, inferible, comprensible y operable."
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 24 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Un licornio es una tecnología de apoyo (ayuda técnica) empleada por:",
+   "opciones": {
+    "a": "Los usuarios ciegos.",
+    "b": "Los usuarios con discapacidad motriz.",
+    "c": "Los usuarios sordos.",
+    "d": "No es una tecnología de apoyo (ayuda técnica)."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 25 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Indique en cuál de los siguientes lenguajes de programación es posible hacer que una clase herede de varias superclases:",
+   "opciones": {
+    "a": "Java.",
+    "b": "Python.",
+    "c": "Visual Basic .NET.",
+    "d": "C#."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta Reserva 1 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Indique la afirmación verdadera en el contexto del modelo de distribución de la arquitectura cliente/servidor conocido como \"thin client\":",
+   "opciones": {
+    "a": "Los datos residen en el servidor pero la presentación y la lógica de negocio se realizan en el cliente.",
+    "b": "La lógica de negocio de la aplicación se encuentra repartida entre el cliente y el servidor.",
+    "c": "El servidor se encarga de todas las funciones excepto de la presentación.",
+    "d": "El dialogo entre el cliente y el servidor se inicia a petición del servidor."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta Reserva 2 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "¿Cuál de las siguientes normas se relaciona con SQL?",
+   "opciones": {
+    "a": "IEEE 1394.",
+    "b": "ISO 9100.",
+    "c": "ISO/IEC 9075.",
+    "d": "IEEE 754."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta Reserva 3 del examen oficial. Respuesta según la plantilla definitiva: C."
+  }
+ ]
+}

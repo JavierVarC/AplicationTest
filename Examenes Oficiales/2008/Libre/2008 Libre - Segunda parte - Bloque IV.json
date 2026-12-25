@@ -1,0 +1,506 @@
+{
+ "titulo": "2008 Libre · 2ª parte · Bloque IV",
+ "descripcion": "TAI 2008 · Acceso libre · 1er ejercicio, segunda parte (supuestos prácticos) · Bloque IV. Preguntas anuladas (no incluidas): 1, 36, Reserva 2.",
+ "supuestos": {
+  "S1": {
+   "texto": "PREGUNTAS 1-10 Ha tomado Vd. posesión de su puesto de trabajo como Analista de Sistemas en un momento de gran demanda de especialistas en Sistemas y Comunicaciones, como consecuencia de la puesta en marcha de un Centro de Respaldo (CR) para replicar parte de los sistemas de información de la Dirección General para el Impulso de la Administración Electrónica (DGIAE) del Ministerio para las Administraciones Públicas, ubicados en su Centro Principal (CP). El ámbito al que se dirigen los sistemas de información citados, abarca a todas las Administraciones Públicas y lo constituyen elementos que sirven de base para la puesta en marcha de servicios de administración electrónica, esto es, sistemas que permiten soportar el acceso electrónico de los ciudadanos a los servicios públicos para poder cumplir así las directrices marcadas por la Ley 11/2007. El mensaje que la Administración pretende transmitir al ciudadano, es que está siempre disponible para poder relacionarse con ella de manera electrónica, y para ello la continuidad de los servicios, que ésta presta, debe ser absoluta. Para poder proporcionar tal continuidad es necesario, no sólo mecanismos que proporcionen la alta disponibilidad de los sistemas de una sede concreta, sino también, estar preparados para que las posibles contingencias que se puedan producir en las sedes principales, no signifique menoscabo importante en el servicio prestado. Consciente de ello la Administración, se trata de dotar de Centros de Respaldo y proyectar los correspondientes Planes de Contingencias y de Continuidad. Los requisitos de partida para la implantación del Centro de Respaldo de la DGIAE son:\n  • Existirá comunicación entre la cabina de discos del Centro Principal y el de Respaldo en el marco de una SAN (Storage Area Network)\n  • Es muy probable que sea necesaria la extensión de VLANs entre los centros\n  • Ambos Centros estarán conectados a la Red SARA desde donde se reciben las conexiones de los usuarios de todas las Administraciones Públicas. Para este proyecto concreto se espera de Vd. que aporte, a partir de la cualificación demostrada, todo lo que esté en su mano siempre con una actitud constructiva, flexible y con la capacidad suficiente para poder responder a las directrices marcadas por sus superiores, a la vez que consigue el máximo partido de los técnicos de las empresas que, tras un proceso de licitación, participarán en el proyecto y con las que Vd. se relacionará necesariamente. Con su aportación, el proyecto debe realizarse en los tiempos marcados y con el cumplimiento de los objetivos perseguidos. Por todo ello, se espera de Vd. que sea capaz de resolver las siguientes cuestiones que se le plantean."
+  },
+  "S2": {
+   "texto": "PREGUNTAS 11-20. Una PYME dedicada a la comercialización de equipos electrónicos de sonido, SONISA, se ha planteado implantar el teletrabajo en su organización. Este proceso se llevará a cabo en dos fases, incluyendo en la primera al personal comercial, dado el carácter de movilidad de su actividad. Se dejará para una segunda fase, tras los estudios oportunos, al resto de personal de la organización.\n\nEl teletrabajo para el equipo comercial, ha llevado a identificar dos necesidades. Por un lado, dotar a cada trabajador de una “oficina móvil” que ofrezca al personal comercial funcionalidades de telefonía, acceso a aplicaciones corporativas y ejecutar las herramientas ofimáticas habituales desde cualquier punto. Esto se complementará con la posibilidad de que el personal pueda trabajar desde sus domicilios, por lo que se les dotará de un ordenador portátil que también utilizarán en el “espacio común de trabajo”. Por otro lado, se pretende crear un “espacio común de trabajo” en la sede de SONISA para que los comerciales realicen sus labores cuando acudan a las oficinas. Este “espacio común de trabajo” consistirá en una sala con puntos de acceso inalámbricos 802.11b/g."
+  },
+  "S3": {
+   "texto": "PREGUNTAS 21-34 Usted ha superado este proceso selectivo y se encuentra realizando un periodo de prácticas en el centro de tecnologías de la información de un organismo autónomo de nueva creación, que dependía anteriormente de la estructura orgánica del Ministerio de Hacienda. Le han asignado al departamento de sistemas y comunicaciones y su tarea consistirá en ayudar a la evaluación del plan de sistemas y comunicaciones que el organismo ha encargado a una empresa externa. Dicho plan contiene una serie de recomendaciones que usted deberá evaluar y plantea una serie de decisiones que será necesario tomar a la hora de poner en marcha la plataforma de sistemas y la infraestructura de comunicaciones. Como datos adicionales, el organismo autónomo cuenta con tres centros. Uno de ellos es la sede central del organismo, ubicada en Madrid. En esta sede se encuentra desplegada la plataforma de sistemas y comunicaciones que presta los servicios a los otros dos centros. Las sedes tienen desplegadas enlaces de comunicaciones de bajas prestaciones que tienen un importante grado de saturación y cada una de ellas tiene una centralita PBX diferente para las conexiones de voz. El tráfico de voz se realiza exclusivamente a través de la red pública, suponiendo un coste importante para el organismo. Existen 100 usuarios en la sede central, 50 en una de las otras sedes y 30 en otra de ellas.\n\nA continuación se le indicarán los distintos escenarios que se han planteado a la hora de realizar el plan de sistemas, las conclusiones y decisiones a tomar. Para cada una de las cuestiones planteadas, indique cuál sería la opción correcta."
+  },
+  "S4": {
+   "texto": "PREGUNTAS 35-40 La Confederación Hidrográfica de la Cuenca Oeste (CHCO) lleva tiempo ofreciendo servicios en Internet a través de su portal web (www.chco.es). Está inmersa en un proceso de evolución continua que le permita acercar a los ciudadanos la administración electrónica. Para ello, entre otras medidas, ha decidido encomendar la gestión del portal a un gabinete de prensa. Dicho gabinete va a ser el encargado de dotar de contenido al portal, mostrando en el mismo las noticias, novedades, y enlaces más importantes, así como las aplicaciones que den soporte a esos servicios. En su gestión se incluye el cobro de tasas por distintos conceptos: uso del espacio navegable, permisos de caza y pesca, utilización de zonas recreativas, etc., así como la expedición de permisos, licencias y copias de las mismas. Dichos servicios hasta ahora exigían la presencia del ciudadano en las oficinas para su tramitación. Con la entrada en vigor entre otros del RD 209/2003, y más recientemente de la Ley de Acceso Electrónico de los Ciudadanos a los Servicios Públicos (LAECSP) 11/2007 se ha habilitado la base legal para que la entrega de la documentación se pueda realizar de forma telemática. Otra medida muy importante incluye la adaptación necesaria para hacer el portal accesible y para posibilitar el uso de las lenguas co-oficiales de forma tan amplia como sea posible. Se ha diseñado la arquitectura hardware y software que va a soportar todos estos servicios, buscando tres objetivos fundamentales: facilitar el proceso de publicación, pensando que no es personal técnico el que lo va a realizar, garantizar la disponibilidad del servicio durante la práctica totalidad del tiempo, e incorporar unas medidas de seguridad suficientes para evitar los ataques típicos que se producen contra los sitios de Internet. Para ello, hay una conexión a Internet mediante una infraestructura de routers y firewalls en alta disponibilidad, con una DMZ donde se ubican los equipos que son accesibles desde el exterior, un firewall que la separa de la red interna o intranet, y en otra zona distinta separada también por el cortafuegos hay una red para conexiones remotas y VPNs. La infraestructura descrita está ubicada en el edificio principal de la Confederación. Además, hay otros dos edificios en la misma localidad donde principalmente hay usuarios y algunos servidores locales de archivos. Se va a favorecer el uso de estándares y sistemas abiertos para facilitar los eventuales cambios de proveedores. Teniendo en cuenta estos puntos, por favor, conteste a las siguientes cuestiones:"
+  }
+ },
+ "preguntas": [
+  {
+   "pregunta": "Para tareas de vigilancia remota del CR, desde el CP, se pretende realizar la transmisión de las imágenes del CR, mediante video digital, con calidad máxima sin ningún tipo de compresión. La empresa aporta el dato de que la ocupación en disco de 1 seg. de video con esa calidad es de 3,6 MBytes. ¿Cuál es el circuito de comunicaciones con velocidad normalizada, más baja, que se debe contratar entre los dos Centros para poder canalizar esa información, teniendo en cuenta que además de los datos del video se debe transmitir un 10% de información adicional como sobrecarga de protocolo u “overhead”?.",
+   "opciones": {
+    "a": "10 Mbps.",
+    "b": "100 Mbps.",
+    "c": "34 Mbps.",
+    "d": "1 Gbps"
+   },
+   "respuesta": "c",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 2 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Se pide que las VLANs con identificador 210, 310 y 410 de producción se extiendan al CR. De la misma manera será necesaria la extensión de la VLAN de gestión con identificador 500. Teniendo en cuenta, exclusivamente, la extensión de las VLANs citadas ¿cuántos dominios de broadcast suman entre los dos Centros?",
+   "opciones": {
+    "a": "Ninguno",
+    "b": "3",
+    "c": "4",
+    "d": "8"
+   },
+   "respuesta": "c",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 3 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Los routers de conexión a la Red SARA utilizan como protocolo de routing dinámico OSPF y, por tanto, son fuentes de tráfico multicast IP. Supongamos dos router emisores de tráfico multicast, en grupos diferentes, con direcciones 236.0.0.2 y 237.0.0.2, respectivamente. Un receptor está interesado en el grupo A (236.0.0.2) pero no en el B (237.0.0.2). Indique cuál de las siguientes afirmaciones es cierta:",
+   "opciones": {
+    "a": "El nivel de enlace en el receptor capta ambos grupos y los pasa al nivel de red, el cual descarta los paquetes dirigidos a B y solo pasa al nivel de transporte los dirigidos a A.",
+    "b": "El nivel de enlace (la tarjeta) en el receptor solo capta las tramas dirigidas a A.",
+    "c": "El nivel de enlace (la tarjeta) en el receptor capta ambos grupos, pero descarta las tramas dirigidas a B y sólo pasa al nivel de red las dirigidas a A.",
+    "d": "El nivel de enlace y el de red pasan ambos grupos (A y B) al nivel de transporte, que se encarga de eliminar el tráfico dirigido a B y enviar a la aplicación solo el dirigido a A"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 4 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Si queremos conectar el puerto Fast Ethernet de un portátil al puerto Gigabit Ethernet de un router para realizar unas pruebas ¿Qué tipo de cable necesitaría?",
+   "opciones": {
+    "a": "Uno específico de consola",
+    "b": "Un cable Cat 5e cruzado",
+    "c": "Un cable Cat 6 plano",
+    "d": "Un cable V.35"
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 5 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Si se dispone de una estafeta de correo con dirección IP 10.17.4.5/24 y se pretende alcanzar desde el Sistema de Gestión de Red (SGR), con sistema operativo Windows, con dirección IP 10.17.5.4/24, indique cuál es el comando adecuado, en la máquina SGR para alcanzar la subred de la estafeta de correo.",
+   "opciones": {
+    "a": "route 10.17.4.0 mask 255.255.255.0 10.17.4.254",
+    "b": "route add –net 10.17.4.0 mask 255.255.255.0 10.17.4.254",
+    "c": "route add 10.17.5.0 mask 255.255.255.0 10.17.5.254",
+    "d": "route add 10.17.4.0 mask 255.255.255.0 10.17.5.254"
+   },
+   "respuesta": "d",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 6 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Indique cuál, de entre las siguientes, es la dirección de loopback de uno de los servidores citados",
+   "opciones": {
+    "a": "10000000.00000000.00000000.00000001",
+    "b": "01111111.00000000.00000000.00000001",
+    "c": "01111111.01111111.00000000.00000001",
+    "d": "01111111.01111111.01111111.00000001"
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 7 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Se le ha asignado, dentro del plan de direccionamiento IP Departamental, una clase C y son necesarias dieciocho subredes con el requisito de tener el mayor número de hosts posible. Realizando el correspondiente subnetting de la clase C asignada ¿qué máscara de subred sería la adecuada?",
+   "opciones": {
+    "a": "255.255.255.192",
+    "b": "255.255.255.224",
+    "c": "255.255.255.240",
+    "d": "255.255.255.248"
+   },
+   "respuesta": "d",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 8 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Si Vd. dispusiera de un punto de acceso IEEE 802.11b y tuviera que asegurar 2 Mbps para cada cliente inalámbrico. ¿Cuál es el número máximo de asociaciones que deberá permitir en dicho dispositivo, suponiendo que todos ellos tuvieran cobertura excelente?",
+   "opciones": {
+    "a": "3",
+    "b": "6",
+    "c": "5",
+    "d": "27"
+   },
+   "respuesta": "c",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 9 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "La subred de Gestión se extiende a ambos Centros y está protegida por un cortafuegos. Para el acceso a las direcciones IP de gestión de ambos Centros describa, con el siguiente pseudocódigo: “access-list 100-199 permitir|denegar ip|tcp|udp|icmp iporigen mascaraorigen ipdestino mascaradestino igual puerto-destino”, la regla necesaria para que, aplicada en el interfaz de acceso a la red de gestión, de dicho cortafuegos, se permita el acceso por ssh desde la estación de gestión con dirección IP 10.17.5.4/24. La sintaxis permite sustituir los pares iporigen mascaraorigen e ipdestino mascaradestino por la palabra reservada “any”",
+   "opciones": {
+    "a": "Access-list 110 permitir icmp 10.17.5.4 any igual 22",
+    "b": "Access-list 100 permitir ip any 10.17.5.4 igual 23",
+    "c": "Access-list 100 permitir tcp 10.17.5.4 any igual 22",
+    "d": "Access-list 101 permitir tcp any 10.17.5.4 igual 22"
+   },
+   "respuesta": "c",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 10 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Se pretende que los trabajadores accedan desde sus domicilios a la red corporativa mediante una VPN (Red Privada Virtual). De entre las siguientes soluciones relativas a las tecnologías de comunicaciones para el acceso anterior, ¿cuál de las siguientes es la opción más adecuada?",
+   "opciones": {
+    "a": "Los trabajadores podrán conectarse a la red corporativa mediante el acceso a los puntos de acceso inalámbricos de la sede de SONISA desde sus domicilios, reutilizando de esta manera la infraestructura existente.",
+    "b": "Se podrá utilizar una conexión ADSL, ya que el coste y ancho de banda hacen viable esta solución.",
+    "c": "Podría utilizarse una conexión UMTS, ya que sus capacidades de ancho de banda lo permiten, sin embargo, sobre este tipo de tecnología no es posible implantar una Red Privada Virtual, por lo que habría que descartar esta solución.",
+    "d": "Es necesario una conexión punto a punto con cada domicilio, ya que es la única solución que ofrece garantías suficientes de seguridad."
+   },
+   "respuesta": "b",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 11 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Estudiando qué tipo de VPN implantar se están analizando los mecanismos de autenticación que emplean las diferentes tecnologías. De entre las siguientes opciones, ¿cuál de ellas NO consideraría objeto del estudio, por no tener nada que ver con las tecnologías/mecanismos que se pueden barajar para autenticar a los usuarios?",
+   "opciones": {
+    "a": "Certificados X.509",
+    "b": "Protocolo EAP (Extensible Authentication Protocol)",
+    "c": "Protocolo CHAP (Challenge Handshake Authentication Protocol)",
+    "d": "Protocolo SATP (Single Authentication in Time Protocol)"
+   },
+   "respuesta": "d",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 12 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Como alternativa viable para la implantación de las VPNs se encuentra IPsec. Usted, como responsable técnico, ha estudiado dicha tecnología ante las posibles preguntas que le puedan realizar. ¿Qué característica, entre las siguientes, ofrece IPSec?",
+   "opciones": {
+    "a": "En el modo de autenticación fuerte de IPsec, las claves deben regenerarse como máximo cada 60 minutos.",
+    "b": "Puede configurarse para utilizar XADES como algoritmo que cifra el canal de comunicación",
+    "c": "En IPsec, el campo “Authentication Data” del paquete ESP (Encapsulating Security Payload) contiene datos utilizados para autenticar el paquete y su longitud es variable.",
+    "d": "Cuando el “flag” IKE (Internet Key Exchange) del paquete IPsec está a “1”, los paquetes que se intercambian las máquinas circulan en texto claro."
+   },
+   "respuesta": "c",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 13 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "En una charla informal con el consejo de dirección se comentan los diferentes riesgos a los que están expuestas las organizaciones debido a Internet y a las tecnologías, presentes y futuras, de SONISA. En varias ocasiones salen a relucir dudas acerca de las capacidades de IPsec para evitarlos. De entre las siguientes ideas que tienen los directivos, elija la única que es correcta.",
+   "opciones": {
+    "a": "IPsec sirve para proteger el tráfico a través de Internet, pero una vez dentro de la red interna esta tecnología no puede utilizarse.",
+    "b": "Una de las amenazas más importantes hoy en día son los denominados ataques de Cross Site Scripting (XSS). La implantación de IPSec dejará libre de estas amenazas a los sistemas de información de SONISA.",
+    "c": "IPsec permite filtrar los mensajes de correo que circulan por un túnel, evitando así la propagación de virus.",
+    "d": "IPsec es una tecnología que también puede ser utilizada para proteger comunicaciones inalámbricas."
+   },
+   "respuesta": "d",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 14 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Para establecer la VPN, los clientes remotos se conectarán a través de Internet a una dirección IP pública, en la cual se ofrecerá el servicio. Elija la opción correcta entre las siguientes afirmaciones sobre la dirección IP elegida a tales efectos.",
+   "opciones": {
+    "a": "Una opción válida para ofrecer este servicio sería la dirección 172.16.10.50, que se encuentra dentro del rango de direcciones\npúblicas.",
+    "b": "La dirección 128.45.35.16, aún encontrándose en el rango de direcciones públicas, no sería una opción correcta, ya que también se encuentra en el rango reservado para direccionar servidores Web.",
+    "c": "Podría ofrecerse el servicio a través de la dirección 133.41.23.12, ya que se encuentra dentro de un rango de direcciones públicas.",
+    "d": "La dirección 10.0.0.32 no podría utilizarse ya que se trata de una dirección de “loop back” y, por tanto, no puede albergar un\nservicio de Internet."
+   },
+   "respuesta": "c",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 15 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Otra de las tareas básicas para dotar a la compañía de una infraestructura apta para el teletrabajo, es el denominado “espacio común de trabajo”. Para ello, han pensado que la solución más oportuna sería implantar tecnología inalámbrica 802.11b/g en toda la sede, aunque centrándose sobre todo en esta zona. Seleccione la respuesta correcta sobre la infraestructura inalámbrica.",
+   "opciones": {
+    "a": "Dado que se trata de una actividad profesional, habría que solicitar al organismo público con potestad para ello, una autorización para el establecimiento de la red",
+    "b": "Existirá al menos un “Access Point”, una de cuyas funciones será contener una pequeña base de datos de gestión, denominada MIB (Management Information Base)",
+    "c": "Es posible establecer mecanismos de roaming entre diferentes puntos de acceso dentro del edificio de SONISA.",
+    "d": "Las tarjetas de los dispositivos móviles y los puntos de acceso deberán ser del mismo fabricante para evitar problemas de interoperabilidad entre ellos."
+   },
+   "respuesta": "c",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 16 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Una de las preocupaciones de la dirección sobre la infraestructura inalámbrica es el espionaje industrial, esto es, que la competencia contrate los servicios de un hacker para que analice los mensajes que circulen por la red, y así obtener información de interés. ¿Qué estado de seguridad se vería afectado si esto ocurriera?",
+   "opciones": {
+    "a": "Integridad",
+    "b": "Confidencialidad",
+    "c": "Autenticidad",
+    "d": "No repudio en destino"
+   },
+   "respuesta": "b",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 17 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "En la misma línea anterior, y debido a los miedos sobre la infraestructura inalámbrica, la dirección decide encargarle un estudio sobre la seguridad de estas soluciones. De entre las siguientes afirmaciones sobre mecanismos para dotar de seguridad a las redes inalámbricas, elija la opción correcta.",
+   "opciones": {
+    "a": "El protocolo WEP (Wireless Equivalent Privacy) ofrece suficientes garantías de seguridad, aunque evoluciones posteriores mejoran algunos parámetros de funcionamiento, sobre todo en lo relativo a optimización de la encriptación.",
+    "b": "Desactivando el envío del ESSID del punto de acceso (desactivar “BEACOM FRAME”) conseguimos dotar a nuestra conexión inalámbrica de suficientes garantías de seguridad.",
+    "c": "El filtrado por dirección MAC de los dispositivos no garantiza unos niveles de seguridad adecuados dentro de la red inalámbrica.",
+    "d": "Una de las diferencias entre WEP (Wireless Equivalent Privacy) y WPA (Wi-Fi Protected Access), es que el protocolo WPA reduce el vector de inicialización de 48 a 24 bits."
+   },
+   "respuesta": "c",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 18 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Como puede deducirse fácilmente, la nueva infraestructura de red, va a incrementar de manera notable las tareas de gestión (se introducen VPNs, VLANs, redes WIFI, etc.). Una de las medidas tomadas para ayudar en estas tareas de gestión, es la creación de varias subredes dentro de la red interna. Se decide utilizar una dirección privada de clase B (10.10.x.x/255.255.0.0) para planificar la red interna. Analizando las necesidades de SONISA, se decide que se quieren crear 20 subredes. Elija la máscara de red que utilizaría, si aplicara la técnica del subnetting.",
+   "opciones": {
+    "a": "255.255.248.0",
+    "b": "255.255.240.0",
+    "c": "255.255.224.0",
+    "d": "255.255.0.0"
+   },
+   "respuesta": "a",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 19 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Dentro de la estrategia de simplificación de la gestión de red, se decide que todas las máquinas de la red tengan un nombre, para referirnos a ellos en lugar de por su IP por este nombre. Suponemos que existe una impresora de red en la IP 10.10.3.24 a la que se quiere denominar “hplaserjet.impresoras.subred4”, ¿cuál de las siguientes afirmaciones es correcta respecto al proceso a seguir?",
+   "opciones": {
+    "a": "Habría que pedir al proveedor de servicios de Internet con el que tuviéramos contratado el dominio “SONISA.ES” que habilitara un nuevo registro MX con este valor.",
+    "b": "Una IP de tipo privado, como la anterior, no puede asociarse a una impresora de red si queremos que sea accesible desde todas las subredes de la organización.",
+    "c": "Tendríamos que implantar un servidor de nombres local (DNS), si no lo tuviéramos ya desplegado, donde asociaríamos este nombre de dominio a la IP correspondiente.",
+    "d": "El nombre anterior no es apropiado ya que debería ser un subdominio de “sonisa.es”."
+   },
+   "respuesta": "c",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 20 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Se propone la instalación de un único servidor departamental para dar el servicio de ficheros a todas las sedes. ¿considera usted que la opción es viable desde el punto de vista técnico en la situación actual?",
+   "opciones": {
+    "a": "La opción es viable, ya que debido al número pequeño de usuarios no se justifica la existencia de más de un servidor departamental.",
+    "b": "La opción no es viable, ya que los enlaces de las sedes se saturarían con el tráfico generado por los ficheros.",
+    "c": "La opción no es viable, ya que los servidores departamentales siempre están ubicados en local en la sede.",
+    "d": "La opción es viable, aunque deberán existir también servidores locales."
+   },
+   "respuesta": "b",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 21 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "En el caso de que la red de almacenamiento seleccionada fuera una SAN (Storage Area Network) ¿Cuál de las siguientes opciones sería una tecnología válida para acceder a los datos almacenados en la misma?",
+   "opciones": {
+    "a": "Frame Relay",
+    "b": "Módem",
+    "c": "FiberChannel",
+    "d": "X.25"
+   },
+   "respuesta": "c",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 22 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Por lo que respecta a la red corporativa, como tecnología de red para interconectar las sedes, se proponen enlaces dedicados que puedan proporcionar servicios de alta velocidad. ¿cuál de las siguientes tecnologías proporciona mayor ancho de banda?",
+   "opciones": {
+    "a": "Fast Ethernet",
+    "b": "STM-1 ATM",
+    "c": "Ethernet",
+    "d": "Frame Relay"
+   },
+   "respuesta": "b",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 23 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "La sede central del organismo presta servicios de acceso a Internet a sus usuarios, ubicados en cada una de las sedes. Este acceso debe tener un caudal mínimo de 10Mbps. Por otra parte, los ciudadanos pueden acceder también a los servidores de dicha sede a través de Internet. ¿Cuál de las siguientes opciones sería una tecnología válida de acceso a Internet para que el organismo pueda prestar todos estos servicios?",
+   "opciones": {
+    "a": "ADSL 2+",
+    "b": "HSDPA",
+    "c": "MODEM",
+    "d": "E3 ATM"
+   },
+   "respuesta": "d",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 24 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Algunos usuarios del organismo disponen de ordenadores portátiles con tarjetas móviles para acceso radio. ¿Cuál de entre las siguientes tecnologías les proporciona mayor ancho de banda en descarga?",
+   "opciones": {
+    "a": "UMTS.",
+    "b": "HSDPA",
+    "c": "ADSL",
+    "d": "MODEM RDSI"
+   },
+   "respuesta": "b",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 25 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Es necesario hacer una remodelación de la estructura de red de área local en las tres sedes que conforman el organismo. El objetivo de esta remodelación es que dicha red pueda prestar servicios con calidad suficiente, se puedan alcanzar velocidades de 1Gbps por puesto y que el cableado se encuentre protegido ante interferencias de carácter eléctrico. En caso de que se pueda realizar este trabajo ¿cuál de entre las siguientes sería la categoría de cableado estructurado más adecuada?",
+   "opciones": {
+    "a": "Categoría 3 UTP",
+    "b": "Categoría 6 UTP",
+    "c": "Categoría 6 STP",
+    "d": "Categoría 3 STP"
+   },
+   "respuesta": "c",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 26 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Las redes de área local de los organismos tienen problemas de eficiencia debido a que todos los servicios comparten la misma red, y ésta no tiene realizada ninguna configuración específica. Se necesita realizar una segmentación entre las redes que conectan a los servidores y las redes de usuarios, para garantizar la eficiencia de ambos entornos ¿cuál es la solución adecuada para este problema?",
+   "opciones": {
+    "a": "La segmentación en redes privadas virtuales.",
+    "b": "La segmentación por medio de VLANs",
+    "c": "La separación física de las distintas redes.",
+    "d": "Es un problema que no se puede solucionar en una red de área local"
+   },
+   "respuesta": "b",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 27 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Con respecto al enrutamiento, el informe propone enrutamiento dinámico, aunque el número de sedes es lo suficientemente pequeño como para no justificar la necesidad de dicho direccionamiento. De entre las siguientes opciones, ¿cuál sería un protocolo de enrutamiento válido teniendo en cuenta el número de sedes con que cuenta el organismo?",
+   "opciones": {
+    "a": "IP",
+    "b": "ICMP",
+    "c": "RIP",
+    "d": "BGP"
+   },
+   "respuesta": "c",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 28 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "La gestión del direccionamiento IP de los dispositivos de los usuarios se realiza manualmente por parte de la unidad de atención a usuarios. Se propone automatizar esta asignación ¿cuál es el protocolo que permite hacer esto?",
+   "opciones": {
+    "a": "DNS.",
+    "b": "SMTP",
+    "c": "SNMP",
+    "d": "DHCP"
+   },
+   "respuesta": "d",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 29 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "La red tiene acceso a Internet, tal y como se ha comentado anteriormente, si bien los usuarios no tienen permitido ejecutar todo tipo de aplicaciones y protocolos en este entorno. En particular, no está permitido realizar telnet hacia un servidor ubicado en Internet ¿Cuál es el puerto de aplicación por defecto que hay que bloquear para rechazar estas conexiones?",
+   "opciones": {
+    "a": "21",
+    "b": "23",
+    "c": "80",
+    "d": "25"
+   },
+   "respuesta": "b",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 30 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "El acceso a Internet se encuentra protegido por cortafuegos para evitar accesos no autorizados a la misma. El cortafuegos separa la conexión a Internet, de la zona desmilitarizada o DMZ pública, donde se encuentran los servicios accesibles desde Internet y de la red interna. A la hora de desplegar los servidores, se plantea la necesidad de que los usuarios, cuando se encuentren en una ubicación diferente a las sedes del organismo, puedan acceder a través de Internet a los mismo buzones de correo electrónico de los que disponen en su puesto de trabajo por medio de un portal Web. ¿Cómo distribuiría usted la arquitectura para proporcionar este servicio sin condicionar la seguridad de la red?",
+   "opciones": {
+    "a": "Ubicando el front-end de correo en la DMZ pública y los buzones en la red interna.",
+    "b": "Ubicando los servidores de correo en la red interna, para no comprometer la seguridad de la red",
+    "c": "Ubicando toda la plataforma de correo electrónico en la DMZ pública",
+    "d": "Instalando dos plataformas independientes de correo electrónico, una de ellas totalmente accesible desde Internet y la otra instalada totalmente en la red interna."
+   },
+   "respuesta": "a",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 31 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Con el objetivo de ahorrar costes en las comunicaciones de voz, se propone una solución de Voz sobre IP en la que las comunicaciones internas entre las distintas centralitas se realicen a través de los enlaces de datos entre las sedes. ¿cuál de los siguientes es un protocolo válido para realizar esta función?",
+   "opciones": {
+    "a": "H.323",
+    "b": "VoIP",
+    "c": "G.729",
+    "d": "Cat6"
+   },
+   "respuesta": "a",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 32 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Otra de las opciones planteadas para reducir los costes de telefonía, es eliminar las centrales PBX en todas las sedes a excepción de la central. Todos los teléfonos dependerán de dicha sede central. La comunicación con la misma se realizará a través de los enlaces de datos. ¿es esta solución viable técnicamente?",
+   "opciones": {
+    "a": "Si, instalando teléfonos IP en las sedes y una central de telefonía IP en la sede central.",
+    "b": "Sí instalando teléfonos de la PBX central en cada sede",
+    "c": "No, porque se necesitan enlaces específicos para voz",
+    "d": "Sí, pero únicamente por medio de terminales software"
+   },
+   "respuesta": "a",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 33 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "La solución propuesta para aprovechar los enlaces de datos para las comunicaciones de voz, hace necesario desplegar tecnología capaz de garantizar un servicio prioritario a la voz sobre los datos. La tecnología ATM tiene la capacidad de proporcionar estas categorías de servicio. ¿Cuál de entre las siguientes sería más adecuada para la voz?",
+   "opciones": {
+    "a": "VBR-nrt",
+    "b": "VBR-rt",
+    "c": "PCR",
+    "d": "UBR"
+   },
+   "respuesta": "b",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 34 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "¿Cuál es la ubicación más correcta para los servidores web que reciben las peticiones de Internet?",
+   "opciones": {
+    "a": "La Intranet",
+    "b": "La red privada virtual",
+    "c": "La DMZ",
+    "d": "Da lo mismo, depende del número de accesos"
+   },
+   "respuesta": "c",
+   "supuesto": "S4",
+   "explicacion": "Pregunta 35 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Quiero implementar un mecanismo que me permita centralizar en un único lugar el control de autenticación para todos los servicios y aplicaciones. ¿Cuál de los siguientes es el método más adecuado de hacerlo?",
+   "opciones": {
+    "a": "Mediante el sistema de autenticación de cada aplicación",
+    "b": "LDAP",
+    "c": "PKI propia",
+    "d": "Data Warehouse"
+   },
+   "respuesta": "b",
+   "supuesto": "S4",
+   "explicacion": "Pregunta 37 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Utilizo un registro telemático (o electrónico, según la nueva terminología) ajustado a la LAECSP 11/2007, para recibir solicitudes de permisos y documentación asociada. ¿Cómo puedo asegurar que los documentos y solicitudes los ha cumplimentado y remitido el ciudadano que verdaderamente dice hacerlo?",
+   "opciones": {
+    "a": "Los documentos deben ir cifrados con un certificado digital",
+    "b": "Los documentos deben ir firmados con un certificado digital",
+    "c": "Mediante un proceso previo por el que el ciudadano debe darse de alta en mi sistema",
+    "d": "Mediante usuario y password"
+   },
+   "respuesta": "b",
+   "supuesto": "S4",
+   "explicacion": "Pregunta 38 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Existe la posibilidad de registrarse para suscribirse al boletín quincenal de novedades sobre la Cuenca Oeste. El formulario de registro recoge datos personales, perfil personal, usuario y password. ¿Cuál es la forma más adecuada de transmitirlo?",
+   "opciones": {
+    "a": "Método GET",
+    "b": "Método POST",
+    "c": "Método UPDATE",
+    "d": "Método INSERT"
+   },
+   "respuesta": "b",
+   "supuesto": "S4",
+   "explicacion": "Pregunta 39 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Para garantizar la disponibilidad de la información se ha dotado al CPD de una cabina de discos, que, inicialmente, consta de dos discos físicos. Se desea configurar como un sistema RAID 5. ¿Qué acciones tengo que llevar a cabo?",
+   "opciones": {
+    "a": "Hacer la configuración como RAID 5 y reiniciarlo",
+    "b": "Añadir un disco al sistema y configurar el RAID 5, ya que únicamente con dos discos físicos no puedo hacer esa configuración",
+    "c": "Añadir otros tres discos y hacer la configuración pertinente",
+    "d": "El sistema RAID 5 es aplicable sólo a discos internos, y no a cabinas de discos externos"
+   },
+   "respuesta": "b",
+   "supuesto": "S4",
+   "explicacion": "Pregunta 40 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "En el siguiente diagrama se muestra el esquema de direccionamiento IP que se sigue en los distintos edificios de la CHCO. Teniendo en cuenta que los routers de cada uno de ellos tienen la primera dirección IP válida de su rango en cada red, ¿cuáles son las tablas de enrutamiento del router del edificio A si están en formato # Formato: <DESTINO> <NETMASK> <GATEWAY>?",
+   "opciones": {
+    "a": "10.25.133.0    255.255.255.0    10.25.133.1\n10.25.133.128  255.255.255.128  10.25.133.129\n0.0.0.0        0.0.0.0          <IP del firewall>",
+    "b": "10.25.132.0    255.255.255.0    10.25.132.1\n10.25.133.0    255.255.255.0    10.25.133.1\n0.0.0.0        0.0.0.0          <IP del firewall>",
+    "c": "10.25.133.0    255.255.255.128  10.25.133.1\n10.25.133.128  255.255.255.128  10.25.133.129",
+    "d": "10.25.133.0    255.255.255.128  10.25.133.1\n10.25.133.128  255.255.255.128  10.25.133.129\n0.0.0.0        0.0.0.0          <IP del firewall>"
+   },
+   "respuesta": "d",
+   "supuesto": "S4",
+   "explicacion": "Pregunta Reserva 1 del examen oficial. Respuesta según la plantilla definitiva: D.",
+   "imagenes": [
+    "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAUoAAADwCAMAAABR0d2QAAAAwFBMVEX////+/v79/f38/Pz7+/v6+vr4+Pj19fX09PTz8/Px8fHv7+/u7u7s7Ozq6urp6enm5ubi4uLf39/b29vV1dXS0tLPz8/KysrHx8fExMTBwcG6urq2tra1tbWysrKsrKypqamlpaWhoaGZmZmVlZWTk5OQkJCMjIyGhoaBgYF9fX1zc3Nubm5ra2tmZmZfX19ZWVlSUlJJSUlEREQ9PT03NzczMzMvLy8uLi4tLS0qKiokJCQdHR0YGBgODg4AAAC1gaS2AAAYUElEQVR4Xu2de1uqShuHn1yYlEWJkaKRa3STYZQo6mJlON//W+1rZkABQYaDrTLuP95rvy1T/DWn5zgAFRUVFRUVFRUVFRUVFRUVPxtZ1S3L0lVxK4OoIMuyLE362cJkBTmOhRRZQZbrIgEARORiS1dlWTVc16zUTEBEyHIwxtgxER2EsmPL29fKlqsIOjZ2P5GQqxN5KyKIBjaQSoWSNQMbIqiuFnqN4rrWbp4TRNOpBmYUMt6CMokGNt2ITFJEWoIafdEPRFIQItsHouNQciLjDUDG0QHnhAcpQ3N/9hxXHexYOkKqrBoOtpDkor3RpBmhH9WbzXazWQ/+rEkxw6/7WSDXUgPfWFAM191tJj5CYL43e4YxIBijhyZ9QfNhaIzIT0bmZnjzs/TbEtqWPQTkmjvlGk2F0Way1TpjxR+ODWU0asDNaKSwfwNovK82s+Cf5segx+wdACDo/hRvDcaDHpPyYTRq16A2HITmddsYjFsBvZDYfPmY/bidXLDs8HEmSn0wCsp0Mxi3hr3wi2rDh1r01xQrZrU9aQTbiO63NbZ5eF+7PVYiMt2MHyKSDCLSUnoje3/nOmWQFf52N52hMaSbh2EMlCb0Ro3o12+Oo0MwKjZj2IvZuk4XIXSebvbGo86NL1T9pjMaGaFFke0qnNvzzWjgnK5yeyBz96PaZNrZDsFf7L+aPUOJl+Mi/sdBxoYb3p5OGnsnVGM8t35tv+zji/ef9diFEMBJ1/KhMZ4Yvf1hfZrg7ddqGa23WR1GPWM2OYf71foZhKfZqwJw+/JoQW+EZm9kJ5deZpMrAANbd+mSIFTvjfcW29NkK2Vr3AAi5Ww9fHwfw9Vs3oep1f9vI0N7Mx/ejdyJOrPPob42+i/vZ9DHw31zaA9yNCXv/BPwpWyS70ulnLUa5gzO3qyLJu63GtYrtPHg7nr03m31PxR4/Nu5uPh4gCvc5pi5FpH7B2ipGi7G3tCip3Aq5SvAZA7wOgUFr9/fP6zLNu6dw2jRga7bhafN+/u7+wQXOHhuT0Bw6elfGZz2qJQdR5MAMSdOc0T+l0ppbqVs4V6n0+let3EPYLRQqJTDP51Op3PPJyVih6HaaU9x3aX+BpHt4EonKqVpwdn6GeBZgZCUrc09NMwLaOB26lBTXJv9pXoJB6qTwLBD5uKAztbgqPy9mUN3vfg7U36FpITxh71+kQDeP9KmreYqArMdW1FL84TQnLDhzWZgvVeHWwXgsgtQ73fP4abf7cgADWJib/9B6XfISb7dT9nBDRLkkalHvZmm+vclbC4CeFKGOKP2Y/1s/1v+Ylv37jgfD43sgkmGJVs/TpJQZKF20xuMfT9Q6chk5+mlr6vfFbTzftU646HSPOK+gAEaMT6RU2EnZWP8QKbrzfH2BQy14fh0d3DVd341xkeferjWGzTGnH65b4jnpayHIjLHAY8eatCiJsBJYjA35aDMnVV1A8lDW9Q1HZCh8NBJIdgk9aKxF1kohIhcKxonEhwWxG2d8MmSRGxLN0KEiBEF29BR7ZQTNmTsTh5LT+4xwrlXEvYDw6OjnVz/PbqjTN6xawWCO2UQyr2SmM+ELsunK6VIxsu4Lsll51AEcq+UnZIwPF0pDWobH2EzuN14oom6uzuZ1094rcRkmaxFM1bK4P11cAOCauJA+hYocfkbJwIL6tSG1G4sFaTfTyzX1oJbWuN4/pJ/j7fT1nrGQ8lGnYZd63UUyoWpDU/XCAcwvdTnxrgzMoYPSnm2ONKJW20YHC3HWEe+Dr5HY9QGqDXbSnwGVR5YWiZ5X49aWNfTg0VdlNDoKQMvYLtLd2sSf8ZJI7kksbL87UD3jj1eOnpzcMIONh/RclSh9OOewrIIABQFoKkM9xJdTxPFwmtdkUVJRfmS8PW91GtleyxXxiMjkKx58ghPz5blYpdVPWVm66zwENDOVFQefkbW1RZqOio5S+m2cQ2GZOBA4S2Z4D+KGt0UVBw7wYW4srsAjuvo3nCWFGS7ofk+5EjPOi1uaHhHdmn6XgThcFq+5oCs0xJnjF0rstw2x6elEw83NHwroICYgi+reqjwc794NEDtEwJwX49axxh2GkTMvyxeLdjE9AOQVBMnF3cH3LqtvSN4/bRNxQPc9MajwWD8Olth2xj+xX8R0i3sWpqIAj7HEHLArbuXPtkcn7BPLZVms9keN0CQRxuMMUJIYWdGxQ3V13sIXnomJerWrfd+5OwO0Rq3QHLJLhLYg0jXh/CWRNy6wbJ7ZbwrmyI5M0bnxG1uHm7GfaokDhUnNqy/jo4UmbZvkZGJbS1o5dTGLVrMRwpze0ODVOZWANyS2Y0xDochBz0Z6ZZN/8XSQzrSUkbijm+2aJFzs9KRIbMxibEbHFd1xeglK3Tqzsh8qJ6QGON+m1UyN5WHkfHQGgwTQkC14bAah/sElMTDB9oYYzDotKlXImFTvhkfGK8/GEVnyyGBHdID3IxG0fKxWusnuHXzIsh/2cZj77/DTc/obWvFSdnEeLBv5lRsETDWZc10dxW5AWoKOfR0yKFnYIw7pUfQTwsVY2qHJ2US1Zo31aGHDzN8DqrIjxs5nVfkRcHx/vSKzOiYZrhVFMeJOwVV5EDCOCUyVsEJwnvNPivyYeOf1K7qmIgxtndFLnxTp6IwlalTGtFAREVeKlOnNIzK1CmLytQpi8rUKY3K1CmNytQpi8rUKQ3Ni+pUFKYydcpCqEydopheAXxl6hRFwQ5LAKxMnaLohsEukXCrqE5BHKTRnJbK1CmKhA2bhmv1KqpTEIQdlsNfmTpFoQmVGlSmTmFETEYlgsrUKQwxFjG2oDJ1CmNiTB2+lalTFKqghXFl6hSGGosIY7EydYpiYCyS9VKuTJ2iUAVljM0qga0gMlVQoMUlZTcE/WF4xqKL3SqBrSAOU9DCxn7xWEUW/LiY7sisVqciL35cDOliqGa5IjO2V+0kY7fkht4/DQFj1iZQrGp1CqJuFZTy9bar8DG/ZgqgJAf4Jn+tLxb3llVkWi7GjrWDOKYtC2m0l8zXRfk6xqKkGTa2iWR7nUVBoBJjx8zZYfMzoK6Mf4+omq5jaGlTWVJ1G1voa5q3XyHFV9Rs14y2LUpEUA3H0ctRc9e65uuRY3yrNjayWlmS7jiohNmU53mTKDnunfnRRN211Vy7ibzXIy4HmZ/3ACXHvTM+GmmZl3+mkjvQ0hbXFDI+7yFE39QpiUyPJhg4rpFjBkgP2Px/CoBsz3uYslN8s0ipusGLeHIiIFfPtT4wsjxvCiRqWyb87yZaTsHJ6SFaSQ1fOeB/3jRKj3tzP5pSaDCFUdy9dme8cD9vKjtXRknwPlrwurLiiLad82DE+7zplB735ns0wdj/6uddwjV55udr4xrQ5PyFfYHg/TX33W7s3UqRayO54XteHkqPe3M9mmDb+zuFvHl9fX29J0+9lLuN+kb55XWvlgLn9483c7aMu5NCy3dnA9fzHkagE6J8VwbXo9nkgp8o8pr95PcrWspPV8ZmUn8GGL49/br7DY3x23+/yL9+3AIsYi9nUHNp+fXMxR0cc2HvPlyKvL69vb0FdXX7uJFX8t1H6+IDRlN5+vw4Bevp2pxQKdU7bXUZ+yGaU+BQVASam+ridc7lugAJX1nezGazWd14BljLK7m5hosPsLtQrz9OzzY1aK+olNbbbEoX1H2MmF6bn4HuDyTHUD9VTjFhInoT/EUH+LOVckHWzsdpfQNwSxcAMsH/e00QiN2y9ukE+/nmPpXlwUr4NE/K0StckgnORuXbENT/HqfwLoM286X0roffR/Lv8PpcpN3yVvq1ZIeQk1Y0ebNarVZPzdXM+tP2pZQXs9X94xT6i+nijkq5Wq7miVa3f7PcJ7OV8lOVBCu111t4ubk4Y7pc8MhDb5X+fCxPy89VUjp0cU9xjE9dq3wQk/JzlQTtuJ8ns+LCT0ahSua7azA/7PLWGG6Jm0juezcYd/tX1JLssFe2rwDgTmsBnKn9+FMlQ+A515aO+C+UhCSv93D9CvB7Yayo5TibGmtZWZsmtcLPX9wBgDEf/308s1+N9aFr48rcw2UZIRSIxlsWQkiO8wy6nz8mYe/CR5/x8BXg7y30yQy9eAF4GfX8yXqnvQ0AJucwmF4/A5ijA8PKyhpvi0OQScgd25aOkBLIEVHInVg2xpaJwskN5qfPboDkrMPhKwgfAJfv7LvVFveP88kLPQABECmh3rKGAA1l6f0wlsQFhBdRNRxsG3FZDT6iTFIfgqZNzjtZC5G8LQxf4WoNUGcZnvXpM6hv3Udi3PhS9he2DDBevR26rBQVMngkkq+QmtbAkDUTO3oZkyAfydvC8BXOXICbP+SNL2xvEr/93kkJ0F+Q/zehfo0EjPxSyrqzvdiTE1l33MglY59HoieMrJV2B0YvcFOH+SMxvYdwtuyeE9/F2wCE9ytQl/dzgOfJGRurceQN5gpazoQPktug/ROXVMK2cLdcu8uesprbEqw695vlcvl0s5gvJ/A4B7R018vLoTP72zszl/Pl7cUmUcp83dxFA5v5p6piHo5BqyXFAyOkrGXhZfAi9Nc+owfK+kELMlcyPclrKGZwinrszYwEAXk9C0pHPa45omR/e0EvKiRTzI0LDYhG9ArH8hCO63BId5ZEKSWvgYppuFFPjWx4fo5yAv5RDC4j/Fwlt2k+dkB6uAcSZuxyeYbkrM4Soay8BoIcDiGrvsMIY3V7zkdxmDuTKos7RuQx7eqLl+kUYC5335/nL+Capsn1h7UyHoWU2FmZn8CttYp3yXcWdD1brozOsZz9fgNY3NVXxIy4dOGD88tlDZQlXomcG9n1J523Sibjhqx7y3KwgfTwba5pCE6q8xcmIwDzd4/GcB5mFx9j8yHtbalVyjV0txhxF3VLNLOB3rZ2ILMBQImP1Qm7wLSgbQdm+nMJNNaWNR1NSn9nc0jknJCDurq6vbIeuyvy34fxbzPnJT6GPHwnmQ10ZT6Q2QC37jT+c0LpEv5ymSqlRjZ6YhdnJD34bzwBvD0uL4nfjXkwh2+pH2JlqyqMV3L7QYczG8D4b53gNxXs4MYq0U08RSOZDF+Hw3W8b1ahtEQKdQ7n7+0FQHfRAGi/AEye08ZkgjRJaAmb/XB6e3t7lZbZ8Gt9Nfkv4a3DWtIz+kEpRbLTu4jH+MT7OdKpCT7mYjX6PQGYrZfL5eV0ac9TzJHYNKQDyEl/zeHHbDZ7gZTMhkcLZOp4iUOI5nuqB6QU6LDltLbIS63I6FXdlOF8/gvE8+1znh/yqxEk2+T5q25J3vu8lSQls2H+vlhsuklaKvzHW0QWSe4ccHYeiJSG7E4NZaC6GQ+UKPFE5kl5OLNBXtcAUMLGAwAmlx0C7PCZwdmxC7gHx7lg24Xy8QMIZsZTEAjJi/XQJZkN6uHMhheycp9/kOBdLHzxeImaQ+Yu4qFGTaHI0XNnPmFsB6d1sXz8HaqbbXIDHBiUOwpkNgCfeexiie7duQhv+KKVtmJyIOexou38zkk+uJx9DunOeBA7Miy3L94/OckWz2nq0EZsZV0lKfkcxFng8TSIwWgmIXXF86SMF00uUqqo2nzHsShSwnWANHMhPa2BJjwQmP8qlryBkcOwDTzx8ENKFfPMN4kUR6Z8dALx/meWuZCe1sASHohDn/mvYikcRI4l1SgSkeNmVFMiv5I6H5KIj4qwzIX0tAaW8ECy5qn/Kv5D1GxWLCcHRuQWSXe4C8JJOXhW6cMkpXCQwCZPWgNJeCBRZOq/ilfhOHlgnLOQtClwoxkkUWTNcIo3KTAS3HxvA760BpLwQA7i1H/1mVJmQFJ1i6bkaHKofYYgyyoyLJdmoGR4vwRQgjHyNuBKa/ATHpj/Kv4zUJbIwtEQ7jUS7aChOh+aRRbTnCQfSbOPrJXpaQ0s4eHslvmvEqo1TM65eGQsjpBFIeLTbVjmQnpaA0t4IGkNxH+V8CAZDOsjIh8/WTEuErElPa1hyzmtcIvjn6TM7mFhzO+kyoeZ0ZGUGfUfVWOFkcn6eOSvmjlenpU4i0QkeyfKY43khdnsxXJ4UuEPmPtpDQCXh1Jkw6hBy5SkCtNWaJQSDiC80EFJ72A4JhJ3e2g/rQFgRrM7eQhHJPxsF8qnTHzBpAcI35F05ImAOL/TNq0Bhm/cUkac6EEtP+WMJGELO6jtT4QE501phEKsyfhpDXBry7xSomjt4U7LT2oA7DpBh/uxdx5hL+8sFj+tAWZ3LU4pY8L8Oy3NfJ2+uJFITMPa4JCBw+M8LYLE5cL30xqQPdTXfZ7Pi02YCM7xo6ophDT04Yza5UbiaKlz7ac1KENOKRNST5iWLyxz9ZhqsiJBtsVN8eL9ncs9XxQptodHiG1awwUA1wRP7CzjJ7wox1bT3Eopg2hwh9gLIlhpAeRAWgMP0oF+R8b2JHRcNbdTfHuelGmFob4NuZkIITXseisBRO4hKQ3tYMzOCJyEjqmmtjUGJIW2TXYsUmGItvF2Em43SVDdtvQS2ydLdo5UvHiktDBy2Bo+nprsIORa2LGQesgzKcvIoK8qyQTTEutEMiEa2cPIR1LzckOknPC26/baJ5chZ/EumpC/9Kd0NSXNxnMSmcw0EASFlBgqmVLYYiE1UEX+KCT+nN//UqKagmZTQew8Ll+J/HIRGRgiyl2pKKhFsiIY5agpm9iLg0gZB6UPkYErZ/YwCnmQrCNcULePX5DCapJUle3UyF+gXmyG+RBdsuxmMrJyqJ9METVVJ+RtFrKOiQDFSz4pZPnFFlLSVj5RQRYprC/wxLEQNR0zs/+hcBpbGEHHRfon7yAyua5lICXmOCHICgnIuxxyZ0ZSkOUQAz2jr10w+bxcGRBLfEtR1hDNsg2mOG4vWEkbtJmRNZJL4WFly91SsqfqciA7VtnfMnjrT/GTwj6igsxtxqpjpq8tUYwC/bcPIZTbjvnoGNjxHIxWvhSexCIbzgLD+r0W2zuZoJS+bhwTCyPZwo6aN79R2panRuErMLxzppPF1OsguIfkHNtnXCKyziZ39hMtRUoeN34l4+ECw+UA4OwlceGKFMZ9dSRPTZv7vqEtQuKYBL4Cw+u0sN030xJyq3koaspVYKikOj14Ss6/GBJi+RtZxqZ+KJbPVWB4tSHFjwd7afAnX3whRI2pyXtXmHwwJstVYAgzswbXDu3OmISWOnK/JJnUjJbghuEqMIQra207Cen0PnnrUP45osZChqljU+YcLSkFhsKhzqoU3g/6ihAPFY3OHKzA+bwU7W87LCmJaoq+L0o4fnGhj3aUGqRPRFBZ8kF4bFr+nTCJecUNkgN41ffMwTapKNm1vKIdlW818hLaOplAf+G830t0GHLVvn51PGewuzWGRIw9LZP6BHYX7wDtPwbrAPq0GP8Z7Fpe0Y7K/T+kDRZtnUxeQn/h6u/EXCYm1h9M3f8+hF3rpBsR0zKpjGt09w7w+hsu1sSynlyRNh/blle0o/JQgasP1jqZvBH9hc4IYJXo1zhO7eu/gHj2PUOdTnmqZeLXa70DLNoAf7y+6C9PgZZXREqoSeOp3zoZgP4CANysd71KIpyOlAHT0ktRE1KkdFpMTgD4b/4r0PKKSnlj/+mTbr9eXgqT8naRnPJ4UlJ6aq53WiZ62okypAvDOz0wmm9sN/GMHyolwDU1lFjrZCbl3crr5h/HqUlJvu8udVJILKIkyhjP5KanywsYk3MMa3lFGyQTKa0+NDaXtHUy6atMf+HSSVwoAbhaLnwzArnD9n2CsWOvNsvx5Xy+6sLLGDar5XJaoy2vLjZeR+X71ezPE9DWybDqsF94cpfLpXer3h5JTR2+MaHkaPtwgnm4ujDS8uqStKlgrZN5+Ee3GB2T3cVdJGHy9cgVdzu+RulrqRgkX1fxI8fisQtBfY7c6forkOFiAna1Thux1sntbreb3KQ/inCCgzJKhiay84n+V4bxkLVOnlmmyVU3QzGOXCP5JVB5p/j1mvagsW9Z62T70MEnCveHfG/MmKuD4zhb/O4s7hr0TtGHGayezFGiGyiClLVz4DdFsDk9icbsbXbdJy9WV7dgju6n3iXXafCV3J0CgX7Xh7hfAOiTF23XOtlzYaTxc5QEUsTFMVU7S4DxZCWy1sm16QX052kqElJ7354WXHfMm7a1UBZe6+SL/5z5wUvJfPQfsk5u4WrOW7+A+s5Q/MVzIYdUXtvbb4N4lO+Mjl2Q/zVB5RTEBVCctELaU0Uw8vVETaDkKoFvhmiWNjIVq9S/yzekaHUhg9wcmLkQ7PSgZXWFyhpoRd3pCZML2cA2ypfYLiiG6/BnHv8PDDIUAfuvuaYAAAAASUVORK5CYII="
+   ]
+  },
+  {
+   "pregunta": "Al acceder a mi servidor seguro, los clientes se están encontrando en el navegador una alerta de este tipo “el nombre en el certificado de seguridad no es válido o no coincide con el del sitio”, tal y como aparece en la imagen ¿Por qué se muestra este mensaje?",
+   "opciones": {
+    "a": "El servidor no tiene certificado digital",
+    "b": "El certificado del cliente no es admitido por el servidor",
+    "c": "El certificado de servidor está expedido a un nombre distinto del que hemos puesto en la URL",
+    "d": "El certificado de servidor ha caducado"
+   },
+   "respuesta": "c",
+   "supuesto": "S4",
+   "explicacion": "Pregunta Reserva 3 del examen oficial. Respuesta según la plantilla definitiva: C.",
+   "imagenes": [
+    "data:image/png;base64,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"
+   ]
+  }
+ ]
+}

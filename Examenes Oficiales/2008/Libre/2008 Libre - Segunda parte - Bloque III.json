@@ -1,0 +1,497 @@
+{
+ "titulo": "2008 Libre · 2ª parte · Bloque III",
+ "descripcion": "TAI 2008 · Acceso libre · 1er ejercicio, segunda parte (supuestos prácticos) · Bloque III. Preguntas anuladas (no incluidas): 4, 5, 9.",
+ "supuestos": {
+  "S1": {
+   "texto": "PREGUNTAS 1-10. A continuación se muestra el modelo web de cuestionario para la captura de los datos identificativos de\n       los proyectos a ejecutar por las distintas Comunidades Autónomas. En este caso, se trata del cuestionario correspondiente a la\n       Comunidad Autónoma de Andalucía.\n\n       El cuestionario consta de los siguientes campos:\n       A) Campos de solo lectura:\n            -    Comunidad:\n                 . Código de la CCAA\n                 . Nombre de la CCAA\n            -    Saldo: Contiene el importe que queda disponible para invertir en\n                 posibles proyectos de esa CCAA para el ejercicio 2008. Se obtiene\n                 por la diferencia de la dotación de la CCAA y la suma de los\n                 importes de los proyectos ya dados de alta de esa CCAA.\n       B) Campos que hay que capturar (de cumplimentación obligatoria):\n           -     Fecha de Inicio: El formato de captura es “dd/mm/aaaa.\n           -     Código Materia: En este combo se presentan para su selección los\n                 códigos de las distintas materias.\n           -     Nombre Materia: En este combo se presentan para su selección las descripciones de las distintas materias.\n           -     Importe: Valor económico del proyecto a dar de alta. No podrá ser superior al importe del campo Dotación que aparece en la\n                 primera línea del cuestionario.\n           -     Texto: En este campo se recoge la descripción del proyecto. No puede exceder de 250 caracteres.\n\n         Las tablas que se utilizan, con sus nombres, campos y descripción de los mismos, son las siguientes:\n\n                  COMUNIDADES\n                   Código   Tipo                   Descripción\n                   cdcdad   char(2)                Código de la Comunidad Autónoma\n                   Nombre   char(50)               Nombre de la Comunidad Autónoma\n                   Dotacion decimal(9,2)           Importe máximo a gastar por la CCAA en los distintos proyectos\n\n                  MATERIAS\n                   Código            Tipo            Descripción\n                   Cdmat             char(5)         Código de la materia\n                   Nombre            char(100)       Descripción de la materia\n\n                  PROYECTOS\n                   Código          Tipo               Descripción\n                   cdproy          char(5)            Código del proyecto\n                   cdcdad          char(2)            Código de la Comunidad Autónoma\n                   cdmat           char(5)            Código de la materia\n                   importe         decimal(9,2)       Importe del proyecto\n                   fecinicio       datetime           Fecha inicio del proyecto\n                   detalle         char(250)          Descripción del proyecto\n\n                  CONTADOR_PROYECTO\n                   Código    Tipo                    Descripción\n                   cdcdad    char(2)                 Código de la Comunidad Autónoma\n                   secuencia char(3)                 Número de orden para cada comunidad\n\nEl código del proyecto (campo “cdproy” de la tabla PROYECTOS), se forma con el código de la Comunidad Autónoma y un número de\nsecuencia que se obtiene del campo “secuencia” de la tabla CONTADOR_PROYECTO.\n\nA continuación se presenta una función de javascript para validar la fecha de inicio que se requiere en el formulario. Suponemos que tanto el\n“id” como el “name” de la fecha de inicio es “fecha”.\n\nfunction ValidarFecha() {\n         var mensaje=”Sin Error”;\n         var sw=0;\n         var fecha= document.forms[0].fecha.value;\n         If (fecha==””) {\n             mensaje = \"0”\n             sw=1;\n         }\n         else {\n             if (fecha.length<10) {\n                mensaje = \"1”;\n                sw=1;\n\n            }\n            else {\n              var dia=fecha.charAt(0)+fecha.charAt(1);\n              var mes=fecha.charAt(3)+fecha.charAt(4);\n            var ano= fecha.charAt(6)+fecha.charAt(7)+fecha.charAt(8)+fecha.charAt(9);\n            var fechateclea =ano+mes+dia;\n           }\n        }\n        If (sw==”0”) {\n           if (dia.charAt(0)==\"/\" || dia.charAt(1)==\"/\" || mes.charAt(0)==\"/\" ||\n              mes.charAt(1)==\"/\" || ano.charAt(0)==\"/\" || ano.charAt(1)==\"/\") {\n              mensaje = \"2\";\n           }\n           else {\n               if (dia< 1 || dia >31 || mes< 1 || mes >12 || ano.length <4){\n                 mensaje = \"3\";\n               }\n              else {\n                     if ((mes==2 ||mes ==4 || mes==6 || mes ==9 || mes==11) && dia >30){\n                          mensaje = \"4\";\n                     }\n                     else {\n                        if ((ano%4 != 0) && (dia >28) && (mes==2)){\n                            mensaje = \"5\";\n                        }\n                    }\n              }\n            }\n        }\n        alert(“Error”+mensaje);\n}\n\nRequisitos técnicos:\n                                   -    Plataforma .NET\n                                   -    Gestor de base de datos SQL SERVER\n                                   -    Navegador: Internet Explorer 6.0 o superior.",
+   "imagenes": [
+    "data:image/png;base64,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"
+   ]
+  },
+  "S2": {
+   "texto": "PREGUNTAS 11-28. A continuación, se presentan dos programas escritos en diferentes lenguajes de programación y se formulan\ndiferentes preguntas relacionadas con sus características y su ejecución.\n\n── Código: Programa 1 ──\npackage Principal;\nimport java.io.IOException;\nimport java.io.PrintWriter;\nimport javax.servlet.ServletException;\nimport javax.servlet.http.HttpServletRequest;\nimport javax.servlet.http.HttpServletResponse;\nimport javax.servlet.http.HttpSession;\npublic class Programa1 extends javax.servlet.http.HttpServlet implements javax.servlet.Servlet {\n          private static final long serialVersionUID = -283811616015383717L;\n          protected void doGet(HttpServletRequest request, HttpServletResponse response) throws ServletException, IOException {\n                    PrintWriter pw=response.getWriter();\n                    response.setContentType(\"text/html\"); /* 1 */\n                    pw.println(\"<html>\");\n                               pw.println(\"<head>\");\n                                         pw.println(\"<title>\");\n                                                  pw.println(\"PROGRAMA1\");\n                                         pw.println(\"</title\");\n                               pw.println(\"</head>\");\n                               pw.println(\"<body>\");\n                                         pw.println(\"<h1 align=center>Programa1</h1>\");\n                               Servicio.getServicio().servir(pw,request.getSession());\n                               pw.println(\"</body>\");\n                    pw.println(\"</html>\");\n          }\n}\nclass Servicio{\n          private static Servicio servicio;\n          private int c1=1;\n          private Servicio() {\n                    servicio=this;\n          }\n          public static synchronized Servicio getServicio(){\n                    if (servicio==null){\n                               servicio=new Servicio();\n                    }\n                    return servicio;\n          }\n          public void servir(PrintWriter pw,HttpSession s)\n          {\n                    int c2;\n                    if (s.getAttribute(\"C2\")!=null){\n\n                               c2=(Integer)s.getAttribute(\"C2\");\n                    } else {\n                              c2=1;\n                    }\n                    pw.println((c1++)+\"<br>\");\n                    pw.println((c2++)+\"<br>\");\n                    pw.println(new java.util.Date().toString()+\"<br>\");\n                    s.setAttribute(\"C2\", c2);\n          }\n}\n\n── Código: Programa2 ──\n#include <stdio.h> /* 1 */\n#include <stdlib.h>\nvoid swap1 (char *a1, char *a2){\n  char *aux; /* 2 */\n  aux=a1;\n  a1=a2;\n  a2=aux;\n}\nvoid swap2 (char **a1, char **a2){\n  char **aux; /* 3 */\n  *aux=*a1;\n  *a1=*a2;\n  *a2=*aux;\n}\nint main(int nargs, char *args[]){\n  printf(\"Orden 1\\n\");\n  for (int i=1;i<nargs-1;i++){\n    for (int j=i+1;j<nargs;j++){\n      if (atoi(args[i])<atoi(args[j])) {\n             swap1(args[i],args[j]);\n      }\n    }\n  }\n  for (int i=1;i<nargs;i++){\n    printf(\"%3s\",args[i]); /* 4 */\n  }\n  printf(\"\\nOrden 2\\n\");\n  for (int i=1;i<nargs-1;i++){\n    for (int j=i+1;j<nargs;j++){\n      if (atoi(args[i])>atoi(args[j])) {\n             swap2(&args[i],&args[j]);\n      }\n    }\n  }\n  for (int i=1;i<nargs;i++){\n    printf(\"%3s\",args[i]);\n  }\n  printf(\"\\n\");\n}"
+  },
+  "S3": {
+   "texto": "PREGUNTAS 29-40. Se presentan a continuación una serie de pequeños programas escritos en Java, sobre los que posteriormente se formulan preguntas de respuesta múltiple.\n\n── Programa ALCANCE ──\npublic class Alcance {\nint x = 10;\nprivate int f1(int x){\nx = 1;\nreturn x *= 2;\n}\nprivate void f2(){\nx -= 1;\n}\npublic static void main (String [] args){\nint x = 5;\nint y = 0;\ny = f1(x);\nSystem.out.println(\"x = \" + x );\nSystem.out.println(\"x = \" + this.x);\nf2();\nx = f1(this.x);\nSystem.out.println(\"x = \" + x );\nSystem.out.println(\"x = \" + this.x);\nthis.x = f1(x);\nSystem.out.println(\"x = \" + x );\nSystem.out.println(\"x = \" + this.x);\n}\n}\n\n── Programa SERIE ──\npublic void Serie (int [] entrada) {\nint [] salida = new int[entrada.length];\nint suma;\nfor (int i=0; i<entrada.length; i++) {\nsuma = 0;\nfor (int j=i; j<entrada.length; j++) {\nsuma +=entrada [j];\n}\nsalida[i] = suma;\n}\nfor (int i=0; i<salida.length; i++)\nSystem.out.print (\" \"+salida[i]+\", \");\n}\n\n── Programa MATRIZ ──\npublic static int getFilas (int [][] matriz) {\nif (matriz == null) return -1;\nreturn matriz.length;\n}\npublic static int getColumnas (int [][] matriz) {\nif (matriz == null) return -1;\nreturn matriz[0].length;\n}\npublic static int[][] Matriz (int[][] A) {\nif (A==null) return null;\nint[][] algo = new int [getColumnas(A)][getFilas(A)];\nfor (int i=0; i<getColumnas(A); i++) {\nfor (int j=0; j<getFilas(A); j++) {\nalgo[i][j] = A[j][i];\n}\n}\nreturn algo;\n}\n\n── Programa VENTANA ──\n// Programa: Ventana\n// Autor: Tribunal TAIS 08\n// Fecha: Oct 2007\nclass Ventana extends Frame implements\nMouseMotionListener {\nLabel text = new Label ();\nVentana () {\nsetBounds (0, 0, 200, 200);\nsetLayout (null); 1\nadd (text); 2\ntext.setBounds (1, 30, 100, 20);\naddMouseMotionListener (this);\n}\npublic void mouseDragged (MouseEvent ev) {\ntext.setText (\"(\" + ev.getX () + \",\" + ev.getY () + \")\");\n// text.setLocation (ev.getPoint ()); 3\n}\npublic void mouseMoved (MouseEvent ev) {}\nstatic public void main (String args[]) {\nnew Ventana () .setVisible (true);\n}\n}\n// Fin"
+  }
+ },
+ "preguntas": [
+  {
+   "pregunta": "Si rellenáramos el campo de nombre de materias a través de código HTML utilizando un input de tipo “select” ¿Cual sería la opción correcta de acuerdo a la pantalla mostrada?",
+   "opciones": {
+    "a": "<select style=\" letra_azul \" id=\"materia\" size=\"3\" name=\"materia\" type=\"select-one\">\n<option value=\"01\"> </option>\n<option value=\"02\">Sanidad vegetal</option>\n          …\n</select>",
+    "b": "<select class=\" letra_azul \" id=\"materia\" size=\"3\" name=\"materia\" type=\"select-multiple\">\n<option value=\"01\">Sanidad vegetal</option>\n<option value=\"02\"> Sanidad animal</option>\n          …\n</select>",
+    "c": "<select style=\"letra_azul \" id=\"materia\" size=\"1\" name=\"materia\" type=\"select-one\">\n<option value=\"01\">Sanidad vegetal</option>\n<option value=\"02\">Sanidad animal</option>\n          …\n</select>",
+    "d": "<select class=\"letra_azul\" id=\"materia\" size=\"1\" name=\"materia\" type=\"select-one\">\n<option value=\"01\"> </option>\n<option value=\"02\">Sanidad vegetal</option>\n          …\n</select>"
+   },
+   "respuesta": "d",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 1 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "En la pantalla el botón “enviar” es una imagen, según las normas de accesibilidad ¿cual será la opción correcta?",
+   "opciones": {
+    "a": "<td align=\"center\"><A href=\"javascript:enviar();\"><IMG src=\"../imgs/boton_enviar.gif\" alt=\"Enviar datos\"></A></td>",
+    "b": "<td align=\"center\"><A href=\"javascript:enviar();\"><IMG src=\"../imgs/boton_enviar.gif\" >Enviar Datos</A></td>",
+    "c": "<td align=\"center\"><Ahref=\"javascript:enviar();\"><IMG src=\"../imgs/boton_enviar.gif\" title=”Enviar Datos”> </A></td>",
+    "d": "<td align=\"center\" text=”Enviar_Datos”><A href= \"javascript:enviar(); \" ><IMG src=\"../imgs/boton_enviar.gif\" ></td>"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 2 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Suponiendo que son 20 las materias existentes, el campo nombre de materia se hallará cargado con estas. Para saber cual ha sido seleccionada utilizaremos una función de javascript. ¿Cuál de las siguientes funciones obtiene la materia seleccionada de acuerdo con la pantalla mostrada?",
+   "opciones": {
+    "a": "function SeleccionarMateria(){\n      for(i=0;i<21;i++){\n         var nombre;\n         if (document.forms[0].materia.options[i].selected)\n            { nombre = document.forms[0].materia.options[i].value;}\n      }\n}",
+    "b": "function SeleccionarMateria (){\n       for(i=1;i<21;+1){\n         var nombre;\n         if (document.forms[0].materia.options[i].selected)\n            { nombre = document.forms[0].materia.options[i].value;}\n       }\n}",
+    "c": "function SeleccionarMateria (){\n       for(i=1;i<21;+i){\n         var nombre;\n         if (document.forms[0].materia.options[i].selected)\n            {cdcdad = document.forms[0].materia.options[i].text;}\n       }\n}",
+    "d": "function SeleccionarMateria (){\n   var nombre;\n   nombre = document.forms[0].materia.options[i].selected=yes;\n}"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 3 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "¿Cuál de las siguientes sentencias realiza un alta correcta en la tabla de proyectos?",
+   "opciones": {
+    "a": "insert into proyectos (cdproy,cdcdad,cdmat,importe,fecinicio,detalle) values (’04012’,’04’,’12’,’123021’,’01/03/2008’,’Proyecto de\naguas’)",
+    "b": "insert into proyectos (cdproy,cdcdad,cdmat,importe,fecinicio,detalle) values (’04012’,’04’,’12’,’123021’,’01/03/2008’,’Proyecto de\naguas’) where cdcdad = ‘04’",
+    "c": "insert into (cdproy,cdcdad,cdmat,importe,detalle) values (’04012’,’04’,’12’,’123021’,’01/03/2008’,’Proyecto de aguas’)",
+    "d": "insert into proyectos (cdproy,cdcdad,cdmat,importe,fecinicio,detalle) values (’04012’,’04’,’21’,’12’,’123021’,’01/03/2008’,’Proyecto\nde aguas’) where cdcdad = ‘04’"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 6 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Antes de realizar el alta de los datos, es necesario recoger de la tabla “CONTADOR_PROYECTO” la última secuencia de la comunidad correspondiente. ¿Qué sentencia SELECT de las siguientes sería la correcta?.",
+   "opciones": {
+    "a": "SELECT max(secuencia) FROM contador_proyecto WHERE cdcdad = ‘04’",
+    "b": "SELECT max(secuencia) + 1 FROM contador_proyecto WHERE cdcdad = ‘04’",
+    "c": "SELECT max.secuencia FROM contador_proyecto WHERE cdcdad = ‘04’",
+    "d": "SELECT max.secuencia+1 FROM contador_proyecto WHERE cdcdad = ‘04’"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 7 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Respecto de la función de javascript “ValidarFecha”, si la fecha de inicio tecleada es “8//02/2008” ¿qué mensaje muestra?",
+   "opciones": {
+    "a": "Sin Error.",
+    "b": "Error2.",
+    "c": "Error1.",
+    "d": "Error3."
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 8 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Respecto de la función de javascript “ValidarFecha”, si la fecha de inicio tecleada es “31/04/2008” ¿que mensaje muestra?",
+   "opciones": {
+    "a": "Error4.",
+    "b": "Error3.",
+    "c": "Sin Error.",
+    "d": "No se produce mensaje."
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 10 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "El código del Programa2 está escrito en el lenguaje de programación:",
+   "opciones": {
+    "a": "C",
+    "b": "Java",
+    "c": "C++",
+    "d": "VisualBasic"
+   },
+   "respuesta": "a",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 11 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "El código del Programa2 se ejecuta en un entorno basado en un:",
+   "opciones": {
+    "a": "Terminal en modo texto.",
+    "b": "Modo gráfico de ventanas.",
+    "c": "Servidor de aplicaciones en una plataforma .NET.",
+    "d": "Servidor de aplicaciones en un entorno J2EE."
+   },
+   "respuesta": "a",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 12 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "En la línea marcada con el número 2 en el código del \"Programa2\":",
+   "opciones": {
+    "a": "Se define una variable aux como un puntero a carácter.",
+    "b": "Se reserva espacio en la memoria para un vector de caracteres.",
+    "c": "Se define un puntero con el tamaño de un carácter.",
+    "d": "Se define una variable de tipo carácter denominada *aux"
+   },
+   "respuesta": "a",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 13 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "En la línea marcada con el número 3 en el código del \"Programa2\":",
+   "opciones": {
+    "a": "Se define una variable aux como puntero a carácter.",
+    "b": "Se reserva espacio en la memoria para un vector de caracteres.",
+    "c": "Se define un puntero con el tamaño de un carácter.",
+    "d": "Se define un puntero a un puntero a carácter."
+   },
+   "respuesta": "d",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 14 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "En el supuesto de que el código del Programa2 se ejecute con la siguiente sentencia: \"programa2 1 2 3 4\"; el parámetro nargs del método main tomará el valor:",
+   "opciones": {
+    "a": "4",
+    "b": "5",
+    "c": "3",
+    "d": "6"
+   },
+   "respuesta": "b",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 15 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "En la línea marcada con el número 4 en el código del \"Programa2\":",
+   "opciones": {
+    "a": "printf es una palabra reservada del lenguaje para sacar datos por pantalla.",
+    "b": "printf es una función de librería para realizar salidas de diferentes tipos de datos por pantalla.",
+    "c": "printf es una función de librería que sólo se puede utilizar para imprimir cadenas de caracteres por pantalla.",
+    "d": "printf es una función que realiza la salida de una línea de texto completa, incluyendo el salto de línea."
+   },
+   "respuesta": "b",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 16 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "En la línea marcada con el número 1 en el código del \"Programa2\":",
+   "opciones": {
+    "a": "Se enlaza la librería stdio.h.",
+    "b": "Incluye el contenido del fichero de declaraciones stdio.h con el resto del programa.",
+    "c": "Es un comentario del programador.",
+    "d": "Es una parte obligatoria de todo programa escrito para ejecutarse en Unix."
+   },
+   "respuesta": "b",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 17 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Suponiendo que al Programa2 se le pasan los parámetros: 10 5 7 2 3; el resultado de su ejecución será la primera lista que aparece por pantalla y, además:",
+   "opciones": {
+    "a": "Ordenada de menor a mayor.",
+    "b": "Ordenada de mayor a menor.",
+    "c": "Sin ordenar y, por tanto, manteniendo el mismo orden: 10 5 7 2 3.",
+    "d": "Ordenada de mayor a menor pero el programa no ordena el primer elemento sino que comienza por el segundo elemento de dicha lista, es decir, 10 7 5 3 2."
+   },
+   "respuesta": "a",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 18 del examen oficial. Respuesta según la plantilla definitiva: A.\nOjo: swap1 recibe copias de los punteros, así que el intercambio no tiene efecto fuera de la función y la primera lista saldría sin ordenar (opción C). La plantilla definitiva da como correcta la A; se respeta la respuesta oficial."
+  },
+  {
+   "pregunta": "Suponiendo que al Programa2 se le pasan los parámetros: 3 1 4 2 5, ¿cuántos caracteres ocupan cada una de las listas ordenadas?:",
+   "opciones": {
+    "a": "15.",
+    "b": "20.",
+    "c": "10.",
+    "d": "19."
+   },
+   "respuesta": "a",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 19 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "El código del Programa1 está escrito en el lenguaje de programación:",
+   "opciones": {
+    "a": "C.",
+    "b": "Java.",
+    "c": "C++.",
+    "d": "Visual Basic."
+   },
+   "respuesta": "b",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 20 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "El código del Programa1 se ejecuta en un entorno basado en un:",
+   "opciones": {
+    "a": "Terminal en modo texto.",
+    "b": "Modo gráfico de ventanas.",
+    "c": "Servlet que se ejecuta en un navegador web.",
+    "d": "Servlet que se ejecuta en un servidor web."
+   },
+   "respuesta": "d",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 21 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Al acceder al código del Programa1 mediante el método post:",
+   "opciones": {
+    "a": "Se genera un error.",
+    "b": "Se obtiene la misma información que si se accediese al programa mediante el método get.",
+    "c": "Se obtiene una respuesta vacía",
+    "d": "No se recibe ninguna respuesta."
+   },
+   "respuesta": "a",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 22 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "¿Qué hace la línea de código marcada con el número 1?:",
+   "opciones": {
+    "a": "Define en el objeto respuesta MIME de la misma.",
+    "b": "Configura el entorno de ejecución de Programa1 para poder escribir una página HTML.",
+    "c": "Indica al servidor de aplicaciones que se va a enviar una respuesta formada pro texto y código HTML.",
+    "d": "Genera un trozo de código HTML que tiene que existir en toda página web."
+   },
+   "respuesta": "c",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 23 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Cuando un usuario provoca la ejecución del Programa1, leyendo la respuesta en MS Internet Explorer 7, obtiene un resultado cuya segunda línea de respuesta es:",
+   "opciones": {
+    "a": "El valor numérico de un contador que proporciona el número total de ejecuciones de Programa1 desde su puesta en marcha inicial.",
+    "b": "El valor numérico de un contador que proporciona el número total de peticiones en una única sesión.",
+    "c": "El valor numérico de un contador que proporciona el número total de peticiones de un determinado usuario",
+    "d": "Un contador que siempre contiene el valor 1."
+   },
+   "respuesta": "a",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 24 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Cuando un usuario provoca la ejecución del Programa1, leyendo la respuesta en MS Internet Explorer 7, obtiene un resultado cuya tercera línea de respuesta es:",
+   "opciones": {
+    "a": "El valor numérico de un contador que proporciona el número total de ejecuciones de Programa1 desde su puesta en marcha inicial.",
+    "b": "El valor numérico de un contador que proporciona el número total de peticiones en una sesión.",
+    "c": "El valor numérico de un contador que proporciona el número total de peticiones de un determinado usuario.",
+    "d": "Un contador que siempre contiene el valor 1."
+   },
+   "respuesta": "b",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 25 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Cuando un usuario provoca la ejecución del Programa1, leyendo la respuesta en MS Internet Explorer 7, obtiene un resultado cuya cuarta línea de respuesta es:",
+   "opciones": {
+    "a": "El tiempo de ejecución del programa de Programa1.",
+    "b": "La fecha en la que se arrancó por primera vez de Programa1.",
+    "c": "Sólo la fecha actual.",
+    "d": "Todos los datos relacionados con la fecha y hora actual."
+   },
+   "respuesta": "d",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 26 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "¿Cuántas clases se implementan en el código del Programa1?:",
+   "opciones": {
+    "a": "Una.",
+    "b": "Dos.",
+    "c": "Tres.",
+    "d": "Ninguna."
+   },
+   "respuesta": "b",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 27 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "¿Cuántos objetos de la clase Servicio pueden existir?:",
+   "opciones": {
+    "a": "Ninguno.",
+    "b": "Uno.",
+    "c": "Dos.",
+    "d": "Depende del número de peticiones simultáneas que reciba Programa1."
+   },
+   "respuesta": "b",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 28 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Respecto al programa ALCANCE, al ejecutarse, ¿qué imprime el método main?:",
+   "opciones": {
+    "a": "X=3.",
+    "b": "X=5,X=10,X=2,X=9,X=2,X=2",
+    "c": "X=2,X=2,X=2,X=2,X=2,X=2",
+    "d": "X=5,X=10,Y=2,Y=9,X=2,X=2"
+   },
+   "respuesta": "b",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 29 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "El programa ALCANCE se encuentra escrito en lenguaje:",
+   "opciones": {
+    "a": "JAVA.",
+    "b": "C#.",
+    "c": "BASIC.",
+    "d": "FORTRAN."
+   },
+   "respuesta": "a",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 30 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "El programa SERIE ante la entrada {1,2,3,4,5}, producirá una salida :",
+   "opciones": {
+    "a": "{15,14,12,9,5}",
+    "b": "{5,15,14,12,9}",
+    "c": "{5,4,3,2,1}.",
+    "d": "Se producirá error."
+   },
+   "respuesta": "a",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 31 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "¿Qué estructura de datos se emplea en el programa SERIE?",
+   "opciones": {
+    "a": "Una cola.",
+    "b": "Un array.",
+    "c": "Una pila.",
+    "d": "Una lista."
+   },
+   "respuesta": "b",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 32 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "El algoritmo que se emplea en el programa SERIE es un algoritmo de:",
+   "opciones": {
+    "a": "Ordenación.",
+    "b": "Recursividad.",
+    "c": "Búsqueda.",
+    "d": "Iteración."
+   },
+   "respuesta": "d",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 33 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "El programa MATRIZ recibe como parámetro una matriz, ¿Qué operación realiza con dicha matriz?:",
+   "opciones": {
+    "a": "Realiza una suma de sus columnas.",
+    "b": "Realiza una suma de sus filas.",
+    "c": "Realiza una resta de sus filas.",
+    "d": "Realiza un intercambio de filas por columnas."
+   },
+   "respuesta": "d",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 34 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "El programa MATRIZ podría haberse codificado utilizando un algoritmo de tipo?",
+   "opciones": {
+    "a": "Recursivo.",
+    "b": "Funcional.",
+    "c": "Matricial.",
+    "d": "Lineal."
+   },
+   "respuesta": "a",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 35 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "La sentencia “getColumnas(A)” del programa MATRIZ, se refiere a:",
+   "opciones": {
+    "a": "Llamada recursiva a la función getcolumnas,",
+    "b": "Llamada a una función.",
+    "c": "Llamada a un Subprocedimiento.",
+    "d": "Instanciación de un objeto de tipo getcolumnas."
+   },
+   "respuesta": "b",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 36 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "La sentencia salida.length del programa SERIE:",
+   "opciones": {
+    "a": "Se utiliza para crear el array “salida” con una longitud fija.",
+    "b": "Se utiliza para obtener la longitud del primer elemento del array “salida”.",
+    "c": "Se utiliza para obtener el primer elemento del array “salida”.",
+    "d": "Se utiliza para obtener la longitud del array “salida”."
+   },
+   "respuesta": "d",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 37 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "¿Cuál de las siguientes afirmaciones sobre los programas de este ejercicio (ALCANCE,SERIE,MATRIZ y VENTANA) es incorrecta?",
+   "opciones": {
+    "a": "“int” es un tipo de datos primitivo de Java.",
+    "b": "“public” es una palabra reservada.",
+    "c": "Ninguno de los programas de este ejercicio incluye comentarios.",
+    "d": "Todos estos programas son portables entre distintos sistemas operativos."
+   },
+   "respuesta": "c",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 38 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "En el programa VENTANA la sentencia “// FIN” se refiere a :",
+   "opciones": {
+    "a": "Una sentencia de asignación.",
+    "b": "Una sentencia de comparación.",
+    "c": "Una sentencia de finalización de programa.",
+    "d": "Un comentario."
+   },
+   "respuesta": "d",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 39 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "En el programa VENTANA la sentencia “extends Frame implements MouseMotionListener” se refiere a :",
+   "opciones": {
+    "a": "Con “extends” indicamos que la clase Ventana hereda de la clase Frame y con “implements” indicamos que implementa la interface MouseMotionListener.",
+    "b": "Con “implements” indicamos que la clase Ventana hereda de la clase ”MouseMotionListener y con “extends” indicamos que implementa la interface Frame.",
+    "c": "Con “extends” indicamos que la clase Ventana hereda de la clase base Object.",
+    "d": "Con “implements” indicamos que la clase Ventana hereda de la clase base Object."
+   },
+   "respuesta": "a",
+   "supuesto": "S3",
+   "explicacion": "Pregunta 40 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "¿Cuál de las siguientes afirmaciones es falsa en Java?",
+   "opciones": {
+    "a": "Es posible definir arrays bidimensionales de la forma a[i][j], donde cada fila a[i] puede tener distinta longitud.",
+    "b": "No es posible declarar arrays con memoria estática.",
+    "c": "“Java” es un array.",
+    "d": "Un array es un objeto."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta Reserva 1 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "¿Cuál de los siguientes no es un nivel de acceso correcto para las variables de instancia y los métodos definidos en una clase en Java?",
+   "opciones": {
+    "a": "Public.",
+    "b": "Restricted.",
+    "c": "Private.",
+    "d": "Friendly."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta Reserva 2 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "¿Cómo es posible crear objetos de una clase cuyos constructores son todos privados?",
+   "opciones": {
+    "a": "Definiendo una superclase con constructores públicos.",
+    "b": "Definiendo una subclase y declarando públicos los constructores heredados.",
+    "c": "Definiendo un método estático público en la clase que cree un objeto de la clase y lo devuelva.",
+    "d": "No es posible."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta Reserva 3 del examen oficial. Respuesta según la plantilla definitiva: C."
+  }
+ ]
+}

@@ -1,0 +1,290 @@
+{
+ "titulo": "2008 Interna · 2ª parte · Bloque IV",
+ "descripcion": "TAI 2008 · Promoción interna · 1er ejercicio, segunda parte (supuestos prácticos) · Bloque IV. Preguntas anuladas (no incluidas): ninguna.",
+ "supuestos": {
+  "S1": {
+   "texto": "PREGUNTAS 1 A 11. El Instituto Nacional de Formación Pública (INFP), a través de su Área Informática, ha decidido acometer la renovación del Centro de Proceso de Datos (CPD) localizado en el edificio de sus Servicios Centrales. La Dirección aprovechará esta renovación para la redefinición de las políticas de seguridad, tanto a nivel corporativo, como específicas de los sistemas de información, para en base a las mismas realizar una planificación de la seguridad (física, lógica, organizativa y legal). Este Centro de Proceso aloja las infraestructuras y los sistemas físicos y lógicos de base que soportan todo un conjunto de servicios departamentales y aplicaciones para su uso por parte del personal de estos Servicios Centrales, herramientas de trabajo en grupo y colaborativas, y los sistemas de almacenamiento de información necesarios. También se ha decidido, tras realizar las pruebas pertinentes, que diversos servidores de aplicaciones de este nuevo Centro de Proceso de Datos soporten parte de la lógica de negocio de los sistemas de información más importantes para la gestión del Instituto, sistemas cuyo núcleo central se encuentra en las instalaciones de alta seguridad del Ministerio de Administraciones Públicas. Por último, cabe destacar que el Centro de Proceso de Datos deberá albergar los dispositivos y elementos de comunicaciones necesarios a nivel de área local y para la interconexión del subsistema horizontal del sistema de cableado estructurado. Desde el armario de distribución del edificio se realiza el enlace MAN (Metropolitan Area Network) con el Ministerio de Administraciones Públicas. En cuanto a la asignación de responsabilidades será el Área de Gestión Económica del Instituto quien acometa la obra y construcción del nuevo recinto, debiendo dejarlo totalmente acondicionado para la instalación de los distintos equipos. Para ello, el Servicio de Sistemas y Comunicaciones del Área Informática le proporcionará toda una serie de directrices y líneas básicas que deben servirle de referencia. Ante la insuficiencia de personal cualificado, la Jefa del Servicio ha considerado necesaria la contratación de servicios profesionales de instalación y configuración de los sistemas, equipos y arquitectura necesarios una vez acondicionado el recinto. Si usted es uno de los funcionarios pertenecientes al Servicio de Sistemas y Comunicaciones del Área Informática del Instituto, al que se le encomienda el control de los trabajos realizados por la S.G de Gestión Económica y por la empresa contratista, deberá ser capaz de responder a las siguientes cuestiones:"
+  },
+  "S2": {
+   "texto": "PREGUNTAS 12 A 20. Un Organismo Autónomo (en adelante ORG) de cierto Ministerio acaba de ser creado recientemente y usted se acaba de incorporar al Departamento de Sistemas, Comunicaciones y Seguridad. Las funciones de este Organismo incluyen la promoción y venta por los medios tradicionales y a través de Internet de determinadas publicaciones y estudios del Ministerio. Para lo segundo, el Organismo desea establecer una ‘Tienda Virtual’ en Internet. El Organismo tiene oficinas repartidas por 10 capitales de provincia (P1 a P10) y un pequeño Centro de Proceso de Datos, donde residen todos sus servidores y equipamiento de comunicaciones, situado en la sede principal (P1). En cada oficina (Pi) se dispone de una Red de Área Local (LANi). En el reciente Plan Estratégico del Organismo se ha decidido interconectar todas estas oficinas con la sede central, utilizando redes de comunicaciones privadas y seguras. Además, cada oficina dispone de un servidor Linux para identificación de usuarios y como servidor de ficheros. Los usuarios disponen de PCs con Windows XP. En relación con esta situación, se plantean las siguientes preguntas:"
+  }
+ },
+ "preguntas": [
+  {
+   "pregunta": "Con la finalidad de cumplir con los requerimientos ambientales especificados por los fabricantes de hardware instalados en la sala, así como las normativas ASHRAE, es necesario mantener la temperatura dentro de la sala a 21º C., con una tolerancia de +/- 1º C., y una humedad relativa del 50% con una tolerancia +/ - 5%, teniendo en cuenta que...",
+   "opciones": {
+    "a": "Si la humedad en el CPD sube mucho, se van a producir serios problemas en el manejo del papel y de condensación en las partes electrónicas.",
+    "b": "Si la humedad en el CPD sube mucho, la electricidad estática resultante del contacto de un simple dedo puede dañar irreparablemente los componentes y alterar la información.",
+    "c": "Si la humedad en el CPD sube mucho, sus medios de almacenamiento de datos pueden sufrir pérdida de oxidación, lo que aumenta la posibilidad de pérdida o alteración de la información.",
+    "d": "Si la humedad en el CPD sube mucho, debe pasar a gestionar la climatización del CPD el sistema de aire acondicionado de “confort”."
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 1 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Señale cuál de las siguientes afirmaciones es verdadera en relación con la fibra óptica.",
+   "opciones": {
+    "a": "La fibra óptica mono-modo permite un gran ancho de banda (>10Gbps).",
+    "b": "La fibra óptica mono-modo presenta mayor dispersión modal.",
+    "c": "A mayor dispersión modal, mayor ancho de banda.",
+    "d": "La fibra óptica mono-modo presenta un núcleo con tamaño superior a 50 µm. aproximadamente."
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 2 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "La tecnología LAN a utilizar para servidores y equipos de interconexión es 1000BaseTx. Suponiendo un máximo de 8 equipos conectados a un mismo switch, estará garantizado para cada equipo un ancho de banda máximo de...",
+   "opciones": {
+    "a": "1Gbps, menos la carga del protocolo.",
+    "b": "10 Gbps, más la carga del protocolo.",
+    "c": "Como máximo, la velocidad nominal de la red / 8, menos la carga del protocolo.",
+    "d": "Como máximo, la velocidad nominal de la red / 8, más la carga del protocolo."
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 3 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "En el protocolo IP v4, ¿cuantos hosts podrían direccionarse si se utilizasen 6 bits para identificar los hosts dentro de una subred?.",
+   "opciones": {
+    "a": "32",
+    "b": "62",
+    "c": "64",
+    "d": "128"
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 4 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "¿Qué categoría de servicio sería la más adecuada en un ATM si tuviéramos caudales variables (a ráfagas) pero que al mismo tiempo presentaran unos requerimientos estrictos en los valores máximos de retardo y jitter?",
+   "opciones": {
+    "a": "CBR",
+    "b": "VBR-RT",
+    "c": "VBR-NRT",
+    "d": "ABR"
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 5 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Para algunos servicios puede ser necesario el establecimiento de una red privada virtual IP (VPN-IP) entre el INFP y el Ministerio de Administraciones Públicas con IPSec para proporcionar las propiedades de seguridad. Señale la afirmación correcta en relación a este último protocolo:",
+   "opciones": {
+    "a": "Es de nivel 2 por lo que se sitúa por debajo de IP en la pilar TCP/IP.",
+    "b": "En modo transporte, sólo la carga útil del paquete IP es cifrada y/o autenticada.",
+    "c": "En modo transporte, el paquete en cuestión debe ser encapsulado en un nuevo paquete IP para que funcione el enrutamiento.",
+    "d": "Se basa en el algoritmo asimétrico Triple-DES para confidencialidad."
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 6 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Los cortafuegos serán utilizados para proteger DMZs y zonas internas de la red corporativa. Señale cuál de los siguientes productos es un cortafuego y puede utilizarse con este objetivo:",
+   "opciones": {
+    "a": "ISA Server 2006.",
+    "b": "Hibernate.",
+    "c": "Vignette WebCapture.",
+    "d": "Eclipse Server 2.01."
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 7 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Para proporcionar confidencialidad en una comunicación de A a B en un sistema criptográfico de clave pública:",
+   "opciones": {
+    "a": "A cifra con la clave pública de A.",
+    "b": "A cifra con la clave pública de B.",
+    "c": "A cifra con la clave privada de B.",
+    "d": "A cifra con la clave privada de A."
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 8 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Supongamos un sistema criptográfico de clave privada o simétrico con 6 emisores-receptores que desean intercambiar mensajes cifrados. El nº total de claves que deberá almacenar cada usuario será...",
+   "opciones": {
+    "a": "15",
+    "b": "12",
+    "c": "7",
+    "d": "5"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 9 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Los pequeños archivos de datos que algunos sitios Web depositan automáticamente en las computadoras de los visitantes, cuyo objetivo es almacenar información sobre las personas y sus preferencias, se denominan...",
+   "opciones": {
+    "a": "Sockets.",
+    "b": "Servlets.",
+    "c": "Cookies.",
+    "d": "Plug-ins."
+   },
+   "respuesta": "c",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 10 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Una de las herramientas de trabajo en grupo más utilizadas es el correo electrónico. Los mensajes se intercambian tanto a nivel interno entre usuarios del INFP como a nivel externo con usuarios con los que no tienen por qué existir relaciones de confianza, incluyendo la posibilidad de envío de adjuntos. Por lo tanto, su sistema de correo electrónico deberá soportar:",
+   "opciones": {
+    "a": "S/MIME, SNMP y PGP",
+    "b": "PGP, SNMP y IMAP4",
+    "c": "PGP, SMTP y ICMP",
+    "d": "S/MIME, SMTP y POP3."
+   },
+   "respuesta": "d",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 11 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Se plantea establecer redes inalámbricas seguras en algunas oficinas Pi. Para ello, es importante que dichos portátiles tengan la capacidad de conectarse a través de redes inalámbricas seguras ¿Cuál de los siguientes es un protocolo utilizado para garantizar la seguridad en una conexión inalámbrica?",
+   "opciones": {
+    "a": "HTTP",
+    "b": "WPA-PSK",
+    "c": "GSM",
+    "d": "VLAN"
+   },
+   "respuesta": "b",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 12 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "El Organismo está revisando toda su estrategia en cuanto a almacenamiento y backup. Para el almacenamiento centralizado de todos los datos del organismo, ¿cuál de las siguientes tecnologías es adecuada?",
+   "opciones": {
+    "a": "Veritas",
+    "b": "SIP",
+    "c": "OOTU – Opitical One Time Use",
+    "d": "SAN / NAS"
+   },
+   "respuesta": "d",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 13 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Se desea contar con un directorio central donde se registren todos los datos de los usuarios del Organismo, ubicación, dependencia y que pueda ser utilizado para autenticación en diversas aplicaciones ¿Cuál de los siguientes NO sería valido para crear un directorio corporativo?",
+   "opciones": {
+    "a": "OpenLDAP",
+    "b": "Fedora DS",
+    "c": "Microsoft Active Directory",
+    "d": "Nagios DS"
+   },
+   "respuesta": "d",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 14 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "En cada oficina (Pi) se han planteado unas necesidades de direccionamiento IP interno. Si se decidiera que el servidor de sede otorgara las direcciones IP dinámicamente, deberíamos habilitar servicios:",
+   "opciones": {
+    "a": "DHCP",
+    "b": "Resolución WINS",
+    "c": "OSPF",
+    "d": "Dynamic IP"
+   },
+   "respuesta": "a",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 15 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "El Ministerio del que depende el Organismo le ha asignado una clase C privada para sus necesidades de direccionamiento IP interno. Teniendo en cuenta que cada red es un rango separado, y siendo PCi el número de equipos de usuario final en cada sede (con i de 1 a 10) y SERV el número de servidores ¿En cúal de los siguientes casos sería insuficiente este rango?",
+   "opciones": {
+    "a": "SERV = 50, PC1 = 50, PC2= 20, PC3 = 20, PC4 = 20, PC5 = 10, PC6 = 10, PC7 = 10, PC8 = 10, PC9 = 10, PC10 = 10",
+    "b": "SERV = 50, PC1 = 20, PC2= 20, PC3 = 10, PC4 = 10, PC5 = 10, PC6 = 10, PC7 = 10, PC8 = 10, PC9 = 10, PC10 = 10",
+    "c": "SERV = 25, PC1 = 25, PC2= 25, PC3 = 25, PC4 = 25, PC5 = 10, PC6 = 10, PC7 = 10, PC8 = 10, PC9 = 10, PC10 = 10",
+    "d": "SERV = 25, PC1 = 25, PC2= 10, PC3 = 10, PC4 = 10, PC5 = 10, PC6 = 10, PC7 = 10, PC8 = 10, PC9 = 10, PC10 = 10"
+   },
+   "respuesta": "a",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 16 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Según lo anterior, suponiendo que sea 10.200.10.0/24 el direccionamiento asignado al Organismo y teniendo en cuenta que el número de servidores es igual a 50 ¿Cuál de los siguientes podría ser la dirección de la red de servidores del Organismo?",
+   "opciones": {
+    "a": "10.200.10.0/27",
+    "b": "10.200.10.32/27",
+    "c": "10.200.10.0/26",
+    "d": "10.200.10.0/28"
+   },
+   "respuesta": "c",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 17 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Nuestro Proveedor de Servicios de Internet nos ha propuesto un servicio de filtrado antivirus y antispam en el correo electrónico del Organismo. Esto implica que todo correo electrónico dirigido a nuestro dominio de correo (@org.es) deberá entrar por una pasarela de dicho proveedor. Para ello, ¿qué tipo de registro deberemos modificar en nuestro DNS externo?",
+   "opciones": {
+    "a": "MX-25",
+    "b": "MAIL",
+    "c": "MX",
+    "d": "NS"
+   },
+   "respuesta": "c",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 18 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Además, una de las preocupaciones de la Dirección del Organismo es el creciente número de correo SPAM recibido.¿Cuál de las siguientes no sería una medida aplicable al antiSpam dentro de la pasarela de entrada de correo electrónico?",
+   "opciones": {
+    "a": "Medidas heurísticas, basadas en cabeceras, cuerpo, remitente, idioma, etc.",
+    "b": "Análisis de reputación del remitente.",
+    "c": "Listas negras de correo (RBL – Relay Black List)",
+    "d": "Medidas Newtonianas, consistentes en determinar el peso específico de un correo electrónico en base a ciertos parámetros. A partir de un determinado umbral se puede calificar como Spam, con un grado de fiabilidad muy alto."
+   },
+   "respuesta": "d",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 19 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Para la navegación por Internet de los usuarios del Organismo se ha planteado establecer un servidor interno que hará de puente con la conexión a Internet. Este servidor enmascarará las direcciones IP privadas de forma que en Internet sólo se vea una dirección IP pública. El servidor anterior, además tendrá Caché para páginas descargadas, listas de acceso, logs, etc. Por tanto, necesitamos instalar un:",
+   "opciones": {
+    "a": "Servidor Proxy",
+    "b": "AntiRelay Bombing",
+    "c": "Servidor de aplicaciones",
+    "d": "Servidor web caché"
+   },
+   "respuesta": "a",
+   "supuesto": "S2",
+   "explicacion": "Pregunta 20 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "En cualquier caso, este servidor deberá tener acceso a Internet. Pero no deseamos que todos los equipos tengan acceso a Internet, sino que estén protegidos en redes internas. Para dividir nuestras redes en redes internas y redes expuestas o DMZs necesitaremos contar con un",
+   "opciones": {
+    "a": "Servidor web",
+    "b": "Antivirus de pasarela",
+    "c": "Firewall",
+    "d": "DMZ Server"
+   },
+   "respuesta": "c",
+   "supuesto": "S2",
+   "explicacion": "Pregunta Reserva 1 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Para los servicios de Tienda Virtual en Internet el organismo va a contar con un rango de direccionamiento público. Teniendo en cuenta que se plantea la necesidad de contar con 10 direcciones públicas (para 10 servidores) ¿cuál de las siguientes subredes no sería suficiente?",
+   "opciones": {
+    "a": "210.11.211.0/28",
+    "b": "210.11.211.192/28",
+    "c": "210.11.211.32/27",
+    "d": "210.11.211.64/29"
+   },
+   "respuesta": "d",
+   "supuesto": "S2",
+   "explicacion": "Pregunta Reserva 2 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "En una sede determinada del Organismo se ha asignado el rango de direccionamiento IP: 10.200.10.128/28. ¿Cuál de los siguientes equipos no tiene dirección IP correspondiente a esa sede?",
+   "opciones": {
+    "a": "10.200.10.130",
+    "b": "10.200.10.135",
+    "c": "10.200.10.140",
+    "d": "10.200.10.145"
+   },
+   "respuesta": "d",
+   "supuesto": "S2",
+   "explicacion": "Pregunta Reserva 3 del examen oficial. Respuesta según la plantilla definitiva: D."
+  }
+ ]
+}

@@ -1,0 +1,941 @@
+{
+ "titulo": "2019 Libre · Primera parte",
+ "descripcion": "TAI 2019 · Acceso libre · Primera parte. Preguntas anuladas (no incluidas): ninguna.",
+ "preguntas": [
+  {
+   "pregunta": "En relación a los derechos y deberes de los ciudadanos, el artículo 30 de la Constitución Española indica que:",
+   "opciones": {
+    "a": "Mediante ley podrán ser de obligado cumplimiento los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.",
+    "b": "Mediante Real Decreto podrán ser de obligado cumplimiento los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.",
+    "c": "Mediante ley podrán eliminarse los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.",
+    "d": "Mediante ley podrán regularse los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública."
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 1 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Según el artículo 62 de la Constitución Española, ¿a quién corresponde expedir los decretos acordados en el Consejo de Ministros?",
+   "opciones": {
+    "a": "Al Rey.",
+    "b": "Al Presidente del Gobierno.",
+    "c": "Al titular del Ministerio de la Presidencia.",
+    "d": "Al Presidente de la Mesa del Congreso."
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 2 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Según el artículo 159 de la Constitución Española, el Tribunal Constitucional se compone de:",
+   "opciones": {
+    "a": "Doce miembros nombrados por el Rey; de ellos, tres serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.",
+    "b": "Doce miembros nombrados por el Rey; de ellos, cuatro serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.",
+    "c": "Dieciséis miembros nombrados por el Rey; de ellos, cuatro serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.",
+    "d": "Dieciséis miembros nombrados por el Rey; de ellos, tres serán a propuesta del Congreso por mayoría de tres quintos de sus miembros."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 3 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Según el artículo 68 de la Constitución Española, indique de cuántos diputados se compone el Congreso:",
+   "opciones": {
+    "a": "De un mínimo de 250 y de un máximo de 350.",
+    "b": "De un mínimo de 300 y de un máximo de 400.",
+    "c": "De un mínimo de 300 y de un máximo de 350.",
+    "d": "De un mínimo de 350 y de un máximo de 400."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 4 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Según se expone en el artículo 113 de la Constitución Española, la moción de censura deberá ser propuesta por:",
+   "opciones": {
+    "a": "Al menos la décima parte de los Diputados.",
+    "b": "Al menos un veinte por ciento de los Diputados.",
+    "c": "Al menos la décima parte de cada una de las Cámaras.",
+    "d": "Al menos 20 Diputados y 20 Senadores."
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 5 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "¿Cuál de los siguientes NO es uno de los 17 Objetivos de Desarrollo Sostenibles de la Agenda 2030?",
+   "opciones": {
+    "a": "Hambre cero.",
+    "b": "Educación de calidad.",
+    "c": "Aguas residuales y saneamiento.",
+    "d": "Trabajo decente y crecimiento económico."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 6 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Según la Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno, ¿cuál de los siguientes NO es miembro de la Comisión de Transparencia y Buen Gobierno?",
+   "opciones": {
+    "a": "Un Diputado.",
+    "b": "Un representante de la Subsecretaria de Estado de Administraciones Públicas.",
+    "c": "Un representante del Defensor del Pueblo.",
+    "d": "Un representante de la Autoridad Independiente de Responsabilidad Fiscal."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 7 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Indique cuál es el Título de la Constitución Española relativo a la Organización Territorial del Estado:",
+   "opciones": {
+    "a": "Título IV.",
+    "b": "Título VI.",
+    "c": "Título VIII.",
+    "d": "Título X."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 8 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "De acuerdo con el artículo 103.1 de la Constitución Española, la Administración Pública sirve con objetividad los intereses generales y actúa de acuerdo con los principios de:",
+   "opciones": {
+    "a": "Eficacia, eficiencia, descentralización, desconcentración y cooperación, con sometimiento pleno a la Ley y al Derecho.",
+    "b": "Eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho.",
+    "c": "Eficacia, jerarquía, descentralización, concentración y coordinación, con sometimiento pleno al ordenamiento jurídico.",
+    "d": "Eficacia, jerarquía, descentralización, desconcentración y cooperación, con sometimiento pleno a la Ley y al Derecho."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 9 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Según lo establecido en el artículo 82 de la Constitución Española, cuando se trate de refundir varios textos legales en uno solo, la delegación legislativa de las Cortes Generales en el Gobierno deberá otorgarse mediante:",
+   "opciones": {
+    "a": "Una Ley de Bases.",
+    "b": "Una Ley Orgánica.",
+    "c": "Una Ley Ordinaria.",
+    "d": "Un Decreto Legislativo."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 10 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "En el artículo 51 de la Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres, se definen criterios de actuación de las Administraciones públicas. ¿Cuál de los siguientes es uno de ellos?",
+   "opciones": {
+    "a": "Facilitar la conciliación de la vida familiar y laboral, sin menoscabo de la formación profesional y acción social.",
+    "b": "Fomentar la participación en igualdad, tanto en el acceso al empleo público como a lo largo de la carrera profesional.",
+    "c": "Establecer medidas cautelares de protección frente al acoso sexual.",
+    "d": "Establecer medidas efectivas para eliminar cualquier discriminación retributiva, directa o indirecta, por razón de sexo."
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 11 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Según el artículo 8 de la Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres, todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye:",
+   "opciones": {
+    "a": "Discriminación indirecta por razón de sexo.",
+    "b": "Discriminación directa por razón de sexo.",
+    "c": "Discriminación por asociación en razón de sexo.",
+    "d": "Discriminación maternal por razón de sexo."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 12 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Según el artículo 26 de la Ley 39/2006, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia, señale la opción correcta en relación a la clasificación de los grados de dependencia:",
+   "opciones": {
+    "a": "Grado I. Dependencia moderada: cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria, al menos una vez al día o tiene necesidades de apoyo intermitente o limitado para su autonomía personal.",
+    "b": "Grado II. Gran dependencia: cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria una o dos veces al día, pero no quiere el apoyo permanente de un cuidador o tiene necesidades de apoyo extenso para su autonomía personal.",
+    "c": "Grado III. Dependencia total: cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria varias veces al día y, por su pérdida total de autonomía necesita el apoyo indispensable y continuo de otra persona o tiene necesidades de apoyo generalizado para su autonomía personal.",
+    "d": "Grado IV. Dependencia máxima: cuando la persona necesita constantemente ayuda para realizar cualquier actividad básica de la vida diaria."
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 13 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "En relación al DNIe v3.0, indique la respuesta correcta:",
+   "opciones": {
+    "a": "Contiene dos certificados electrónicos de componentes: uno de Autenticación y otro de Firma.",
+    "b": "La renovación de los certificados incluidos en la tarjeta del DNI electrónico puede realizarse en los Puntos de Actualización del DNIe y a través de Internet.",
+    "c": "Actualmente, los certificados electrónicos de Autenticación y de Firma Electrónica que contiene tienen un plazo de validez de 24 meses.",
+    "d": "El PIN debe tener un mínimo de 8 caracteres y un máximo de 12."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 14 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "La nueva Agenda Digital \"España Digital 2025\" recoge un conjunto de medidas, reformas e inversiones. ¿En cuántos ejes se articulan estas medidas?",
+   "opciones": {
+    "a": "6",
+    "b": "9",
+    "c": "12",
+    "d": "10"
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 15 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "¿Qué algoritmos criptográficos soporta el DNIe v3.0?",
+   "opciones": {
+    "a": "RSA, PGP y Blowfish.",
+    "b": "RC5 y algoritmo de hash MD5.",
+    "c": "ElGamal, algoritmo de hash MD5 y cifrado simétrico Triple DES.",
+    "d": "RSA, algoritmo de hash SHA-256 y cifrado simétrico Triple DES y AES."
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 16 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Con respecto a la prescripción de las sanciones referidas a la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales, señale cuál de estas afirmaciones es correcta:",
+   "opciones": {
+    "a": "Las sanciones por importe igual o inferior a 40.000 euros, prescriben en el plazo de diez meses.",
+    "b": "Las sanciones por importe igual o inferior a 40.000 euros, prescriben en el plazo de un año.",
+    "c": "Las sanciones por importe igual o inferior a 40.000 euros, prescriben en el plazo de dos años",
+    "d": "Las sanciones por importe igual o inferior a 40.000 euros, prescriben en el plazo de tres años."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 17 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Señale la respuesta correcta en relación al ámbito de aplicación material del Reglamento (UE) 2016/679 en lo que respecta al tratamiento de datos personales:",
+   "opciones": {
+    "a": "Se aplica al tratamiento total o parcialmente automatizado de datos personales por parte de las autoridades competentes con fines de prevención, investigación, detección o enjuiciamiento de infracciones penales, o de ejecución de sanciones penales, incluida la de protección frente a amenazas a la seguridad pública y su prevención.",
+    "b": "Se aplica al tratamiento total o parcialmente automatizado de datos personales, así como al tratamiento no automatizado de datos personales contenidos o destinados a ser incluidos en un fichero.",
+    "c": "Se aplica al tratamiento de datos personales efectuado por una persona física en el ejercicio de actividades exclusivamente personales o domésticas.",
+    "d": "Se aplica al tratamiento total de datos personales."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 18 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Según el Esquema Nacional de Seguridad, ¿cuál de las siguientes medidas de seguridad afecta a la dimensión de Trazabilidad?",
+   "opciones": {
+    "a": "Copias de seguridad.",
+    "b": "Sellos de tiempo.",
+    "c": "Cifrado.",
+    "d": "Firma electrónica."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 19 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Conforme al artículo 30 de la Ley 39/2015, de Procedimiento Administrativo Común de las Administraciones Públicas, el cómputo de plazos señalados en días, siempre que por Ley o en el Derecho de la Unión Europea no se exprese otro cómputo, se entienden como:",
+   "opciones": {
+    "a": "Días hábiles, contados a partir del día siguiente a aquel que tenga la notificación o publicación del acto de que se trate.",
+    "b": "Días hábiles, contados a partir del mismo día a aquel que tenga la notificación o publicación del acto de que se trate.",
+    "c": "Días naturales, contados a partir del día siguiente a aquel que tenga la notificación o publicación del acto de que se trate.",
+    "d": "Días naturales, contados a partir del mismo día a aquel que tenga la notificación o publicación del acto de que se trate."
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 20 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "La guía de auditoría, que identifica los requisitos a cumplir en conformidad con el Esquema Nacional de Interoperabilidad (ENI), contiene un conjunto de controles apropiados para evaluar el cumplimiento de lo previsto en el ENI, agrupados en tres categorías:",
+   "opciones": {
+    "a": "Marco organizativo, Marco operacional y Medidas de protección.",
+    "b": "Marco organizativo, Marco semántico y Marco de seguridad.",
+    "c": "Evaluación organizativa, Evaluación semántica y Evaluación temporal.",
+    "d": "Marco organizativo, Marco operacional y Medidas técnicas."
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 21 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "¿Cuál de las siguientes NO es una Norma Técnica de Interoperabilidad?",
+   "opciones": {
+    "a": "Catálogo de estándares.",
+    "b": "Modelo de Datos para el intercambio de asientos entre las Entidades Registrales.",
+    "c": "Protocolo de gestión de recursos de la Administración.",
+    "d": "Expediente Electrónico."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 22 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Dentro de los servicios horizontales de Administración Electrónica, indique la afirmación correcta respecto a la funcionalidad principal del producto eVisor:",
+   "opciones": {
+    "a": "Es un servicio que permite la creación de mapas interactivos para su presentación en portales web, cuadros de mando y otras aplicaciones sin necesidad de conocimientos de georreferenciación ni desarrollos adicionales.",
+    "b": "Es una aplicación web de generación de copia auténtica en papel de documentos con firma electrónica y de justificantes de firma electrónica.",
+    "c": "Es una herramienta basada en un Sistema de Información Territorial (GIS), que ofrece las funcionalidades necesarias para facilitar la gestión de la información de las Administraciones Públicas mediante la georreferenciación.",
+    "d": "Es una herramienta que ofrece el Observatorio de Accesibilidad Web para realizar el servicio de diagnóstico en línea para las Administraciones Públicas."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 23 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "¿Qué solución común permite la gestión de la nómina de empleados públicos?",
+   "opciones": {
+    "a": "SOROLLA2",
+    "b": "BADARAL",
+    "c": "NEDAES",
+    "d": "NOMINAe"
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 24 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "¿Qué es la arquitectura ARM?",
+   "opciones": {
+    "a": "Una arquitectura avanzada para microprocesadores RISC.",
+    "b": "Una arquitectura para computación en la nube, basada en el intercambio asíncrono de información entre nodos usando agentes autónomos.",
+    "c": "Una arquitectura de almacenamiento de información basada en redes de comunicaciones de fibra óptica.",
+    "d": "Una arquitectura de computación cuántica."
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 25 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Indique la velocidad máxima de transferencia del USB 4.0:",
+   "opciones": {
+    "a": "Hasta 20 Gbps.",
+    "b": "Hasta 30 Gbps.",
+    "c": "Hasta 40 Gbps.",
+    "d": "Hasta 50 Gbps."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 26 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Indique cuál de las siguientes es una tecnología de interfaz hardware:",
+   "opciones": {
+    "a": "Thunderbird",
+    "b": "HIT",
+    "c": "Thunderbolt",
+    "d": "RISC"
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 27 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "En relación con el almacenamiento, ¿qué es un SSD?",
+   "opciones": {
+    "a": "Secure System Disk. Es un sistema de almacenamiento de datos cifrado AES 128.",
+    "b": "Solid State Disk. Es un dispositivo de almacenamiento de datos que utiliza discos magnéticos.",
+    "c": "Solid State Drive. Es un dispositivo de almacenamiento de datos que utiliza memoria no volátil.",
+    "d": "Solid State Device. Es un dispositivo de almacenamiento de datos que utiliza memoria volátil."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 28 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "AV1 es un:",
+   "opciones": {
+    "a": "Nuevo sistema de realidad aumentada.",
+    "b": "Nuevo sistema operativo para la IoT.",
+    "c": "Nuevo códec de vídeo.",
+    "d": "Nuevo estándar de seguridad para WiFi 6."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 29 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Si un árbol binario lo recorremos siguiendo el orden siguiente: raíz, subárbol izquierdo, subárbol derecho, ¿cuál de los siguientes tipos de recorrido estamos utilizando?",
+   "opciones": {
+    "a": "Preorden",
+    "b": "Inorden",
+    "c": "Postorden",
+    "d": "Reorden"
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 30 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "En una distribución Linux, ¿qué directorio contiene, entre otros, los ficheros de configuración tanto a nivel de componentes del sistema operativo en sí, como de los programas y aplicaciones instaladas a posteriori?",
+   "opciones": {
+    "a": "/root",
+    "b": "/bin",
+    "c": "/dev",
+    "d": "/etc"
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 31 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "En los sistemas Linux, si se ejecuta el comando chmod 640 para modificar los permisos de un archivo, ¿qué permisos estoy asignando?",
+   "opciones": {
+    "a": "Acceso de lectura, escritura y ejecución al propietario, acceso de lectura al grupo y ningún acceso al resto de usuarios.",
+    "b": "Acceso de lectura, escritura y ejecución al propietario, acceso de lectura y escritura al grupo, y acceso de ejecución al resto de usuarios.",
+    "c": "Acceso de lectura y escritura al propietario, acceso de lectura al grupo, y ningún acceso al resto de usuarios.",
+    "d": "Acceso de lectura y escritura al propietario, acceso de ejecución al grupo, y ningún acceso al resto de usuarios."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 32 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "¿Cuál de los siguientes NO es un ORM (Mapeador Objeto-Relacional)?",
+   "opciones": {
+    "a": "ADO.NET Entity Framework",
+    "b": "Ruby Hibernation",
+    "c": "NHibernate",
+    "d": "Hibernate"
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 33 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "¿Cuál de las siguientes opciones NO se corresponde con una de las 12 Reglas de Codd?",
+   "opciones": {
+    "a": "Regla de la no subversión. Si el sistema ofrece una interfaz de acceso a bajo nivel, dicho acceso no se podrá usar para subvertir el sistema (por ejemplo para sortear restricciones de integridad o seguridad).",
+    "b": "Tratamiento sistemático de valores nulos. El sistema debe permitir que haya campos nulos. Se debe disponer de una representación de valores desconocidos y no aplicables diferente de los valores normales.",
+    "c": "Dependencia de la distribución. Que la base de datos se almacene o gestione de forma distribuida en varios servidores afecta al uso de la misma y a la programación de las aplicaciones de usuario.",
+    "d": "Catálogo dinámico en línea basado en el modelo relacional. El sistema debe soportar un catálogo en línea, el catálogo relacional, que da acceso a la estructura de la base de datos y que debe ser accesible a los usuarios autorizados."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 34 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Indique la definición correcta en referencia a los diagramas de flujo de datos de Métrica v3:",
+   "opciones": {
+    "a": "Almacén de datos: representa la información en movimiento utilizada por el sistema.",
+    "b": "Proceso de control: representa procesos que coordinan y sincronizan las actividades de otros procesos del diagrama de flujo de datos.",
+    "c": "Flujo de control: representa el flujo entre dos procesos de control.",
+    "d": "Flujo de datos: representa el movimiento de los datos, y establece la comunicación entre dos almacenes."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 35 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Una tabla se encuentra en Tercera Forma Normal (3FN) si:",
+   "opciones": {
+    "a": "Está en 2FN y todo atributo que no forma parte de una clave candidata depende de ella al completo.",
+    "b": "Está en 2FN y no existe ninguna dependencia transitiva de atributos no principales respecto de las claves.",
+    "c": "Está en 2FN y no existen relaciones de dependencia de reunión no triviales que no se generen desde las claves.",
+    "d": "Está en 2FN y los atributos que no forman parte de ninguna clave dependen de la clave principal."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 36 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Según Métrica v3, en la teoría de la normalización se define el término de Dependencia Funcional como:",
+   "opciones": {
+    "a": "Un atributo Y depende funcionalmente respecto de otro X, si depende funcionalmente de él en su totalidad, es decir, no depende de ninguno de los posibles atributos que formen parte de X.",
+    "b": "Un atributo Y se dice que depende funcionalmente de otro X si, y sólo si, a cada valor de X le corresponde un único valor de Y.",
+    "c": "Un atributo depende funcionalmente de otro si, y sólo si, depende de él a través de otro atributo.",
+    "d": "Un atributo X sólo puede tomar un único valor de dominio simple."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 37 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "En el lenguaje C++, si hablamos de un bucle con estructura do…while:",
+   "opciones": {
+    "a": "Sólo se ejecuta si la condición del bucle es verdadera.",
+    "b": "Evalúa la condición del bucle y después se ejecuta al menos una vez.",
+    "c": "Se ejecuta una vez antes de evaluar la condición del bucle.",
+    "d": "Se ejecuta una sola vez siempre y cuando sea verdadera la condición del bucle."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 38 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Señale la respuesta correcta en relación a las tecnologías y herramientas de desarrollo front-end:",
+   "opciones": {
+    "a": "Sass, Less y Stylus, son preprocesadores de CSS.",
+    "b": "Postman es una herramienta que sirve para probar la parte de front-end, no permitiendo validar los servicios REST.",
+    "c": "Node js fue construido con el motor de java jre 1.9",
+    "d": "Bootstrap es una herramienta de desarrollo que permite realizar test de los servicios REST, aislando al programador del front-end."
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 39 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "En Java, una clase declarada como 'abstract':",
+   "opciones": {
+    "a": "Puede no estar implementada o estarlo de manera incompleta.",
+    "b": "Puede ser instanciada.",
+    "c": "No puede ser extendida por subclases.",
+    "d": "No existe el modificador abstract en Java."
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 40 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "En la declaración de una clase en java, ¿mediante qué cláusula es posible definir un listado de uno o varios interfaces para la clase en cuestión?",
+   "opciones": {
+    "a": "Mediante la cláusula 'interfaces'.",
+    "b": "Mediante la cláusula 'declares'.",
+    "c": "Mediante la cláusula 'implements'.",
+    "d": "En Java no es posible declarar una clase con más de un interface."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 41 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Teniendo una base de datos relacional, con una tabla \"Empleados\" con campos {Id, Nombre, Puesto, Salario,....},\nindique cuál sería una forma válida de comenzar la creación de un Trigger en ANSI SQL, si lo que se quiere validar es un\ncambio de valor del campo \"Salario\":",
+   "opciones": {
+    "a": "CREATE TRIGGER Validar_salario BEFORE UPDATE OF Salario OF TABLE Empleados",
+    "b": "CREATE NEW TRIGGER BEFORE UPDATE OF Salario ON Empleados",
+    "c": "CREATE TRIGGER Validar_salario IN Empleados BEFORE UPDATE OF Salario",
+    "d": "CREATE TRIGGER Validar_salario BEFORE UPDATE OF Salario ON Empleados"
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 42 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Si utilizamos el gestor de base de datos Oracle (v.10g), ¿qué podríamos hacer si dentro de una transacción de la base de datos se quiere establecer un punto de recuperación?",
+   "opciones": {
+    "a": "Utilizar la sentencia SAVEPOINT y así definir un punto de salvaguarda dentro de una transacción.",
+    "b": "Utilizar la sentencia ROLLBACK y así definir un punto de salvaguarda dentro de una transacción",
+    "c": "Usar los comandos GRANT para dar permisos adecuados de administrador DBA sobre las tablas.",
+    "d": "Utilizar la sentencia RECOVERPOINT y así definir un punto de salvaguarda dentro de una transacción."
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 43 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Respecto a los patrones de diseño GoF (Gang of Four), indique cuál de las siguientes definiciones se corresponde con el patrón Decorator:",
+   "opciones": {
+    "a": "Proporciona el poder agregar una nueva funcionalidad a un objeto dinámicamente.",
+    "b": "Proporciona una interfaz unificada para un conjunto de interfaces de un subsistema.",
+    "c": "Proporciona un sustituto o representante de otro objeto para controlar el acceso a éste.",
+    "d": "Proporciona un modo de acceder secuencialmente a los elementos de un objeto agregado sin exponer su representación interna."
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 44 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Cuál de las siguientes afirmaciones NO se corresponde con el lenguaje UML:",
+   "opciones": {
+    "a": "Una clase se representa mediante un rectángulo con tres secciones, la superior contiene el identificador o nombre de la clase, la central contiene los atributos, y la inferior, las operaciones o métodos que tienen asociados.",
+    "b": "Las asociaciones son los elementos que representan las relaciones que existen entre los elementos estructurales que se utilizan en los modelos.",
+    "c": "Un tipo de asociación entre elementos estructurales es la dispersión.",
+    "d": "La agregación es un tipo de asociación entre elementos estructurales que representa una clase que es parte de otra."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 45 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "En JAVA, siendo x=6 e y=3 (ambas variables de tipo int), la operación x^y da como resultado:",
+   "opciones": {
+    "a": "216",
+    "b": "63",
+    "c": "3",
+    "d": "5"
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 46 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "En el entorno de programación .Net, indique que es un NuGet:",
+   "opciones": {
+    "a": "Una biblioteca de clases base.",
+    "b": "Un administrador de paquetes.",
+    "c": "Una implementación de .Net.",
+    "d": "Un entorno de ejecución."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 47 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Indique cuál de las siguientes opciones corresponde a una API de Java para el procesamiento de documentos en formato XML.",
+   "opciones": {
+    "a": "JNA",
+    "b": "StAX",
+    "c": "JNI",
+    "d": "JPaX"
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 48 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "¿Cuál NO es una característica de los servicios REST?",
+   "opciones": {
+    "a": "Utiliza métodos del protocolo HTTP de forma explícita.",
+    "b": "La solicitud no requiere que el servidor recupere información de estado de la aplicación.",
+    "c": "Son admitidos los formatos XML y JSON para la transmisión o recepción de datos.",
+    "d": "Usa la especificación UDDI para publicar y encontrar información sobre los servicios web expuestos."
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 49 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Indique, de entre las siguientes afirmaciones, cuál es relativa a Ruby on Rails (RoR):",
+   "opciones": {
+    "a": "Es un lenguaje de programación creado por G. Ruby.",
+    "b": "Es un framework de control de versiones escrito en el lenguaje Ruby.",
+    "c": "Es un framework de desarrollo de aplicaciones web basado en el patrón MVC.",
+    "d": "Es un servicio de .NET."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 50 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "En una sentencia \"if\" en el lenguaje de programación Python, ¿cómo se identifica el bloque de código a ejecutar si la condición se cumple?",
+   "opciones": {
+    "a": "El bloque debe estar delimitado por llaves {}",
+    "b": "El bloque debe estar delimitado por corchetes []",
+    "c": "El bloque debe estar delimitado por corchetes ()",
+    "d": "Cada línea del bloque debe estar precedida por el mismo número de espacios en blanco, con la misma sangría."
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 51 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "En el lenguaje XML, ¿cuál de las siguientes sentencias sería correcta para añadir comentarios?",
+   "opciones": {
+    "a": "<-- Aquí va el comentario /-->",
+    "b": "< Aquí va el comentario !>",
+    "c": "<!-- Aquí va el comentario -->",
+    "d": "<--! Aquí va el comentario -->"
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 52 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "En relación con el Real Decreto 1112/2018, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público, indique qué respuesta es INCORRECTA:",
+   "opciones": {
+    "a": "Las entidades obligadas deberán ofrecer un mecanismo de comunicación para presentar sugerencias y quejas.",
+    "b": "La primera revisión de accesibilidad deberá haberse realizado en el caso de los sitios web antes de dos años desde la entrada en vigor de este real decreto.",
+    "c": "La primera revisión de accesibilidad deberá haberse realizado en el caso de las aplicaciones móviles, antes de dos años desde la entrada en vigor de este real decreto.",
+    "d": "La entidad obligada deberá responder a la persona interesada sobre las solicitudes de información accesible y quejas, en el plazo de veinte días hábiles."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 53 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Según las Pautas de Accesibilidad para el Contenido Web (WCAG) 2.1, ¿cuál es el objetivo de que un contenido sea Distinguible?",
+   "opciones": {
+    "a": "Crear contenido que pueda presentarse de diferentes formas (por ejemplo, con una disposición más simple) sin perder información o estructura.",
+    "b": "Facilitar a los usuarios ver y oír el contenido, incluyendo la separación entre el primer plano y el fondo.",
+    "c": "Proporcionar alternativas textuales para todo contenido no textual de modo que se pueda convertir a otros formatos que las personas necesiten, tales como textos ampliados, braille, voz, símbolos o en un lenguaje más simple.",
+    "d": "Proporcionar alternativas para los medios tempodependientes."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 54 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Según Métrica v3, ¿qué tipo de pruebas consiste en determinar que los tiempos de respuesta están dentro de los intervalos establecidos en las especificaciones del sistema?",
+   "opciones": {
+    "a": "Pruebas de respuesta.",
+    "b": "Pruebas de sobrecarga.",
+    "c": "Pruebas de rendimiento.",
+    "d": "Pruebas de tiempo."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 55 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "En el software para control de versiones GIT, hacer un 'commit' es:",
+   "opciones": {
+    "a": "La acción de introducir comentarios iterativos entre versiones.",
+    "b": "La acción de establecer un compromiso de uso (commitment) entre ambas partes.",
+    "c": "La acción de descargar la rama de trabajo del repositorio central.",
+    "d": "La acción de almacenar una nueva instantánea (snapshot) del estado del proyecto en el historial de GIT."
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 56 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Señale cuál de las siguientes herramientas de software libre se utiliza para realizar pruebas de carga y de estrés, permitiendo simular escenarios de concurrencia de usuarios:",
+   "opciones": {
+    "a": "Cactus",
+    "b": "Mockito",
+    "c": "JMeter",
+    "d": "Foglight"
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 57 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "En Linux, ¿cuál de las siguientes opciones utilizaría para conocer qué puertos tiene abiertos un servidor?",
+   "opciones": {
+    "a": "ntpq",
+    "b": "ntport",
+    "c": "nmap",
+    "d": "traceroute"
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 58 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "En sistemas Debian, ¿cuál de los siguientes comandos permitiría descargar la información de los paquetes desde todas las fuentes configuradas?",
+   "opciones": {
+    "a": "apt update",
+    "b": "apt upgrade",
+    "c": "apt full-upgrade",
+    "d": "apt list"
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 59 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "En el contexto de la administración del almacenamiento, ¿qué es el “Thin Provisioning”?",
+   "opciones": {
+    "a": "Es un mecanismo de despliegue de discos en red para clientes ligeros.",
+    "b": "Es método de virtualización de almacenamiento que permite que el espacio se asigne de forma justa y puntual.",
+    "c": "Es una tecnología que permite agregar discos físicos en caliente a las cabinas de la SAN de forma ligera.",
+    "d": "Es un método por el que se asigna todo el espacio virtualizado disponible y se va a reduciendo (shrinking) a medida que el cliente lo descarta."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 60 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "En relación a los sistemas RAID, indique qué configuración permite acceso independiente con paridad distribuida:",
+   "opciones": {
+    "a": "RAID 1",
+    "b": "RAID 3",
+    "c": "RAID 4",
+    "d": "RAID 5"
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 61 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Considerando que tanto en el punto de origen como en el punto de destino disponemos de un ordenador de usuario con un cliente de correo electrónico instalado y un servidor de correo electrónico, ¿qué papel juegan los protocolos SMTP, POP3 e IMAP durante el envío de uno de estos correos electrónicos?",
+   "opciones": {
+    "a": "SMTP se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen. POP3 o IMAP se usan entre el servidor de correo en el origen y el servidor de correo en el destino. SMTP se usa de nuevo entre el servidor de correo de destino y el destinatario, para enviarle el mensaje cuando se conecte.",
+    "b": "POP3 se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen. IMAP se usa entre el servidor de correo en el origen y el servidor de correo en el destino. SMTP se usa entre el servidor de correo de destino y el destinatario, para enviarle el mensaje cuando se conecte.",
+    "c": "SMTP se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen, así como desde el servidor de origen al servidor de destino. POP3 o IMAP se usan desde el servidor de correo en el destino hasta el ordenador del destinatario, para enviarle el mensaje cuando se conecte.",
+    "d": "POP3 o IMAP se usan desde el ordenador del usuario de origen al servidor de correo electrónico en el origen, así como desde el servidor de origen al servidor de destino. SMTP se usa desde el servidor de correo en el destino hasta el ordenador del destinatario, para enviarle el mensaje cuando se conecte."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 62 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "En las arquitecturas de microservicios las funcionalidades se implementan mediante la composición de distintos microservicios. Existen dos estrategias para gestionar esta composición, que son:",
+   "opciones": {
+    "a": "Coreografía y orquestación.",
+    "b": "Coreografía y coordinación.",
+    "c": "Coordinación y orquestación.",
+    "d": "Gestión y orquestación."
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 63 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "¿Qué comando se debe ejecutar para mostrar un listado de los servicios en ejecución en un ordenador con sistema operativo Windows 10?",
+   "opciones": {
+    "a": "Net view services",
+    "b": "Net start process",
+    "c": "Net start",
+    "d": "Net start all"
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 64 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "¿Cuál es la última versión del protocolo de administración de red SNMP?",
+   "opciones": {
+    "a": "SNMP v2",
+    "b": "SNMP v3",
+    "c": "SNMP v4",
+    "d": "SNMP v5"
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 65 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "¿Indique la afirmación FALSA con respecto al proceso de firma digital?",
+   "opciones": {
+    "a": "La aplicación o dispositivo digital utilizados para la firma digital crea un resumen del documento a firmar utilizando una función hash.",
+    "b": "La aplicación cifra el documento a firmar asegurando la confidencialidad.",
+    "c": "La aplicación cifra el resumen del documento a firmar obteniendo a su vez otro documento electrónico que corresponde con la firma electrónica.",
+    "d": "Para cifrar el resumen, la aplicación utiliza la clave privada."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 66 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Indique cuál de las siguientes opciones se corresponde con el concepto de ITIL:",
+   "opciones": {
+    "a": "Su origen proviene de la metodología Kaizen y ofrece a las organizaciones un instrumento útil para la sistematización de las actividades que dan soporte al ciclo de vida del software.",
+    "b": "Es una librería java, referida a la seguridad, que forma parte de la plataforma de Jakarta EE.",
+    "c": "Es una colección de mejores prácticas de gestión de servicios de tecnologías de la información.",
+    "d": "Es una metodología de análisis y gestión de riesgos de los sistemas de información."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 67 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "¿Cuál es la última versión estable del protocolo TLS?",
+   "opciones": {
+    "a": "TLS 1.2",
+    "b": "TLS 1.3",
+    "c": "TLS 1.4",
+    "d": "SSL 3.0"
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 68 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Señale cuál de los siguientes NO es un algoritmo asimétrico:",
+   "opciones": {
+    "a": "RSA",
+    "b": "GOST",
+    "c": "ECDSA",
+    "d": "ElGamal"
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 69 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Sobre redes inalámbricas, indique cuál de las siguientes afirmaciones es INCORRECTA:",
+   "opciones": {
+    "a": "La frecuencia de 2,4 GHz presenta interferencias con algunas versiones de Bluetooth.",
+    "b": "La seguridad del protocolo WEP es superior a la del protocolo WPA2.",
+    "c": "El protocolo WPA3 surge, entre otros, a raiz del ataque KRACK, mejorando la modalidad de cifrado WPA2-PSK (AES).",
+    "d": "La frecuencia de 5 GHz tiene menor alcance que la de 2,4 GHz."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 70 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "El estándar comercializado con el nombre de Wi-Fi 6 se corresponde con el estándar de IEEE:",
+   "opciones": {
+    "a": "802.11ax",
+    "b": "802.11ac",
+    "c": "802.11ac wave 2",
+    "d": "802.11az"
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 71 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "¿Cuál es el prefijo para las direcciones multicast en el protocolo IPv6?",
+   "opciones": {
+    "a": "FF80::/10",
+    "b": "FF00::/8",
+    "c": "FE00::/8",
+    "d": "FE80::/10"
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 72 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "De los siguientes protocolos de enrutamiento, ¿cuál utiliza un algoritmo de vector de distancia?",
+   "opciones": {
+    "a": "OSPF",
+    "b": "IGRP",
+    "c": "IS-IS",
+    "d": "OLSR"
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 73 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "En el protocolo HTTP, el código de error que indica que el servicio no está disponible es el:",
+   "opciones": {
+    "a": "500",
+    "b": "501",
+    "c": "502",
+    "d": "503"
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 74 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "¿Cuál de los siguientes registros DNS proporciona información sobre las características básicas del dominio y de la zona en la que se encuentra?",
+   "opciones": {
+    "a": "AAAA",
+    "b": "PTR",
+    "c": "MX",
+    "d": "SOA"
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 75 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "¿Qué modalidad de gestión de dispositivos móviles se basa en permitir al usuario usar su propio dispositivo personal para tareas profesionales o educativas?",
+   "opciones": {
+    "a": "COPE",
+    "b": "BYOD",
+    "c": "COBO",
+    "d": "CYOD"
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 76 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "La herramienta del CCN-CERT que permite realizar análisis estático de código dañino a través de múltiples motores antivirus y antimalware para plataformas Windows y Linux es:",
+   "opciones": {
+    "a": "MARIA",
+    "b": "PILAR",
+    "c": "CLARA",
+    "d": "REYES"
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 77 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "En relación con las VPN de nivel de enlace, ¿cuál de los siguientes protocolos NO se utiliza para la implementación de dicha VPN?",
+   "opciones": {
+    "a": "PPTP (Point-to-Point Tunneling Protocol).",
+    "b": "L2F (Layer Two Forwarding).",
+    "c": "L2TP (Layer Two Tunneling Protocol).",
+    "d": "P2TP (Point two Tunneling Protocol)."
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 78 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "¿Qué es una red Scatternet?",
+   "opciones": {
+    "a": "Es un tipo de red MAN (Metropolitan area network).",
+    "b": "Es una red de dispositivos WIFI en LAN (Local area network).",
+    "c": "Es un grupo de Piconets.",
+    "d": "Es la red utilizada para interconectar CubeSATs."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 79 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "En relación a TCP y UDP indique cuál de las siguientes características NO es correcta:",
+   "opciones": {
+    "a": "TCP es fiable.",
+    "b": "UDP obliga al nivel de red a verificar que el envío es correcto.",
+    "c": "TCP trabaja con un flujo de bytes.",
+    "d": "UDP es un protocolo sin conexión."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 80 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "La arquitectura de ordenadores Harvard:",
+   "opciones": {
+    "a": "Tiene un único espacio de memoria para datos e instrucciones.",
+    "b": "Tiene dos espacios de memoria separados, uno para datos y otro para instrucciones.",
+    "c": "Es un tipo de arquitectura Von Neumann.",
+    "d": "Tiene tres espacios de memoria separados, uno para datos, otro para instrucciones y otro para la memoria no volátil."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta Reserva 1 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "¿Cuál es la funcionalidad de la herramienta \"FACILITA\"?",
+   "opciones": {
+    "a": "Una herramienta de la Agencia Española de Protección de Datos para el tratamiento de datos personales de escaso riesgo.",
+    "b": "Una herramienta ofrecida por la Administración Pública que facilita la adecuación del plan de actuación para ayudar a las personas con movilidad reducida.",
+    "c": "Una aplicación de código abierto que ofrece la Administración General del Estado para que facilitar la visualización de contenidos multimedia.",
+    "d": "Una aplicación para móviles que ofrece la Agencia Estatal de Administración Tributaria para generar y presentar la declaración de la renta."
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta Reserva 2 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "En JAVA podemos utilizar el interface PreparedStatement para:",
+   "opciones": {
+    "a": "Inicializar las variables locales del programa con valores preestablecidos.",
+    "b": "Preparar los valores que introduciremos en un archivo de texto externo al programa.",
+    "c": "Permitir ejecutar muchas veces una sentencia SQL.",
+    "d": "Administrar el consumo de memoria que utilizan los objetos creados."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta Reserva 3 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Para valorar el nivel de disponibilidad y seguridad de un CPD, el estándar ANSI EIA/TIA 942 estableció:",
+   "opciones": {
+    "a": "Cuatro niveles, siendo TIER I el de mayor disponibilidad y TIER IV el de menor.",
+    "b": "Tres niveles, siendo TIER I el de mayor disponibilidad y TIER III el de menor.",
+    "c": "Tres niveles, siendo TIER I el de menor disponibilidad y TIER III el de mayor.",
+    "d": "Cuatro niveles, siendo TIER I el de menor disponibilidad y TIER IV el de mayor."
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta Reserva 4 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Indique cuál de las siguientes característica de JavaScript es INCORRECTA:",
+   "opciones": {
+    "a": "Es imperativo y dinámico.",
+    "b": "Proporciona funciones de segunda clase.",
+    "c": "Es débilmente tipado.",
+    "d": "Está basado en prototipos."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta Reserva 5 del examen oficial. Respuesta según la plantilla definitiva: B."
+  }
+ ]
+}

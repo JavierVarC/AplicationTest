@@ -82,6 +82,13 @@
   .progress>div{height:100%;background:var(--accent);transition:width .2s}
   .qtext{font-size:19px;font-weight:550;margin:4px 0 18px;white-space:pre-wrap}
   .src{font-size:12px;color:var(--muted)}
+  .ctx{margin:4px 0 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+  .ctx summary{cursor:pointer;padding:9px 13px;font-weight:600;font-size:14px;color:var(--accent)}
+  .ctx .ctxt{padding:0 13px 12px;max-height:48vh;overflow:auto;white-space:pre-wrap;font-size:14px;line-height:1.45}
+  .qimgs img,.ctx img{display:block;max-width:100%;height:auto;margin:8px auto;border:1px solid var(--line);border-radius:6px;background:#fff;cursor:zoom-in}
+  .qimgs{margin:-8px 0 16px}
+  .imgzoom{position:fixed;inset:0;background:rgba(0,0,0,.85);display:flex;align-items:center;justify-content:center;z-index:999;cursor:zoom-out;padding:10px}
+  .imgzoom img{max-width:100%;max-height:100%;background:#fff;border-radius:6px}
   .option{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;padding:13px 15px;margin-bottom:10px;border:1.5px solid var(--line);background:var(--panel);color:var(--text);border-radius:10px}
   .option:hover:not(:disabled){border-color:var(--accent)}
   .option .l{flex:0 0 28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--bg);font-weight:700;text-transform:uppercase}
@@ -251,7 +258,13 @@ function normalizeTest(data, fileName){
     ans = String(ans ?? "").trim().toLowerCase().replace(/^([a-f])[\)\.\s].*$/,"$1");
     const expl = q.explicacion ?? q.justificacion ?? q.explanation ?? q.comentario ?? "";
     if (!text || options.length < 2 || !options.some(o => o.key === ans)) { skipped++; return; }
-    questions.push({ text: String(text), options, answer: ans, expl: String(expl || "") });
+    const sup = (!Array.isArray(data) && data.supuestos && q.supuesto != null) ? data.supuestos[q.supuesto] : null;
+    const imgList = v => Array.isArray(v) ? v.map(String) : (v ? [String(v)] : []);
+    const extra = {};
+    if (sup) { extra.ctx = String(sup.texto ?? sup.text ?? ""); extra.ctxImgs = imgList(sup.imagenes ?? sup.imagen); }
+    else if (q.contexto) extra.ctx = String(q.contexto);
+    const qi = imgList(q.imagenes ?? q.imagen); if (qi.length) extra.imgs = qi;
+    questions.push({ text: String(text), options, answer: ans, expl: String(expl || ""), ...extra });
   });
   return { title, questions, skipped };
 }
@@ -480,6 +493,7 @@ function startQuiz(q){
 }
 function isLocked(i){ return quiz.settings.instant && quiz.answers[i] != null; }
 
+let ctxOpen = true;
 function renderQuestion(){
   const i = quiz.idx, q = quiz.questions[i], sel = quiz.answers[i], locked = isLocked(i);
   const answered = quiz.answers.filter(a => a != null).length;
@@ -487,7 +501,9 @@ function renderQuestion(){
     <div class="qtop"><b>${esc(quiz.title)}</b><span class="muted">Pregunta ${i+1} de ${quiz.questions.length} · respondidas ${answered}</span></div>
     <div class="progress"><div style="width:${(answered/quiz.questions.length)*100}%"></div></div>
     ${q.src && quiz.title.includes("mezclado") || quiz.isRetry ? `<div class="src">${esc(q.src)}</div>` : ""}
-    <div class="qtext">${esc(q.text)}</div>`;
+    ${(q.ctx || (q.ctxImgs && q.ctxImgs.length)) ? `<details class="ctx" ${ctxOpen ? "open" : ""}><summary>📄 Supuesto práctico</summary><div class="ctxt">${esc(q.ctx || "")}${(q.ctxImgs || []).map(u => `<img src="${esc(u)}" alt="Imagen del supuesto">`).join("")}</div></details>` : ""}
+    <div class="qtext">${esc(q.text)}</div>
+    ${q.imgs ? `<div class="qimgs">${q.imgs.map(u => `<img src="${esc(u)}" alt="Imagen de la pregunta">`).join("")}</div>` : ""}`;
   q.view.forEach((o, k) => {
     let cls = "";
     if (locked) { if (o.key === q.answer) cls = "right"; else if (o.key === sel) cls = "wrong"; }
@@ -519,6 +535,11 @@ function renderQuestion(){
   $("#quiz").innerHTML = html;
   $("#quiz").querySelectorAll(".option").forEach(b => b.onclick = () => choose(b.dataset.k));
   $("#quiz").querySelectorAll(".grid button").forEach(b => b.onclick = () => go(+b.dataset.j));
+  const det = $("#quiz").querySelector("details.ctx"); if (det) det.ontoggle = () => { ctxOpen = det.open; };
+  $("#quiz").querySelectorAll(".ctx img, .qimgs img").forEach(im => im.onclick = () => {
+    const ov = document.createElement("div"); ov.className = "imgzoom"; ov.innerHTML = `<img src="${im.src}" alt="">`;
+    ov.onclick = () => ov.remove(); document.body.appendChild(ov);
+  });
   $("#prev").onclick = () => go(i-1);
   const nx = $("#next"); if (nx) nx.onclick = () => go(i+1);
   const cl = $("#clear"); if (cl) cl.onclick = () => { quiz.answers[i] = null; renderQuestion(); };

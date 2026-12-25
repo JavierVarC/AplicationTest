@@ -1,0 +1,281 @@
+{
+ "titulo": "2014 Interna · Primera parte · Bloques I y II",
+ "descripcion": "TAI 2014 · Promoción interna · Primera parte - Bloques I y II. Preguntas anuladas (no incluidas): ninguna.",
+ "preguntas": [
+  {
+   "pregunta": "La ley 34/2002, de servicios de la sociedad de la información y comercio electrónico, en su artículo 45 trata la prescripción. Señale la respuesta correcta respecto a las infracciones:",
+   "opciones": {
+    "a": "Las muy graves prescribirán a los tres años, las graves a los dos años y las leves al año.",
+    "b": "Las muy graves prescribirán a los cinco años, las graves a los dos años y las leves a los seis meses.",
+    "c": "Las muy graves prescribirán a los tres años, las graves a los dos años y las leves a los seis meses.",
+    "d": "Las muy graves prescribirán a los cinco años, las graves a los tres años y las leves al año."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 1 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "En lo referente a los certificados de identidad pública contenidos en el Documento Nacional de Identidad (DNIe), señale la sentencia FALSA:",
+   "opciones": {
+    "a": "Son emitidos como certificados reconocidos.",
+    "b": "Vinculan una serie de datos personales del ciudadano a unas determinadas claves.",
+    "c": "Garantizan la autenticidad, integridad y no repudio.",
+    "d": "Pueden ser renovados por declaración de que el ciudadano no tiene capacidad de firma (pródigo)."
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 2 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Según el Real Decreto 869/2013, que modifica el RD 1553/2005, ¿cuál de los siguientes periodos de validez del DNI electrónico es correcto?",
+   "opciones": {
+    "a": "Diez años, cuando el titular haya cumplido los treinta y no haya alcanzado los sesenta.",
+    "b": "Permanente cuando el titular haya cumplido los sesenta años.",
+    "c": "Dos años cuando el solicitante no haya cumplido los cinco años de edad.",
+    "d": "Diez años, cuando el titular no haya cumplido los treinta al momento de la expedición o renovación."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 3 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "¿Cuál de las siguientes claves NO está contemplada entre los datos criptográficos que almacena el DNI electrónico?",
+   "opciones": {
+    "a": "Clave RSA privada de autenticación (Digital Signature).",
+    "b": "Clave RSA pública de autenticación (Digital Signature).",
+    "c": "Clave RSA privada de no repudio (ContentCommitment).",
+    "d": "Clave RSA privada de firma (ContentCommitment)."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 4 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Según el Real Decreto 1720/2007 en su artículo 24, para el ejercicio de los derechos de acceso, rectificación, cancelación y oposición, deberá concederse al interesado un medio:",
+   "opciones": {
+    "a": "sencillo y motivado.",
+    "b": "sencillo y gratuito.",
+    "c": "motivado y previo pago.",
+    "d": "informado y exclusivo."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 5 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Según la Ley Orgánica 15/1999, ¿pueden las Fuerzas y Cuerpos de seguridad recoger y tratar datos de carácter personal sin consentimiento de los afectados?",
+   "opciones": {
+    "a": "No, porque así lo prohíbe expresamente la Ley Orgánica de Protección de Datos de Carácter Personal.",
+    "b": "Sí, siempre que sea para fines exclusivamente judiciales.",
+    "c": "Sí, siempre que resulte necesario para la prevención de un peligro real para la seguridad pública o para la represión de infracciones penales.",
+    "d": "No, deben contar en cualquier caso con el consentimiento de los afectados."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 6 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "La Ley Orgánica 15/1999 NO atribuye como una de las funciones de la Agencia Española de Protección de Datos:",
+   "opciones": {
+    "a": "Informar, con carácter preceptivo, los proyectos de disposiciones generales que desarrollen esta Ley.",
+    "b": "Recabar de los encargados del tratamiento cuanta ayuda e información estime necesaria para el desempeño de sus funciones.",
+    "c": "Atender las peticiones y reclamaciones formuladas por las personas afectadas.",
+    "d": "Velar por la publicidad de la existencia de los ficheros de datos con carácter personal, a cuyo efecto publicará periódicamente una relación de dichos ficheros con la información adicional que el Director de la Agencia determine."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 7 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Las medidas de seguridad según indica el Esquema Nacional de Seguridad, se dividen en tres grupos, señale la opción correcta:",
+   "opciones": {
+    "a": "Marco organizacional [org], marco operativo [op] y medidas de protección [mp].",
+    "b": "Marco organizativo [org], marco operacional [op] y medidas de protección [mp].",
+    "c": "Marco orgánico [org], marco operacional [op] y marco de protección [mp].",
+    "d": "Marco orgánico [org], marco operativo [op] y medidas de protección [mp]."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 8 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Según el Real Decreto 4/2010, Esquema Nacional de Interoperabilidad, se define nodo de interoperabilidad como un organismo que presta servicios de interconexión…",
+   "opciones": {
+    "a": "técnica, organizativa y semántica entre sistemas de información para un conjunto de Administraciones Públicas bajo las condiciones que éstas fijen.",
+    "b": "técnica, organizativa y jurídica entre sistemas de información para un conjunto de Administraciones Públicas bajo las condiciones que éstas fijen.",
+    "c": "técnica, organizativa y semántica entre sistemas de información de organizaciones tanto públicas como privadas.",
+    "d": "técnica, organizativa y jurídica entre sistemas de información para un conjunto de usuarios u organizaciones privadas."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 9 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Según el artículo 3 del Real Decreto 1671/2009, las sedes electrónicas se crearán mediante Orden del Ministro correspondiente o resolución del titular del Organismo Público, que deberá publicarse en el BOE. Entre el contenido mínimo que debe tener, NO incluye:",
+   "opciones": {
+    "a": "Identificación de la dirección electrónica de referencia de la sede.",
+    "b": "Identificación del máximo responsable, así como del órgano u órganos encargados del tratamiento de los datos de carácter personal gestionados por dicha sede y de los servicios puestos a disposición de los ciudadanos en la misma.",
+    "c": "Identificación de los canales de acceso a los servicios disponibles en la sede, con expresión, en su caso, de los teléfonos y oficinas a través de los cuales también puede accederse a los mismos.",
+    "d": "Medios disponibles para la formulación de sugerencias y quejas."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 10 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "La forma de acceso a la memoria principal de un ordenador es:",
+   "opciones": {
+    "a": "Acceso secuencial.",
+    "b": "Acceso aleatorio.",
+    "c": "Acceso predefinido.",
+    "d": "Acceso programado."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 11 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "El tipo de escáner que se utiliza para hacer copias digitales de libros o documentos que, por ser antiguos o muy valiosos, no se les quiere deteriorar durante el proceso, se le conoce con el nombre de:",
+   "opciones": {
+    "a": "plano.",
+    "b": "tambor.",
+    "c": "rodillo.",
+    "d": "cenital."
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 12 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "¿Qué número en sistema octal corresponde al decimal 53?",
+   "opciones": {
+    "a": "65",
+    "b": "54",
+    "c": "55",
+    "d": "64"
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 13 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "En relación a la estructura física de un disco duro, ¿qué es un sector?",
+   "opciones": {
+    "a": "Conjunto de varias pistas.",
+    "b": "Cada una de las divisiones de una pista.",
+    "c": "Cada uno de los círculos concéntricos del disco.",
+    "d": "Cada una de las caras del disco."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 14 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Respecto a la estructura lógica de un disco duro y sus características, ¿qué se entiende por latencia media?",
+   "opciones": {
+    "a": "Revoluciones por minuto de los platos.",
+    "b": "Tiempo medio que tarda la aguja en situarse en la pista y el sector deseado.",
+    "c": "Velocidad a la que puede transferir la información a la computadora una vez la aguja está situada en la pista y sector correctos.",
+    "d": "Tiempo medio que tarda la aguja en situarse en el sector deseado."
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 15 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "¿Cuál de las siguientes capacidades puede contener una mayor cantidad de información?",
+   "opciones": {
+    "a": "100.000.000 bits.",
+    "b": "1 Gigabyte.",
+    "c": "1042 Megabytes.",
+    "d": "200.000 Kbytes."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 16 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Indicar qué característica se puede asociar al algoritmo de la burbuja:",
+   "opciones": {
+    "a": "Algoritmo de búsqueda de complejidad cuadrática.",
+    "b": "Algoritmo de ordenación de complejidad lineal.",
+    "c": "Algoritmo de ordenación de complejidad cuadrática.",
+    "d": "Algoritmo de búsqueda de complejidad logarítmica."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 17 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "De los siguientes sistemas RAID, ¿cuál NO se considera redundante?",
+   "opciones": {
+    "a": "RAID 0.",
+    "b": "RAID 1.",
+    "c": "RAID 2.",
+    "d": "RAID 1+0."
+   },
+   "respuesta": "a",
+   "explicacion": "Pregunta 18 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Señale la técnica de compresión con pérdida:",
+   "opciones": {
+    "a": "Portable Network Graphics (PNG).",
+    "b": "Lempel-Ziv-Welch (LZW).",
+    "c": "Joint Photographic Experts Group (JPEG).",
+    "d": "Free Lossless Audio Codec (FLAC)."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 19 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "El formato de archivo electrónico para Sistemas de Información Geográfica denominado Shapefile (SHP) es un:",
+   "opciones": {
+    "a": "Fichero que contiene formas geométricas (puntos, líneas o polígonos).",
+    "b": "Fichero que contiene una base de datos referenciados espacialmente.",
+    "c": "Conjunto de ficheros que contienen formas geométricas junto con una base de datos (dBASE) referenciados espacialmente.",
+    "d": "Conjunto de ficheros utilizado para representar datos referenciados espacialmente. Está desaconsejado ya que ha quedado obsoleto debido al uso de bases de datos dBASE."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 20 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Señale qué orden se debe usar para cambiar las propiedades de un fichero y conseguir que éste tenga los\nsiguientes permisos en UNIX: para el propietario lectura, ejecución y escritura; para el grupo lectura y\nejecución; para el resto de usuarios lectura.",
+   "opciones": {
+    "a": "chmod 745",
+    "b": "chmod 742",
+    "c": "chmod 753",
+    "d": "chmod 754"
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 21 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Señale la sentencia correcta referida a la clave del registro de Windows 7 \"HKEY_LOCAL_MACHINE\":",
+   "opciones": {
+    "a": "Contiene una lista de extensiones de distintos tipos de archivos y programa para abrirlos por defecto en una máquina.",
+    "b": "Engloba las configuraciones de software, hardware, etc. de todas las cuentas de usuario en una máquina.",
+    "c": "Alberga los datos sobre perfiles de usuario distintos que haya en local en una máquina con Windows.",
+    "d": "Incluye todas las configuraciones del usuario activo de Windows en ese momento."
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 22 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "¿Cuál de las siguientes NO es una versión del sistema operativo Android?",
+   "opciones": {
+    "a": "Cupcake.",
+    "b": "Ice cream Sandwich.",
+    "c": "Donut.",
+    "d": "Sinclair."
+   },
+   "respuesta": "d",
+   "explicacion": "Pregunta 23 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "¿Cuál es el comando utilizado en sistemas Microsoft que permite conectarse a una carpeta compartida de red y asignar una letra de unidad a la propia conexión?",
+   "opciones": {
+    "a": "use net",
+    "b": "net use",
+    "c": "net",
+    "d": "net map"
+   },
+   "respuesta": "b",
+   "explicacion": "Pregunta 24 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "¿Cómo se denomina la interfaz de usuario en Windows 8?",
+   "opciones": {
+    "a": "Aero UI.",
+    "b": "Tren UI.",
+    "c": "Metro UI.",
+    "d": "Evo UI."
+   },
+   "respuesta": "c",
+   "explicacion": "Pregunta 25 del examen oficial. Respuesta según la plantilla definitiva: C."
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "titulo": "2019 Interna · Supuesto I",
+ "descripcion": "TAI 2019 · Promoción interna · Supuesto I. Preguntas anuladas (no incluidas): ninguna.",
+ "supuestos": {
+  "S1": {
+   "texto": "En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá, entre otras, las siguientes funcionalidades:\n  - Gestión de solicitudes de inscripción de aspirantes al proceso selectivo.\n  - Gestión de colaboradores.\n  - Generación de listados, estadísticas y cuadros de mando.\n  - Generación de certificados para aspirantes y colaboradores.\nDada la envergadura del proyecto, y para aprovechar las aplicaciones ya implantadas en la Subdirección y la experiencia profesional del personal, van a convivir diferentes lenguajes de programación, entre otros, Java, C# o Python, así como distintos gestores de Bases de Datos. Como repositorio de código se utiliza Git. A continuación se muestra un diagrama simplificado de clases que describe parte del sistema:\n\n[Diagrama de clases: ver imagen]\n\nSalvo que el enunciado diga lo contrario, se asume que aquellas preguntas que contengan un fragmento de código tendrán declaradas correctamente todas las clases, librerías y variables que no aparezcan explícitamente. Del mismo modo sí se trata de lenguaje HTML, se da por supuesto que éste será HTML5 y será ejecutado en navegadores que soporten dicha versión. Las sentencias SQL que aparecen se encuentran dentro del estándar ANSI SQL.Como metodología de base el organismo aplica Métrica v3.",
+   "imagenes": [
+    "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAtoAAAGGCAMAAABylNYQAAABgFBMVEX////+/v79/f38/Pz7+/v6+vr5+fn4+Pj39/f29vb09PTy8vLx8fHw8PDv7+/t7e3r6+vq6uro6Ojn5+fl5eXj4+Ph4eHf39/d3d3c3Nzb29vZ2dnX19fV1dXT09PR0dHPz8/MzMzJycnHx8fDw8O/v7+7u7u5ubm3t7e1tbWysrKvr6+srKypqamnp6ekpKShoaGfn5+dnZ2bm5uZmZmVlZWTk5OQkJCPj4+Ojo6Li4uJiYmFhYWBgYF/f399fX16enp2dnZzc3NxcXFvb29ra2tpaWlnZ2dlZWVjY2NhYWFfX19dXV1bW1taWlpZWVlXV1dWVlZTU1NRUVFPT09NTU1LS0tJSUlHR0dEREQ/Pz89PT08PDw7Ozs6Ojo5OTk3Nzc1NTUzMzMxMTEvLy8tLS0rKyspKSknJycmJiYjIyMiIiIgICAfHx8dHR0bGxsZGRkXFxcWFhYUFBQTExMSEhIQEBANDQ0LCwsJCQkHBwcFBQUDAwMCAgIBAQEAAAA0hwY3AAAvXUlEQVR4Xu2diVfaShSHL66IllZEa1VEq9R9BfVVse7WutR9fz5LtW4oorbIpvdff2cmQBBpRRlGJ53vnJ6yaW4mn8NkkvwCEIeh0kif5VYUx7+sUlYSeVxWmkUeRX4g903kZZ3ZlOzT8ZTGPpFTXkjeMNZnA+SHWyMfirx6F0N5rvpCtMq7YLvhXdyHYrxSXn1dplNeel2u/K8rN6sfihZ1Z8XN0R+JrVVe9Gfurj4lu6KwDksBciqKlBfif1dOeeTFwkq6zlnm8myliISGflOulBn5HAB8OoIy5UOxVaC/nTT5nXKj66D+KCVWc8LWiqxCPEmbXvJ0TDcOyB3xx/9NPAVsf8pPMYWqzZpPR6x/o4Qbjmt/yNOQ7uKk2pKXR35VBR3epIU+/V+RLjp9ur8hCTl5GfilEolEIpFIJBKJRCKRSCQSiUQikUgkEolEIpFIJBKJRCKRSCQSiUQikUgkEolEIpFIJBKJRCKRSCQSiUQikUgkEolEIpFIJHxATcOnDdmj3Y3Cvq1+C/JcGG+EXTdhC38ArrZxXRhvhDVE2MKl2pwQ1hBhC5dqc0JYQ4QtXMtqGxq62qoSVrCwuhAM1a/iXq2Ou5/SHcoqH2qdxyCsIYwLL23paojedutP3N1IGYDr8Jfxwvr9ZOf+m+VOs7RgM3yIvzFNDn4GMA8nabu1c5YNytgQfjAtvGKdbJPgl/i+JTlkI+k/pXt3rT/A2LY/w3Zh3bjVZHnv9Hvv9BFEbetKvVpI1ooDYPNEqv07WKpt/RkceV9mm749ftBZspGcmbjnWhS2tnFVe89Lb2vkwIH4xRK17yPV/j0M1c4+DCidSjeu/GGJMaTayfEod0R8NUvu+JhrX978QpqVqF0xYgUA25fN2SaArJEWGDzzjXyAvl7y+S4nALwd25y1ygEJhaHabRgd+K1jNVSOlPaur/TQW6C9ca5vjtK7yX6Y2lzuMwDZSJ3bOOGI23Z5I3W9G8PJbkz7FATutWdwKrYfaPgP/507Jf13bKw9hIdfXDhEx9oLV/61Dtj/Tlpo7QKg1udb2Lw+k2NtxmpPY3VEwjYchEZ0XU6s4GYOgMUbXF3y+W0A7beuz6s3rmwy1nYe4eZw3LYrxC0MHD9F42QIrPYbF6J7uouOtMfQAWDYvH0fU/v97XwuwNKNme5G0gGJqvbeZTkZyUi1Gav97ZbeXxsAKnEOGvGyFKAPewC+B2oB3p5fGuDoXwAYQBvdjaQDEnXbFeJtM0TvdZ42AqsN2W2LV4ih4SzQXe6TlqjCyZja43QPpdJRkkTtShwiHz+UajNW+9AfFbIY16ARydgv2/sfVOM4ecOBbXB4WQ+QVwAxteO2XSFupS20ishqA4DOOnCGw2DCKbpK11sxtTeuIiuZRO0WbCVvzkm1Gau9faP22tPQiPT24ps+aMMO8qgWP0HHDZ5/aclT1Y7bdoXkC5YZ4qptblG+ul6d+aAMx+hj73ZM7W3Pb9Rev4B2bCFvTkm1Gas9ge8jrd6B/dCIdeTZcgA6lWkr+m1pHTtEdFfEeu24bVeodO6MEFftFvxHaYPF27yC8DJ5pL9diqm9FMwBAGOvRe219+io5b8LqMc+8mhdqs1Y7XqcUbaJ7t/bUmhUvhxdR9CAdHKqgQy78wBKh3AmpnbctpNqK7y69tLJJPPP7wDbAXI0vQd7Ymr30J65Cxuo2htuANj+mQNQHLiAPB+ZKzEHpNqM1YZVsjsPAMM4AdCIS2QH6GYMCv37OtIJoaXIR4aOWYHViNpl8dtOqh2hG/1Tjq7Rq5ANwBY+bLZ+DBwZYmobTnzdlo5f33Ko2gthJzn29bW+Zf/XBdlrX6z7sB+WarNW2+TC9a4mx3+4WUDUxrGaVo+vBMCJq7b3kzgLsBweqK6dxk6qtgO/tMZtO6l2lCbXLeLtDj3+1XiCGF4yxc1rl20i4qpZ2Y20+XAeDEu3GBobuwCA/mvElVmpNmu1oWDQi4jHfVlkm+CwG9FFz/Hp9yFek6MxxqUbRF+/shtpPkJv3LaTaqsYLTWxE0je1Rjj3iGYal7HXsk1k4NcpthnCqxkbpAlDA/q8YVx4TpzTeT8kUZszbaWRVYm12Kh50UAFFVbyG4QRVdiIP/d33YMEHc38qXB2BB+ZKzwyG7kcyHVZkXGDMk0GStcqq0RMmZIpslY4dYFOq/9XMhemxUZMyTTCFv4A0i1WSGsIcIWLtXmhLCGCFv4y1JbyzzU1C8V7W4Tji3OdfTDG54NyRRhC39ZvfZD5QiMsOsmbOFSbU4Ia4iwhUu1OSGsIcIWLtXmhLCGCFu4htXO1pOTgAk5+fS/d+/pGdwq+TlA/0WJfxxHHot8gJQMydXr9fnkrLg00Ucv1GJASoU/knubprC2NvHstXvk0lgHZnCdtGC8sH9i0QCfzwCgw4OIZ/QivCg/RwHO4663I49t94/+HkWuDUmLlAxZozNtl/PR8+FSIctxT4oS7ErlJ1MjpcIfScKmKVsKId6s3o2wu8fcEUBhzyOX9HsY2/ZnGC/sbvs13a411TZvYluC2lPKdR+UKQeUxucBRuCots9utzvGg+6C1LdgB97LLxBM7arLq36rtcdzHZdXl4S+cYAvSm4SCxjbxkft1RG6nLtqr5ySL+m8Y1eC2gm8fV61lasf+pSrBlOjSyS1k20a3f4F/ZYqOT2lZ2f/iZm/XO1vX1S1DSMHR/1kQLJxRkfMTd3kery5w6PJEqADkpkegNdjB8dfK8njik3cmwQnuXLauNYA8O7riauJY6+tqP0e+2Cude7ECVl9Ls8W8bx87tC9VEuuTdn07DlzAGZaPu6fzpdByz5u9kB237+e4zmSlmXbPN2oJwMSy+yhZ7c3srvRsFS7ebphI/sdvdtnW+SrS1nAwzAdkCTbNB8iF0zSzAbzWv3XUxf9Jm1cd+858wAKRr/TivsnYdDjX6tX30l1FZIiZK8d1366rWun48B/BtCJ37ojQ1hbyOX46PWYomNtw/FFf9e+twTOP5uGcLYTlshlvyVoB9PlsWPgKsBvrB3ttRvhwnO03AfTodHOL9gLBe7drk6X3wxdt0udn/xLAOeeHx8Hr79D7TwO2uBzYLDN+esoCz6EN7rGfdgFFf7trs5VJeADwB7+NdyyEraBbj000jlPwm2UBTxMptSObZrhaB5rQegrVODPxZbR20ESIbXQORxaz4L58972r9hMxtrNrst/KtV3Ul0FbahtmJmZuTqemRlVBiRN5MJ1o4/sRvZcIp5NkY5v7zgPoDw4GVW7/9YKYAr0kN1IOiCJqT0SKAGwRSMG0iIlQ9Z+trS0dI4H9rPh4tIIUEc7tFF/UR2JozEv1hb45slXD9rg3FMA0I/ldECip/1vH74D154O4BN2QZ+nECD7ai6iNpFZt+eCZrqHORUyKwtIgZQKT4XfbZqv4ehPn21DBW4CwHjQWBycJvv+2AYBkoH5pZ3uRpIBifpOqqugDbULd3Z2ri92dpYUtcf85Bt5mqgNubbh3ZubfihWYolX3VG1N/bo23S25K7ae+vkHTe/XpvOkPiXSwEuVgFgCOtramq6sfG13zv4Xkf+zP6pqampDY3A+Sx13BobaxfbZtDy6pasW5kyQ5Jn6bgkeQik10ZyQeLA7asJP5lbrMVOZQEpwEzt322ar6FoFW6iNhksvcfmVhrHo/N9gd3ARAO5bjKqtvpOqqugDbUJcQOSeZoJP0TVJrzdCZdalD3Fieuo2j+iG/me2l4aqLbNT21vaWlpMZ3YvpggvWvktLsusO3eonc4vyPywjSck/cbsUZR27riw+sfWF1JRyDZN12QNXAUxgNfVO0g+Z0dWLlE98Pe4EdlASnATO3fbZphjNxyJS9IBiRk8tWMjh5l7/hgFcqWQ+ifK42prb6T6ipoUu3JX2S1xs/A8ksZddqwqYyEFAEseqJqf9shz0sLVLVJN16OdjikqVP7/NRW8yEuyK7seECfQyBfPSWdKzjcgjb6QtZdtc0/f7RV6jqw2kRzmIqwC4ZvhuuL4DjWa5N+7x98M02zDi3YrSwgBTKldmzT1CvbgwRpdEAFNgJADbZ2IZ3mviRfTobmz4HdmNrqO6mugibV7kQyuHadgf6Xix6S7EOL7mINAAq8y1G1J66NJDF0kqhdRrr0ORII2Ip2mL40kECpZ1O7gyY+Nm+U27ZI6sTBeuktGXiat5pVtTuxBDqQTH6MohXc5BuIDKiPSarp6xD92yQDEmLM+iH00Ab5iNaUvciU2rFNA9s/aRC6ye02QAWSmduBW7MF++nIqbd4nZQ+EaBqTx+Rv8vIOymvgnbULlCOq5OxdsHJQa1pGM9Iwu1Bj61xLLRENuxQScVKuD6qtiW4+s40Gaolahtx3gYOdJY2ucN2sISWyso3OO5GJvTa+hNPQ5HNu68rC6yUF7aHBmAu1POmavu6TFW7BZ3WOhzPL+gJYh0pvbjejV2wflUNlu3bjaja7vpiJ3ZCkeeo3tjmW4eUvWCqdtJNU37mc76v7T331QFUYKDjdavvC8DKdYex7vDcCIeH7w11nnWq9ri/rVR95+/rtSPQQzbl3xB/TJGxdvsBIvpGCwB0Tj+iu0mZ1yYH1xtOEb2tyuNpDOj0S4i+Np8doMGDuMRxrJ2gNpRvIeKGGaDFgxicyIaCqRDiQT2oahft4QYMhW9udurD/QADfgwNhLug6hDD184xn3L+ix2HQ3j9kcSh7iKGZoqeSe3km6Z4yo8YXCBn+FTgxCWGp/UAhXNhxO1KAIsL8XbDRNWu+YVO9Z2/Vu0IZZXRs6TeVFdGTnTKt5RHX6ToKt/FTigykkNiJdWRLKOcSkYxUk/t/ExWJeMqq6y6kD4otJrv1A664jyAwuro4XaDRZnUy3prUU/rsuMboyVy9N5cXZT8K/o3X9yP+fDjUDdNTnml0uAV2JpfHZmVNFojOVMma3H0F+fSnezYO2kg5CGbF0kGDUkBO6ZyG9Kk8C284jHnGKSFVJsVfA1JRKp9D6k2K55X7betTz7ZmW/hhtbf3VecNVJtVvA1hCHCFv4AUm1WCGuIsIVLtTkhrCHCFi7V5oSwhghbuFSbE8IaImzhUm1OiBudx6mBeCN3I1kh1X5hSLVZIWznJ2zhckDCCWENEbZwqTYnhDVE2MKl2pwQ1hBhC5dqc0JYQ4QtXMNqv4TMRBVhDclE4bnKdVCQlwd0M2XrFZ58DtcTEHmG5MmZiUkCItMnE4ZwIROFb9BrPgF2tpTr/LoiU6Pkek5eaEftR2QmJgmITJ9MGMKFTBS+gR56pY+q9rCd0MRljRSEVDvdzMQkAZHpkwlDuMC08Mim2bi+obmMqtr8b/wrpNppZiYqAZGxNMUBZ797Of049zhDCu4GksYPPJ+dhNpI78aypsim2dgfo+kRUu1HkizO8hGZiUpAZCxNccHzc5HEz6WJakj+3qc7vyt+4PncJNaWMbULjj2vpNqPgkVmIhmQqJmJC/jnRPMUialduI6JaqsDz2fmXm0s1Y7bNBv7UE+GJGqvfXl+fn7+L8/VF25AwiIzkaitZiYuXDNp8KjaTceX4QS14waez8v92liqHbdpNvZJ1lVjnNqzIyMjIyQVihvCqU1IFmf5mMxEoraambhwwKS1o2pfLpqDCWrHDTyfl/u1sVQ7btMQtfVHnldyrP1I4tR+UmYiUVvNTFzYf+TikxNVuwLgntrqwPN5uV9bBtWGupsvUu1HEqf2kzITSUCkmpnIWG1IorY68Hx2Ev7sMqk2jOJ17JCNnPxLiXQzE0lApJqZyEPt2MDz2cmw2pFNQwYkZEhCDj8qRyOl2o8hIc4y9cxEGhAZS1PkonZ04PnsZFjtCIraUHcj1U6HJ2Qm0oBIJpmJKnFHPu6NtelWpgPPZ4eP2i8BIWdIHoRfZmLKakcGns+OVDsjcPs7ehFqLw4CVK60wp2B57Mj1c4I3NTml5n4h147uEFunueMqq0MPJ8dqXZG4Kb2c8D0LCOeCFv4A3C1jevCeCOsIcIWLtXmhLCGCFu4VJsTwhoibOFSbU4Ia4iwhUu1OSGsIcIWLtXmhLCGCFu4VJsTwhoibOFSbU4Ia4iwhWtZ7eil4gB5uQD5er0+/+59cnkirCHCFq5ltVd+RtfuaAbATxKKbtwjkTtU80ZYQ4Qt/C9Se9dut/cu4vxD65wZhDVE2MK1qHb+eQtdrYRee46+uHwTu5U9V4Q1RNjCtai2HjtUtd99PXE10QGJovYAWmGude7ECcbRvdPlWgDI7nO5Nz4AQNW8+3jCBACO7TOXMxegau7waLLkoUZKCWENEbZwrattujx2DFwFVLVXbgxw4Tla7jOdefvt34I2gLnQSMdS+ANUX+85et0nRnCEPrUNhcfAFnI5Pno9RPa0EdYQYQvXnNq1MzNzuD0zY1cGJCOBEgAbErW3Wlpa7Es4AXBxaQQYC1UC5B4cQi32AOj2FmHDbQAo8Q/B+n8A0D8Ee8d5AOXByYdaKRWENUTYwjWndv3Ozn94vLPjVNTeWydr6I7OkODlmB7gYhUADug7H7HUiSQQNxfyQ3M1NTU1rm8wjCvtbwCKcYB8ZNX9UCulgrCGCFu45tQmIQBxY23vFHllm6i9XFpqNtL1vZgAgKvP5GEr1k74lUYwR/LLT0E/9gtvtuot2E5en2CSjCasIcIWrnW1D5fJGu6rY22q9jgAnC6Rhz1YPnKbCwDFRiMO5hCyyZ5l/ZDXbyUjFYBFz0OtlArCGiJs4VpXe/rSAFActxsZU3uRvAMrl9ltSGZHFg7hZBcAdEtOmHICQBvWXawBQIGX/nWki7CGCFu4FtWGwhy6WmSsbQktlZVv0N1IZfIvpvb78GqlaRAHIP/4uO5V900v2HGy1DSBLTDpby0s37wyfMShkoqVMNsQYtGQajOA9bWR9JBNgwdxiY61E9SGZg+iz6kDKN9BDA4BwD8+xCsHgGHxBvGwDnROP6KbzQ1WhDVE2MI12WvfIaey9DcrqausitzNzWxRzizJtbxTOvwiy1v6f76lnNEZVcIaImzh2lf7hSCsIcIWLtXmhLCGCFu4VJsTwhoibOFSbU4Ia4iwhUu1OSGsIcIWLtXmhLCGCFv4y1JbyzzU1C8V7W4Tji3O+pDNi4JnQzJF2MJfVq/9UDkCI+y6CVu4VJsTwhoibOFSbU4Ia4iwhUu1OSGsIcIWLtXmhLCGCFu4VJsTwhoibOFSbU4Ia4iwhUu1OSGsIcIWLtXmhLCGCFu4VJsTwhoibOFSbU4Ia4iwhUu1OSGsIcIWLtXmhLCGCFu4VJsTwhoibOFSbU4Ia4iwhUu1OSGsIcIWLtXmhLCGCFu4VJsTwhoibOFSbU4Ia4iwhUu1OSGsIcIWLtXmhLCGCFu4VJsTwhoibOFSbU4Ia4iwhUu1OSGsIcIWLtXmhLCGCFv4y1JbyzzU1C8V7W4Tji2u3UYkcGxIpmh3qzBtppcFubmeRKJBtPxnK9EiOa/urFU+uZcvub21cm+xOKTaErGY2LpTb/BXCXmeg5+k2hKR0X3CBLVxRaotER/LZvgqQW0fdsheWyI8S666jQS1J1w+sxyQSETnHUCi2uOW4KpUW6IB7qkNA9gpdyMl4nNf7WyXzyxnSCTCc19tsARXpdoS4UmiNgxgt5zXlohOMrWzv/mk2hLRUdReHARoXakECI6Tp1UBqbZEdBS1gxsATqyLqg0DUm3JX4M8PUqiUaTaEo0i1ZZoFKm2RKNItSUaRaot0ShSbYlGkWpLNIpUW6JRpNoSjSLVlmgUqbZEo0i1JRpFqi3RKFJtiUaRaks0ilRbolHuqq3T6/X6PI2uquTv4q7atTT+P7Rvv98Itrq/q2EkopOo9ozd7vjoQkfiepViu+irKvm7SFSb9tcF3oPEVngr1ZaIRVK1Yd0HkNXn8my1AsBc69zJ2CbuTQJUzbuPJ0wADQtVK2ffSdce+xQ0b5x+69EBGEcPTpdroq1gmT307PbqxGoUiRZIqrbh/BvAdGi08wv2Alx4jpadQzjbCdXXe45e94kR7EHPRM8mNsd9yoGLncPhT2A4uOzv3gq8Vxqnwr/d1blKw70lEq4kqj3R0tLa+x1boY6Ot0f9RXBxaQRlQLLhNgCU+IfAjj0Aeb9m1U/l+hYBYPw8xxm2AGS5tpW16PMUAmRfzXFdJ4kEIOkMCR47AIawvqamphsb4WIVFLXzQ3M1NTU1rm9gx3IAcC2rn6ojXTjkAGwfkc9M3MTu2pdn6bhckm0t4U1irz1QWmqmVk5FbgPaBRcTEbXNkZdOwY5vAODbivqpVqxVSj+JfKiMPssaOArjgU+qLeFO8t1IMrYI6HMIOrgggYGk1zbiIH0pW1U79qlG/AAABrPuxyb9TOQufsM3w/VFcCzVlnDnt2p3YAOQaY9yRe0yMtY+2QUA3ZJTVTv2KdPNEAA4bs1T18UAMDifRVflmGQPvg4tc18vyV/Pb9XWn3gaimze/UivbcR5G9hxstQ0gS2q2uqnZv3tRpt3CaqD29ZX9jCNhgVYv6oGy/btxl/fzhLu/FZtKN9CxA0zKL02TGNAB//4EK8coKqtfsowE0ZcegXw4QQxNBEZkFQdYvjaOeaL3G1YIuHGn878M1lfx9VhJHuXuZZ3iffCjn3KaDUqHy+3xKZHIOutRWoteQ7+pLZEIjBSbYlGkWpLNIpUW6JRpNoSjSLVlmgUqbZEo0i1JRpFqi3RKFJtiUaRaks0ilRbolGk2hItkPPq3lpItSVaYIJc83IXqbZEfHSfUKot0SCWzfCVVFuiQZZcdRtSbYkGeQcg1ZZoFKm2RKNItSUaRaot0ShSbYlGkWpLNIpUW6JRpNqSvwd5DolEo0i1JRpFqi3RKFJtCScid4LRKJwakTka3RyIPLeIdhuRc0MyRbtbhWkz/Rmuf0e84dmQTBG28Jdkm1T7JSLVZoBU+yUi1WaAVPslItVmAFu1s6urq6stlSYGhbFAWEMYFl5INgmlAAqr76dnqJRXxj0xVSfeHosFbG3jOrB/E9m19zgeWi4XGBrCF4aFN8dmW+qgkdxn9rfsHMW9NYwlGVhlodV22e12xycvtmWgYR4NQ0P4wrDwZlywKxRD7Vr9H9ZjeCLuzY6VyJ0LmSK02gu0KapvvjFtkifC0BC+MCy8Gf/hW/uf0IDa4PYB9LZ/WJ8qhTfO9c3RcrLC2R0LGxMW8sj2ZXOxXUde6p7bnGsjjywTm6sDhWy3AkND+MKw8Hi1K0es8Y0f2UDGgZXVoTcAjo8AsScNI4UAufblzS9/6ugfiwbU1gfcAN+/+QM3pRZvcHXJ57cB5G7i9pezcAOAE4++/IvzOoDJ8NqkC8cA2kKX8xvhE/NjG+vPnQTT38YRhoXHq03H2mrjKxuo/DS0Muv3mulYO/aEjLUN/+G/c6c4wG7FxVe7bBFHAL7jiK4EvgdqAd6eXxpgAHsBitzH8P52KRfgI3ZBCQ4DwHpAb/IfFAM03Kyxa0YAlobwhana/32m9AFVW238yAZaD7wHqAlPUbVjT4jaY+gAMGzevme28kKrHfr582cA8T8DwPdgHkA1jpOGcWAb7J/QsUhH7mcsAwCddwtMt/+9BSjMgV5sIW8uINN5Q4aG8IVh4c0YDlLWFbXVxlc20OvwF7JuHQ1EbfXJMJboLvfJO1U4yWzlhVbbs7CwMDvanA0A38lkUht2kIapxU8QWIo00W54hfDrCuAz4o+ReoBJpEORfrQxa0bZa1MSByRxjU83UB32RJp85yjuyTCWmHCKvnN9P97uqQittjJDQvlO/ug7sZk8rsShbJyLvLHvn6OQ7qJp1ou4qZ/GIqVzl2oz/ptMVDuu8ekGsmG3qrb6ZBhLysg+EAB4t59q8j00pXYDGWADNGAPXG2SR1bH6/VQHnlEDndlZwNYl7FrGMm+OwwjnUBhBcPvdb4wLDxR7bjGp2pbcJCsW1MH6bXVJ8NYUhBeJu/ob6PftumjKbUL/ftkam8RLbAYJAe4ZkKF/WT3BIqvl+FDiAxX6vCjjQ7J8z3erPTbT4WhIXxhWHii2mrjK2pnefd0ADknu0Rt9QnZjdwOkFFiT2zEkj6aUhucuGp7P4mzANbgQVO183YMik4DA9YPrvAHKDi/aK+y7QYrYfNmpNa2HftyZANDQ/jCsPBm3BpVaKa7kWrjK2qDA1fqaxdvm+kMSewJUdsWPmy2fgwcGZitvLbUhn4f4vVwLhnWHSOGxnIAyjZuEd1kTsTqQsSTBoDC6RCip5NZI1IYGsIXhoWr55CMKvPaauMrakOvD/GqC5RzSKJP6DkkjSeI4SWGk1YCq52UXItFH3njnbVAefSmpiwy9DDV0COVAIU1FUxHI1LtezQpp/aoja+QY6kkM1pJnsC7GqankmhN7eeDYefHlwwV3olNfNcjEak2KzJkSObJSOGvPx+HGA4unoJUmxUZMYQHGSncurdFjzE8I1JtVmTEEB4IW/gDSLVZIawhwhYu1eaEsIYIW/jLUlvLPNTULxXtbhOOLc519MMbng3JFGELf1m99kPlCIyw6yZs4VJtTghriLCFS7U5IawhwhYu1eaEsIYIW7jW1Nbpo2fXZOl1kK3X6/WZSNV6PMIakonCs/XkxHlCTj5ALtlKBNDpf3tWWnb0tDZy0Ujc4yfDddKCxcJqlCtpAKAd30I/nbnyb7LMr3gimTCEC5ko/B+sjtT++QxgKTq/mFPx+7Q0e1w6WvzjJ8PCtpRhsbBEtZ12u2PQG4q25PORCUO4kInCE9T2R+LSdCUrv+2EPiypp7TGP34yLGxLmbQW5vyXLidR7QryohXjI+SeB0aGvKkpV89n5gKjwhVWR+h/CWr/5LIiCaRl22NJa2EjNFkkorbD5Z7qpgMSqjYElmHA2e9ezoLGdfeek1zpWz1/8mP0FYBx9OB0uYZcd7PuPpgoAcjp3T7bYp+AycQQ2zYiXvVHB6rJKWdbPJPCo3yjQSOK2oaRg6N+OiCJqW0mGZdZfS7PVisAzLXOnTjh9djB8ddKaFgzwp3HxtG90+XaxzqmkpZtjyWthcWr/el2omvFr6ptxRFY8PxcnIYBXOgcDq1ngdXvcvRdboHh4LK/eyvwHqyB2fZe7x7o1kMjnfPofGzxD8HCkK7wbqulfg5H/7iwk88P1fIoWBSeTG3d1rXTceC/ozYda0+HRju/kF2mC8/Rcp/h+KK/a99bQsbX8Y9NZ95++7fg0wM10rLtsTx9YUMzMwfXMzMzb2ivbQyNA+i2qNqOlpY2p9dfBgtYD1AcnCbpRNgGax49QEvI6gxbALJc2zAQ1gM0zRQ1YxcATIXYJv4xuTay3L9OZ3umb+OD1e9x9kLVNszMzFwdz8yMKr12EwnpMvqI2rc/KSNU7TqaMTDqL4KLSyNA/60VwBToIWrHPx4LVQLkHhw+VrIYT7ftCTx9YdM7O57Azs5OCVW7GUkyXGdshiS8awNYuAaAVvqOzvdFFySRLbps2D6qqampmbgxNOD3nncAMOEn80+1yPiqXxad3zBW0VYtG64EqJo7PJosAWhYqFo5+05siIyolgKeNSNYZg89u71/HrmkBrNeu3BnZ+f6YmdnSVF7zE+qmyZq+52UBqr2ENbX1NR0YyNcrALAxh4pM5fOisQ/Plgnr3/E0tTW4j5Pt+0JpLWwuAGJgyab2aja9aWlJhqis3BAcyxovv7B6mvsVwo8iUw8lYHjBPGgG5ZoHv8bJCm4LGFgyO6pWpAt5HJ89HpMYA96Jno2sTk2ourx/fePocK/3dW5qgTBpQmDwlXixtrzdOdo6N6AZCqyRbrgguz8/yB+A1C14x9f0e+mVnzyaDst2x5LWguLU7uNxj+1xO1GErVJGkCXkgh1OVtAY1mhPOfHZg6FPLN83MOG6Sv6kHEKCZNe2xMXeLd3nAdQHpwEO0mdyfs1GxtR0QFJn6cQIPsqGv+WDplSe/IXqWr8ntrjAT3dIjq4IFFH33bIx0oLiNrxj09pjlQPRjIIHk9atj2WtBYWp3YZ7ZJHk6htoe/UYi8ckLnCKmybui4GgMH5rB6SEFiMAz20H/iohKMxhIEhbmV+k1CsJE2vusFON65rGaIjquhYO8/ScckiRoxB4SpxvXYnbWjXPbU7sIEkX26UK2pPXBsBsr2TRO34x4uXJG1n5fLJU6Fp2fZY0lpYnpIrROe1v/paX3fEzZAQaK8NK9cdxrrDcyN045CpcuessDq4bX1lD49DGw6+eTNyW1fkOao3tvnoSI4lDAzZ8kQKMoNFOWw3cQ12fEP6thWIjqio2lkDR2E88L04tQvy6SqQsXbByUGtaRjpWLtX4S0Za+tPPA1FNu9+pNe2BFffmSZDtUTt+Mfvw6uVpsE0suTTsu2xsFgYVdswe4M/PyXptaFwLoy4TSYY+q8R96oBPpwghiZyAAb9iD+7ASp3EUMzNKyVJQzUdkYCNt/hUJkSfrfoiVM7MqKiag/fDNcXwfGLUzsCndcu/4b4Yyr+QHsznfwr30LEDTMovTY0nCJ6W5WD6/GPmz2IPufTd5RZ2JYyDBf2plrpHu5jtEbyL/Itkfm9covS4edXVilnUpmrmYvNZKxt9m+QTDdYQqvugtyzocC7rKodHVGB+zPAMRmWvw7ReNM0YfA3+TvKKhPMrFQipUzW13E/oqt8Fxt13H1cRScInghD2x6G68J4w8IQx62rvaZ5A4fIzsBQScVKuF5VOzqigv0fzQXrV9Vg2b7dYLCWLApPFRvbTPM/wtU2rgvjDRNDWvYR8YLMS+qcfkR3E5kUi461oyOq7jDWVR1i+No55qO9fHowKTw1li9/sktifQiutnFdGG8YGWKsroh8iedbyhO+zqMjKsNrgKy3FgZaExgVngq9A+SgGSe42sZ1YbzhaAhbhC38AbjaxnVhvBHWEGELl2pzQlhDhC1cqs0JYQ0RtnCpNifEzRfj1EC84Tr85bow3ki1XxhcbeO6MN4I2/kJW7gckHBCWEOELVyqzQlhDRG2cKk2J4Q1RNjCpdqcENYQYQuXanNCWEOELVxraieJs9Tr9Y84r1eXofhLYQ3JROH34yzzWd9d+UG4zsexWNjdYLSuyGxy3PWyD9GOroc+8iQyYQgXMlH43WC0NbqVLufLuKxPFBa2pQyLhSWqPUyTEh9xz+TNH0+//v9PZMIQLmSi8AS1fXa73TEedBdwWaEILGxLmbQWljTOsgvrUl66QtlN67mSS8eYOEMK+J1vnwIJ1eRHTvOOjcuYqp00znLtnJbZhyTojxtp2fZY0lpY0jjLOLWj6Yela/X/HjTNNPcdHI/ktLmOp14BZPf96zmeo2ljn4JFo/5X5FE07zK7z+Xe+ECiHebdxxMmgILR70reZTTAKSVUQ/L3PqX0E3xIrCb4i6YQ5WC0SKZqJ42zjKj9HvsioaNqomjzxum3Hp3a9uDYPnM5c0kKaXphlpCebY+FmdqxOEtV7Vj6YRV6tjfrzk9cvVO4efxx/HYC4HNgsM356ygLQHe2CFaaPh/Nu4S50EjHUvgDVF/vOXrdJ0aYP+9t/4rNaoBTSsQMKVyPWfMCuFdNEFf4qK3GWcZ67UYldFRNFHXgYudw+JPa9o7Qp7ah8Fj6YZbCqP27OMsuvDw/Pz//F9T0wyrcBIDzcz3AUdAMsHQA+hOSy9qH7wAasAlgj2SoRfMua0ksgm5vETbcBoAS/xAESPDUl3Y1wCklomo3HV+GX06vfb+aoI/GqWWg1/5tnOXaz5aWls7xwH62EjoaSxTN9S2SgKnznFjbr/9HcjaG0g+zFEbt38VZduHsyMjISD+o6YdVNM3v/CtJSvxBGs5LzSy2zZCUj3lvNpG8HmJ5l04kyQ25kB+aI8GXrm+wG5ho0McHOKVEVO3LRXPw5ah9v5rghMtnzojav42zVGZI/MulkdDRWKJoHTaTv7K4th/GlXZymXPaYZbCqA2QPM5SHZDE0g+r6M7KOUlK3CBxcuMXANYVH17/wGowBsI+n8+P8xDLu5zwK+aaI/OIp1C2HEL/XKka4JQSUbUrAF6Q2verCY5bgqsZUZuQNM5yzVtaWlpMJ7Zp6GgsUTQaVqm2vX7sF95s1acfZimo2mqcpap2LP2wisQ631Xb/PNHW6WuA6uhFz92dHR0bIaKY3mXI7dkyqDYaMRBmrJI0l4MzZ8Du2qAU0rE7Y29ILXh3h9acBwGsDMTA5IEtdU4y8hYm6pN4utiiaKNSHbfDebXcW2fXT/k9b9OO8xSULXVOEtV7Vj6YRK1O2iwyyhaYU9JIm/AgVjeZRtt3oVDONkl8R9LzuL1RpK2F1ADnFJCILWzXT5zBsbaCWqrcZaJascSRU03QwDguDVH2x6myF5RG75PO8xSJLWTxlmqasfSD5OoXYfj+QU9QayridznI8vj1kXzLvOPj+tedd/0gh0nS00T2AKHh+8NdZ51NcApJQRSm8RGZkjtpHGWiWqriaKz/najzbuktv2kv7WwfPPKkHaYpUhqR7gbZxk3rx1NP0yiNgyFb2526sP9E7eRY71D2BDLuyzfQQyS3uMfH+KVA8DiQrzdMKkBTikhktowgN2ZmdeOcDfOMlFtNVHUMBNGXHqltr1h8QbxsA7SDrMUUO0ISeIsdX9IPyyspscp7hLLuzRblLvL5lreKXmXJisJ5YYkAU6/Ryi1s7/5Mqp2hHtxljFiiaJGq3K7yFjbF1ne0hf+tDlTIq2jKI+F68J488LVXhwEaF2pBLIbSQ60Bnio/axwtY3rwnjzwtUObgA4yRk3itowINVmyd+itlgwPYfkBcHVNq4L442whghb+ANwtY3rwngjrCHCFi7V5oSwhghbuFSbE8IaImzhUm1OCGuIsIVLtTkhrCHCFi7V5oSwhghbuFSbE8IaImzhUm1OCGuIsIVLtTkhrCHCFi7V5oSwhghbuFSbE8IakonCcx+Rw5j7iMDGx8D12DfXhfEmE4ZwIROF02vYw8eDqSShzR1lZjW52sZ1YbzJhCFcyEThJOXPMbCG28o1Hn+kTznLljlcbeO6MN5kwhAuMC08kvkXy4siV/E+E1xt47ow3jA1hCdMC4/kkESvhjzwAHztBoD6NXMk7+/NyJ7nxxiJNYrk/fVPxsUrNixUrZx9d7BYf662cV0Yb5gawhOmhSeoPYxm+DkKAO1YoeT95f447W0fv5mCWN4fGWvbQi7HR6/HBPagZ6Jnk4ZKpQtX27gujDdMDeEJs8LjMv+ivXYf1sapTfL+6i7rAWDFA7G8P6L23nEeQHlwEuwkgTHv1yyDBuBqG9eF8YaZIbxhVnhc5l9yta+VVdOVNe9eQTTvj/TaxThA3lh1gx3LAcC1zKARuNrGdWG8YWYIb5gWnjAgGUNTXK9N8v6gZTeAXvdPiOb9EbXVeEU7kjDLbzQnOU242sZ1YbxhaghPmBZ+V23d4SHA1RgAdJOxNsn7a7xZbjTD1E+I5v3p5o5AjVeUar9AmBrCE6aF31X7H+wDOCcD54mo2lMhkh7q8kEs72/uCNR4Ran2C4SpITxhWngk82/N19vbO7iJmzkAC/7m0h5fVO0BbNOZJm+DEMv7I7uRH3GopGIlXC/VfokwNYQnmSicHGi/vdx1kNNDyn8gHndG1S5Yw3B4lqS4RvP+iNo6px/R3QRS7ZdIJgzhQuYLf1epi1sTk5UcryFE8/4I+Zby+A8xgOueHdeF8SbzhmQIYQt/AK62cV0Yb4Q1RNjCpdqcENYQYQuXanNCWEOELVyqzQlhDRG2cKk2J4Q1RNjCpdqcENYQYQuXanNCWEOELVyqzQlhDRG28JeltpZ5qKlfKtrdJhxbXB6yeYnwNIAnXG3jujDeCGuIsIW/rAHJQ+UIjLDrJmzhUm1OCGuIsIVLtTkhrCHCFi7V5oSwhghbuFSbE8IaImzhUm1OCGuIsIVLtTkhrCHCFi7V5oSwhghbuFSbE8IaImzhUm1OCGuIsIVLtTkhrCHCFi7V5oSwhghbuFSbE8IaImzhUm1OCGuIsIVLtTkhrCHCFi7V5oSwhghbuFSbE8IaImzhUm1OCGuIsIVLtTkhrCHCFi7V5oSwhghbuFSbE8IaImzhUm1OCGuIsIVLtTkhrCHCFi7V5oSwhghb+MtSW8s81NQvFe1uE44trt1GJHBsSKZod6swbSaJRCKRSCQSiUTCiP8BoY2zXezj51IAAAAASUVORK5CYII="
+   ]
+  }
+ },
+ "preguntas": [
+  {
+   "pregunta": "Se necesita presentar una estadística utilizando HTML5 mediante una tabla en la que una de sus columnas contendrá la descripción de cada Proceso Selectivo. Suponiendo que a dicha columna la denominamos \"Proceso\", ¿qué etiqueta deberá utilizar para definir la celda de encabezado de la tabla para dicha columna, con un formato de letra diferenciado?",
+   "opciones": {
+    "a": "<th>Proceso</th>",
+    "b": "<tableheader>Proceso</tableheader>",
+    "c": "<theader>Proceso</theader>",
+    "d": "<tableh>Proceso</tableh>"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 1 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "También se requiere definir en el informe un hipervínculo en HTML5. ¿Qué etiqueta debería utilizar?",
+   "opciones": {
+    "a": "<link>",
+    "b": "<a>",
+    "c": "<goto>",
+    "d": "<hlink>"
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 2 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "En su Subdirección van a usar JSON para realizar intercambio de datos, y le preguntan, de entre los siguientes, cuál sería un fichero JSON válido.",
+   "opciones": {
+    "a": "{\"nombre\": \"Juana\", \"apellido\": \"Ruiz\"}",
+    "b": "{'nombre': 'Juana', 'apellido': 'Ruiz'}",
+    "c": "{nombre: \"Juana\", apellido: \"Ruiz\"}",
+    "d": "{nombre: \"Juana\"; apellido: \"Ruiz\"}"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 3 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "¿Cómo debe definir el equipo de desarrollo en Java una clase llamada Ejercicio si quiere impedir que se pueda heredar de la misma?",
+   "opciones": {
+    "a": "closed class Ejercicio",
+    "b": "final class Ejercicio",
+    "c": "private class Ejercicio",
+    "d": "immutable class Ejercicio"
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 4 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Su responsable le pregunta qué concepto hace referencia a la posibilidad de utilizar el mismo nombre de método con distintos parámetros en la programación orientada a objetos. ¿Qué debería responder?",
+   "opciones": {
+    "a": "Herencia.",
+    "b": "Ligadura dinámica.",
+    "c": "Polimorfismo.",
+    "d": "Abstracción."
+   },
+   "respuesta": "c",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 5 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "Revisando un programa escrito en lenguaje Python, se encuentra con el siguiente fragmento de código.\n[a*a for a in [3, 2, 1] if a > 1]\n¿Qué se muestra?",
+   "opciones": {
+    "a": "[3, 2, 1, 3, 2, 1]",
+    "b": "[9 ,4]",
+    "c": "[9, 4, 1]",
+    "d": "[2, 1]"
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 6 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Le han pedido que compruebe si en el esquema de la base de datos hay tablas que no se están utilizando, y verifica que existe una con esas características llamada PruebaOLD. ¿Cuál sería la instrucción SQL para eliminarla?",
+   "opciones": {
+    "a": "TRUNCATE TABLE PruebaOLD",
+    "b": "DROP TABLE PruebaOLD",
+    "c": "DELETE TABLE PruebaOLD",
+    "d": "ERASE TABLE PruebaOLD"
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 7 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "También le consultan sobre la sentencia SQL a utilizar para obtener el listado del identificador de los opositores (IdOpositor) que tienen más de una entrada en la tabla Solicitud.",
+   "opciones": {
+    "a": "SELECT IdOpositor, COUNT(IdSolicitud) AS NumeroSolicitudes FROM Solicitud GROUP BY IdOpositor WHERE NumeroSolicitudes > 1",
+    "b": "SELECT IdOpositor, IdSolicitud FROM Solicitud WHERE COUNT(IdSolicitud) > 1",
+    "c": "SELECT IdOpositor, COUNT(IdSolicitud) FROM Solicitud WHERE COUNT(IdSolicitud) > 1 GROUP BY IdOpositor",
+    "d": "SELECT IdOpositor, COUNT(IdSolicitud) FROM Solicitud GROUP BY IdOpositor HAVING COUNT(IdSolicitud) > 1"
+   },
+   "respuesta": "d",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 8 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "Dentro de las tecnologías para el desarrollo web utilizadas en su unidad, se contempla utilizar javascript. ¿Qué valor\ndevuelve la siguiente función javascript?\nFunction prueba() {\nvar i = 1;\nvar j = 0;\nwhile (i < 7) {\nj += i;\ni += 2; }\nreturn j; }",
+   "opciones": {
+    "a": "2",
+    "b": "9",
+    "c": "6",
+    "d": "0"
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 9 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Su equipo está estudiando la información existente dispersa en distintas fuentes de datos con el fin de consolidarla. En\nuna base de datos antigua, hay una tabla que contiene el siguiente registro:\nNIF: 12345678Z\nNombre: Emilia\nPrimerApellido: Pardo\nSegundoApellido: Bazán\nDireccion: Atocha 106\nTelefonos: 916666666;917777777\n¿En qué forma normal está la tabla?",
+   "opciones": {
+    "a": "En primera forma normal.",
+    "b": "En segunda forma normal.",
+    "c": "En tercera forma normal.",
+    "d": "No está en ninguna forma normal."
+   },
+   "respuesta": "d",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 10 del examen oficial. Respuesta según la plantilla definitiva: D."
+  },
+  {
+   "pregunta": "En una reunión departamental se está hablando de Servicios Web, y le preguntan cuál de los siguientes estándares no se usa en Servicios Web. ¿Qué debería responder?",
+   "opciones": {
+    "a": "SOAP",
+    "b": "UDDI",
+    "c": "HEVC",
+    "d": "WSDL"
+   },
+   "respuesta": "c",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 11 del examen oficial. Respuesta según la plantilla definitiva: C."
+  },
+  {
+   "pregunta": "El sistema de información deberá ser accesible a través de dispositivos móviles. ¿Cómo se denomina el tipo de diseño que permite la adaptación del contenido a los distintos dispositivos?",
+   "opciones": {
+    "a": "Diseño incremental (Gradual Design).",
+    "b": "Diseño responsivo (Responsive Design).",
+    "c": "Diseño variable (Variable Design).",
+    "d": "Diseño escalable (Scalable Design)."
+   },
+   "respuesta": "b",
+   "supuesto": "S1",
+   "explicacion": "Pregunta 12 del examen oficial. Respuesta según la plantilla definitiva: B."
+  },
+  {
+   "pregunta": "Dentro del código de la página web a la que acceden los opositores, se encuentra el siguiente código HTML:\n<html><body><h1 id=\"titulo\">Primer ejercicio TAI</h1></body></html>\n¿Cuál es el código javascript para obtener la cadena \"Primer ejercicio TAI\"?",
+   "opciones": {
+    "a": "var titulo = document.getElementById(\"titulo\").firstChild.nodeValue;",
+    "b": "var titulo = document.titulo.InnerHTML;",
+    "c": "var titulo = document.getElement(\"h1\").InnerText;",
+    "d": "var titulo = document.children[0].getValue();"
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta Reserva 1 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "El equipo de proyecto está estudiando varios framework para valorar su utilización. ¿Cuál es el propósito principal del framework de javascript Jest?",
+   "opciones": {
+    "a": "Testeado de código.",
+    "b": "Machine learning.",
+    "c": "Animacion y efectos gráficos.",
+    "d": "Funciones matemáticas y tratamiento de cadenas."
+   },
+   "respuesta": "a",
+   "supuesto": "S1",
+   "explicacion": "Pregunta Reserva 2 del examen oficial. Respuesta según la plantilla definitiva: A."
+  },
+  {
+   "pregunta": "Para el desarrollo de sus funciones, tiene que usar un gestor de paquetes de código desarrollado por Microsoft para .NET. ¿Cuál utilizaría?",
+   "opciones": {
+    "a": "Pip",
+    "b": "Maven",
+    "c": "Npm",
+    "d": "NuGet"
+   },
+   "respuesta": "d",
+   "supuesto": "S1",
+   "explicacion": "Pregunta Reserva 3 del examen oficial. Respuesta según la plantilla definitiva: D."
+  }
+ ]
+}
